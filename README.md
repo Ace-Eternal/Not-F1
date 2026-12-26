@@ -13,8 +13,10 @@ python3 restore_assets.py
 python3 restore_assets.py --verify
 ```
 
-- 完整还原从 [project-assets-v1](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v1) 下载 272 个分卷，约 15.60 GB。还原后资源约 17.64 GB，下载和解压期间建议预留 40 GB 空间。
-- 只玩主游戏可运行 `python3 restore_assets.py --game`，约 0.43 GB。完成后用支持 WebGL 2 的浏览器打开根目录的 `index.html` 或 `Garage/index.html`。
+- 完整还原从 [project-assets-v1](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v1) 下载 278 个资源文件，约 17.10 GB。还原后资源约 18.44 GB，下载和解压期间建议预留 40 GB 空间。
+- 只玩主游戏可运行 `python3 restore_assets.py --game`，约 0.46 GB。完成后用支持 WebGL 2 的浏览器打开根目录的 `index.html` 或 `Garage/index.html`。
+- [下载 Ferrari SF-26 44 号完整离线包](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/SF26.zip)（1.14 GB）。完整解压后打开 `Play/SF26-Cockpit.html` 驾驶，打开 `SF26/index.html` 查看 27 张成图、8 组对比和车载录像。模型位于 `SF26/SF26.blend` 和 `SF26/SF26.glb`。
+- 已克隆仓库时，可运行 `python3 restore_assets.py --game SF26` 获取主游戏和本车资源。已有旧版资源的目录会保留本地文件，建议在新目录还原或下载完整离线包。
 - 只继续某辆车的建模可运行 `python3 restore_assets.py W17 Garage/previews`，将 W17 换成 MAC26、W14 或 E20。需要参考 RB22 时另运行 `python3 restore_assets.py RB22`。
 - 下载中断后重新运行原命令会复用已校验的分卷。脚本核对分卷和文件的 SHA-256，保留已有的本地修改。默认在还原成功后删除本轮下载的临时分卷。`--list` 列出所选文件，`--verify` 只做校验。
 - `project-assets.json` 记录分卷、分块、解压后路径和文件摘要。分卷经过跨文件去重，请使用脚本还原，勿直接拼接。项目快照排除了虚拟环境、安装的第三方依赖目录、Python 字节码和系统缓存。
@@ -27,7 +29,7 @@ python3 restore_assets.py --verify
 | Cadillac MAC-26 · 2026 · 11 号 | [左右分色](MAC26/reference/OriginalRight.jpg) | [MAC-26](MAC26/HANDOFF.md) |
 | Mercedes W14 · 2023 · 44 号 | [黑色碳纤维](W14/reference/OriginalHero.jpg) | [W14](W14/HANDOFF.md) |
 | Lotus E20 · 2012 · 9 号 | [鼻锥车号](E20/reference/OriginalNose.jpg) | [E20](E20/HANDOFF.md) |
-| Ferrari SF-26 · 2026 · 44 号 | 原版及重制资料 | [SF-26](SF26/HANDOFF.md) |
+| Ferrari SF-26 · 2026 · 44 号 | [重制整车图](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/SF26-Hero.png) | [使用说明](SF26/README.md) · [重建步骤](SF26/source/BUILD.md) |
 
 [RB22 重制说明](RB22/README.md) · [RB20 工程](RB20/README.md) · [赛道工程](Circuit/README.md)
 

@@ -112,7 +112,7 @@ function wheelService(){
 
 function makePitTeam(parent){
  const T=THREE,pi=Math.PI,g=new T.Group();g.name='Box 12 / wheel crew';parent.add(g);
- const navy=0x10213b,blue=0x1c3458,red=0xd83823,yellow=0xfcc442,white=0xf4eee3,black=0x13171e,grey=0x939a9d;
+ const black=0x13171e,grey=0x939a9d;
  const rubber=new T.MeshStandardMaterial({roughness:.834}),fabric=new T.MeshStandardMaterial({roughness:.746});
  const visor=new T.MeshStandardMaterial({roughness:.17,metalness:.53,envMapIntensity:1.4});
  const hard=new T.MeshStandardMaterial({roughness:.36,metalness:.3});
@@ -182,6 +182,9 @@ function makePitTeam(parent){
  function joint(c,A,r=.159){piece(skin,c,...A,r,r,r)}
  function shadow(x,z,w,h){piece(ao,0xeeeeee,x,.016,z,w,h,1,-pi/2)}
  function mechanic(base,z,phase,front,side,carrier,clock,axle,rim,station){
+   const ferrari=car?.modelKey==='sf26';
+   const [navy,blue,red,yellow,white]=ferrari?[0xba0b18,0xea1623,0xf2f2e9,0xfdd032,0x191a20]:[0x10213b,0x1c3458,0xd83823,0xfcc442,0xf4eee3];
+   const driveReach=ferrari?(front?.369:.354):.242;
    const f=front?-1:1,handed=side*f,t=phase.work;
    const loading=carrier?smooth(.35,1.24,station)*(1-smooth(2.1,3.16,station)):t;
    const weight=carrier?.675:.477;
@@ -232,7 +235,7 @@ function makePitTeam(parent){
        const take=smooth(.66,1.39,station)*(1-smooth(1.44,2.47,station));
        const reach=mix(base-.367,Math.max(base-.681,dx+.12),.78);
        hand=[reach,rim+.157+part[1]+.061*(1-loading),mix(z+.146*s,dz+.16*s,.8)-handed*.035*take]
-     }else hand=[mix(base-.481,axle+.242,phase.wrench)+.069*s,rim+.144*(1-t)-.057*s,z+.065*s];
+     }else hand=[mix(base-.481,axle+driveReach,phase.wrench)+.069*s,rim+.144*(1-t)-.057*s,z+.065*s];
      // Two-segment reach, with the elbow bending out of the line of the tool.
      const elbow=mix3(shoulder,hand,.497);elbow[0]+=.135;elbow[1]-=.091;elbow[2]+=.111*s;
      link(suits,navy,shoulder,elbow,.158);joint(blue,shoulder,.177);
@@ -243,7 +246,7 @@ function makePitTeam(parent){
      band(suits,black,elbow,hand,.875,.112,.13);joint(black,hand,.135)
    }
    if(!carrier){
-     const u=mix(base-.493,axle+.242,phase.wrench),y=rim+.144*(1-t);
+     const u=mix(base-.493,axle+driveReach,phase.wrench),y=rim+.144*(1-t);
      link(metal,grey,[u-.16,y,z],[u+.147,y,z],.096);
      link(metal,red,[u-.064,y,z],[u+.118,y,z],.152);
      link(metal,black,[u+.083,y,z],[u+.128,y-.171,z],.046);
@@ -272,10 +275,10 @@ function makePitTeam(parent){
    for(const b of kit)b.n=0;
    const elapsed=a.service,aligned=smooth(0,.43,elapsed)*(1-smooth(2.78,3.34,elapsed));
    const atX=mix(PIT.stall,v.x,aligned),atZ=mix(-PIT.stop,v.z,aligned),yaw=v.yaw*aligned;
-   const radius=v.r26?.354:v.x01?.336:v.mp421?.33:v.rb20?.36:v.w11?.335:v.formula?.326:v.sport?.321:.294;
+   const radius=v.sf26?.35792:v.r26?.354:v.x01?.336:v.mp421?.33:v.rb20?.36:v.w11?.335:v.formula?.326:v.sport?.321:.294;
    for(const front of [true,false])for(const side of [-1,1]){
-     const axle=v.rb22?(front?.791:.736):v.r26?(front?.804:.762):v.x01?(front?.85554:.83614):v.mp421?(front?.724:.7095):v.hybrid?(front?.845:v.rb20?.798:.795):v.formula?(front?.83:.795):v.sport?.783:.714;
-     const offset=v.r26?(front?-1.7:1.7):v.x01?(front?-1.55:1.49):v.mp421?(front?-1.68:1.48):v.rb20?(front?-1.9:1.7):v.w11?(front?-2:1.726):v.formula?(front?-1.6:1.36):(front?-1:1)*(v.sport?1.26:1.18);
+     const axle=v.sf26?(front?.800125:.763569):v.rb22?(front?.791:.736):v.r26?(front?.804:.762):v.x01?(front?.85554:.83614):v.mp421?(front?.724:.7095):v.hybrid?(front?.845:v.rb20?.798:.795):v.formula?(front?.83:.795):v.sport?.783:.714;
+     const offset=v.sf26?(front?-1.521979:2.010998):v.r26?(front?-1.7:1.7):v.x01?(front?-1.55:1.49):v.mp421?(front?-1.68:1.48):v.rb20?(front?-1.9:1.7):v.w11?(front?-2:1.726):v.formula?(front?-1.6:1.36):(front?-1:1)*(v.sport?1.26:1.18);
      heading=-yaw+(side<0?pi:0);ux=Math.cos(heading);uz=-Math.sin(heading);vx=Math.sin(heading);vz=ux;
      X=atX-Math.sin(yaw)*offset;Z=atZ+Math.cos(yaw)*offset;
      const phase=servicedCorner(elapsed,front,side);

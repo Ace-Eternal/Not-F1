@@ -1,0 +1,53 @@
+{
+  "baseline": "cdad0e7747c60b5bdaaa6b2515162bc3200adf50843cb77869b0b6f315ebc635",
+  "preview": "1ef24d4aaa4df930bb72ce69ebe437475135d94986f88bb0138cdde421d89451",
+  "stepsPerCar": 19200,
+  "hz": 120,
+  "otherCars": {
+    "w11": {
+      "manual": "0435c3ccdaac4005d0e2ee0a081390bf4145316da65c536396788d75372ef7b6",
+      "proDriver": "0345bb8ec3ebfff49e5f51e65050e6002128f008f3a9fd18f1d8d9cc07b09667"
+    },
+    "rb20": {
+      "manual": "f1e1d090d9eff085c583dad2c8a3614a4d1991be48e545a35089771216fa4544",
+      "proDriver": "2e28d673c18f13fec489d40bda5b4e78a5c96447dde4af8a4f0dcbbdfd5d7f4a"
+    },
+    "mp421": {
+      "manual": "b703586b546d26f56d70fe63c0ad8024f16fd3d8915c24b24e79afca9e344f8a",
+      "proDriver": "11e95eb14e518a00197b6635294e9cb578e8f79e043117aabfb652170ef66017"
+    },
+    "x01": {
+      "manual": "66f0b123092d9752dbe4e50272c9030ad3cfa3499aba327c0912bac3d492e822",
+      "proDriver": "cf52d06cf70fba4ccf47be084bbdb7051aa80a182b68d0fd2c5370de22ae6a50"
+    },
+    "w17": {
+      "manual": "f1e1d090d9eff085c583dad2c8a3614a4d1991be48e545a35089771216fa4544",
+      "proDriver": "2e28d673c18f13fec489d40bda5b4e78a5c96447dde4af8a4f0dcbbdfd5d7f4a"
+    },
+    "mac26": {
+      "manual": "f1e1d090d9eff085c583dad2c8a3614a4d1991be48e545a35089771216fa4544",
+      "proDriver": "2e28d673c18f13fec489d40bda5b4e78a5c96447dde4af8a4f0dcbbdfd5d7f4a"
+    },
+    "w14": {
+      "manual": "f1e1d090d9eff085c583dad2c8a3614a4d1991be48e545a35089771216fa4544",
+      "proDriver": "2e28d673c18f13fec489d40bda5b4e78a5c96447dde4af8a4f0dcbbdfd5d7f4a"
+    },
+    "e20": {
+      "manual": "b703586b546d26f56d70fe63c0ad8024f16fd3d8915c24b24e79afca9e344f8a",
+      "proDriver": "11e95eb14e518a00197b6635294e9cb578e8f79e043117aabfb652170ef66017"
+    },
+    "rb22": {
+      "manual": "22e564f0638472d3ebe7d5f8ffeeaaebb1cab04feb066b8655626541e778e251",
+      "proDriver": "9a9de1a00208c9661a5e61af1439270d816a181d3e2ab8f1541b1b58fff56aad"
+    },
+    "r26": {
+      "manual": "2342f5fdf8ec99e13c25889828eacd265ceb24e963f0df6c8a4ed4232b388e00",
+      "proDriver": "c861fd47e75da32572d89bf39b2f3c405b912fb1267047bdf92cfac8a2ce6071"
+    },
+    "r26-27": {
+      "manual": "3bfdc0f4cb8bc97521b862f3801780186349da6175a4dcc31d2402e1e9d5c704",
+      "proDriver": "e55738c46c2a3bfb2e45707d0afc21fc79eb648039288945e67208e6c4ab8a87"
+    }
+  },
+  "passed": true
+}

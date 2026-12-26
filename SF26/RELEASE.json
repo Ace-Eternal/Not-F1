@@ -1,0 +1,19 @@
+{
+  "members": 346,
+  "files_hashed": 345,
+  "uncompressed_bytes": 1345703062,
+  "crc": true,
+  "sha256_all": true,
+  "sha256": "42eef9955cfbee2ac6581c332295fa3b6ce8eddde7195f837331941b170264ae",
+  "archive_bytes": 1137243254,
+  "tests": [
+    "links",
+    "entry",
+    "gallery",
+    "driving",
+    "pit",
+    "race",
+    "garage",
+    "geometry"
+  ]
+}

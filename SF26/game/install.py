@@ -36,6 +36,9 @@ def patch(v,file):
   // r26 is the shared 2026 power unit switch. sf26 identifies the Ferrari.
   const r26=sf26||rb22||custom==='r26'||custom==='r26-27';""")
         edit("x01,r26,rb22,steeringMode:1","x01,r26,rb22,sf26,steeringMode:1")
+        edit('const target=input*(formula?.474:.526);','const target=input*(sf26?Math.PI/10:formula?.474:.526);')
+        edit('const range=formula?(.019+.455/', 'const rackRange=formula?(.019+.455/')
+        edit('const opposite=cmd*p.steer<0;', 'const range=sf26?Math.min(Math.PI/10,rackRange):rackRange;\n    const opposite=cmd*p.steer<0;')
         edit('mass:768,wheelbase:3.4,halfTrack:rb22?.7635:.783,front:1.70,inertia:1188,wheelRadius:.354,',
              'mass:768,wheelbase:sf26?3.532977:3.4,halfTrack:sf26?.781847:rb22?.7635:.783,front:sf26?1.521979:1.70,inertia:sf26?1282:1188,wheelRadius:sf26?.35763:.354,')
         edit('halfLength:rb22?2.589:', 'halfLength:sf26?2.653:rb22?2.589:')
@@ -95,6 +98,7 @@ if(sf26Link&&['wing','tyre','driver','tail','controls'].includes(sf26Link[1])){
 if(rb22Link?.[1]==='studio')""")
         edit("part=n;lensCut=cut;goal.set(views[selection][part]);","if(state.sf26&&(part===7||n===7))cut=true;\n  part=n;lensCut=cut;goal.set(views[selection][part]);")
         edit("const wing=state.rb20&&part===launchWing,wide=state.rb20&&part===launchWide;", "if(state.sf26&&part===7)return sf26Controls(p);\n  const wing=state.rb20&&part===launchWing,wide=state.rb20&&part===launchWide;")
+        edit("if(options.inspect&&turnKeys.has(e.code)){", "if(options.inspect&&!state.sf26&&turnKeys.has(e.code)){")
         edit("tyre:()=>setView(state.formula?", "tyre:()=>setView(state.sf26?15:state.formula?")
         edit("return {toggle,orbit,stop,rb22View:", "return {toggle,orbit,stop,sf26View:i=>setView(i,true),rb22View:")
         edit("fleet.push([a[2],a[0]==='rb22'||","fleet.push([a[2],a[0]==='sf26'||a[0]==='rb22'||")
@@ -139,6 +143,14 @@ def write(dest,data,old=None):
         if old is not None:assert dest.read_bytes()==old,('Shared source changed',dest)
         tmp.replace(dest)
     finally:tmp.unlink(missing_ok=True)
+def release_bytes(path):
+    data=path.read_bytes()
+    # Each source launcher is also clickable from SF26/game/entries. Resolve
+    # its document path again when placing it one level below the root.
+    if path.parent==GAME/'entries':
+        assert data.count(b'../../../index.html#sf26')==2
+        data=data.replace(b'../../../index.html#sf26',b'../index.html#sf26')
+    return data
 def install():
     snapshots={};details={}
     for name in files:
@@ -162,7 +174,7 @@ def install():
             dest=STAGE/'Garage/data'/path.name
             dest.parent.mkdir(parents=True,exist_ok=True)
             if not dest.exists():dest.symlink_to(path)
-        for name,path in other.items():write(STAGE/name,path.read_bytes())
+        for name,path in other.items():write(STAGE/name,release_bytes(path))
         (BASE/'work/preview.json').write_text(json.dumps(details,indent=2))
         print('Preview',PREVIEW,len(snapshots['index.html'][1]),flush=True);return
     # Catch parallel changes before publishing. Retest the current preview on
@@ -170,13 +182,22 @@ def install():
     for name,(old,data) in snapshots.items():
         if (STAGE/name).read_bytes()!=data:raise RuntimeError('Refresh preview on latest '+name)
         assert (TOP/name).read_bytes()==old
+    isolated={}
     for name,path in other.items():
-        if (STAGE/name).read_bytes()!=path.read_bytes():raise RuntimeError('Refresh preview for '+name)
-        if path.resolve()!=(TOP/name).resolve():write(TOP/name,path.read_bytes())
+        data=release_bytes(path)
+        if (STAGE/name).read_bytes()!=data:raise RuntimeError('Refresh preview for '+name)
+        old=(TOP/name).read_bytes() if (TOP/name).exists() else None
+        isolated[name]=(old,data)
+    if all(old==data for old,data in [*isolated.values(),*snapshots.values()]):
+        print('Already installed',sha(snapshots['index.html'][1]));return
+    for name,(old,data) in isolated.items():
+        if old is None:
+            assert not (TOP/name).exists()
+        if data!=old:write(TOP/name,data,old)
     for name in files[1:]+files[:1]:
         old,data=snapshots[name]
         if data!=old:write(TOP/name,data,old)
         assert (TOP/name).read_bytes()==data
-    (BASE/'checks/integration.json').write_text(json.dumps(dict(shared=details,isolated=list(other)),indent=2))
+    (BASE/'checks/integration.json').write_text(json.dumps(dict(shared=details,isolated={k:sha(d) for k,(_,d) in isolated.items()}),indent=2))
     print('Installed',sha(snapshots['index.html'][1]))
 if __name__=='__main__':install()

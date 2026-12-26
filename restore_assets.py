@@ -93,7 +93,10 @@ def main():
                     part,off,size=pieces[h]
                     with safe(cache,part).open('rb') as src:
                         src.seek(off);block=src.read(size)
-                    raw=zlib.decompress(block[1:]) if block[:1]==b'1' else block[1:]
+                    if part in data.get('raw_parts', ()):
+                        raw=block
+                    else:
+                        raw=zlib.decompress(block[1:]) if block[:1]==b'1' else block[1:]
                     if hashlib.sha256(raw).hexdigest()!=h:raise ValueError('Corrupt piece: '+h)
                     f.write(raw)
                 f.close()

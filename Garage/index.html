@@ -6,10 +6,10 @@
 <a class="hallDoor" href="../Hall/index.html" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:102px;margin:20px 0;padding:24px;border-radius:8px;color:#ffe2af;background:linear-gradient(90deg,#08090afb,#0a0b0d20 68%,#0a0b0dad),url('../Hall/Gallery.jpg') center 43%/cover">
 <span><b style="font-size:21px;color:#ffe2af">赛车展厅</b><br><span style="display:inline-block;margin-top:9px;color:#fff">12 辆展车　·　WASD 步行　·　鼠标转向</span></span><span style="font-size:25px">↗</span></a>
 <main></main>
-<p>RB22 与两款 Audi R26 使用 2026 混动参数，分别记录圈速。E20 沿用 MP4-21，其余四辆沿用 RB20。<br>Dave Love SketchFab · CC BY 4.0　/　VTX · W14、E20 仅供非商业用途，改编模型遵守 CC BY-NC-SA 4.0。<a href="CREDITS.md">模型来源与授权</a></p>
+<p>SF-26、RB22 与两款 Audi R26 使用 2026 混动参数，分别记录圈速。E20 沿用 MP4-21，其余三辆沿用 RB20。<br>Dave Love SketchFab · CC BY 4.0　/　VTX · W14、E20 仅供非商业用途，改编模型遵守 CC BY-NC-SA 4.0。<a href="CREDITS.md">模型来源与授权</a></p>
 <script>
-for(let [id,team,name,year] of [['w17','Mercedes','W17',2026],['mac26','Cadillac','MAC-26',2026],['w14','Mercedes','W14',2023],['e20','Lotus','E20',2012],['sf26','Ferrari','SF-26',2026],['rb22','Red Bull','RB22 · 03',2026],['r26','Audi','R26 · 柏林发布版',2026],['r26-27','Audi','R26 · 27 号',2026]]){
+for(let [id,team,name,year] of [['w17','Mercedes','W17',2026],['mac26','Cadillac','MAC-26',2026],['w14','Mercedes','W14',2023],['e20','Lotus','E20',2012],['sf26','Ferrari','SF-26 · 44',2026],['rb22','Red Bull','RB22 · 03',2026],['r26','Audi','R26 · 柏林发布版',2026],['r26-27','Audi','R26 · 27 号',2026]]){
  const path='../index.html#'+id;
- document.querySelector('main').insertAdjacentHTML('beforeend',`<article><a href="${path}-inspect"><img src="previews/${id}.jpg" alt="${team} ${name}"></a><section><div><small>${year}　/　${team}</small><h2>${name}</h2></div><div>${id==="rb22"?'<a href="../RB22/index.html">图集</a>':""}<a href="${path}-inspect">查看</a><a href="${path}">驾驶 ↗</a></div></section></article>`)
+ document.querySelector('main').insertAdjacentHTML('beforeend',`<article><a href="${path}-inspect"><img src="previews/${id==="sf26"?"sf26-44":id}.jpg" alt="${team} ${name}"></a><section><div><small>${year}　/　${team}</small><h2>${name}</h2></div><div>${id==="sf26"?'<a href="../SF26/index.html">图集</a>':id==="rb22"?'<a href="../RB22/index.html">图集</a>':""}<a href="${path}-inspect">查看</a><a href="${path}">驾驶 ↗</a></div></section></article>`)
 }
 </script></html>

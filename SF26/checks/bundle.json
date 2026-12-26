@@ -1,0 +1,465 @@
+{
+  "sha256": "5e359b1424ae88b8b3f7a429308e4cb5b38cb7791b03c7830f17added896ff89",
+  "textures": [
+    {
+      "name": "Carbon_N",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Carbon",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Carbon_R",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "sf25_generics_26",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "sf25_details_01",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "sf25_decals2_02",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "Microfibre_N",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Microfibre",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Microfibre_R",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "rear_light_25",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "sf25_paints_22",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "mirrorlight_31",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Nomex1_N",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Nomex1",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Nomex1_R",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Roundel",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "VisorTape",
+      "resolution": [
+        2048,
+        256
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "numbers_20",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "Identity",
+      "resolution": [
+        1024,
+        180
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "sf25_sw_18",
+      "resolution": [
+        512,
+        512
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "sf25_sw_decals_19",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "Glove1_N",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Glove1",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Glove1_R",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Telemetry",
+      "resolution": [
+        1024,
+        592
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "sf25_decals_23",
+      "resolution": [
+        4096,
+        4096
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "gp21_cinture_21",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "driver_color_30",
+      "resolution": [
+        64,
+        64
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Titania_N",
+      "resolution": [
+        1024,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Titania",
+      "resolution": [
+        1024,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Titania_R",
+      "resolution": [
+        1024,
+        512
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "sf25_wheel_hub_05",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": true
+    },
+    {
+      "name": "Slick_N",
+      "resolution": [
+        2048,
+        384
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Slick",
+      "resolution": [
+        4096,
+        768
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Slick_R",
+      "resolution": [
+        2048,
+        384
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Sidewall_N",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Sidewall",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "Sidewall_R",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "RotorFace_N",
+      "resolution": [
+        2048,
+        768
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "RotorFace",
+      "resolution": [
+        2048,
+        768
+      ],
+      "verified_lossless": false
+    },
+    {
+      "name": "RotorFace_R",
+      "resolution": [
+        2048,
+        768
+      ],
+      "verified_lossless": false
+    }
+  ],
+  "materials": 79,
+  "batches": 381,
+  "vertices": 880403,
+  "triangles": [
+    240422,
+    481919,
+    1194626
+  ],
+  "exact_graphic_uv_vertices": 54180,
+  "max_graphic_uv_error": 0.0,
+  "vertex_occlusion_range": [
+    38,
+    255
+  ],
+  "max_position_quantization_mm": 0.045045260776532814,
+  "max_signed_normal_component_error": 1.5259231090469783e-05,
+  "by_assembly": {
+    "Actuator": 704,
+    "Piston": 544,
+    "Chassis": 249447,
+    "FrontFlap": 6246,
+    "Ankle": 4860,
+    "Footwell": 17004,
+    "Pedal": 4240,
+    "Helmet": 42828,
+    "Sleeve": 25376,
+    "SuitTorso": 6236,
+    "Rack": 27531,
+    "DRSButton": 230,
+    "Hand": 113120,
+    "LCD": 4,
+    "Paddle": 464,
+    "Rev": 7590,
+    "RearFlap": 7944,
+    "Camber": 89280,
+    "Spin": 127888,
+    "Carrier": 451218,
+    "King": 11872
+  },
+  "by_material": {
+    "Gunmetal": 56080,
+    "Ti oxide": 29588,
+    "Steel": 34227,
+    "Duct": 5980,
+    "Graphite": 52208,
+    "Bare alloy": 14480,
+    "Windscreen": 1048,
+    "Woven": 89263,
+    "sf25_generics_26": 12696,
+    "Red diode": 8688,
+    "Ruby": 1676,
+    "Red lens": 9648,
+    "Heat": 2320,
+    "sf25_details_01": 10112,
+    "sf25_decals2_02": 5530,
+    "Resin": 26615,
+    "Shadow": 1298,
+    "Black": 40460,
+    "Microfibre": 7976,
+    "Leather": 5132,
+    "Ring satin": 9160,
+    "Rim gloss": 12664,
+    "Twill mist": 1014,
+    "rear_light_25": 378,
+    "Glass": 402,
+    "sf25_paints_22": 30900,
+    "White": 1528,
+    "mirrorlight_31": 44,
+    "Sapphire": 632,
+    "Lens": 2746,
+    "Tint": 2320,
+    "Satin": 37676,
+    "Nomex": 4568,
+    "Rubber": 13656,
+    "Aluminium": 1128,
+    "Titanium": 7856,
+    "Nomex1": 27996,
+    "Teal": 2616,
+    "Roundel": 2112,
+    "Vermilion": 5936,
+    "Enamel": 8960,
+    "Porcelain": 2688,
+    "Yellow lacquer": 12200,
+    "Piping": 2248,
+    "Visor": 3520,
+    "Helmet print": 880,
+    "Carbon": 4612,
+    "Amber": 1704,
+    "numbers_20": 288,
+    "Identity": 2,
+    "sf25_sw_18": 8287,
+    "sf25_sw_decals_19": 567,
+    "Amber pilot": 288,
+    "Green diode": 288,
+    "Glove1": 113120,
+    "Telemetry": 4,
+    "Shift lens": 7590,
+    "Tail gold": 1080,
+    "sf25_decals_23": 1811,
+    "gp21_cinture_21": 12760,
+    "Liner": 132,
+    "driver_color_30": 294,
+    "Heat blue": 3648,
+    "Inconel": 864,
+    "Titania": 2016,
+    "Pad": 1504,
+    "Rose gold": 1056,
+    "Safety latch": 5152,
+    "sf25_wheel_hub_05": 16578,
+    "Forged": 48576,
+    "Bead": 3456,
+    "Bronze": 6464,
+    "Slick": 59904,
+    "Sidewall": 230400,
+    "Stud": 4128,
+    "Nut key": 5664,
+    "Brake": 18496,
+    "CC • friction face": 12800,
+    "Oxide grey": 10240
+  },
+  "arm_check": {
+    "samples": 73,
+    "vertices_checked_finite_per_pose": 13202,
+    "points_compared_to_blender_per_pose": 242,
+    "max_position_difference_mm": 6.365953464751934e-05,
+    "max_kinematic_angle_difference_rad": 8.147534436009352e-08,
+    "normal_range": [
+      0.9999744295824626,
+      1.0000256726784968
+    ]
+  },
+  "passed": true
+}

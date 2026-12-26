@@ -12,3 +12,5 @@
 - [2026 Audi R26](https://sketchfab.com/3d-models/2026-audi-r26-32bf228264b047669b100b0f1b8769ac) — [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 1996uno adapted the geometry, paint, cockpit, wheels, suspension, lights, LOD, driver and controls for the Berlin and #27 cars. Game data in `audi_r26.js` and `audi_r26_27.js`. [Source details](../R26/source/assets/CREDITS.md).
 
 - [RB22 · 03 改编说明](../RB22/CREDITS.md) · 重新制作轮组、刹车、驾驶舱与灯具，采用同源高清贴图，原始 GLB 另存。
+
+- [SF-26 · 44 号车](../SF26/CREDITS.md) · 保留原始车身与涂装，制作轮组、制动、主动翼机构、驾驶设备、车手和灯光。游戏数据为 `ferrari_sf26_44.js`。

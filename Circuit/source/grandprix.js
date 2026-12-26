@@ -5,6 +5,7 @@ const gpModels={
  mp421:['McLaren MP4-21',2006,'#ff7955'],
  w11:['Mercedes W11',2020,'#36dbcc'],rb20:['Red Bull RB20',2024,'#739eff'],
  x01:['UNO X-01 Unlimited',2026,'#f6b761'],
+ sf26:['Ferrari SF-26 · 44',2026,'#ff4038'],
  rb22:['Red Bull RB22 · 03',2026,'#729ef9'],
  r26:['Audi R26 · Berlin',2026,'#e0ddd8'],'r26-27':['Audi R26 · 27',2026,'#ff532d']
 };
@@ -22,7 +23,7 @@ const gpDrivers=[
 // two boxes clear so even pole can see the gantry from under the halo.
 function gpSlot(i){return {s:-(12.5+4.5*i+3.56),d:i%2?2.57:-2.57}}
 function gpVehicle(model){
- return makePhysics(true,true,false,model==='w11',model==='rb20',model==='mp421',true,model==='x01',model==='rb22'||model==='r26'||model==='r26-27'?model:'')
+ return makePhysics(true,true,false,model==='w11',model==='rb20',model==='mp421',true,model==='x01',model==='sf26'||model==='rb22'||model==='r26'||model==='r26-27'?model:'')
 }
 
 // Smooth reference and braking envelopes. The driver steers and operates
@@ -37,7 +38,7 @@ function gpRoute(){
  function speeds(model,pace){
    const key=model+pace;
    if(profiles.has(key))return profiles.get(key);
-   const v=new Float64Array(n),hybrid=model==='w11'||model==='rb20'||model==='rb22'||model==='r26'||model==='r26-27';
+   const v=new Float64Array(n),hybrid=model==='w11'||model==='rb20'||model==='sf26'||model==='rb22'||model==='r26'||model==='r26-27';
    const factor=[.81,.98,1.125][pace]*(model==='x01'?1.09:hybrid?1:.955);
    for(let i=0;i<n;i++){
      const p=points[i],k=Math.abs(p.k)*.85+Math.abs(at(i).road.k)*.15;
@@ -64,7 +65,7 @@ function makeGrandPrix(entries,laps,seed){
    motor.place(slot.s,slot.d);
    const spec=motor.chassis;
    return {...entry,motor,p,slot,index:i,s:slot.s,settled:0,parked:false,
-     offset:p.rb22?.2395:p.r26?(entry.model==='r26'?.24:.256):p.x01?.247:spec.front-spec.wheelbase*.5+(p.hybrid?.22:.13),
+     offset:p.sf26?.025:p.rb22?.2395:p.r26?(entry.model==='r26'?.24:.256):p.x01?.247:spec.front-spec.wheelbase*.5+(p.hybrid?.22:.13),
      length:spec.halfLength+spec.radius,width:spec.halfWidth+spec.radius,
      profile:route.speeds(entry.model,entry.pace),reaction:.18+random()*.24,
      bias:random()*.44-.22,launch:.86+.14*random(),commit:0,side:0,

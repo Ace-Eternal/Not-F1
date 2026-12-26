@@ -235,6 +235,7 @@ const raceUI=(()=>{
      // Compact, single-file editions decode only requested cars.
      if(typeof loadCarData==='function')await Promise.all(entries.map(s=>loadCarData(carKeys.indexOf(s.model))));
      if(typeof prepareAudi==='function')await Promise.all(entries.map(s=>prepareAudi(s.model)));
+     if(entries.some(e=>e.model==='sf26'))await prepareSF26();
      if(entries.some(e=>e.model==='rb22'))await prepareRB22();
      const gp=makeGrandPrix(entries,laps,Math.floor(Math.random()*0x7fffffff));
      if(spectator){

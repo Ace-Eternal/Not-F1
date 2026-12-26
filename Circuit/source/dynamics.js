@@ -1,6 +1,8 @@
 function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,mp421=false,race=false,x01=false,custom=''){
   const rb22=custom==='rb22';
-  const r26=rb22||custom==='r26'||custom==='r26-27';
+  const sf26=custom==='sf26';
+  // r26 is the shared 2026 power unit switch. sf26 identifies the Ferrari.
+  const r26=sf26||rb22||custom==='r26'||custom==='r26-27';
   const hybrid=w11||rb20||r26;
   sport=sport||formula;
   const baseRPM=x01?3950:mp421?4350:formula?3800:940;
@@ -13,7 +15,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
       value.every((t,i)=>Number.isFinite(t)&&(!i||t>value[i-1]))) reference=value;
   } catch(e){}
   const p={
-    sport,formula,w11,rb20,mp421,hybrid,x01,r26,rb22,steeringMode:1,x:0,y:0,z:22.5,yaw:0,speed:0,lateral:0,yawRate:0,
+    sport,formula,w11,rb20,mp421,hybrid,x01,r26,rb22,sf26,steeringMode:1,x:0,y:0,z:22.5,yaw:0,speed:0,lateral:0,yawRate:0,
     rpm:baseRPM,gear:1,steer:0,brake:0,throttle:0,handbrake:0,shifting:0,
     pitch:0,roll:0,heave:0,slope:0,bank:0,
     slip:0,wheelspin:0,impact:0,s:L-22.5,d:0,wet:0,surface:'road',
@@ -38,8 +40,8 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
   // Both Audi trims share one simulation calibration; axle positions come
   // from the two Studio rigs. Torque, drag and hybrid control are game values.
   const chassis=r26?{
-    mass:768,wheelbase:3.4,halfTrack:rb22?.7635:.783,front:1.70,inertia:1188,wheelRadius:.354,
-    halfLength:rb22?2.589:custom==='r26' ? 2.58 : 2.596,halfWidth:rb22?.834:.84,radius:.11,finalDrive:4.36,limitRPM:15000,
+    mass:768,wheelbase:sf26?3.532977:3.4,halfTrack:sf26?.781847:rb22?.7635:.783,front:sf26?1.521979:1.70,inertia:sf26?1282:1188,wheelRadius:sf26?.35763:.354,
+    halfLength:sf26?2.653:rb22?2.589:custom==='r26' ? 2.58 : 2.596,halfWidth:sf26?.870:rb22?.834:.84,radius:.11,finalDrive:4.36,limitRPM:15000,
     ratios:[4.6,3.95,3.07,2.47,2.06,1.76,1.51,1.285,1.074],
     torque:[43,56,74,93,122,147,173,191,217,244,259,278,298,311,326,341,349,358,361,363,361,352,338,322,306,284,265,242,217,198],
     gripF:150500,gripR:184000,airDrag:.687,brakeAccel:48.8
@@ -199,7 +201,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
   function hit(q,ns,nd,gap,dt){
     const nx=q.tx*ns+q.rx*nd,nz=q.tz*ns+q.rz*nd;
     const sn=Math.sin(p.yaw),cs=Math.cos(p.yaw),f=sn*nx-cs*nz,r=cs*nx+sn*nz;
-    const overlap=halfLength*Math.abs(f)+halfWidth*Math.abs(r)+radius-gap-(r26?(rb22?.2395:custom==='r26'?.24:.256)*f:x01?.247*f:mp421?.323*f:rb20?.358*f:hybrid?.356*f:formula?.25*f:0);
+    const overlap=halfLength*Math.abs(f)+halfWidth*Math.abs(r)+radius-gap-(r26?(sf26?.025:rb22?.2395:custom==='r26'?.24:.256)*f:x01?.247*f:mp421?.323*f:rb20?.358*f:hybrid?.356*f:formula?.25*f:0);
     if(overlap<=0)return false;
     p.x+=nx*(overlap+.001);p.z+=nz*(overlap+.001);
     const approach=Math.max(0,-vx*nx-vz*nz);
@@ -223,7 +225,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     const fs=Math.cos(p.yaw),fd=Math.sin(p.yaw);
     const mid=(lo+hi)*.5,extent=(hi-lo)*.5,across=6;
     const a=t-mid,b=d-PIT.facade-across;
-    const offset=r26?(rb22?.2395:custom==='r26'?.24:.256):x01?.247:mp421?.323:rb20?.358:hybrid?.356:formula?.25:0;
+    const offset=r26?(sf26?.025:rb22?.2395:custom==='r26'?.24:.256):x01?.247:mp421?.323:rb20?.358:hybrid?.356:formula?.25:0;
     let depth=Infinity,ns=0,nd=0,best=0;
     for(const [u,v] of [[1,0],[0,1],[fs,fd],[-fd,fs]]){
       const ax=fs*u+fd*v,side=fs*v-fd*u;
@@ -293,7 +295,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
         // and let live drivers check the rack travel before setting off.
         if(!driver){
           const input=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
-          const target=input*(formula?.474:.526);
+          const target=input*(sf26?Math.PI/10:formula?.474:.526);
           p.steer+=(target-p.steer)*ease(input?4.85:8.55,h);
           if(!input&&Math.abs(p.steer)<.00002)p.steer=0
         }
@@ -340,8 +342,9 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     // On the gentle setting ease the initial rack response but retain
     // enough steering lock to reach the aero-assisted tyre limit at speed.
     const formulaGain=1+sensitivity*(sensitivity<0?.045:.135);
-    const range=formula?(.019+.455/(1+.0072*U*U))*(1+.25*high)*formulaGain*(hybrid?1+.225*smooth(8,24,U):1):
+    const rackRange=formula?(.019+.455/(1+.0072*U*U))*(1+.25*high)*formulaGain*(hybrid?1+.225*smooth(8,24,U):1):
       Math.min(.61,lock*gain*(1+high*(.45+.14*sensitivity)));
+    const range=sf26?Math.min(Math.PI/10,rackRange):rackRange;
     const opposite=cmd*p.steer<0;
     const attack=(19.6-6.4*fast)*(1+.32*sensitivity);
     const response=cmd===0?23-3*fast+9*high:opposite?34-4*fast+17*high:attack*(1+.88*high);

@@ -69,7 +69,7 @@ function makeSF26(remote=false){
      if(light){
        const i=Number(node.slice(-2));lamp[i]=material;
        material.onBeforeCompile=mat.onBeforeCompile;material.customProgramCacheKey=mat.customProgramCacheKey;
-       material.color.set(i<5?0x00e587:i<10?0xff2340:0x2775ff);material.emissive.copy(material.color)
+       material.color.set(i<5?0x00e587:i<10?0xff2340:0x2775ff);material.emissive.copy(material.color);material.color.multiplyScalar(.037);material.roughness=.39
      }
      if(mat.name==='Red diode'){material.onBeforeCompile=mat.onBeforeCompile;material.customProgramCacheKey=mat.customProgramCacheKey;rain.push(material)}
      if(tag.startsWith('Mirror ')){m.name='SF26Mirror'+(tag.endsWith('L')?-1:1);m.castShadow=false}
@@ -92,7 +92,7 @@ function makeSF26(remote=false){
     select(mode);
     body.rotation.set(clamp(s.pitch,-.014,.013),0,clamp(s.roll,-.022,.022));
     body.position.y=clamp(s.heave,-.017,.024);
-    const steer=Math.tan(clamp(s.steer,-.314159,.314159));
+    const steer=Math.tan(clamp(s.steer,-Math.PI/10,Math.PI/10));
     for(const w of wheels){
       const x=w.x,a=w.front?Math.atan(steer/(1-x*steer/sf26Wheelbase)):0;
       w.pivot.position.x=x+.081*Math.sin(a);
@@ -120,7 +120,7 @@ function makeSF26(remote=false){
     rig.AnkleR.rotation.x=-.16*s.throttle;rig.AnkleL.rotation.x=-.178*s.brake;
     helmet.rotation.y=clamp(-s.steer*.38,-.13,.13);helmet.rotation.z=clamp(-s.yawRate*.078,-.075,.075);
     helmet.visible=!fp;rig.SuitTorso.visible=!fp;
-    if(!remote)for(let i=0;i<15;i++)lamp[i].emissiveIntensity=s.rpm>9550+232*i?2.56:.018;
+    if(!remote)for(let i=0;i<15;i++)lamp[i].emissiveIntensity=s.rpm>9550+232*i?2.8:.003;
     for(const m of rain)m.emissiveIntensity=viewing?1.86:s.brake>.1?4.3:.52+.45*Math.cos(t*13);
     if(fp||viewing||remote&&near)display.draw(s,t);
     ao.visible=remote||!s.pit?.service

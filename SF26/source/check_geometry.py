@@ -8,7 +8,8 @@ from scipy.spatial import cKDTree
 from parts import *
 survey=json.loads((ROOT/'checks/survey.json').read_text())
 out=GLB(ROOT/'SF26.glb');doc=out.j
-pieces=defaultdict(list)
+order=np.load(ROOT/'work/corner_order.npz')
+pieces=defaultdict(list);face_ids=defaultdict(list)
 def walk(i,m):
     o=doc['nodes'][i]
     assert 'scale' not in o and 'matrix' not in o
@@ -22,6 +23,7 @@ def walk(i,m):
             norm=out.access(attr['NORMAL'])[idx]@w[:3,:3].T
             uv=out.access(attr.get('TEXCOORD_1',attr['TEXCOORD_0']))[idx]
             pieces[k].append(np.c_[pos,uv,norm])
+            face_ids[k].extend(order[o['name']][:,0])
     for c in o.get('children',[]):walk(c,w)
 for i in doc['scenes'][doc['scene']]['nodes']:walk(i,np.eye(4))
 assert set(pieces)==set(range(33))-{3,4,6,9,10,11}
@@ -76,25 +78,27 @@ def corners(a,b):
             pool=np.vstack([np.roll(V,k,axis=1) for k in range(3)])
             return cKDTree(pool.reshape(-1,15)).query(W.reshape(-1,15))[0].max()
         terr=max(faceDist(test,ref),faceDist(ref,test))
-    # Source normals have up to four decimal places. Measure direction after
-    # normalisation and permit duplicate seam vertices to carry distinct normals.
-    na=a[:,5:];nb=b[:,5:]
-    na=na/np.maximum(np.linalg.norm(na,axis=1,keepdims=True),1e-20)
-    nb=nb/np.maximum(np.linalg.norm(nb,axis=1,keepdims=True),1e-20)
-    nr=tree.query(test)[1]
-    ambiguous=np.flatnonzero((na[nr]*nb).sum(1)<.9999999999)
-    for i in ambiguous:
-        candidates=tree.query_ball_point(test[i],5.e-7)
-        nr[i]=candidates[np.argmax(na[candidates]@nb[i])]
-    ang=np.degrees(np.arccos(np.clip((na[nr]*nb).sum(1),-1,1)))
     return dict(max_position_m=float(dp.max()),max_uv=float(du.max()),reverse_position_uv=float(back.max()),
-       max_normal_deg=float(ang.max()),p99_normal_deg=float(np.percentile(ang,99)),different_point_indices=int(diff),
+       different_point_indices=int(diff),
        max_ordered_triangle_error=float(terr),oriented_faces_match=bool(terr<1.8e-5 and max(d.max(),back.max())<1.1e-5))
 audit={};passed=True
 for k in sorted(pieces):
     d=np.load(ROOT/'work'/('%02d.npz'%k));q=np.vstack(pieces[k])
     ref,keep=expected(k,d)
     test=corners(ref,q)
+    # Match every corner to the exact input triangle ID. Do not let nearest
+    # points at a fold exchange normals, even if the positions and UVs agree.
+    ids=np.array(face_ids[k])
+    assert np.array_equal(np.sort(ids),np.flatnonzero(keep))
+    ordered=q.reshape(-1,3,8)[np.argsort(ids)].reshape(-1,8)
+    assert np.max(abs(ordered[:,:3]-ref[:,:3]))<1e-6
+    assert np.max(abs(ordered[:,3:5]-ref[:,3:5]))<1e-7
+    a=ordered[:,5:];b=ref[:,5:]
+    a=a/np.linalg.norm(a,axis=1,keepdims=True);b=b/np.linalg.norm(b,axis=1,keepdims=True)
+    angles=np.degrees(np.arctan2(np.linalg.norm(np.cross(a,b),axis=1),(a*b).sum(1)))
+    exact=float(angles.max())
+    assert exact<.00002,(k,exact)
+    test.update(corners_by_source_triangle=len(ordered),max_normal_deg=exact,p99_normal_deg=float(np.percentile(angles,99)))
     if not test['oriented_faces_match'] or test['max_position_m']>1.e-6 or test['max_normal_deg']>.1 or test['different_point_indices']!=0:passed=False
     print(k,len(q)//3,*(f'{test[v]:.5g}' for v in ['max_position_m','max_uv','max_normal_deg','p99_normal_deg','different_point_indices','max_ordered_triangle_error']),test['oriented_faces_match'],flush=True)
     audit[k]=dict(source_faces=len(d['tri']),kept=len(q)//3,retired=int(sum(~keep)),**test)

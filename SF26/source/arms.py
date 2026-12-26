@@ -94,7 +94,7 @@ def binding(points):
 
 def payload():
     return dict(step=STEP, count=COUNT, bones=STOPS.tolist(), axis=axis.tolist(),
-                poses=np.round(poses().reshape(2,COUNT*2+1,-1),8).tolist())
+                poses=np.round(poses().reshape(1,COUNT*2+1,len(STOPS)*12),8).tolist())
 
 def install(objects,side,drive):
     table=poses()

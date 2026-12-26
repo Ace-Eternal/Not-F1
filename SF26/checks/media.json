@@ -1,0 +1,448 @@
+{
+  "cycles": 27,
+  "matching_comparisons": [
+    "Rim",
+    "Cockpit",
+    "Plan",
+    "Nose",
+    "Tail",
+    "Hero",
+    "Side",
+    "Pod"
+  ],
+  "matched_cameras_lighting_exposure": true,
+  "game_stills": 9,
+  "images": {
+    "AfterCockpit.png": [
+      2304,
+      1296
+    ],
+    "AfterHero.png": [
+      2304,
+      1296
+    ],
+    "AfterNose.png": [
+      2304,
+      1296
+    ],
+    "AfterPlan.png": [
+      2304,
+      1296
+    ],
+    "AfterPod.png": [
+      2304,
+      1296
+    ],
+    "AfterRim.png": [
+      2304,
+      1296
+    ],
+    "AfterSide.png": [
+      2304,
+      1296
+    ],
+    "AfterTail.png": [
+      2304,
+      1296
+    ],
+    "BeforeCockpit.png": [
+      2304,
+      1296
+    ],
+    "BeforeHero.png": [
+      2304,
+      1296
+    ],
+    "BeforeNose.png": [
+      2304,
+      1296
+    ],
+    "BeforePlan.png": [
+      2304,
+      1296
+    ],
+    "BeforePod.png": [
+      2304,
+      1296
+    ],
+    "BeforeRim.png": [
+      2304,
+      1296
+    ],
+    "BeforeSide.png": [
+      2304,
+      1296
+    ],
+    "BeforeTail.png": [
+      2304,
+      1296
+    ],
+    "Brake.png": [
+      2880,
+      1532
+    ],
+    "Driver.png": [
+      3200,
+      1798
+    ],
+    "Flank.png": [
+      4096,
+      1665
+    ],
+    "Foils.png": [
+      2880,
+      1469
+    ],
+    "Front.png": [
+      3240,
+      1604
+    ],
+    "Ground.png": [
+      4096,
+      1960
+    ],
+    "Halo.png": [
+      2880,
+      1455
+    ],
+    "HeadOn.png": [
+      3440,
+      1654
+    ],
+    "Helmet.png": [
+      2880,
+      1623
+    ],
+    "Hero.png": [
+      5120,
+      2467
+    ],
+    "HotEnd.png": [
+      2560,
+      1620
+    ],
+    "Inlet.png": [
+      3240,
+      1810
+    ],
+    "Lock.png": [
+      2304,
+      1422
+    ],
+    "Onboard.png": [
+      3200,
+      1435
+    ],
+    "Pitwall.png": [
+      3680,
+      1868
+    ],
+    "Rear.png": [
+      3120,
+      1634
+    ],
+    "Rim.png": [
+      3000,
+      1948
+    ],
+    "Rosso.png": [
+      4096,
+      1862
+    ],
+    "Service.png": [
+      2880,
+      2043
+    ],
+    "Spine.png": [
+      3120,
+      1592
+    ],
+    "Suspension.png": [
+      2720,
+      1470
+    ],
+    "Tail.png": [
+      4096,
+      1950
+    ],
+    "Vent.png": [
+      2560,
+      1524
+    ],
+    "frames/Brake.webp": [
+      2160,
+      1150
+    ],
+    "frames/Driver.webp": [
+      2160,
+      1214
+    ],
+    "frames/Flank.webp": [
+      2160,
+      878
+    ],
+    "frames/Foils.webp": [
+      2160,
+      1102
+    ],
+    "frames/Front.webp": [
+      2160,
+      1070
+    ],
+    "frames/Ground.webp": [
+      2160,
+      1034
+    ],
+    "frames/Halo.webp": [
+      2160,
+      1092
+    ],
+    "frames/HeadOn.webp": [
+      2160,
+      1038
+    ],
+    "frames/Helmet.webp": [
+      2160,
+      1218
+    ],
+    "frames/Hero.webp": [
+      3072,
+      1480
+    ],
+    "frames/HotEnd.webp": [
+      2160,
+      1366
+    ],
+    "frames/Inlet.webp": [
+      2160,
+      1206
+    ],
+    "frames/Lock.webp": [
+      2160,
+      1334
+    ],
+    "frames/Onboard.webp": [
+      2160,
+      968
+    ],
+    "frames/Pitwall.webp": [
+      2160,
+      1096
+    ],
+    "frames/Rear.webp": [
+      2160,
+      1132
+    ],
+    "frames/Rim.webp": [
+      2160,
+      1402
+    ],
+    "frames/Rosso.webp": [
+      2160,
+      982
+    ],
+    "frames/Service.webp": [
+      2160,
+      1532
+    ],
+    "frames/Spine.webp": [
+      2160,
+      1102
+    ],
+    "frames/Suspension.webp": [
+      2160,
+      1168
+    ],
+    "frames/Tail.webp": [
+      2160,
+      1028
+    ],
+    "frames/Vent.webp": [
+      2160,
+      1286
+    ],
+    "frames/open/Front.webp": [
+      2160,
+      1070
+    ],
+    "frames/open/Rear.webp": [
+      2160,
+      1130
+    ],
+    "frames/steer/Driver.webp": [
+      2160,
+      1214
+    ],
+    "frames/steer/Ground.webp": [
+      2160,
+      1034
+    ],
+    "game/Dash.jpg": [
+      2048,
+      1152
+    ],
+    "game/Gloves.jpg": [
+      2048,
+      1152
+    ],
+    "game/Helmet.jpg": [
+      2048,
+      1152
+    ],
+    "game/Nose.jpg": [
+      2048,
+      1152
+    ],
+    "game/Pit.jpg": [
+      2048,
+      1152
+    ],
+    "game/Race.jpg": [
+      2048,
+      1152
+    ],
+    "game/Salon.jpg": [
+      2048,
+      1152
+    ],
+    "game/Straight.jpg": [
+      2048,
+      1152
+    ],
+    "game/Tyre.jpg": [
+      2048,
+      1152
+    ],
+    "garage.jpg": [
+      2048,
+      1152
+    ],
+    "open/Front.png": [
+      2640,
+      1307
+    ],
+    "open/Rear.png": [
+      2640,
+      1382
+    ],
+    "steer/Driver.png": [
+      2720,
+      1528
+    ],
+    "steer/Ground.png": [
+      3120,
+      1493
+    ],
+    "thumbs/Brake.webp": [
+      320,
+      170
+    ],
+    "thumbs/Driver.webp": [
+      320,
+      180
+    ],
+    "thumbs/Flank.webp": [
+      320,
+      130
+    ],
+    "thumbs/Foils.webp": [
+      320,
+      164
+    ],
+    "thumbs/Front.webp": [
+      320,
+      158
+    ],
+    "thumbs/Ground.webp": [
+      320,
+      154
+    ],
+    "thumbs/Halo.webp": [
+      320,
+      162
+    ],
+    "thumbs/HeadOn.webp": [
+      320,
+      154
+    ],
+    "thumbs/Helmet.webp": [
+      320,
+      180
+    ],
+    "thumbs/Hero.webp": [
+      320,
+      154
+    ],
+    "thumbs/HotEnd.webp": [
+      320,
+      202
+    ],
+    "thumbs/Inlet.webp": [
+      320,
+      178
+    ],
+    "thumbs/Lock.webp": [
+      320,
+      198
+    ],
+    "thumbs/Onboard.webp": [
+      320,
+      144
+    ],
+    "thumbs/Pitwall.webp": [
+      320,
+      162
+    ],
+    "thumbs/Rear.webp": [
+      320,
+      168
+    ],
+    "thumbs/Rim.webp": [
+      320,
+      208
+    ],
+    "thumbs/Rosso.webp": [
+      320,
+      146
+    ],
+    "thumbs/Service.webp": [
+      320,
+      228
+    ],
+    "thumbs/Spine.webp": [
+      320,
+      164
+    ],
+    "thumbs/Suspension.webp": [
+      320,
+      172
+    ],
+    "thumbs/Tail.webp": [
+      320,
+      152
+    ],
+    "thumbs/Vent.webp": [
+      320,
+      190
+    ],
+    "thumbs/open/Front.webp": [
+      320,
+      158
+    ],
+    "thumbs/open/Rear.webp": [
+      320,
+      168
+    ],
+    "thumbs/steer/Driver.webp": [
+      320,
+      180
+    ],
+    "thumbs/steer/Ground.webp": [
+      320,
+      154
+    ]
+  },
+  "film_frames": 4576,
+  "video_full_decode": true,
+  "passed": true
+}
