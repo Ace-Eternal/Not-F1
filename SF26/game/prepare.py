@@ -1,7 +1,8 @@
-"""Build track assets from the 03 SF26. Run with Python 3.12."""
+"""Build track assets from the 44 Ferrari SF-26. Run with Python 3.12."""
 from pathlib import Path
 import json,sys,struct,io,numpy as np,subprocess
 from PIL import Image
+from scipy.spatial.transform import Rotation
 from embreex.rtcore_scene import EmbreeScene
 from embreex.mesh_construction import TriangleMesh
 src=Path(__file__).resolve().parent
@@ -17,37 +18,39 @@ def prepare(key,file):
         a=doc['accessors'][i];dt={5121:'u1',5123:'<u2',5125:'<u4',5126:'<f4'}[a['componentType']]
         k={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4}[a['type']]
         return np.frombuffer(view(a['bufferView']),dt,count=k*a['count'],offset=a.get('byteOffset',0)).reshape(-1,k)
-    batches={};groups={};origins={}
+    batches={};groups={};origins={};rotations={}
     def walk(i,owner=None):
-        o=doc['nodes'][i];name=o['name'];assert not {'matrix','rotation','scale'}.intersection(o)
+        o=doc['nodes'][i];name=o['name'];assert not {'matrix','scale'}.intersection(o)
         if 'mesh' not in o:
-            tr=o.get('translation',[0,0,0]);groups[name]=[owner,tr]
-            origins[name]=origins.get(owner,np.zeros(3))+tr
+            tr=o.get('translation',[0,0,0]);quat=o.get('rotation',[0,0,0,1])
+            groups[name]=[owner,tr,quat]
+            R=rotations.get(owner,np.eye(3));rotations[name]=R@Rotation.from_quat(quat).as_matrix()
+            origins[name]=origins.get(owner,np.zeros(3))+R@tr
             for child in o.get('children',[]):walk(child,name)
             return
-        assert 'translation' not in o
+        assert 'translation' not in o and 'rotation' not in o
         for p in doc['meshes'][o['mesh']]['primitives']:
             a=p['attributes'];pos=attr(a['POSITION']);normal=attr(a['NORMAL'])
             uv=attr(a['TEXCOORD_0']) if 'TEXCOORD_0' in a else np.zeros((len(pos),2),'f')
             mat=p['material'];mname=doc['materials'][mat]['name']
             tag=name if name in ['Mirror L','Mirror R'] else ''
-            if tag:uv=np.stack((.5+(pos[:,0]-pos[:,0].mean())/.20,(pos[:,1]-pos[:,1].min())/np.ptp(pos[:,1])),axis=-1)
+            if tag:uv=np.stack(((pos[:,0]-pos[:,0].min())/np.ptp(pos[:,0]),(pos[:,1]-pos[:,1].min())/np.ptp(pos[:,1])),axis=-1)
             if mname=='Telemetry':tag='LCD'
             b=batches.setdefault((owner,mat,tag),[[],[],0])
             b[0].append(np.hstack((pos,normal,uv)).astype('f'))
             b[1].append(attr(p['indices']).flatten().astype('i4')+b[2]);b[2]+=len(pos)
     for i in doc['scenes'][doc['scene']]['nodes']:walk(i)
-    rows=[];faces=[];verts=[];total=0
+    rows=[];faces=[];verts=[];normals=[];total=0
     for j,((owner,mid,tag),(vs,fs,nv)) in enumerate(batches.items()):
         v=np.vstack(vs);f=np.concatenate(fs)
         v.tofile(out/f'{j}.v');f.tofile(out/f'{j}.f')
         rows.append([owner,mid,tag,nv])
-        verts.append(v[:,:3]+origins[owner])
+        verts.append(v[:,:3]@rotations[owner].T+origins[owner]);normals.append(v[:,3:6]@rotations[owner].T)
         if doc['materials'][mid].get('alphaMode')!='BLEND' and doc['materials'][mid]['name']!='Windscreen':
             faces.append(f+total)
         total+=nv
     print(key,total,'vertices, baking',flush=True)
-    p=np.vstack(verts).astype('f');normal=np.vstack([np.vstack(x[0])[:,3:6] for x in batches.values()])
+    p=np.vstack(verts).astype('f');normal=np.vstack(normals).astype('f')
     s=EmbreeScene();m=TriangleMesh(s,p,np.concatenate(faces).reshape(-1,3).astype('i4'))
     light=np.empty(total,'f');nr=64
     for a in range(0,total,50000):
@@ -67,9 +70,13 @@ def prepare(key,file):
     base={sources[m['pbrMetallicRoughness']['baseColorTexture']['index']] for m in doc['materials'] if 'baseColorTexture' in m['pbrMetallicRoughness']}
     for j,img in enumerate(doc['images']):
         im=Image.open(io.BytesIO(view(img['bufferView'])))
-        maxdim=4096 if j in base else 2048 if 'Markings' not in img.get('name','') else 1024
+        maxdim=4096 if j in base else 2048
         im.thumbnail((maxdim,maxdim),Image.Resampling.LANCZOS)
-        im.save(out/f'{j}.webp',quality=96 if j in base else 90,method=4,lossless=img.get('name','').startswith('redbull_decals'))
-    (out/'parts.json').write_text(json.dumps(dict(groups=groups,materials=doc['materials'],images=sources,parts=rows,count=len(doc['images']))))
+        protected=img.get('name','').startswith(('sf25_','numbers_','Identity','Roundel','VisorTape','Telemetry'))
+        im.save(out/f'{j}.webp',quality=97 if j in base else 93,method=4,lossless=protected,exact=protected)
+        if protected:
+            assert Image.open(out/f'{j}.webp').convert('RGBA').tobytes()==im.convert('RGBA').tobytes()
+    (src/'groups.json').write_text(json.dumps(groups,indent=1))
+    (out/'parts.json').write_text(json.dumps(dict(groups=groups,arms=json.loads((tmp/'sleeves.json').read_text()),aero=json.loads((tmp/'actuators.json').read_text()),materials=doc['materials'],images=sources,parts=rows,count=len(doc['images']))))
     print(key,len(rows),'batches',flush=True)
 prepare('ferrari_sf26_44','SF26.glb')

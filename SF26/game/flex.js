@@ -11,7 +11,7 @@
        // resolved. Never carry high-frequency self-shadow into the next frame.
        if(true && abs(p.x)<crownWidth && length(p.yz)>hub.w-.008 && sweep>.012){
          float d=p.x/crownWidth;
-         p.yz*=mix(1.,(hub.w-.00254*d*d)/length(p.yz),smoothstep(.012,.135,sweep));
+         p.yz*=mix(1.,(hub.w-.00755*d*d-.00061*d*d*d*d)/length(p.yz),smoothstep(.012,.135,sweep));
        }
        vec2 yz=mat2(hub.x,hub.y,-hub.y,hub.x)*p.yz;
        float rest=hub.w;
@@ -31,7 +31,7 @@
    if(!depth)shader.vertexShader=shader.vertexShader.replace('#include <beginnormal_vertex>',`
       #include <beginnormal_vertex>
       if(true && abs(position.x)<crownWidth && length(position.yz)>hub.w-.008){
-         vec3 centre=normalize(vec3(.00508*position.x/(crownWidth*crownWidth),normalize(position.yz)));
+         vec3 centre=normalize(vec3(.0151*position.x/(crownWidth*crownWidth),normalize(position.yz)));
          objectNormal=normalize(mix(objectNormal,centre,smoothstep(.012,.135,sweep)));
       }
       if(dot(position.yz,vec2(hub.x,-hub.y))<.18-hub.w){
@@ -47,7 +47,7 @@
  // patch and its shadow occupy the same area at all working loads.
  const patches={},fingers=[];
  for(const tag of ['FL','FR','RL','RR']){
-    const live=patches[tag]={angular:{value:0},film:{value:0},camber:{value:0},hub:{value:new T.Vector4(1,0,0,.354)},band:{value:tag[0]==='F'?.104:.141}};
+    const live=patches[tag]={angular:{value:0},film:{value:0},camber:{value:tag[0]==='F'?(tag[1]==='L'?-1:1)*2.00454*Math.PI/180:0},hub:{value:new T.Vector4(1,0,0,.35763)},band:{value:tag[0]==='F'?.104:.125}};
     live.depth=new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking,side:T.DoubleSide});
     live.depth.onBeforeCompile=shader=>flexTyre(shader,live,true);
     live.depth.customProgramCacheKey=()=>'sf26-contact-depth'
@@ -102,9 +102,10 @@
     const lateral=clamp(-Math.sign(x)*s.roll*49,-1,1);
     const transfer=clamp((w.front?-1:1)*s.pitch*61,-1,1);
     const squash=((w.front?.0053:.0061)+.0022*lateral+.0014*transfer+.0028*Math.min(1,(s.speed/78)**2))*(1-smooth(0,.012,serviceLift(s)));
-    w.pivot.position.y=.354-squash;
-    patch.hub.value.set(Math.cos(w.spin.rotation.x),Math.sin(w.spin.rotation.x),squash,.354);
-    patch.angular.value=s.started&&!options.inspect&&!options.paused?Math.min(2.11,Math.abs(speed)*.0064/.354):0;
+    const height=.35763-squash;
+    w.pivot.position.y=height+(w.front?.000396:.00029)*(1.-smooth(0,.003,squash));
+    patch.hub.value.set(Math.cos(w.spin.rotation.x),Math.sin(w.spin.rotation.x),squash,.35763);
+    patch.angular.value=s.started&&!options.inspect&&!options.paused?Math.min(2.11,Math.abs(speed)*.0064/.35763):0;
     const target=s.started&&s.surface==='road'?smooth(.25,.93,tireMoisture(s,x,-w.pivot.position.z)):0;
     patch.film.value=mix(patch.film.value,target,1-Math.exp(-dt*(target>patch.film.value?16:2.35)))
  }
@@ -120,11 +121,18 @@
        shader.vertexShader='uniform float curl,push;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
         #include <begin_vertex>
         vec3 hand=position*vec3(${dir}.0,1.,1.);
-        float wt=smoothstep(.01875,.02015,hand.y)*smoothstep(.008,.0377,-hand.z);
-        float a=.23*curl*wt;vec2 pivot=vec2(.081,-.031);
-        hand.xz=pivot+mat2(cos(a),sin(a),-sin(a),cos(a))*(hand.xz-pivot);
-        float reach=(1.-smoothstep(.114,.134,hand.x))*smoothstep(-.0085,.0261,hand.y)*smoothstep(.016,.0283,hand.z);
-        hand+=reach*push*vec3(-.00245,.0112,.00486+.00904*(1.-push));
+        vec3 old=hand+vec3(.022,.010,.0025);
+        float start=.01875-.007*smoothstep(.023,.033,-old.z);
+        float wt=smoothstep(start,start+.0014,old.y)*smoothstep(.007,.0355,-old.z);
+        vec2 pivot=vec2(.065,-.0375);
+        vec2 base=hand.xz-pivot;
+        float a=.141;
+        vec2 full=mat2(cos(a),sin(a),-sin(a),cos(a))*base-base;
+        a*=.5;
+        vec2 halfTurn=mat2(cos(a),sin(a),-sin(a),cos(a))*base-base;
+        hand.xz+=wt*(full*curl+(halfTurn-full*.5)*(4.*curl*(1.-curl)));
+        float reach=(1.-smoothstep(.114,.134,old.x))*smoothstep(.0045,.0271,old.y)*smoothstep(.016,.0283,old.z);
+        hand+=reach*push*vec3(-.0116,.0165,.006+.00904*(1.-push));
         transformed=hand*vec3(${dir}.0,1.,1.);
        `);
     }

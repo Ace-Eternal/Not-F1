@@ -1,6 +1,23 @@
 # Not-F1 · Vale Dourado
 
-离线赛车游戏、Blender 赛车与赛道工程、展厅和影片制作资料。Git 主分支保留源码、交接文档、车库原始 GLB 和参考图。大型资源存放在同一仓库的 [GitHub Releases](https://github.com/Ace-Eternal/Not-F1/releases)。资源上传和验证完成后，完整清单会与还原脚本一起提交。
+离线赛车游戏、Blender 赛车与赛道工程、展厅和影片制作资料。Git 主分支保留源码、交接文档、车库原始 GLB 和参考图。大型资源存放在同一仓库的 [GitHub Releases](https://github.com/Ace-Eternal/Not-F1/releases)。
+
+## 获取完整项目
+
+请使用支持 SHA-256 仓库的新版 Git，或从 GitHub 下载主分支 ZIP 并解压。资源还原工具使用 Python 3.9 及以上版本的标准库。
+
+```sh
+git clone https://github.com/Ace-Eternal/Not-F1.git
+cd Not-F1
+python3 restore_assets.py
+python3 restore_assets.py --verify
+```
+
+- 完整还原从 [project-assets-v1](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v1) 下载 272 个分卷，约 15.60 GB。还原后资源约 17.64 GB，下载和解压期间建议预留 40 GB 空间。
+- 只玩主游戏可运行 `python3 restore_assets.py --game`，约 0.43 GB。完成后用支持 WebGL 2 的浏览器打开根目录的 `index.html` 或 `Garage/index.html`。
+- 只继续某辆车的建模可运行 `python3 restore_assets.py W17 Garage/previews`，将 W17 换成 MAC26、W14 或 E20。需要参考 RB22 时另运行 `python3 restore_assets.py RB22`。
+- 下载中断后重新运行原命令会复用已校验的分卷。脚本核对分卷和文件的 SHA-256，保留已有的本地修改。默认在还原成功后删除本轮下载的临时分卷。`--list` 列出所选文件，`--verify` 只做校验。
+- `project-assets.json` 记录分卷、分块、解压后路径和文件摘要。分卷经过跨文件去重，请使用脚本还原，勿直接拼接。项目快照排除了虚拟环境、安装的第三方依赖目录、Python 字节码和系统缓存。
 
 ## 赛车精细化建模
 

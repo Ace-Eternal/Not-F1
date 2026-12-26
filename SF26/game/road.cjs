@@ -1,0 +1,30 @@
+const run=require('./rigtest.cjs');
+run('drive','e20',async({p,wait,key,down,up,shot,status,frames,assert,requests})=>{
+ await wait(()=>sf.car.ready);
+ await key('v');await wait(()=>sf.status().id==='sf26'&&sf.car.ready);
+ const grid=await shot('arrive');
+ assert.equal(grid.key,'sf26');assert.ok(grid.hybrid&&grid.model);assert.equal(grid.counts.length,3);
+ assert.ok(requests.includes('ferrari_sf26_44.js')&&!requests.includes('ferrari_sf26.js'));
+ await key('c');await wait(()=>sf.options.view===1);await shot('eyes',7);
+ await down('z');await shot('lcd',24);await up('z');await frames(24);
+ await down('w');await down('Shift');await down('x');
+ await wait(()=>sf.state.speed>48&&sf.state.drs>.945&&sf.state.boost>205);
+ const straight=await shot('straight',0);
+ assert.ok(straight.gear>1&&straight.energy<4&&straight.pedal<-.05&&!straight.helmet);
+ assert.ok(straight.front>.11&&straight.rear>.305);
+ await up('x');await wait(()=>sf.state.boost<=204&&sf.state.speed>50);
+ console.log('release',JSON.stringify(await status()));
+ await up('w');await up('Shift');await down('s');
+ await wait(()=>sf.state.speed<28&&sf.state.drs<.03&&sf.state.brake>.36);
+ const braking=await status();assert.ok(braking.brake<-.02);
+ await up('s');await down('a');await wait(()=>sf.state.steer<-.064);
+ const turn=await shot('corner',0);
+ assert.ok(turn.rack>.28&&turn.angle>.025&&turn.drs<.04);
+ await up('a');await down('d');await wait(()=>sf.state.steer>.05);await up('d');
+ await key('c');await wait(()=>sf.options.view===2);
+ assert.ok((await shot('circuit',4)).helmet);
+ await key('c');await wait(()=>sf.options.view===0);
+ await shot('pursuit',3);await key('Escape');await key('v');
+ await wait(()=>sf.status().id==='rb22'&&sf.car.ready);
+ const switched=await status();assert.equal(switched.key,'rb22');assert.ok(!switched.model);
+}).catch(e=>{console.error(e);process.exitCode=1})

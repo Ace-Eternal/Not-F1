@@ -1,8 +1,8 @@
 let sf26Studio;
 function makeSF26Studio(){
  const T=THREE,room=new T.Scene(),set=new T.Group();
- room.add(set);room.background=new T.Color(.006,.010,.018);
- const lampBox=new T.WebGLCubeRenderTarget(256,{type:hdr,minFilter:T.LinearMipmapLinearFilter,generateMipmaps:true});
+ room.add(set);room.background=new T.Color(.0041,.0046,.0075);
+ const lampBox=new T.WebGLCubeRenderTarget(512,{type:hdr,minFilter:T.LinearMipmapLinearFilter,generateMipmaps:true});
  const camera360=new T.CubeCamera(.1,35,lampBox),rig=new T.Scene();
  const source=new T.Mesh(new T.SphereGeometry(9,48,26),new T.ShaderMaterial({
    side:T.BackSide,depthWrite:false,
@@ -19,7 +19,7 @@ function makeSF26Studio(){
        float side=panel(u,.69,1.04,.045);
        float front=smoothstep(.39,.76,-r),back=smoothstep(.37,.81,r);
        float soft=panel(u,.45,.73,.054)*panel(v,.14,.746,.094);
-       float strip=side*panel(v,.24,.56,.041)*3.5;
+       float strip=side*panel(v,.275,.488,.03)*2.87;
        float wall=panel(u,.775,.871,.013)*panel(v,-.11,.612,.038)*2.99;
        float crown=panel(v,.81,1.05,.071)*(.29+.32*u);
        float lower=panel(v,-.227,-.143,.018)*(1.57*front+.51*side);
@@ -34,7 +34,7 @@ function makeSF26Studio(){
        float fill=panel(u,.102,.177,.018)*panel(v,-.18,.27,.09)*front*3.37;
        float edge=panel(u,.61,.684,.024)*panel(v,.66,.94,.033)*2.33;
        float stripLight=panel(v,.278,.35,.027)*back*1.62*panel(u,.06,.69,.045);
-       vec3 hue=vec3(.989,.989,1.)*(crown+wall+soft*(front*1.7+back*2.56));
+       vec3 hue=vec3(.989,.989,1.)*(crown+wall+soft*(front*1.7+back*1.82));
        gl_FragColor=vec4(vec3(base+strip+lower+nose+rear+rail+fill+edge+stripLight+key+halo+rimline+eyebrow+sill)+hue,1.);
      }`
  }));
@@ -45,7 +45,7 @@ function makeSF26Studio(){
  const diffuse=new T.PMREMGenerator(renderer),environment=diffuse.fromCubemap(lampBox.texture);
  diffuse.dispose();lampBox.dispose();source.geometry.dispose();source.material.dispose();
  renderer.shadowMap.needsUpdate=shadowOn;
- room.environment=environment.texture;room.environmentIntensity=.883;
+ room.environment=environment.texture;room.environmentIntensity=.812;
  room.add(new T.HemisphereLight(0xfffcfa,0xaba9a7,.356));
  // The forward bank grazes the slicks. Its low angle brings out the
  // mould seam and the slightly different finish on the shoulders.
@@ -135,10 +135,10 @@ function makeSF26Studio(){
          }
          float projected=dot(density,vec3(.191,.676,.388));
          float lift=min(projected,.976);
-         float grey=.054+.127*exp(-dot(xz,xz)*.083);
+         float grey=.015+.055*exp(-dot(xz,xz)*.083);
          float vignette=smoothstep(2.5,7.8,length(xz));
-         float highlight=.057*exp(-.6*pow(abs(xz.x-2.1),2.));
-         vec3 diffuse=mix(vec3(.765,.88,1.)*(grey+highlight)*pow(1.-lift,2.16)+.001,vec3(.006,.010,.018),vignette);
+         float highlight=.022*exp(-.6*pow(abs(xz.x-2.1),2.));
+         vec3 diffuse=mix(mix(vec3(.729,.805,.907),vec3(1.,.767,.725),smoothstep(-2.,3.,xz.y))*(grey+highlight)*pow(1.-lift,2.16)+.001,vec3(.0041,.0046,.0075),vignette);
          // The low, warm strip on the rear wall reflects at grazing
          // angles. Approximate its visibility from the near and far
          // occluder fields. The contact patch itself stays opaque.

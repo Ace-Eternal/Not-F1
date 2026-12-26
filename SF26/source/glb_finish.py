@@ -32,5 +32,61 @@ for mesh in doc['meshes']:
             tan[k,:3]=v/length
             tan[k,3]=1 if tan[j,3]>=0 else -1
             repairs+=1
+# Preserve the donor's original split normals even where Blender compresses a
+# custom normal at a zero-area/near-zero-area surface. Match full-precision
+# local point and source UV, disambiguating folded seams by normal direction.
+from scipy.spatial import cKDTree
+vectors=np.load(path.resolve().parent/'work'/'vectors.npz')
+for o in doc['nodes']:
+    if 'source_index' not in o.get('extras',{}):continue
+    v=vectors[o['name']]
+    for p in doc['meshes'][o['mesh']]['primitives']:
+        a=p['attributes']
+        pos=view(a['POSITION'])
+        uv=view(a.get('TEXCOORD_1',a['TEXCOORD_0']))
+        norm=view(a['NORMAL'])
+        pts=np.c_[pos,uv]
+        lookup=cKDTree(v[:,:5])
+        ds,ids=lookup.query(pts)
+        assert ds.max()<.000001,(o['name'],ds.max())
+        raw=v[:,5:]/np.linalg.norm(v[:,5:],axis=1,keepdims=True)
+        for j in np.where((raw[ids]*norm).sum(1)<.9999999999)[0]:
+            candidates=lookup.query_ball_point(pts[j],1.e-6)
+            ids[j]=candidates[np.argmax(raw[candidates]@norm[j])]
+        nxt=raw[ids]/np.linalg.norm(raw[ids],axis=1,keepdims=True)
+        repairs+=np.count_nonzero(np.linalg.norm(nxt-norm,axis=1)>1.e-6)
+        norm[:]=nxt
+        if 'TANGENT' in a:
+            t=view(a['TANGENT'])[:,:3]
+            t-=norm*(t*norm).sum(1,keepdims=True)
+            flat=np.linalg.norm(t,axis=1)<1.e-7
+            t[flat]=np.cross(norm[flat],np.eye(3)[np.argmin(abs(norm[flat]),axis=1)])
+            t/=np.linalg.norm(t,axis=1,keepdims=True)
 if repairs:path.write_bytes(buf)
-print(path,'fillet tangent frames completed:',repairs)
+print(path,'split normals and fillet tangents completed:',repairs)
+# The input 19 PNG explicitly tags the default IEC sRGB profile. glTF already
+# defines base colour as sRGB. Drop the redundant iCCP from this embedded copy
+# only, leaving all IDAT bytes unchanged. Keep every other buffer offset stable.
+from PIL import Image,ImageCms
+import io
+changed=False
+for img in doc['images']:
+    if img['name']!='sf25_sw_decals_19':continue
+    record=doc['bufferViews'][img['bufferView']]
+    base=28+size+record.get('byteOffset',0);n=record['byteLength']
+    field=bytes(buf[base:base+n]);i=8
+    while i<len(field):
+        l,k=struct.unpack_from('>I4s',field,i)
+        if k==b'iCCP':
+            icc=Image.open(io.BytesIO(field)).info['icc_profile']
+            assert 'sRGB' in ImageCms.getProfileName(ImageCms.ImageCmsProfile(io.BytesIO(icc)))
+            raw=field[:i]+field[i+l+12:]
+            buf[base:base+n]=raw+bytes(n-len(raw))
+            record['byteLength']=len(raw);changed=True;break
+        i+=l+12
+if changed:
+    js=json.dumps(doc,ensure_ascii=False,separators=(',',':')).encode()
+    js+=b' '*(-len(js)%4)
+    new=buf[:12]+struct.pack('<I',len(js))+b'JSON'+js+buf[20+size:]
+    struct.pack_into('<I',new,8,len(new))
+    path.write_bytes(new)

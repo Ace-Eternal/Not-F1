@@ -5,8 +5,8 @@
      shadow.addColorStop(0,'rgba(0,0,0,'+amount+')');shadow.addColorStop(1,'rgba(0,0,0,0)');
      c.fillStyle=shadow;c.fillRect(-1,-1,2,2);c.restore()
    }
-   patch(0,.2,1.14,2.67,.88);patch(0,-1.6,.5,1.84,.54);patch(0,-2.54,1.14,.56,.68);
-   for(const k of [-1,1])for(const j of [-1,1])patch((j<0?.791:.736)*k,1.70*j,.36,.4,.96)
+   patch(0,.14,1.14,2.715,.88);patch(0,-1.6,.5,1.84,.54);patch(0,-2.47,1.14,.56,.68);
+   for(const k of [-1,1])for(const foot of [sf26Contact.front,sf26Contact])patch(foot.x*k,foot.z,foot.width+.031,.391,.96)
  });
  const ao=new T.Mesh(new T.PlaneGeometry(256/90,512/74),new T.MeshBasicMaterial({map:contact,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-2}));
  ao.name='Ground contact';ao.rotation.x=-Math.PI/2;ao.position.y=.012;root.add(ao);

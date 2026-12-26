@@ -4,18 +4,18 @@ from mathutils import Vector
 s=b.context.scene
 s.render.engine='CYCLES'
 s.render.resolution_percentage=100
-s.render.resolution_x=3200;s.render.resolution_y=1600
+s.render.resolution_x=4800;s.render.resolution_y=1600
 s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB'
 s.cycles.samples=96;s.cycles.use_denoising=True;s.cycles.max_bounces=7;s.cycles.diffuse_bounces=2;s.cycles.glossy_bounces=4;s.cycles.transparent_max_bounces=16
-s.cycles.adaptive_threshold=.013;s.cycles.sample_clamp_indirect=7
+s.cycles.adaptive_threshold=.009;s.cycles.sample_clamp_indirect=7
 s.render.use_persistent_data=True
-s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast';s.view_settings.exposure=0
+s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast';s.view_settings.exposure=-.47
 s.world=b.data.worlds.new('Slate • ambient');s.world.use_nodes=True
 bg=s.world.node_tree.nodes.get('Background')
 bg.inputs[0].default_value=(.18,.237,.324,1);bg.inputs[1].default_value=.285
 world=s.world.node_tree
 eye=world.nodes.new('ShaderNodeLightPath')
-sky=world.nodes.new('ShaderNodeBackground');sky.inputs[0].default_value=(.0038,.0061,.013,1)
+sky=world.nodes.new('ShaderNodeBackground');sky.inputs[0].default_value=(.0041,.0046,.0075,1)
 sw=world.nodes.new('ShaderNodeMixShader')
 world.links.new(eye.outputs['Is Camera Ray'],sw.inputs[0]);world.links.new(bg.outputs[0],sw.inputs[1]);world.links.new(sky.outputs[0],sw.inputs[2])
 world.links.new(sw.outputs[0],world.nodes.get('World Output').inputs['Surface'])
@@ -31,17 +31,19 @@ def area(name,pt,target,sizes,power,col,along=(0,0,1),spec=1.):
     o.location=conv(pt);o.rotation_euler=Matrix((x,y,z)).transposed().to_euler()
     return o
 ivory=(1,.93,.84);cool=(.665,.8,1);pearl=(.945,.97,1)
-area('Horizon • roof',(-1.25,4.5,-.28),(0,.32,0),(6.8,1.26),550,pearl)
-area('Contour • opposite rim',(2.45,1.88,-.11),(0,.48,0),(5.76,.413),331,(.55,.73,1))
-area('Silk • left side',(-4.4,2.1,-1.51),(0,.43,-.36),(5.85,1.73),245,pearl)
-area('Sill • narrow card',(-3.2,.58,.84),(0,.42,-.45),(4.3,.082),38,(.54,.73,1))
-area('Tail • kicker',(-.04,2.32,4.16),(0,.55,.39),(3.85,.73),267,(1,.76,.54),(1,0,0))
-area('Nose • upper strip',(.25,2.19,-4.6),(0,.47,-1.51),(3.4,.42),197,ivory,(1,0,0))
-area('Front right • vertical blade',(2.21,1.29,-3.56),(0,.365,-1.73),(1.85,.219),104,pearl,(0,1,0))
-area('Floor • separation',(-.23,3.58,1.4),(-.18,.53,.33),(2.2,2.3),154,pearl)
+area('Sky • closed silk',(-2.15,4.31,1.29),(0,.48,0),(6.58,.61),351,pearl)
+area('Highlight • flank',(-3.7,2.28,-2.17),(0,.42,-.34),(5.16,1.6),212,ivory)
+area('Blade • far edge',(3.16,1.81,-.79),(0,.51,0),(6.9,.285),228,(.70,.84,1))
+area('Line • sill',(-3.87,.618,1.04),(0,.42,-.48),(3.7,.091),23,(.76,.83,1))
+area('Tail • edge',(-1.6,3.24,4.93),(0,.53,.69),(4.61,.533),124,(1,.84,.71),(1,0,0))
+area('Head • bridge',(-.62,2.13,-4.48),(0,.49,-1.73),(3.1,.764),134,pearl,(1,0,0))
+area('Blade • nose',(2.34,1.38,-3.86),(0,.321,-1.91),(2.34,.116),56,ivory,(0,1,0))
+area('Inlet • soft fill',(-1.17,2.72,-.46),(-.14,.61,.606),(2.1,1.79),127,pearl)
+area('Rear • bounce',(-.61,1.7,5.3),(0,.54,1.84),(3.62,1.91),93,pearl,(1,0,0))
+area('Rim • edge',(1.13,2.33,4.96),(0,.49,.3),(3.46,.095),53,(1,.171,.067),(1,0,0))
 mat='Basalt / seamless floor'
-material(mat,'292e36',.18,.288)
-setp(mat,Specular_IOR_Level=.158,Metallic=.05)
+material(mat,'26272a',.075,.32)
+setp(mat,Specular_IOR_Level=.061,Metallic=.05)
 tree=mats[mat].node_tree;bs=shader(mat)
 def node(kind,x,y):
     n=tree.nodes.new('ShaderNode'+kind);n.location=(x,y);return n
@@ -56,7 +58,7 @@ link(noise,'Fac',bump,'Height');link(bump,0,bs,'Normal')
 rr=node('VectorMath',-917,-420);rr.operation='LENGTH'
 link(geo,'Position',rr,0)
 fade=node('MapRange',-623,-420);fade.inputs[1].default_value=3.3;fade.inputs[2].default_value=9.8;fade.interpolation_type='SMOOTHERSTEP';link(rr,'Value',fade,0)
-shade=node('Emission',200,-415);shade.inputs[0].default_value=(.0038,.0061,.013,1)
+shade=node('Emission',200,-415);shade.inputs[0].default_value=(.0041,.0046,.0075,1)
 mixnode=node('MixShader',515,153);out=next(n for n in tree.nodes if n.type=='OUTPUT_MATERIAL');out.location=(789,120)
 link(fade,0,mixnode,0);link(bs,0,mixnode,1);link(shade,0,mixnode,2);link(mixnode,0,out,0)
 ground=b.data.meshes.new('Basalt');ground.from_pydata([(-250,-250,-.00021),(250,-250,-.00021),(250,250,-.00021),(-250,250,-.00021)],[],[(0,1,2,3)])
@@ -71,25 +73,33 @@ def lens(name,eye,aim,mm,ratio=2.,aperture=0.,focus=None):
     data.dof.focus_distance=(conv(focus or aim)-camera.location).length
     data.dof.aperture_blades=9
     camera['ratio']=ratio;shots[name]=camera
-lens('Hero',(-6.64,2.78,-7.56),(0,.467,-.648),63,2.06,12,(-.45,.588,-.987))
-lens('Flank',(-10.45,1.30,-.84),(0,.535,-.254),60,2.36)
-lens('Ground',(-3.06,.765,-7.46),(0,.47,-1.094),61,2.15,7,(-.23,.372,-2.14))
-lens('Tail',(4.51,2.08,7.52),(0,.491,.204),57,2.06,9,(.43,.611,1.28))
-lens('Inlet',(-3.27,1.325,-1.956),(-.43,.576,.13),65,1.82,6,(-.547,.518,-.164))
-lens('Front',(-.81,.804,-4.92),(0,.32,-2.477),39,2.,8,(-.11,.286,-2.62))
-lens('Rim',(-2.52,.62,-2.05),(-.853,.357,-1.70),46,1.6,8,(-.93,.351,-1.693))
-lens('Halo',(-1.55,1.05,-1.51),(-.125,.746,-.289),66,1.82,8,(-.12,.81,-.36))
-lens('Rear',(-1.61,1.17,4.477),(0,.657,2.135),52,1.9,10,(0,.619,2.078))
-lens('Driver',(0,.809,-.367),(0,.615,-.677),28,1.78)
-lens('Deck',(-.04,8.99,-.259),(0,.323,-.249),29,1.65)
-lens('Brake',(-1.44,1.09,-2.776),(-1.003,.333,-1.694),32,1.69)
-lens('Spine',(-2.67,5.8,3.83),(0,.478,.72),70,1.96,9,(0,.885,1.53))
-lens('HeadOn',(0,.724,-8.2),(0,.522,-1.606),82,2.08)
-lens('Top',(-.002,10,0),(0,.36,-.21),48,1.78)
-lens('Sculpt',(-4.8,1,-4.27),(-.33,.59,-.218),82,2.36,5.2,(-.48,.53,-.421))
-lens('Suspension',(-1.83,1.03,-2.516),(-.39,.53,-1.89),70,1.85,11)
-lens('Trackside',(-7.05,1.57,-5.86),(0,.476,-.71),54,2.2,12,(-.65,.48,-.445))
-lens('Service',(-1.905,.68,-1.756),(-.80,.36,-1.701),67,1.59,12)
+lens('Hero',(-6.41,2.41,-8.32),(0,.441,-.574),65,2.075,14,(-.42,.536,-1.046))
+lens('Flank',(-10.75,1.27,-.637),(0,.553,.127),59,2.46)
+lens('Ground',(-3.1,.685,-7.52),(0,.457,-.914),61,2.09,10,(-.17,.352,-2.13))
+lens('Tail',(5.48,2.16,7.63),(0,.522,.464),60,2.10,11,(.46,.522,1.5))
+lens('Inlet',(-3.32,1.39,-1.94),(-.432,.608,.152),59,1.79,9,(-.54,.562,-.046))
+lens('Front',(-.644,1.031,-4.88),(0,.324,-2.448),40,2.02,9,(-.174,.307,-2.47))
+lens('Rim',(-2.43,.624,-1.874),(-.786,.355,-1.491),45,1.54,10,(-.929,.352,-1.513))
+lens('Halo',(-1.59,1.14,-1.536),(-.113,.792,-.209),71,1.98,10,(-.071,.817,-.156))
+lens('Helmet',(-.982,1.104,-1.346),(-.048,.853,-.098),75,1.775,7.6,(-.082,.848,-.199))
+lens('Rear',(-1.68,1.241,4.995),(0,.711,2.476),55,1.91,12,(0,.621,2.46))
+lens('Driver',(0,.876,-.071),(0,.687,-.45),31,1.78)
+lens('Deck',(-.04,8.99,-.259),(0,.323,-.041),28,1.65)
+lens('Brake',(-2.17,1.49,-3.281),(-1.188,.354,-1.522),47,1.88,14)
+lens('Spine',(-2.67,5.8,3.83),(0,.598,.904),68,1.96,10,(0,.895,1.58))
+lens('HeadOn',(0,.723,-8.2),(0,.49,-1.606),79,2.08)
+lens('Top',(-.002,10,0),(0,.36,-.025),34,1.78)
+lens('Sculpt',(-4.8,1,-4.27),(-.33,.59,-.218),82,2.36,6,(-.48,.53,-.421))
+lens('Suspension',(-1.517,1.36,-2.343),(-.39,.513,-1.59),58,1.85,11)
+lens('Trackside',(-7.05,1.57,-5.86),(0,.512,-.548),55,2.2,12,(-.65,.48,-.445))
+lens('Service',(-1.817,.646,-1.986),(-.801,.361,-1.522),60,1.41,14)
+lens('Vent',(-1.573,.923,-2.485),(-.791,.391,-1.555),89,1.68,8,(-.802,.432,-1.587))
+lens('Lock',(-1.501,.527,-1.794),(-.927,.364,-1.509),81,1.62,6.3,(-.949,.359,-1.531))
+lens('Foils',(-.881,.78,-3.226),(-.411,.281,-2.306),59,1.96,7.8,(-.509,.302,-2.24))
+lens('HotEnd',(-.591,.794,3.386),(0,.504,2.56),54,1.58,10,(0,.578,2.406))
+lens('Onboard',(0,.857,-.082),(0,.841,-2.19),15,2.23)
+lens('Rosso',(-8.07,3.91,-7.67),(0,.503,-.396),71,2.20,14,(-.396,.46,-.682))
+lens('Pitwall',(6.08,1.97,-7.045),(0,.464,-.496),57,1.97,15)
 s.camera=shots['Hero'];s.render.resolution_y=round(s.render.resolution_x/s.camera['ratio'])
 s.render.filepath='//previews/Studio.png'
 # Camera rays starting inside the driver's head see into the cockpit.

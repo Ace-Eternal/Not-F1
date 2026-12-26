@@ -1,0 +1,256 @@
+{
+ "version": "5.2.3 LTS",
+ "controllers": [
+  "Steer",
+  "Roll",
+  "Aero",
+  "Brake",
+  "Throttle",
+  "Upshift",
+  "Downshift",
+  "Service"
+ ],
+ "active": "SF26",
+ "images": {
+  "Carbon.png": [
+   512,
+   512,
+   "sRGB"
+  ],
+  "Carbon_N.png": [
+   512,
+   512,
+   "Non-Color"
+  ],
+  "Carbon_R.png": [
+   512,
+   512,
+   "Non-Color"
+  ],
+  "driver_color_30.png": [
+   64,
+   64,
+   "sRGB"
+  ],
+  "Glove1.png": [
+   2048,
+   2048,
+   "sRGB"
+  ],
+  "Glove1_N.png": [
+   2048,
+   2048,
+   "Non-Color"
+  ],
+  "Glove1_R.png": [
+   1024,
+   1024,
+   "Non-Color"
+  ],
+  "gp21_cinture_21.png": [
+   1024,
+   1024,
+   "sRGB"
+  ],
+  "Identity.png": [
+   1024,
+   180,
+   "sRGB"
+  ],
+  "Microfibre.png": [
+   512,
+   512,
+   "sRGB"
+  ],
+  "Microfibre_N.png": [
+   512,
+   512,
+   "Non-Color"
+  ],
+  "Microfibre_R.png": [
+   512,
+   512,
+   "Non-Color"
+  ],
+  "mirrorlight_31.png": [
+   512,
+   512,
+   "sRGB"
+  ],
+  "Nomex1.png": [
+   2048,
+   2048,
+   "sRGB"
+  ],
+  "Nomex1_N.png": [
+   2048,
+   2048,
+   "Non-Color"
+  ],
+  "Nomex1_R.png": [
+   1024,
+   1024,
+   "Non-Color"
+  ],
+  "numbers_20.png": [
+   1024,
+   1024,
+   "sRGB"
+  ],
+  "rear_light_25.png": [
+   512,
+   512,
+   "sRGB"
+  ],
+  "RotorFace.png": [
+   2048,
+   768,
+   "sRGB"
+  ],
+  "RotorFace_N.png": [
+   2048,
+   768,
+   "Non-Color"
+  ],
+  "RotorFace_R.png": [
+   2048,
+   768,
+   "Non-Color"
+  ],
+  "Roundel.png": [
+   1024,
+   1024,
+   "sRGB"
+  ],
+  "sf25_decals2_02.png": [
+   4096,
+   4096,
+   "sRGB"
+  ],
+  "sf25_decals_23.png": [
+   4096,
+   4096,
+   "sRGB"
+  ],
+  "sf25_details_01.png": [
+   2048,
+   2048,
+   "sRGB"
+  ],
+  "sf25_generics_26.png": [
+   2048,
+   2048,
+   "sRGB"
+  ],
+  "sf25_paints_22.png": [
+   4096,
+   4096,
+   "sRGB"
+  ],
+  "sf25_sw_18.png": [
+   512,
+   512,
+   "sRGB"
+  ],
+  "sf25_sw_decals_19.png": [
+   2048,
+   2048,
+   "sRGB"
+  ],
+  "sf25_wheel_hub_05.png": [
+   2048,
+   2048,
+   "sRGB"
+  ],
+  "Sidewall.png": [
+   2048,
+   2048,
+   "sRGB"
+  ],
+  "Sidewall_N.png": [
+   2048,
+   2048,
+   "Non-Color"
+  ],
+  "Sidewall_R.png": [
+   1024,
+   1024,
+   "Non-Color"
+  ],
+  "Slick.png": [
+   4096,
+   768,
+   "sRGB"
+  ],
+  "Slick_N.png": [
+   4096,
+   768,
+   "Non-Color"
+  ],
+  "Slick_R.png": [
+   4096,
+   768,
+   "Non-Color"
+  ],
+  "Telemetry.png": [
+   1024,
+   592,
+   "sRGB"
+  ],
+  "Titania.png": [
+   1024,
+   512,
+   "sRGB"
+  ],
+  "Titania_N.png": [
+   1024,
+   512,
+   "Non-Color"
+  ],
+  "Titania_R.png": [
+   1024,
+   512,
+   "Non-Color"
+  ],
+  "VisorTape.png": [
+   2048,
+   256,
+   "sRGB"
+  ]
+ },
+ "render_engine": "CYCLES",
+ "cameras": [
+  "Hero",
+  "Flank",
+  "Ground",
+  "Tail",
+  "Inlet",
+  "Front",
+  "Rim",
+  "Halo",
+  "Helmet",
+  "Rear",
+  "Driver",
+  "Deck",
+  "Brake",
+  "Spine",
+  "HeadOn",
+  "Top",
+  "Sculpt",
+  "Suspension",
+  "Trackside",
+  "Service",
+  "Vent",
+  "Lock",
+  "Foils",
+  "HotEnd",
+  "Onboard",
+  "Rosso",
+  "Pitwall"
+ ],
+ "packed": 41,
+ "meshes": 3107,
+ "drivers": 535,
+ "invalid_drivers": [],
+ "passed": true
+}

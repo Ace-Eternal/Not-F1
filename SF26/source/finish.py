@@ -1,6 +1,7 @@
 r=ROOT
 print('SF26 geometry',sum(len(o.data.loop_triangles) for o in scene.objects if o.type=='MESH'),len(scene.objects))
 if os.getenv('EXPORT'):
+    np.savez(ROOT/'work/vectors.npz',**vectors)
     for obj in list(scene.objects):
         if obj.type=='MESH' and obj.data.uv_layers and any(poly.loop_total>4 for poly in obj.data.polygons):
             obj.modifiers.new('Triangulate for tangent export','TRIANGULATE')

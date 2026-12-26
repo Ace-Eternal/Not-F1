@@ -1,5 +1,6 @@
 // 1996uno SF-26 · 44 | Dave Love SketchFab / CC BY 4.0 • see SF26/CREDITS.md
-const sf26Contact={x:.736,z:1.7,r:.354,width:.376,front:{x:.791,z:-1.7,r:.354,width:.302}};
+const sf26Contact={x:.763569,z:2.010998,r:.35792,width:.40644,front:{x:.800125,z:-1.521979,r:.35792,width:.33756}};
+const sf26Wheelbase=sf26Contact.z-sf26Contact.front.z;
 const sf26Link=/^#sf26(?:-(inspect|cockpit|pit|wing|tyre|driver|tail|studio))?$/.exec(location.hash);
 const sf26Active=()=>carKeys[selection]==='sf26';
 let sf26Asset,sf26Loading;
@@ -36,7 +37,9 @@ async function prepareSF26(){
          opt.normalMap=texture(m.normalTexture);
          opt.normalScale=new T.Vector2().setScalar(m.normalTexture.scale??1)
       }
-      if(m.alphaMode==='BLEND'){
+      if(m.name==='Windscreen'){
+        Object.assign(opt,{transparent:true,opacity:.18,depthWrite:false,side:T.FrontSide});
+      }else if(m.alphaMode==='BLEND'){
         opt.alphaTest=.39;opt.alphaToCoverage=renderer.getContext().getContextAttributes().antialias;opt.polygonOffset=true;opt.polygonOffsetFactor=-1;opt.polygonOffsetUnits=-1
       }
       
@@ -47,8 +50,8 @@ async function prepareSF26(){
       if(clear?.clearcoatFactor>.18)Object.assign(opt,{clearcoat:clear.clearcoatFactor,clearcoatRoughness:Math.max(.10,clear.clearcoatRoughnessFactor??.155)});
       const mat=opt.clearcoat?new T.MeshPhysicalMaterial(opt):new T.MeshStandardMaterial(opt);
       mat.name=m.name;
-      const family=m.name.startsWith('redbull_paint')?'body':m.name==='Slick'||m.name==='Sidewall'?'tyre':['Forged','Bead','Rim gloss','Woven','Carbon'].includes(m.name)?'dark':'other';
-      mat.customProgramCacheKey=()=>'SF26_03_'+family;
+      const family=m.name==='sf25_paints_22'?'body':m.name==='Slick'||m.name==='Sidewall'?'tyre':['Forged','Rim gloss','Woven','Carbon','Resin','Twill mist','Liner','sf25_wheel_hub_05'].includes(m.name)?'dark':'other';
+      mat.customProgramCacheKey=()=>'SF26_44_'+family;
       mat.onBeforeCompile=shader=>{
         shader.uniforms.gridPass=sf26Track;
         shader.vertexShader='attribute float accessLight; varying float cavity;\n'+shader.vertexShader
@@ -59,8 +62,10 @@ async function prepareSF26(){
         shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>',`
            #include <map_fragment>
            #if ${finish} == 1
-              float navy=1.0-smoothstep(.01,.107,max(diffuseColor.r,diffuseColor.g));
-              diffuseColor.rgb+=navy*vec3(.0016,.004,.021)*(.38+.62*gridPass);
+              // Conserve a clean white under the clear coat. Only the deep
+              // scarlet pigment receives the warm return from the track.
+              float crimson=smoothstep(.15,.43,diffuseColor.r-diffuseColor.g);
+              diffuseColor.r+=.037*crimson*gridPass;
            #endif
         `).replace('#include <opaque_fragment>',`
            vec3 ref=reflect(-normalize(vViewPosition),normal);
@@ -68,24 +73,32 @@ async function prepareSF26(){
            float catchLight=smoothstep(.02,.17,wr.y)*(1.-smoothstep(.19,.68,wr.y));
            float fres=pow(1.-clamp(abs(dot(normal,normalize(vViewPosition))),0.,1.),3.);
            #if ${finish} == 1
-             outgoingLight+=gridPass*cavity*(vec3(.0046,.008,.021)+vec3(.054,.076,.106)*catchLight*(.56+fres));
+             float satRed=smoothstep(.07,.34,diffuseColor.r-diffuseColor.g);
+             outgoingLight.rgb*=mix(vec3(1.),vec3(1.08,.67,.65),satRed*(1.-gridPass));
+             outgoingLight+=gridPass*cavity*(vec3(.008,.003,.002)+vec3(.073,.061,.057)*catchLight*(.56+fres));
            #elif ${finish} == 2
-             outgoingLight+=gridPass*cavity*(vec3(.006,.007,.009)+vec3(.025,.029,.037)*catchLight*(.47+fres));
+             outgoingLight*=mix(.61,1.,gridPass);
+             outgoingLight+=gridPass*cavity*(vec3(.004,.004,.005)+vec3(.025,.029,.037)*catchLight*(.47+fres));
            #elif ${finish} == 3
+             outgoingLight*=mix(.77,1.,gridPass);
              outgoingLight+=gridPass*cavity*vec3(.008,.009,.011)*(.67+fres*1.45+catchLight);
            #endif
            #include <opaque_fragment>
         `);
       };
-      if(m.name==='redbull_paint_06'||m.name==='redbull_decals_10')mat.envMapIntensity=1.14;
+      if(family==='body')mat.envMapIntensity=1.02;
+      if(family==='dark')mat.envMapIntensity=.73;
+      if(/^sf25_decals|^sf25_sw_decals|^numbers_/.test(m.name))mat.envMapIntensity=.925;
+      if(m.name==='Glass')mat.envMapIntensity=1.18;
       return mat
    });
-   const parts=data.parts.map(([node,mid,tag,n,min,span,[at],levels])=>{
+   const parts=data.parts.map(([node,mid,tag,n,min,span,[at],levels,exact])=>{
      const offset=base+at,buf=new Uint16Array(raw,offset,n*5),pos=new Float32Array(n*3),uv=new Float32Array(n*2);
      for(let a=0;a<5;a++){
        const dst=a<3?pos:uv,k=a<3?3:2,l=a<3?a:a-3,scale=span[a]/65535;
        for(let j=0;j<n;j++)dst[j*k+l]=min[a]+buf[a*n+j]*scale
      }
+     if(exact)uv.set(new Float32Array(raw,base+exact[0],n*2));
      const geometry=new T.BufferGeometry();
      geometry.setAttribute('position',new T.BufferAttribute(pos,3));
      geometry.setAttribute('uv',new T.BufferAttribute(uv,2));
@@ -103,59 +116,64 @@ async function prepareSF26(){
      });
      return {node,mat:materials[mid],tag,lod}
    });
-   return sf26Asset={parts,groups:data.groups,counts:data.triangles};
+   return sf26Asset={parts,groups:data.groups,counts:data.triangles,arms:data.arms,aero:data.aero};
  })();
  sf26Loading=request;
  try{return await request}finally{sf26Loading=null}
 }
 function sf26Views(){
- return [[-2.26,.234,34,0,.413,-.79],[-1.571,.116,36.2,0,.483,-.24],[.841,.246,34.2,0,.45,.258],
- [Math.PI,.184,21.8,0,.421,-2.04],[-1.915,.196,9.84,-.8,.354,-1.7],[-2.204,.32,12.2,-.483,.484,-.385],
- [-1.11,.34,12,-.135,.736,.16],[-.018,.92,5.25,0,.616,-.661],[.083,.16,16,0,.563,1.996],
- [1.488,.184,18.2,.198,.576,.358],[Math.PI,1.552,58,0,.391,-.238],
- [2.79,.38,12.7,.044,.258,-2.604],[.457,.288,11.64,.1,.794,2.168],
- [-2.58,.114,8.3,-.132,.788,-.341],[.258,.12,6.93,0,.413,2.417],
- [-2.273,.306,9.8,-.791,.354,-1.723],[-2.18,.53,5.6,-.791,.535,-1.78],[-1.038,.27,10.2,-.736,.354,1.731]]
+ return [[-2.422,.246,33.1,0,.434,-.63],[-1.583,.113,36.2,0,.529,-.055],[.808,.23,33.9,0,.493,.534],
+ [Math.PI,.149,20.8,0,.404,-1.926],[-1.864,.176,9.63,-.815,.355,-1.521979],[-2.116,.32,12.2,-.455,.591,.132],
+ [-1.11,.367,13.46,-.101,.739,.557],[-.018,.474,6.21,0,.698,-.441],[.058,.187,15.8,0,.603,2.345],
+ [1.501,.211,18.7,.219,.554,.558],[Math.PI,1.553,57.1,0,.395,-.041],
+ [-2.871,.318,13.71,0,.319,-2.398],[-.516,.3,12.37,.012,.704,2.412],
+ [-2.551,.127,7.24,-.067,.82,-.138],[-.446,.313,7.05,0,.521,2.548],
+ [-2.244,.273,9.37,-.822,.354,-1.542],[-2.211,.562,5.98,-.819,.523,-1.607],
+ [-1.106,.224,10.225,-.765,.356,2.019],[-2.441,.515,6.14,-.472,.282,-2.29],
+ [-.089,.659,14.49,0,.971,2.408],[-2.43,.42,9.69,-.391,.528,-1.596]]
 }
 function sf26Display(){
- const c=document.createElement('canvas');c.width=544;c.height=308;
+ const c=document.createElement('canvas');c.width=704;c.height=400;
  const g=c.getContext('2d'),map=new THREE.CanvasTexture(c);
- map.flipY=false;map.colorSpace=THREE.SRGBColorSpace;
+ map.flipY=false;map.colorSpace=THREE.SRGBColorSpace;map.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+ map.minFilter=THREE.LinearMipmapLinearFilter;
  const mat=new THREE.MeshBasicMaterial({map,toneMapped:false,side:THREE.DoubleSide});
- mat.name='SF26 · live LCD';
- let last=-1,gear=-3;
+ mat.name='SF-26 • live LCD';
+ let last=-1,gear=-3,lastAero=false;
  function draw(s,t){
-  if(gear===s.gear&&t>=last&&t-last<.041)return;
-  gear=s.gear;last=t;
+  if(gear===s.gear&&lastAero===(s.drs>.5)&&t>=last&&t-last<.028)return;
+  gear=s.gear;last=t;lastAero=s.drs>.5;
   g.textAlign='center';g.textBaseline='middle';
-  const text=(a,x,y,n,k='#f3fbff')=>{g.font='bold '+n+'px Arial';g.fillStyle=k;g.fillText(a,x,y)};
-  const bar=(x,y,w,h,k)=>{g.fillStyle=k;g.fillRect(x,y,w,h)};
-  const orange='#ff3549',green='#37fbb0',blue='#52d3ff';
-  bar(0,0,544,308,'#06090e');bar(0,0,544,42,'#13325a');
-  text('SF26',48,22,29);text('CAR  44',465,22,23);
-  text(s.pit?.lane?'PIT':s.drs>.5?'STRAIGHT':'CORNER',270,22,24);
-  const screen=(x,y,name,value,col)=>{
-    bar(x,y,149,78,'#192028');text(name,x+74,y+18,19,'#b5c7cb');text(value,x+74,y+51,34,col)
-  };
-  screen(13,54,'SOC',Math.round(25*s.energy)+'%',green);
-  screen(13,140,s.harvest>0?'REGEN':'POWER',Math.round(s.harvest||s.boost)+' kW',s.harvest>0?green:blue);
-  screen(382,54,'RPM',Math.round(s.rpm),s.rpm>12300?orange:blue);
-  screen(382,140,'LAP',s.lap,'#ffce4e');
-  text(!s.started?'N':gear<0?'R':gear,272,118,139,green);
-  text(Math.round(Math.abs(s.speed)*3.6),270,197,45);text('KM/H',270,229,16);
-  for(let j=0;j<15;j++)bar(13+j*35,251,30,15,s.rpm>9650+221*j?(j<5?green:j<11?orange:blue):'#273239');
-  text('8 SPEED',81,289,18);text('AERO  '+Math.round(100*s.drs)+'%',272,289,18,orange);
-  text(s.boost>200?'BOOST':'HYBRID',464,289,18,green);
+  const ivory='#fffdf6',green='#38fac0',orange='#ffb527',cyan='#50ceff',rose='#ff3a38';
+  const text=(msg,x,y,n,col=ivory,weight='bold')=>{g.fillStyle=col;g.font=weight+' '+n+'px Arial';g.fillText(msg,x,y)};
+  const bar=(x,y,w,h,col)=>{g.fillStyle=col;g.fillRect(x,y,w,h)};
+  bar(0,0,704,400,'#05070c');
+  const energy=Math.round(25*clamp(s.energy,0,4)),recover=(s.harvest||0)>1,boost=s.boost||0;
+  const mode=s.pit?.lane?'PIT':lastAero?'STRAIGHT':'CORNER';
+  bar(0,0,704,58,lastAero?'#006554':'#a50b17');
+  text('SF-26',105,32,38);text(mode,350,32,36);text('N. 44',604,32,37);
+  bar(226,72,3,248,'#435162');bar(474,72,3,248,'#435162');
+  text('SOC',117,92,30,cyan);text(energy+'%',117,151,57,energy>16?green:rose);
+  for(let i=0;i<12;i++)bar(40+13*i,190,11,15,energy/100*12>i?green:'#233939');
+  text(recover?'REGEN':'POWER',117,237,30,cyan);
+  text(Math.round(recover?s.harvest:boost)+' kW',117,287,40,recover?green:boost>205?orange:ivory);
+  text('RPM',588,93,30,cyan);text(Math.round(s.rpm),588,149,51,s.rpm>12400?rose:ivory);
+  text('LAP',588,223,30,cyan);text(String(s.lap||1).padStart(2,'0'),588,281,56,orange);
+  text(gear<0?'R':gear===0?'N':gear,352,163,197,ivory,'900');
+  text(Math.round(Math.abs(s.speed)*3.6),352,275,73,green,'900');
+  text('KM/H',351,326,23,ivory);
+  for(let j=0;j<24;j++)bar(30+j*27,351,23,31,s.rpm>3860+j*411?(j<13?green:j<20?rose:cyan):'#27323b');
   map.needsUpdate=true
  }
  return {mat,draw}
 }
 function sf26Mirrors(body,x,y,z){
- const back=new THREE.PerspectiveCamera(28,2.66,.041,1200),up=vec(),target=vec(),pos=vec();
+ const back=new THREE.PerspectiveCamera(24,3.68,.041,1200),up=vec(),target=vec(),pos=vec();
  let frameNo=0;
  const screens=[-1,1].map(side=>{
   const screen=body.getObjectByName('SF26Mirror'+side);
-  const rt=new THREE.WebGLRenderTarget(384,144,{type:hdr,depthBuffer:true});
+  const rt=new THREE.WebGLRenderTarget(512,144,{type:hdr,depthBuffer:true});
+  rt.texture.repeat.x=-1;rt.texture.offset.x=1;
   const feed=new THREE.MeshBasicMaterial({map:rt.texture,side:THREE.DoubleSide,toneMapped:false});
   return {side,screen,rt,feed,chrome:screen.material}
  });

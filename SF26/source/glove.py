@@ -4,6 +4,8 @@ helmet. The interior is relieved against the actual changing grip section.
 """
 import numpy as np
 from functools import lru_cache
+from pathlib import Path
+OFFSET=np.array([-22.,-10.,-2.5])
 
 def smooth_min(x,y,k):
     t=np.maximum(k-np.abs(x-y),0)
@@ -50,16 +52,6 @@ def sections(field,start,step):
         avg=np.column_stack([np.bincount(edges[:,0],weights=col[edges[:,1]]) for col in p.T])/degree[:,None]
         p+=amount*(avg-p)
     return p*step+start,f
-
-# Order matches the multicentre spline of the suede rim in cockpit.py.
-RAIL=np.asarray([(102,67,0),(136,53,2),(147,18,10),(142,-45,11),(120,-66,4),(92,-61,2)],'f')
-def sample_rail():
-    p=np.vstack((RAIL[0],RAIL,RAIL[-1]))
-    for i in range(5):
-        a,b,c,d=p[i:i+4]
-        for t in np.arange(0,1,.25):
-            yield .5*(2*b+(c-a)*t+(2*a-5*b+4*c-d)*t**2+(-a+3*b-3*c+d)*t**3)
-    yield RAIL[-1]
 
 @lru_cache(maxsize=3)
 def sculpt(detail,road=False):
@@ -143,21 +135,16 @@ def sculpt(detail,road=False):
         rim=np.hypot(np.hypot(x-146+164,y)-164,z-10)-17.37
         cloth=smooth_max(cloth,-rim,2.29)
     else:
-        rim=sweep([(*p,17.39) for p in sample_rail()],0)
-        cloth=smooth_max(cloth,-rim,2.29)
+        rim=np.load(Path(__file__).resolve().parents[1]/f'work/clearance{detail}.npy')
+        cloth=smooth_max(cloth,.76-rim,1.79)
         # Finger pad conforms to the radiused edge of the shift lever.
         c=np.cos(.127);sn=np.sin(.127)
-        a=np.abs((x-106)*c-(z+40)*sn)-33.56
+        a=np.abs((x-106)*c-(z+45.5)*sn)-33.56
         b=np.abs(y-23)-8.06
-        d=np.abs((x-106)*sn+(z+40)*c)-1.06
+        d=np.abs((x-106)*sn+(z+45.5)*c)-1.06
         blade=(np.sqrt(np.maximum(a,0)**2+np.maximum(b,0)**2+np.maximum(d,0)**2)
-               +np.minimum(np.maximum.reduce([a,b,d]),0)-3.27)
+               +np.minimum(np.maximum.reduce([a,b,d]),0)-3.68)
         cloth=smooth_max(cloth,-blade,1.16)
-        # Clearance for the three small ribbed thumb adjusters.
-        for j in (17,0,-17):
-            barrel=np.maximum(np.sqrt((z-17)**2+(y-j)**2)-7.84,np.maximum(x-126.58,110.77-x))
-            cloth=smooth_max(cloth,-barrel,2.65)
-        cloth=smooth_max(cloth,np.minimum(117-x,np.minimum(43-y,17-z)),1.71)
     # A raised wrist welt meets the recessed part of the hand in the cuff.
     plane=.538*(y+31)-.843*(z-64)
     cloth=smooth_max(cloth,-plane-7.8,3.41)
@@ -282,20 +269,20 @@ def ease(t):
 
 def displacements(p,side):
     """Independent finger sets of deltas in positive-outward grip millimetres."""
-    x,y,z=p.T
+    x,y,z=(p-OFFSET).T
     # The distal phalanx follows the rigid blade. The movement fades out
     # over the middle joint, leaving the other three fingers clamped.
-    w=ease((y-18.75)/1.4)*ease((-z-8)/29.7)
-    dx=x-81;dz=z+31
+    w=ease((y-18.75+7*ease((-z-23)/10))/1.4)*ease((-z-7)/28.5)
+    dx=x-87;dz=z+35
     def curl(angle):
         c=np.cos(angle);a=np.sin(angle)
         return np.column_stack(((c-1)*dx-a*dz,np.zeros_like(y),a*dx+(c-1)*dz))*w[:,None]
-    lever=curl(.23)
-    arc=curl(.115)-.5*lever
+    lever=curl(.141)
+    arc=curl(.0705)-.5*lever
     # Left hand braces with the column. The right rolls upwards to press
     # the thumb switch. The ball of the thumb stays against the rim.
-    b=ease((134-x)/20)*ease((y+8.5)/34.6)*ease((z-16)/12.3)
-    thumb=b[:,None]*(np.array([-2.45,11.2,4.86]) if side>0 else np.array([.94,-2.73,.71]))
+    b=ease((134-x)/20)*ease((y-4.5)/22.6)*ease((z-16)/12.3)
+    thumb=b[:,None]*(np.array([-11.6,16.5,6.0]) if side>0 else np.zeros(3))
     # Lift the flexed pad before it rolls across the edge of the cap.
     lift=np.zeros_like(thumb)
     if side>0:lift[:,2]=2.26*b

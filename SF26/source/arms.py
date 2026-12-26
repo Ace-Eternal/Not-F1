@@ -5,11 +5,11 @@ wheel angle and column travel. No runtime IK add-on or executable .blend scripts
 import math
 import numpy as np
 
-SHOULDER = np.array([.122, .557, -.409])
-ELBOW = np.array([.152, .376, -.585])
-WRIST = np.array([.143, .539, -.786])
-RACK = np.array([0., .573, -.855])
-TRAVEL = np.array([0., .004, .027])
+SHOULDER = np.array([.118, .618, .014])
+ELBOW = np.array([.138, .436, -.179])
+WRIST = np.array([.121, .6228, -.3855])
+RACK = np.array([0., .6668, -.452])
+TRAVEL = np.array([0., 0., 0.])
 STEP = 8
 COUNT = 15
 # Progress along the upper arm/forearm at which the twisting bones take over.
@@ -76,15 +76,15 @@ def pose(angle, pull):
     return np.array(rig)
 
 def poses():
-    return np.array([[pose(math.radians(STEP*i),p) for i in range(-COUNT,COUNT+1)] for p in (0,1)])
+    return np.array([[pose(math.radians(STEP*i),p) for i in range(-COUNT,COUNT+1)] for p in (0,)])
 
 def binding(points):
     # Projection along the neutral forearm is reliable distal to the elbow.
     # Higher up use the longitudinal coordinate so folded cloth stays on the
     # correct side of the elbow. The browser uses the same binding rule.
-    t=np.clip((-points[:,2]-.585)/.058,0.,1.)
+    t=np.clip((-points[:,2]-.179)/.058,0.,1.)
     u=(points-ELBOW)@axis
-    edge=(-points[:,2]-.585)/.255
+    edge=(-points[:,2]-.179)/.255
     value=edge+(u-edge)*t*t*(3.-2.*t)
     i=np.clip(np.searchsorted(STOPS,value,side='right')-1,0,len(STOPS)-2)
     a=np.clip((value-STOPS[i])/(STOPS[i+1]-STOPS[i]),0.,1.)
@@ -107,7 +107,7 @@ def install(objects,side,drive):
         i,w=binding(points)
         coord=np.column_stack((points,np.ones(count)))
         obj.shape_key_add(name='Rest')
-        for p in range(2):
+        for p in range(1):
             for j in range(-COUNT,COUNT+1):
                 if j==0 and p==0:continue
                 mats=table[p,j+COUNT]

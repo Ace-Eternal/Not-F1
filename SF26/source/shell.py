@@ -68,13 +68,13 @@ for s in sides:
         group('King'+suf,c,'SF26');group('Camber'+suf,c,'King'+suf)
         group('Spin'+suf,c,'Camber'+suf)
         group('Carrier'+suf,c,'Spin'+suf)
-group('FrontFlap',(0,.215+LIFT,-2.4),'Chassis')
-group('RearFlap',(0,.859+LIFT,2.441),'Chassis')
+group('FrontFlap',(0,.181+LIFT,-2.249),'Chassis')
+group('RearFlap',(0,.958+LIFT,2.574),'Chassis')
 group('Rack',WC,'Chassis')
 group('LCD',WC,'Rack')
 for i in range(15):group('Rev%02d'%i,WC,'Rack')
-for s in sides:group('Paddle'+side(s),WC+V((s*.065,.021,-.032)),'Rack')
-group('DRSButton',WC+V((.0876,.072,.028)),'Rack')
+for s in sides:group('Paddle'+side(s),WC+V((s*.065,.021,-.0375)),'Rack')
+group('DRSButton',WC+V((.0636,.035,.028)),'Rack')
 def classify(k,j,lo,hi,sheet):
     x,y,z=lo;X,Y,Z=hi;ax=max(-x,X);mn=min(abs(x),abs(X))
     tag=side(1 if X>-x else -1);suf=('F' if z+Z<0 else 'R')+tag
@@ -93,7 +93,7 @@ def classify(k,j,lo,hi,sheet):
             if j in [22,24,53,54,67,68]:name='Outwash fence '+tag
             if j in [69,70,109,110]:name='Mirror base '+tag
         if k==27:
-            name={0:'Survival cell',1:'Halo',2:'Halo fairing',3:'Lower sidepod L',4:'Lower sidepod R',7:'Heat shield'}.get(j,'Halo • trim')
+            name={0:'Survival cell',1:'Halo • titanium arch',2:'Halo fairing',3:'Lower sidepod L',4:'Lower sidepod R',7:'Heat shield'}.get(j,'Halo • trim')
         if k==28:name='Scuttle • glare shield'
     if k==1 and j==0:return '13  •  Thermal protection','Exhaust • header',body,m
     if k in (29,30,31,32) or (k==1 and j>=215):
@@ -109,7 +109,7 @@ def classify(k,j,lo,hi,sheet):
         if k==16 and j<15:body='Rev%02d'%j;name='Shift LED %02d'%j
         if k==16 and j>=15:m='Lens'
         if k==18 and j in [0,1]:name='Grip '+tag;m='Microfibre'
-        if (k==18 and j==18) or (k==19 and j==13):body='DRSButton'
+        if (k==18 and j==16) or (k==19 and j==12):body='DRSButton'
         return sec,name,body,m
     if k==26:
         sec='16  •  Seat and harness' if Z<.4 else '07  •  Fittings'
@@ -125,7 +125,7 @@ def classify(k,j,lo,hi,sheet):
     if Z< -1.884:
         sec='04  •  Front wing'
         if k==0:name='Front • mainplane and endplates' if j==1 else 'Nose support or tip '+tag
-        if (sheet>0 or (k==2 and j in [18,19,44,46]) or (k==1 and j in [4,10,20,21,36,37,39,40,41,42])):
+        if (sheet>0 or (k==2 and j in [18,19,44,46]) or (k==0 and j in [63,64]) or (k==1 and j in [4,10,20,21,36,37,39,40,41,42,184,185,190,191])):
             body='FrontFlap';name='Front flap • '+(['link or print','lower airfoil','upper airfoil'][sheet])
     if k in (0,1) and y<.61 and ax>.12 and ((z>1.37 and Z<2.43) or (z>-1.96 and Z< -1.06)):
         sec='05  •  Suspension and ducts';name='Suspension '+suf
@@ -164,6 +164,7 @@ def metric_weave(p,faces,uv,ids,k):
                 b=fallback&(normal==a)
                 if b.any():t[b]=p[faces[b]][:,:,[v for v in range(3) if v!=a]]*spacing
     return t
+vectors={}
 def import_faces(k,ids,owner,name,m,pos=None,normal=None):
     d=original(k)
     if pos is None:pos=world_source(k)[0]
@@ -173,14 +174,21 @@ def import_faces(k,ids,owner,name,m,pos=None,normal=None):
     islands=d['index'][ids]
     with attach(owner):
         obj=mesh(name,m,verts,f.tolist(),tex.tolist())
+    local=np.empty((len(verts),3),'f')
+    obj.data.vertices.foreach_get('co',local.ravel())
+    vectors[obj.name]=np.c_[local[:,0],local[:,2],-local[:,1],tex*[1,-1]+[0,1],norm]
     obj['source_index']=int(k)
     obj['components']=','.join('%03d'%i for i in np.unique(islands))
+    # Preserve the original full-precision split vector independently of
+    # Blender's custom-normal encoding at near-zero-area LED fillets.
+    obj.data.attributes.new('source_vertex','INT','POINT').data.foreach_set('value',np.asarray(a,dtype='i'))
+    obj.data.attributes.new('source_normal','FLOAT_VECTOR','POINT').data.foreach_set('vector',np.ascontiguousarray(np.c_[norm[:,0],-norm[:,2],norm[:,1]],dtype='f').ravel())
     obj.data.normals_split_custom_set_from_vertices(np.c_[norm[:,0],-norm[:,2],norm[:,1]].tolist())
     for key,v in [('source_triangle',ids),('component',islands)]:
         obj.data.attributes.new(key,'INT','FACE').data.foreach_set('value',np.asarray(v,dtype=np.int32))
     layer=obj.data.uv_layers[0];layer.name='UVMap'
     if k in [0,17,24,27,28] or m=='Microfibre' or k==15:
-        if k==15:uv=(verts[:,[0,1]]-verts[:,[0,1]].min(0))/np.ptp(verts[:,[0,1]],axis=0);t=(uv[f]-.5)*[1.037,1.023]+.5
+        if k==15:uv=(verts[:,[0,1]]-verts[:,[0,1]].min(0))/np.ptp(verts[:,[0,1]],axis=0);t=(uv[f]-.5)*[1.037,1.0]+.5
         elif m=='Microfibre':t=(tex[f]-np.floor(np.median(tex,axis=0)))*3.67
         else:t=metric_weave(verts,f,tex,islands,k)
         layer.uv.foreach_set('vector',np.ascontiguousarray(t,dtype='f').ravel())
@@ -195,9 +203,23 @@ for k in sorted(set(names)-{5,9,10,11}):
     index=d['index']
     if k in (0,1,17,18,22,24,25,26,27,29,30,31):
         trees[k]=BVHTree.FromPolygons(pos.tolist(),tri.tolist(),all_triangles=True)
+    if k==0:
+        # Source has overlapping outer tip strips. Move the hidden inner lip of
+        # each fixed seal back to its stop, keeping the outer edge unchanged.
+        seal=np.unique(tri[np.isin(index,[93,94,95,96])]);xx=pos[seal,0]
+        pos[seal,0]+=np.sign(xx)*.00382*np.clip((.584-np.abs(xx))/.0105,0,1)
     jobs=defaultdict(list)
+    skip={0:[29,30,45,46,136,152,153,154,155],1:[1,3,6,8,12,13,23,24,34,58]}.get(k,[])
+    chopped=0
     for j in np.unique(index):
         all_ids=np.flatnonzero(index==j)
+        if k==1 and j==0:
+            end=d['pos'][tri[all_ids]][:,:,2].max(1)>2.30
+            chopped=int(sum(end));all_ids=all_ids[~end]
+            summary.append([1,0,0,chopped,'Rebuilt','Hot end','Chassis','Titania'])
+        if j in skip:
+            summary.append([k,int(j),0,len(all_ids),'Rebuilt','Brake drum' if k==0 and j<50 else 'Actuator or seal','New assembly',''])
+            continue
         for sheet in np.unique(front[all_ids]) if k==0 else (0,):
             ids=all_ids[front[all_ids]==sheet] if k==0 else all_ids
             v=d['pos'][tri[ids]].reshape(-1,3)
@@ -208,5 +230,5 @@ for k in sorted(set(names)-{5,9,10,11}):
         section(chapter)
         obj=import_faces(k,ids,owner,name,mat,pos)
         audit[k]=audit.get(k,0)+len(ids)
-    assert audit[k]==len(tri)
+    assert audit[k]==len(tri)-sum(np.isin(index,skip))-chopped
 print('Original sheets',audit,flush=True)

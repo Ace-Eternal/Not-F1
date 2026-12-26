@@ -1,4 +1,4 @@
-# RB20 12 | Halo fairings, head protection, wing mirrors and cockpit hardware.
+"""Fitted driver for the original Ferrari multifunction controls."""
 def wrapped_glove(grip,detail,s):
     """Round each finger around its own moving frame, keeping the cloth
     continuous through a bend and on the return under the thumb."""
@@ -44,81 +44,80 @@ def wrapped_glove(grip,detail,s):
         tex[chart,:,1]=1-(1422-theta*101)/2048
     return np.ascontiguousarray(tex[:,::-1] if s<0 else tex,dtype=np.float32)
 
-section('14  •  Steering wheel and displays')
-rod('Quick release • spline','Titanium',(0,.564,-.929),(0,.575,-.879),.038,16)
-# Wheel centre just below the cockpit rim. The screen remains in the wheel frame.
-section('14  •  Steering wheel and displays')
-WC=V((0,.573,-.855))
-group('Rack',WC,'Chassis')
-group('LCD',WC,'Rack')
+section('14  •  Controls')
 def xy(x,y,d=0):return WC+V((x,y,d))
 with attach('Rack'):
-    shape=[(-.125,.064),(-.094,.081),(-.065,.086),(.065,.086),(.094,.081),(.125,.058),(.129,.029),
-           (.108,.009),(.102,-.034),(.112,-.067),(.081,-.084),(.045,-.089),(-.045,-.089),(-.081,-.084),(-.112,-.067),(-.102,-.034),(-.108,.009),(-.129,.029)]
-    slab('Multifunction wheel • chassis','Carbon',[(x,y+WC.y) for x,y in shape],WC.z,.028,2,chamfer=.005)
-    block('Dash • bezel','Satin',xy(0,.025,.015),(.139,.079,.014),.006)
-    with attach('LCD'):
-        quad('Dash • steering display','Telemetry',xy(-.062,.058-.064,.023),xy(.062,-.006,.023),xy(.062,.058,.023),xy(-.062,.058,.023),lambda p,u,v:(u,v))
-    for i in range(15):
-        group('Rev%02d'%i,WC,'Rack')
-        with attach('Rev%02d'%i):
-            oval('Shift LED','Teal' if i<5 else 'Rain' if i<10 else 'Blue',xy((i-7)*.0085,.074,.017),(.0031,.0031,.0026),steps(10,8,6))
-    for j,kind in enumerate(['Mode','Menu','SOC']):
-        x=(j-1)*.05;y=-.047-.012*(j==1)
-        c=xy(x,y,.016)
-        disk(kind+' • range','Markings',c,.0233,axis=2,uv=lambda p,u,v:tile(kind,.5+(p[0]-x)/.047,.5+(p[1]-c.y)/.047))
-        rod(kind+' • selector',('Teal','Ruby','Amber')[j],c,xy(x,y,.032),.0108,14)
-        block(kind+' • index','White',xy(x,y+.004,.032),(.002,.011,.0015))
-        if FINE:
-            for i in range(14):
-                a=tau*i/14
-                rod('Rotary • knurl',('Teal','Ruby','Amber')[j],xy(x+.0107*cos(a),y+.0107*sin(a),.021),xy(x+.0107*cos(a),y+.0107*sin(a),.031),.00082,5)
+    # Shaft and locking boss behind the measured Ferrari instrument panel.
+    for key,r,z,d,m in [('Sleeve',.025,-.128,-.087,'Carbon'),('Collet',.029,-.086,-.071,'Ti oxide'),
+       ('Hub',.032,-.076,-.069,'Gunmetal'),('Boss',.034,-.068,-.047,'Satin')]:
+        rod('Quick release • '+key,m,xy(0,0,z),xy(0,0,d),r,36)
+    for j in range(12):
+        a=j*tau/12
+        rod('Hub • knurl','Bare alloy',xy(.03*cos(a),.03*sin(a),-.083),xy(.03*cos(a),.03*sin(a),-.072),.00158,9)
     for s in sides:
-        rail=[xy(s*x,y,d) for x,y,d in [(.102,.067,0),(.136,.053,.002),(.147,.018,.01),(.142,-.045,.011),(.12,-.066,.004),(.092,-.061,.002)]]
-        pipe('Wheel • grip','Microfibre',path(rail),.017,steps(16,10,6),flat=1.02,uv=lambda p,u,v:(u*1.78,v))
+        tag=side(s)
+        p=origins['Paddle'+tag]
+        with attach('Paddle'+tag):
+            block('Gear paddle '+tag,'Carbon',xy(s*.084,.013,-.048),(.073,.022,.008),.003,Matrix.Rotation(s*.127,3,'Y'))
+            rod('Blade • stub','Graphite',p,xy(s*.072,.013,-.0465),.00446,12)
+        block('Clutch blade '+tag,'Carbon',xy(s*.086,-.053,-.045),(.061,.016,.006),.0026,Matrix.Rotation(s*.123,3,'Y'))
         for j in range(2):
-            key='Paddle'+side(s) if not j else 'Rack'
-            if not j:group(key,xy(s*.081,.026,-.031),'Rack')
-            with attach(key):
-                block('Gear paddle' if not j else 'Clutch paddle','Carbon',xy(s*.106,.023-.07*j,-.04),(.073,.022,.008),.003,Matrix.Rotation(s*.127,3,'Y'))
-            rod('Paddle hinge','Steel',xy(s*.081,.026-.069*j,-.039),xy(s*.081,.028-.069*j,-.009),.0045,8)
-        for i,(dx,y) in enumerate([(.086,.057),(.085,.031),(.085,.005),(.086,-.021),(.081,-.048),(.105,.046)]):
-            x=s*dx;k=i+(6 if s>0 else 0)
-            c=xy(x,y,.026)
-            # Keep DRS on the inboard thumb reach. Model the crown and the
-            # fixed bezel separately so the driver can actually depress it.
-            push=k==11
-            key={6:11,11:6}.get(k,k)
-            rod('Control bezel','Satin',xy(x,y,.014),xy(x,y,.0227) if push else c,.0096,16)
-            if push:
-                group('DRSButton',c,'Rack')
-            with attach('DRSButton' if push else 'Rack'):
-                if push:rod('Control • DRS crown','Blue',xy(x,y,.020),c,.00831,20)
-                disk('Control '+str(k),'Markings',c+V((0,0,.0002)),.0082,axis=2,
-                     uv=lambda p,u,v:tile('Key'+str(key),.5+(p.x-x)/.0164,.5+(p.y-c.y)/.0164),n=steps(20,12,8))
-        if DETAIL:
-            for i in range(3):
-                c=xy(s*.111,.017-i*.017,.017)
-                rod('Thumbwheel','Graphite',c,c+V((s*.015,0,0)),.0065,12)
-                for j in range(3):
-                    rod('Thumbwheel ridge','Satin',c+V((s*.004*j,0,0)),c+V((s*(.004*j+.001),0,0)),.0074,10)
-            for y in [-.072,.071]:
-                disk('Countersunk screw','Aluminium',xy(s*.072,y,.015),.0024,2,n=6)
-    quad('Serial plate','Identity',xy(-.026,-.024,.015),xy(.026,-.024,.015),xy(.026,-.011,.015),xy(-.026,-.011,.015),lambda p,u,v:(u,v))
-
-# RB20 15 | Optional fictional driver. Kept in its own collection for launch photos.
+            y=.021-.074*j
+            rod('Paddle • pivot','Steel',xy(s*.065,y-.009,-.0375),xy(s*.065,y+.009,-.0375),.00389,12)
+            block('Paddle • anchor','Gunmetal',xy(s*.065,y,-.029),(.013,.017,.023),.0026)
+            sink(xy(s*.065,y+.009,-.0375),(0,1,0),.00275,'Bare alloy','Paddle hinge')
+        # Small cast knobs are already in the donor. Add actual ribs at the
+        # depth returned by their own tread surface, leaving all prints visible.
+        for x,y,dx,dy in [(.0792,.6765,.0042,.011),(.0768,.6405,.0044,.0097),(.1241,.6863,.009,.0031)]:
+            for j in range(-4,5):
+                p0=V((s*(x+(dx*j/4 if dx>dy else 0)),y+LIFT+(dy*j/4 if dx<dy else 0),-.432))
+                hit=seat(trees[18],p0,(0,0,1),.012)
+                if hit:
+                    q,n=hit;w=V((.003,0,0) if dx<dy else (0,.0021,0))
+                    rod('Thumbwheel • knurl','Tail gold',q-w+n*.00016,q+w+n*.00016,.000378,6)
+    for x,y,z,r0 in [(-.041,.617,-.429,.0066),(.041,.617,-.429,.0066),(0,.619,-.427,.0136)]:
+        for j in range(16):
+            a=j*pi/8
+            p=V((x+r0*cos(a),y+LIFT+r0*sin(a),z))
+            h=seat(trees[18],p,(0,0,1),.014)
+            if h:
+                q,n=h
+                rod('Manettino • scallop','Graphite',q-n*.00374,q+n*.00013,.000545,6)
+    # Identification plate on the lower bevel.
+    quad('44 • ID','Identity',xy(-.017,-.050,.014),xy(.017,-.050,.014),xy(.017,-.044,.014),xy(-.017,-.044,.014),lambda p,u,v:(u,v),aim=(0,0,1))
+    # The original light strip contains 15 physical windows.
+    for j in range(15):
+        q=vertices(16,j);p=V((q.min(0)+q.max(0))/2)
+        with attach('Rev%02d'%j):
+            oval('Rev • lens '+str(j),'Shift lens',p+V((0,0,.00057)),(.00198,.00196,.00126),12)
+    for s in sides:
+        for j in range(3):
+            q=vertices(13,j+3*int(s>0));p=V((q.min(0)+q.max(0))/2)
+            oval('Flag • indicator',['Amber pilot','Sapphire','Green diode'][j],p+V((0,0,.0005)),(.0017,.0017,.0012),12)
+# Spiral lead exits the fixed column behind the quick-release socket.
+for s in sides:
+    points=[xy(s*.027,-.019,-.105),xy(s*.046,-.054,-.112),xy(s*.067,-.069,-.132),xy(s*.122,-.084,-.172),xy(s*.164,-.098,-.204)]
+    pipe('Harness • wheel cable','Black',path(points,8),.00335,10)
+    for i in range(8):
+        b=cat(points,.13+i*.11);a=cat(points,.16+i*.11)
+        rod('Harness • spiral relief','Graphite',a,b,.00394,10)
 section('15  •  Driver  |  optional')
 group('Pilot',under='Chassis')
 group('SuitTorso',under='Pilot')
-group('Helmet',(0,.743,-.536),'Pilot')
+group('Helmet',(0,.846,-.086),'Pilot')
 group('Gloves',WC,'Rack')
 with attach('SuitTorso'):
     # Reclined shoulders, HANS collar, shoulder harness and belt tabs.
-    oval('Suit • torso','Nomex',(0,.419,-.533),(.135,.216,.098),steps(28,18,9),Matrix.Rotation(.57,3,'X'))
-    oval('Neck seal','Leather',(0,.64,-.497),(.084,.088,.081),steps(18,12,8))
+    oval('Suit • torso','Nomex',(0,.466,-.086),(.135,.224,.103),steps(28,18,9),Matrix.Rotation(.57,3,'X'))
+    oval('Neck seal','Leather',(0,.708,-.044),(.084,.088,.081),steps(18,12,8))
     for s in sides:
-        oval('HANS • collar','Carbon',(s*.097,.613,-.485),(.037,.033,.103),steps(18,12,8))
-        pipe('Harness • webbing','Enamel',path([(s*.071,.643,-.403),(s*.055,.606,-.48),(s*.041,.55,-.552),(s*.035,.456,-.574),(s*.017,.324,-.621)]),.024,flat=.17)
+        oval('HANS • collar','Carbon',(s*.097,.664,-.042),(.037,.033,.103),steps(18,12,8))
+        belt=path([(s*.093,.636,.164),(s*.088,.682,.105),(s*.079,.686,.004),(s*.069,.642,-.099),
+                   (s*.057,.571,-.158),(s*.047,.479,-.207),(s*.028,.383,-.234)],7)
+        pipe('Harness • shoulder strap','Enamel',belt,.024,14,flat=.16,ref=(0,1,0))
+        for h in [-1,1]:
+            pipe('Harness • stitched edge','Amber',[v+V((.020*h,.0034,0)) for v in belt],.00029,5)
+        block('Harness • adjuster','Gunmetal',(s*.086,.685,.092),(.055,.013,.044),.0025)
         # Shoulder, elbow and cuff. The local frame of each forearm
         # follows the same two-link mechanism in Blender and the game.
         group('Sleeve'+side(s),under='Pilot')
@@ -159,6 +158,13 @@ with attach('SuitTorso'):
                     (.15,.406,-.644,.053,.047,.694),
                     (.148,.437,-.671,.052,.047,.799),
                     (.146,.456,-.693,.048,.045,.785)]
+        def fitted(spec):
+            # Interpolate the shoulder and wrist corrections through the elbow.
+            stations=[(-.8,-.022,.0838,.4005),(-.786,-.022,.0838,.4005),(-.585,-.014,.060,.406),(-.409,-.004,.061,.423)]
+            for i,(x,y,z,w,r,b) in enumerate(spec):
+                a,d,h=sample(stations,z)
+                spec[i]=(x+a,y+d,z+h,w*.928,r*.957,b)
+        fitted(sleeveSpec)
         dressed(sleeveSpec,'Driver • Nomex suit and elbow',0,.323,
                 steps(38,24,12),steps(59,37,17),'Sleeve'+side(s))
         gloveSpec=[(.147,.439,-.676,.054,.049,.794),
@@ -172,6 +178,7 @@ with attach('SuitTorso'):
                    (.143,.539,-.786,.0415,.0358,.595),
                    (.143,.542,-.793,.041,.034,.55),
                    (.143,.545,-.799,.037,.032,.532)]
+        fitted(gloveSpec)
         cuff=dressed(gloveSpec,'Driver • flared gauntlet and wrist print',.3,.713,
                      steps(44,31,14),steps(58,43,15),'Sleeve'+side(s))
         with attach('Sleeve'+side(s)):
@@ -181,8 +188,6 @@ with attach('SuitTorso'):
             if DETAIL:
                 for k in (-1,1):
                     pipe('Glove • overlock seam','White',[cuff(t/24,k*1.065,.0004) for t in range(1,22)],.00092,5)
-        group('Index'+side(s),xy(s*.156,.028,.007),'Gloves')
-        group('Thumb'+side(s),xy(s*.131,-.003,.043),'Gloves')
         group('Hand'+side(s),WC,'Gloves')
         with attach('Hand'+side(s)):
             import importlib.util
@@ -191,18 +196,19 @@ with attach('SuitTorso'):
                 grip=importlib.util.module_from_spec(glove_spec)
                 glove_spec.loader.exec_module(grip)
             points,quads,_=grip.sculpt(LOD)
-            xyzn=[xy(s*x*.001,y*.001,z*.001) for x,y,z in points]
+            xyzn=[xy(s*x*.001,y*.001,z*.001) for x,y,z in points+grip.OFFSET]
             glove=mesh('Racing glove '+side(s),'Glove1',xyzn,quads.tolist(),None,True,s<0)
             layer=glove.data.uv_layers.new(name='Grip')
             layer.uv.foreach_set('vector',wrapped_glove(grip,LOD,s).ravel())
+group('Footwell',under='Pilot')
 # With the hips reclined the knees rise just behind the bottom of the rim.
 # Keep the foot hinges independent from the sternum mesh hidden at eye level.
 for s in sides:
-    keys=[(.058,.254,-.551,.056,.057),(.058,.252,-.64,.056,.052),
-          (.060,.266,-.719,.057,.059),(.062,.286,-.795,.059,.058),
-          (.063,.311,-.884,.06,.058),(.065,.369,-.954,.057,.057),
-          (.066,.403,-1.012,.052,.052),(.064,.403,-1.064,.047,.048),
-          (.062,.372,-1.187,.049,.051),(.062,.352,-1.3,.04,.041),
+    keys=[(.056,.132,-.551,.049,.054),(.054,.120,-.64,.051,.051),
+          (.055,.129,-.719,.052,.052),(.055,.158,-.795,.051,.052),
+          (.056,.279,-.884,.05,.051),(.056,.344,-.954,.05,.047),
+          (.057,.375,-1.012,.05,.046),(.058,.37,-1.064,.047,.045),
+          (.059,.362,-1.187,.046,.04),(.060,.352,-1.3,.038,.036),
           (.061,.347,-1.367,.031,.031)]
     def leg(t,a,add=0):
         j=t*(len(keys)-1)
@@ -210,7 +216,7 @@ for s in sides:
         w,h,_=cat([(*k[3:],0) for k in keys],j)
         fold=.0024*sin(t*128+sin(a*3)*1.4)*exp(-((t-.399)*7)**2)+.0013*sin(t*93+sin(4*a)*2.5)
         return V((s*(x+(w+fold+add)*sin(a)),y+(h+fold+add)*cos(a),z))
-    with attach('Pilot'):
+    with attach('Footwell'):
         grid('Suit • quilted knee and shin','Nomex1',steps(35,23,10),steps(63,48,12),
             lambda u,t:leg(t,(u-.5)*tau),lambda p,u,t:((u+(0 if s<0 else 1))*.5,.015+t*.252),aim=(0,1,0))
         for a,binding_mat,width in [(1.03,'Graphite',.0059),(1.19,'Teal',.0023),(-.93,'Satin',.0017)]:
@@ -219,14 +225,14 @@ for s in sides:
             for j in range(7):
                 pipe('Suit • kneecap pleats','Nomex',[leg(.421+.023*j+.016*cos(a/10),a/10,.0005) for a in range(-9,10)],.0019,6)
     ankle='Ankle'+side(s)
-    group(ankle,(s*.061,.347,-1.367),'Pilot')
+    group(ankle,(s*.061,.347,-1.367),'Footwell')
     with attach(ankle):
-        oval('Boot • toe box','Leather',(s*.061,.371,-1.399),(.043,.079,.066),steps(23,15,8))
-        oval('Boot • grip sole','Satin',(s*.061,.383,-1.45),(.043,.086,.019),steps(18,13,7))
+        oval('Boot • toe box','Leather',(s*.061,.371,-1.394),(.043,.079,.066),steps(23,15,8))
+        oval('Boot • grip sole','Satin',(s*.061,.383,-1.4449),(.043,.086,.01814),steps(40,22,12))
         oval('Boot • padded cuff','Nomex',(s*.061,.347,-1.358),(.043,.039,.028),steps(18,13,7))
     hinge=V((s*.061,.305,-1.492))
     pedal='Pedal'+side(s)
-    group(pedal,hinge,'Chassis')
+    group(pedal,hinge,'Footwell')
     with attach(pedal):
         block('Pedal • tread','Aluminium',(s*.061,.404,-1.473),(.081,.124,.012),.004)
         rod('Pedal • lever','Titanium',hinge,(s*.061,.412,-1.481),.009)
@@ -234,55 +240,11 @@ for s in sides:
             for k in range(10):
                 block('Pedal • grip','Rubber',(s*.061,.357+k*.0106,-1.4658),(.068,.0038,.0026),.00082)
     if DETAIL:
-        with attach('Chassis'):
+        with attach('Footwell'):
             rod('Pedal • pivot pin','Titanium',hinge+V((-.023,0,0)),hinge+V((.023,0,0)),.0068)
             for v in [-1,1]:
-                block('Pedal • clevis','Aluminium',hinge+V((v*.014,-.009,0)),(.0047,.035,.018),.0026)
-            block('Footwell • heel stop','Rubber',(s*.061,.284,-1.378),(.103,.012,.165),.004)
+                block('Pedal • clevis','Aluminium',hinge+V((v*.014,-.005,0)),(.0047,.025,.018),.0026)
+            block('Footwell • heel stop','Rubber',(s*.061,.307,-1.378),(.103,.012,.165),.004)
 
-# Chin bar clearance above the rotating wheel.
-groups['Helmet'].location+=V(convert((0,.006,.019)))
-with attach('Helmet'):
-    shell=[(.605,.071,.114,-.555),(.622,.105,.139,-.556),(.665,.117,.151,-.553),
-           (.722,.122,.147,-.544),(.762,.121,.139,-.536),(.797,.115,.131,-.533),
-           (.836,.091,.106,-.532),(.858,.052,.06,-.53),(.867,.002,.002,-.53)]
-    def helmet(a,y,offset=0):
-        x,z,cz=sample(shell,y)
-        return ((x+offset)*sin(a),y,cz-(z+offset)*cos(a))
-    for lo,hi,mat in [(.605,.622,'Leather'),(.622,.647,'Violet'),(.647,.657,'Teal'),(.657,.804,'White'),(.804,.851,'Violet'),(.851,.867,'White')]:
-        grid('Helmet • shell',mat,steps(56,32,16),max(2,round((hi-lo)*steps(153,99,47))),lambda u,v:helmet(u*tau,lerp(lo,hi,v)),aim=(0,0,1))
-    grid('Helmet crown','Violet',steps(40,20,10),6,lambda u,v:helmet(u*tau,.857+.009*v,.001),aim=(0,1,0))
-    def shieldPoint(u,v,d):
-        a=lerp(-1.41,1.41,u)
-        return helmet(a,lerp(.693+.047*(a/1.41)**4,.797-.011*(a/1.41)**2,v),d)
-    grid('Visor rubber','Enamel',steps(38,22,10),8,lambda u,v:shieldPoint(u,v,.004),aim=(0,0,-1))
-    grid('Visor • iridium','Visor',steps(40,24,12),10,lambda u,v:shieldPoint(.016+.968*u,.055+.93*v,.005),aim=(0,0,-1))
-    grid('Visor band','Markings',steps(30,18,10),4,lambda u,v:shieldPoint(.157+.686*u,.714+.285*v,.006),
-         lambda p,u,v:tile('Visor',1-u,v),aim=(0,0,-1))
-    for s in sides:
-        oval('Visor pivot','Graphite',(s*.123,.754,-.568),(.008,.019,.019),steps(18,12,6))
-        disk('Pivot screw','Aluminium',(s*.132,.754,-.568),.006,axis=0,n=8,sign=s)
-        for j in range(3):
-            pts=[helmet(s*(1.31+t*.015),.655+.031*j+.043*sin(t*pi/114),.002) for t in range(120)]
-            pipe('Helmet • side ribbon',['Violet','Teal','Enamel'][j],pts[::steps(2,4,9)],.009,steps(6,5,4),flat=.82)
-        for j in range(3):
-            oval('Helmet chin vent','Enamel',helmet(s*(.15+j*.115),.676,.002),(.005,.008,.004),10)
-    grid('Helmet • spoiler','Enamel',12,4,lambda u,v:((u-.5)*.193,.766+.022*v,.028*sin(u*pi)-.438+.017*v),aim=(0,1,0))
-    with attach('Rack'):
-        for s in sides:
-            # Vertical warning LED strips beside the shift lights.
-            for j in range(3):
-                x=s*(.075+.005*j)
-                rod('Wheel • alarm bezel','Graphite',xy(x,.073,.011),xy(x,.073,.017),.0036,9)
-                disk('Wheel • marshal flag',['Amber','Blue','White'][j],xy(x,.073,.0171),.00285,2,n=9)
-            for i in range(3):
-                x=s*.107;y=.018-.017*i
-                rod('Thumbwheel • rubber band',['Amber','Blue','Ruby'][i],xy(x,y,.017),xy(x+s*.003,y,.017),.0071,10)
-        grid('Steering • lower script','Identity',5,3,
-            lambda u,v:xy((u-.5)*.055,-.086+v*.009,.0145),
-            lambda p,u,v:(u,v),aim=(0,0,1))
-section('00  •  Moving assemblies')
-station=group('SeatFrame',(0,0,0),'Chassis')
-for obj in list(groups['Chassis'].children):
-    if obj.name in ('Pilot','Rack','PedalL','PedalR') or (obj.type=='MESH' and obj.name.startswith(('Quick release','Footwell','Pedal'))):obj.parent=station
-station.location=convert((0,.04,.176))
+
+groups['Footwell'].location=convert((0,.165,.371))

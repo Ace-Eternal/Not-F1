@@ -1,6 +1,7 @@
 """Four independent corner assemblies. Profiles in axial/radial metres."""
 TYRE_SHOULDER_STENCIL=True
 part('tyre_profile.py')
+material('CC • friction face','ffffff',.486,.577,'RotorFace',.0,'RotorFace',.72)
 def bolt(p,axis=(0,1,0),r=.0037,mat='Steel',label='Flush fastener'):
     a=V(axis).normalized()
     rod(label+' • seat','Black',V(p)-a*r*.23,V(p)+a*r*.091,r*1.14,16)
@@ -75,21 +76,33 @@ def corner(s,front):
             ('stem','Bare alloy',.004,.010,.00375,18),('cap','Gunmetal',.009,.014,.00487,8),('seal','Ruby',.008,.0094,.0043,16)]:
             rod('Valve • '+label,mm,at(valve+d0,radius,a),at(valve+d1,radius,a),rr,n)
         # Centre lock: hollow socket with driven splines, locking face, safety marks.
-        barrel('Lock • seat','Rim gloss',[(bell-.016,.016),(bell+.01,.019),(bell+.012,.047),(bell+.006,.053),(bell-.008,.054)],96)
+        barrel('Lock • seat','Rim gloss',[(bell-.016,.0246),(bell+.01,.0246),(bell+.012,.047),(bell+.006,.053),(bell-.008,.054)],96)
         barrel('Concentric safety mark','Safety latch',[(bell+.008,.048),(bell+.011,.049),(bell+.012,.051),(bell+.01,.053)],128)
         ring('Boss bevel','Steel',bell+.011,.045,.00098)
-        barrel('Lock • collar','Ti oxide',[(bell+.011,.018),(bell+.034,.02),(bell+.037,.023),(bell+.036,.032),(bell+.032,.036),(bell+.015,.038),(bell+.01,.042)],128)
+        barrel('Lock • collar','Ti oxide',[(bell+.011,.018),(bell+.034,.02),(bell+.035,.023),(bell+.0345,.027),(bell+.031,.0292),(bell+.015,.03236),(bell+.01,.042)],128)
+        # An alternating twelve-tooth drive and a pawl. The open centre leaves
+        # the full helical spindle visible. Section changes round the tooth tips.
+        def castellated(u,v):
+            i=round(u*12*10);j=i%10
+            a=tau*i/120
+            rise=(0,0,.17,.85,1,1,1,.85,.17,0)[j]
+            d,r,offset=[(.011,.034,0),(.013,.036,.001),(.015,.036,.004),
+                (.022,.035,.0044),(.031,.032,.0043),(.032,.031,.004),(.0327,.03,.0025),(.0326,.029,0),(.031,.028,0)][round(v*8)]
+            return at(bell+d,r+offset*rise,a)
+        grid('Lock • drive broach '+tag,'Steel',120,8,castellated,flip=s>0)
         for j in range(12):
-            a=tau*j/12
-            rod('Nut • castellated drive','Bare alloy',at(bell+.014,.035,a),at(bell+.033,.031,a),.00565,10)
-            rod('Nut • keyway','Duct',at(bell+.031,.033,a+pi/12),at(bell+.034,.033,a+pi/12),.00245,6)
+            a=(j+.5)*tau/12
             if j%3==0:
-                rod('Nut • anodised tab','Vermilion',at(bell+.018,.039,a),at(bell+.027,.038,a),.0048,10)
+                rod('Nut • anodised tab','Vermilion',at(bell+.019,.039,a),at(bell+.027,.038,a),.0031,10)
+            for m,r0,l in [('Black',.00248,.0004),('Ti oxide',.00172,.00068)]:
+                rod('Drive • face detent',m,at(bell+.0321,.031,a),at(bell+.0327+l,.031,a),r0,8)
         barrel('Splined spindle','Graphite',[(bell+.018,.012),(bell+.049,.013),(bell+.052,.014),(bell+.052,.017),(bell+.05,.019),(bell+.035,.019)],96)
         disk('Spindle bore','Shadow',at(bell+.028,0,0),.014,axis=0,n=48,sign=s)
         for j in (0,1):
             a=pi*j+.28
-            rod('Pin • spring','Safety latch',at(bell+.025,.024,a),at(bell+.037,.024,a),.0028,10)
+            rod('Pin • sleeve','Gunmetal',at(bell+.030,.024,a),at(bell+.0358,.024,a),.00372,12)
+            rod('Pin • spring','Safety latch',at(bell+.031,.024,a),at(bell+.0364,.024,a),.00265,12)
+            rod('Pin • dimple','Bronze',at(bell+.0364,.024,a),at(bell+.0366,.024,a),.00105,7)
         barrel('Gauge • yellow annulus','Bead',[(bell+.01,.0485),(bell+.0116,.049),(bell+.013,.0539),(bell+.012,.0544)],144)
         for j in range(30):
             a=j*tau/30
@@ -110,28 +123,40 @@ def corner(s,front):
         for k in (-1,1):
             a=d+k*.009;b=d+k*.016
             pr=[(a,.081),(b,.081),(b,.148),(b-k*.0007,.149),(a,.149),(a,.081)]
-            barrel('Rotor • friction ring','Brake',pr if k==1 else pr[::-1],160)
+            barrel('Rotor • friction ring','CC • friction face',pr if k==1 else pr[::-1],160,
+              lambda p,u,v:(u,.012+.975*(hypot(p[1]-wheel_y(front),p[2]-z)-.081)/.068))
             for r0 in (.092,.121,.14,.146):ring('Rotor • swept groove','Satin',b,r0,.00018,100,4)
         barrel('Rotor • bell','Graphite',[(d-.017,.029),(d+.02,.028),(d+.02,.061),(d+.017,.079),(d+.014,.09),(d-.014,.09),(d-.017,.029)])
+        barrel('Axle • inner journal','Gunmetal',[(d-.0206,.024),(d-.0206,.027),(d+.019,.027),(d+.019,.024),(d-.0206,.024)],64)
         pts=[];faces=[]
-        for j in range(108):
+        # Three open cooling galleries, bounded axially by thin carbon webs.
+        for offset in [-.0031,.0031]:
+            e=d+offset
+            barrel('Rotor • partition','Brake',[(e-.00056,.092),(e+.00056,.092),(e+.00056,.1487),(e,.14895),(e-.00056,.1487),(e-.00056,.092)],152)
+        for j in range(132):
             off=len(pts)
-            for r0,da in ((.089,0),(.148,.125)):
-                for depth0,u in ((-.009,-.012),(.009,-.012),(.009,.012),(-.009,.012)):
-                    pts.append(at(d+depth0,r0,da+j*tau/108+u))
+            for r0,da in ((.089,0),(.14885,.105)):
+                for depth0,u in ((-.009,-.008),(.009,-.008),(.009,.008),(-.009,.008)):
+                    pts.append(at(d+depth0,r0,da+j*tau/132+u))
             for f in [(0,1,2,3),(7,6,5,4),(0,4,5,1),(1,5,6,2),(2,6,7,3),(3,7,4,0)]:faces.append(tuple(off+k for k in f))
         mesh('Rotor • curved cooling vanes '+tag,'Brake',pts,faces,smooth=False,flip=s<0)
         for j in range(12):bolt(at(d+.017,.078,tau*j/12),(s,0,0),.0055,'Ti oxide','Rotor bobbin')
     with attach('Camber'+tag):
         for j in (-1,0,1):
             a=(pi/2 if front else -pi/2)+.212*j
-            block('Caliper • bridge','Graphite',at(d,.153,a),(.081,.048,.038),.008,Matrix.Rotation(a,3,'X'))
+            block('Caliper • bridge','Graphite',at(d,.166,a),(.081,.025,.023),.005,Matrix.Rotation(a,3,'X'))
             for sx in (-1,1):
-                bolt(at(d+.041*sx,.153,a),(s*sx,0,0),.007,'Ti oxide','Caliper • bleed port')
+                bolt(at(d+.041*sx,.166,a),(s*sx,0,0),.007,'Ti oxide','Caliper • bleed port')
         for j in (-1,1):
             rod('Caliper • tie','Steel',at(d-.043,.166,a:=((pi/2 if front else -pi/2)+.14*j)),at(d+.043,.166,a),.00355,12)
-        ring('Bearing • seal','Black',-.048,.058,.006,80)
-        rod('Bearing • spindle','Graphite',at(-w-.027,0,0),at(d,0,0),.047,48)
+        ring('Bearing • seal','Black',d-.037,.058,.006,80)
+        barrel('Bearing • races','Ring satin' if 'Ring satin' in mats else 'Steel',
+          [(d-.068,.045),(d-.055,.072),(d-.034,.072),(d-.028,.069),(d-.023,.056),(d-.023,.046),(d-.068,.045)],96)
+        ring('Bearing • dust seal','Rubber',d-.027,.065,.0032,96)
+        for i in range(12):
+            a=tau*i/12
+            rod('Bearing • cage','Ti oxide',at(d-.038,.054,a),at(d-.021,.054,a),.0047,9)
+        rod('Bearing • spindle','Graphite',at(-w-.027,0,0),at(d-.021,0,0),.047,48)
         # Braided hydraulic line with a pair of crimp ferrules.
         points=[at(-w-.008,.073,1.23),at(-w+.044,.142,1.16),at(-.068,.166,1.21),at(d-.039,.167,1.38)]
         if not front:points=[(x,y,2*z-zz) for x,y,zz in points]

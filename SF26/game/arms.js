@@ -1,10 +1,10 @@
- const arms=redBull.data.arms,matrices=new Float32Array(arms.bones.length*12);
+ let arms,matrices;
  function bindSleeve(rest){
    const table=new Float32Array(rest.length/3*5),stops=arms.bones,axis=arms.axis;
    for(let i=0,j=0;i<rest.length;i+=3,j+=5){
      const x=Math.abs(rest[i]),y=rest[i+1],z=rest[i+2];
-     const u=(x-.152)*axis[0]+(y-.376)*axis[1]+(z+.585)*axis[2],edge=(-z-.585)/.255;
-     const t=clamp((-z-.585)/.058,0,1),w=t*t*(3-2*t);
+     const u=(x-.138)*axis[0]+(y-.436)*axis[1]+(z+.179)*axis[2],edge=(-z-.179)/.255;
+     const t=clamp((-z-.179)/.058,0,1),w=t*t*(3-2*t);
      const v=edge+w*(u-edge);
      let a=0;
      while(a<stops.length-2&&v>=stops[a+1])a++;
@@ -22,10 +22,10 @@
    for(const side of [-1,1]){
      const sleeve=side<0?poseNodes.SleeveL:poseNodes.SleeveR;
      const v=clamp(-side*wheel.rotation.z*180/Math.PI/arms.step+arms.count,0,2*arms.count);
-     const k=Math.min(v|0,arms.count*2-1),frac=v-k,das=0;
-     const [[a,b],[c,d]]=arms.poses.map(bank=>[bank[k],bank[k+1]]);
+     const k=Math.min(v|0,arms.count*2-1),frac=v-k;
+     const a=arms.poses[0][k],b=arms.poses[0][k+1];
      for(let i=0;i<matrices.length;i++){
-       matrices[i]=mix(mix(a[i],b[i],frac),mix(c[i],d[i],frac),das)
+       matrices[i]=mix(a[i],b[i],frac)
      }
      const M=matrices;
      for(const mesh of sleeve.children){

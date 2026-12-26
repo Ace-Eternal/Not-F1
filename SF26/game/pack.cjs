@@ -31,18 +31,27 @@ function pack(file){
    }
    base+=n;
    const pos=store(out),levels=[],large=n>65535;
-   const detailed=parent==='Rack'||parent.startsWith('Rev')||m.alphaMode==='BLEND'||tag!=='';
+   const printed=/^(sf25_decals|sf25_sw_decals|sf25_paints|numbers_|Identity|Roundel|VisorTape|Telemetry|sf25_wheel_hub)/.test(name);
+   const detailed=parent==='Rack'||parent.startsWith('Rev')||m.alphaMode==='BLEND'||tag!==''||printed;
+   // Preserve full precision on the 4K graphics. A 70-repeat UV span can
+   // otherwise move a seam by four texels at a grazing camera angle.
+   let exact=null;
+   if(printed){
+     const master=new Float32Array(2*n);
+     for(let k=0;k<n;k++){master[k*2]=xyz[k*8+6];master[k*2+1]=xyz[k*8+7]}
+     exact=store(master)
+   }
    const full=store(large?inds:Uint16Array.from(inds));
    for(let l=0;l<3;l++){
      if(l===2||detailed||inds.length<480){
        levels.push(full);counts[l]+=inds.length/3;continue;
      }
-     const ratio=l?.31:.085,err=l?.00125:.005;
+     const ratio=l?.278:.059,err=l?.00136:.006;
      const [simp]=S.simplifyWithAttributes(inds,xyz,8,attr,5,[.002,.002,.002,.0002,.0002],null,
        3*Math.max(32,Math.round(inds.length*ratio/3)),err,['ErrorAbsolute','Prune']);
      levels.push(simp.length===inds.length?full:store(large?simp:Uint16Array.from(simp)));counts[l]+=simp.length/3;
    }
-   return [parent,mat,tag,n,min,span,pos,levels];
+   return [parent,mat,tag,n,min,span,pos,levels,exact];
  });
  if(base!==ao.length)throw Error('AO mismatch');
  data.triangles=counts;
@@ -51,7 +60,7 @@ function pack(file){
  const binary=Buffer.concat([prefix,meta,Buffer.alloc((4-meta.length%4)%4),...chunks]);
  const packed=zlib.gzipSync(binary,{level:6});
  const dest=path.join(__dirname,'../work',file+'.js');
- fs.writeFileSync(dest+'.tmp','// SF-26 44 · Dave Love SketchFab / CC BY 4.0 · adapted for Vale Dourado. See Garage/CREDITS.md\nwindow.__vdCarData("'+file+'","'+packed.toString('base64')+'");\n');
+ fs.writeFileSync(dest+'.tmp','// SF-26 44 · Dave Love SketchFab / CC BY 4.0 · adapted for Vale Dourado. See SF26/CREDITS.md\nwindow.__vdCarData("'+file+'","'+packed.toString('base64')+'");\n');
  fs.renameSync(dest+'.tmp',dest);
  console.log(file,counts,packed.length,'bytes',data.parts.length,'draws')
 }

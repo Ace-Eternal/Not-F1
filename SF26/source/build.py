@@ -37,7 +37,7 @@ WIDTHS=(.16878,.20322)
 # Rotation of the transverse wheel axis in the X/Y plane; outwards points up.
 CAMBER=radians(2.00454)
 def wheel_y(ft):
-    return .35741*cos(CAMBER)+sin(CAMBER)*.022 if ft else RAD
+    return .35709*cos(CAMBER)+sin(CAMBER)*.033 if ft else RAD+.00029
 WC=V((0,.64+LIFT,-.452))
 
 def side(s):return 'L' if s<0 else 'R'

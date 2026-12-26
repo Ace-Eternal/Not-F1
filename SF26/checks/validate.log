@@ -1,0 +1,17 @@
+SF26 0 errors 0 warnings {
+  UNUSED_MESH_TANGENT: [
+    94,
+    '/meshes/84/primitives/0/attributes/TANGENT',
+    'Tangents are not used because the material has no normal texture.'
+  ],
+  UNUSED_OBJECT: [
+    70,
+    '/meshes/84/primitives/0/attributes/TEXCOORD_0',
+    'This object may be unused.'
+  ],
+  IMAGE_NPOT_DIMENSIONS: [
+    8,
+    '/images/18',
+    'Image has non-power-of-two dimensions: 1024x180.'
+  ]
+}
