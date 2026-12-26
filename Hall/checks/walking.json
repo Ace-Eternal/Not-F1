@@ -1,0 +1,211 @@
+{
+  "stairs": [
+    {
+      "fps": 12,
+      "side": -1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 12,
+      "side": -1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 12,
+      "side": 1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 12,
+      "side": 1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 24,
+      "side": -1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 24,
+      "side": -1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 24,
+      "side": 1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 24,
+      "side": 1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 30,
+      "side": -1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 30,
+      "side": -1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 30,
+      "side": 1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 30,
+      "side": 1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 60,
+      "side": -1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 60,
+      "side": -1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 60,
+      "side": 1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 60,
+      "side": 1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 120,
+      "side": -1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 120,
+      "side": -1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 120,
+      "side": 1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 120,
+      "side": 1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 144,
+      "side": -1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 144,
+      "side": -1,
+      "speed": "normal",
+      "upAndDown": true
+    },
+    {
+      "fps": 144,
+      "side": 1,
+      "speed": "fast",
+      "upAndDown": true
+    },
+    {
+      "fps": 144,
+      "side": 1,
+      "speed": "normal",
+      "upAndDown": true
+    }
+  ],
+  "landings": [
+    [
+      0,
+      -0.37,
+      0
+    ],
+    [
+      -12.22,
+      -14.12,
+      1.36
+    ],
+    [
+      -6.02,
+      -27.49,
+      3.16
+    ]
+  ],
+  "rings": [
+    "x01",
+    "mp421",
+    "e20",
+    "w11",
+    "w14",
+    "rb20",
+    "w17",
+    "sf26",
+    "r26",
+    "r26-27",
+    "rb22",
+    "mac26"
+  ],
+  "safety": [
+    "x01",
+    "mp421",
+    "e20",
+    "w11",
+    "w14",
+    "rb20",
+    "w17",
+    "sf26",
+    "r26",
+    "r26-27",
+    "rb22",
+    "mac26"
+  ],
+  "paths": [
+    {
+      "radius": 14.5,
+      "testedDegrees": 100
+    },
+    {
+      "radius": 18.61,
+      "testedDegrees": 100
+    },
+    {
+      "radius": 28.48,
+      "testedDegrees": 100
+    },
+    {
+      "radius": 36.85,
+      "testedDegrees": 100
+    }
+  ]
+}

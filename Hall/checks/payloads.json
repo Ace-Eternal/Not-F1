@@ -1,0 +1,146 @@
+{
+  "x01": {
+    "hall": {
+      "triangles": 91241,
+      "pixels": 550784,
+      "bytes": 1638381
+    },
+    "detail": {
+      "triangles": 780214,
+      "pixels": 5494784,
+      "bytes": 12055801
+    }
+  },
+  "mp421": {
+    "hall": {
+      "triangles": 88513,
+      "pixels": 2176768,
+      "bytes": 1515864
+    },
+    "detail": {
+      "triangles": 1156488,
+      "pixels": 49414144,
+      "bytes": 16334571
+    }
+  },
+  "e20": {
+    "hall": {
+      "triangles": 54928,
+      "pixels": 2320640,
+      "bytes": 1432047
+    },
+    "detail": {
+      "triangles": 65612,
+      "pixels": 11127040,
+      "bytes": 4156037
+    }
+  },
+  "w11": {
+    "hall": {
+      "triangles": 88430,
+      "pixels": 1431296,
+      "bytes": 1374945
+    },
+    "detail": {
+      "triangles": 499664,
+      "pixels": 28442624,
+      "bytes": 8480195
+    }
+  },
+  "w14": {
+    "hall": {
+      "triangles": 64538,
+      "pixels": 5551424,
+      "bytes": 2097752
+    },
+    "detail": {
+      "triangles": 350614,
+      "pixels": 30908736,
+      "bytes": 10191318
+    }
+  },
+  "rb20": {
+    "hall": {
+      "triangles": 88208,
+      "pixels": 1869568,
+      "bytes": 1606325
+    },
+    "detail": {
+      "triangles": 764620,
+      "pixels": 44171264,
+      "bytes": 16256752
+    }
+  },
+  "w17": {
+    "hall": {
+      "triangles": 64674,
+      "pixels": 3442240,
+      "bytes": 1565309
+    },
+    "detail": {
+      "triangles": 267690,
+      "pixels": 16349760,
+      "bytes": 7300515
+    }
+  },
+  "sf26": {
+    "hall": {
+      "triangles": 64526,
+      "pixels": 3798336,
+      "bytes": 1797906
+    },
+    "detail": {
+      "triangles": 272038,
+      "pixels": 14797120,
+      "bytes": 7475191
+    }
+  },
+  "r26": {
+    "hall": {
+      "triangles": 88511,
+      "pixels": 3463552,
+      "bytes": 1791211
+    },
+    "detail": {
+      "triangles": 1007079,
+      "pixels": 61654272,
+      "bytes": 19180593
+    }
+  },
+  "r26-27": {
+    "hall": {
+      "triangles": 88603,
+      "pixels": 3111296,
+      "bytes": 1710131
+    },
+    "detail": {
+      "triangles": 658355,
+      "pixels": 48289024,
+      "bytes": 13913346
+    }
+  },
+  "rb22": {
+    "hall": {
+      "triangles": 88552,
+      "pixels": 2743296,
+      "bytes": 1822044
+    },
+    "detail": {
+      "triangles": 784620,
+      "pixels": 48910336,
+      "bytes": 17080548
+    }
+  },
+  "mac26": {
+    "hall": {
+      "triangles": 64852,
+      "pixels": 2778176,
+      "bytes": 1549508
+    },
+    "detail": {
+      "triangles": 259715,
+      "pixels": 13969472,
+      "bytes": 6957472
+    }
+  }
+}

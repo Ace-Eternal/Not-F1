@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RB20 · 前翼对照</title>
+<style>
+:root{color-scheme:dark;--ink:#f3f6fb;--warm:#ffca39;--muted:#9da9c0;--border:#30394a;--dark:#0b101b;--panel:#151d2a;background:var(--dark);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}body{margin:0}main,header{width:min(95%,1770px);margin:auto}
+header,.title,.tabs,.links,.tools,.story,.caption,.zoom,.places,.legend,footer{display:flex;align-items:center}
+button,a{color:inherit;font:inherit;cursor:pointer;border:none;background:none;text-decoration:none}
+button{padding:0;user-select:none}button,a{transition:color .16s,background .16s,border-color .16s}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #75bbff;outline-offset:3px}
+button:hover,a:hover{color:var(--warm)}button:disabled{opacity:.42;cursor:default}
+header{justify-content:space-between;gap:16px;padding:22px 0 19px;border-bottom:1px solid var(--border)}
+.title{gap:16px}.brand{font:italic 900 35px/1 Arial;letter-spacing:-2.1px;display:flex;align-items:baseline;gap:10px}
+.brand b{color:var(--warm);font-size:26px}.brand:before{content:"";width:7px;height:24px;align-self:center;transform:skewX(-16deg);margin-left:3px;background:#f92747;box-shadow:5px 0 var(--dark),8px 0 #f92747;margin-right:6px}
+h1{line-height:1.4;font-size:19px;letter-spacing:.8px;margin:0}.sub{display:block;color:var(--muted);font:600 10px/1.45 ui-monospace,monospace;letter-spacing:1.65px}
+.links{gap:20px;font-size:13px}.drive{font-weight:700;background:var(--warm);color:#0b0f19;padding:10px 17px;border-radius:4px}
+.drive:hover{background:#ffdb74;color:var(--dark)}
+.story,.caption,.tools,footer{justify-content:space-between;gap:18px}.story{padding:19px 0 15px}
+.tabs{gap:4px;background:#080d17;padding:4px;border:1px solid #273045;border-radius:7px;max-width:100%}
+.tabs button{padding:7px 18px;color:#b1bace;font-weight:550;white-space:nowrap;border-radius:4px}
+.tabs button[aria-pressed=true]{background:#253043;box-shadow:0 1px 4px #0007;color:white}
+.tabs button:hover{color:var(--ink)}.hint{color:var(--muted);font-size:13px}
+.formats{display:flex;gap:16px;align-items:center}
+#dual{display:flex;align-items:center;gap:8px;border:1px solid #364459;border-radius:5px;background:var(--panel);padding:7px 11px;white-space:nowrap;font-size:13px}
+#dual svg{height:17px;width:18px;fill:none;stroke:currentColor;stroke-width:1.55}
+#dual[aria-pressed=true]{color:var(--warm);border-color:#796634}
+#stage{--ratio:2.84;--split:50%;aspect-ratio:var(--ratio);width:100%;position:relative;background:#f6f6f7;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;border-radius:5px;cursor:ew-resize;isolation:isolate}
+#stage img{position:absolute;max-width:none;height:auto;display:block;pointer-events:none;-webkit-user-drag:none}
+#after,#mask{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#mask{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#stage[data-dual]{aspect-ratio:calc(var(--ratio) / 2);margin-inline:auto}
+#stage[data-dual] #mask{clip-path:none;bottom:50%}
+#stage[data-dual] #after{top:50%}
+#stage[data-dual] #guide{display:none}
+#stage[data-dual]:after{content:"";position:absolute;top:50%;left:0;right:0;height:2px;transform:translateY(-50%);background:var(--dark)}
+#stage[data-dual]>div[data-letter]:after{content:attr(data-letter);position:absolute;left:1.5%;top:5%;color:var(--warm);background:#0b101be6;border:1px solid #ffca3955;border-radius:4px;padding:4px 7px;font:700 12px ui-monospace,monospace}
+@media(min-width:861px){#stage[data-dual]{max-width:max(775px,calc((100svh - 276px) * var(--ratio) / 2))}}
+@media(max-width:998px){.hint{display:none}}
+#guide{position:absolute;left:var(--split);top:0;bottom:0;cursor:ew-resize;width:42px;transform:translateX(-50%);touch-action:none}
+#guide:before{content:"";position:absolute;left:20px;inset-block:0;width:2px;background:var(--warm);box-shadow:0 0 0 1px #15131e66}
+#guide svg{position:absolute;top:25%;left:2px;transform:translateY(-50%);border:2px solid var(--warm);background:#111827;border-radius:50%;height:38px;width:38px;filter:drop-shadow(0 2px 6px #05071270)}
+#guide:focus-visible{outline:none}#guide:focus-visible svg{outline:3px solid #2190ff;outline-offset:2px}
+#stage[data-end] #guide{opacity:0}
+.caption{margin:13px 0 15px;gap:8px;line-height:1.4;color:#e2e8f4}
+.legend{font-weight:560;gap:9px;font-size:14px}.legend i{font:700 11px ui-monospace,monospace;color:var(--warm);border:1px solid #7d6e3b;padding:3px 6px;border-radius:3px}
+#mid{font:600 12px ui-monospace,monospace;letter-spacing:.7px;color:var(--muted);min-width:88px;text-align:center;height:27px}
+.tools{padding:15px 0;border-block:1px solid var(--border)}.places,.zoom{gap:7px;flex-wrap:wrap}
+.places button,.zoom button{border:1px solid var(--border);padding:6px 13px;border-radius:4px;background:var(--panel);font-size:13px}
+.places button[aria-pressed=true]{background:var(--warm);color:#101623;border-color:var(--warm);font-weight:600}
+.zoom button{font:600 18px/1.4 Arial;width:36px;padding:3px}
+#power{width:51px;text-align:center;font:13px ui-monospace,monospace;color:#e3e7ef}
+footer{align-items:flex-start;color:var(--muted);padding:14px 0 24px;font-size:12px}
+footer p{max-width:63%;margin:0;line-height:1.8}footer div{display:flex;gap:17px;white-space:nowrap;flex-wrap:wrap}footer a{color:#dce3f2}
+@media(min-width:1150px) and (max-height:800px){header{padding:13px 0}.story{padding:12px 0}.tools{padding:9px 0}.caption{margin:7px 0}footer{padding-top:10px}}
+@media(max-width:860px){.hint{display:none}.links{gap:14px}.links a:first-child{display:none}.tools{flex-wrap:wrap;gap:10px}.places{max-width:100%}.places button{padding:6px 9px}header{padding:15px 0}.story{padding:12px 0}.zoom{margin-left:auto}footer{flex-wrap:wrap}footer p{max-width:none}#guide svg{width:28px;height:28px;left:7px}}
+@media(max-width:620px){main,header{width:93%}h1{font-size:15px}.title{gap:12px}.brand{font-size:24px}.brand b,.sub,.links a:not(.drive){display:none}.brand:before{height:18px;width:5px;box-shadow:3px 0 var(--dark),6px 0 #f92747;margin-right:3px}
+.drive{font-size:12px;padding:8px 11px}.tabs{width:100%}.tabs button{font-size:12px;flex:1;padding:7px 1px}
+.story{gap:6px}#dual{padding:8px;gap:5px;font-size:12px}#dual span{display:none}#stage[data-dual]>div[data-letter]:after{font-size:9px;padding:2px 4px}
+.caption .legend{font-size:11px;gap:5px}.caption .legend i{font-size:9px;padding:2px 4px}#mid{font-size:11px;min-width:60px}
+.tools{padding:12px 0}.places{gap:6px}.places button{font-size:12px}.zoom{margin:auto}footer{gap:9px}footer div{gap:10px}
+#guide svg{width:23px;height:23px;left:9px;top:22%}}
+</style>
+<header>
+ <div class="title"><div class="brand">RB20<b>1</b></div><div><h1>前翼对照</h1><span class="sub">2024 &nbsp; / &nbsp; LAUNCH</span></div></div>
+ <nav class="links"><a href="livery.html#2-10-0">前翼材质</a><a href="previews/RB20-FrontWing.mp4">动态特写</a><a href="livery.html">整车图集</a><a class="drive" href="../Play/RB20-front.html">游戏内查看　↗</a></nav>
+</header>
+<main>
+ <div class="story">
+  <nav class="tabs" aria-label="比较画面">
+   <button type="button">参考图与游戏</button><button type="button">改动前后</button><button type="button">两种光照</button>
+  </nav>
+  <div class="formats"><span class="hint" id="hint">拖动分界线　·　滚轮缩放　·　双击复位</span>
+  <button id="dual" type="button" aria-pressed="false" aria-label="上下对照" title="上下对照 (V)">
+    <svg viewBox="0 0 20 18" aria-hidden="true"><rect x="1" y="1" width="18" height="6" rx="1"/><rect x="1" y="11" width="18" height="6" rx="1"/></svg>
+    <span>上下对照</span>
+  </button></div>
+ </div>
+ <div id="stage">
+  <div id="after" data-letter="B"><img id="right" alt=""></div>
+  <div id="mask" data-letter="A"><img id="left" alt=""></div>
+  <div id="guide" role="slider" tabindex="0" aria-label="左侧画面占比" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+   <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M14 12l-6 6 6 6M22 12l6 6-6 6" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+ </div>
+ <div class="caption">
+  <button class="legend" id="showA" title="只看左侧"><i>A</i><span></span></button>
+  <button id="mid" title="恢复中央分界线">50 / 50</button>
+  <button class="legend" id="showB" title="只看右侧"><span></span><i>B</i></button>
+ </div>
+ <div class="tools">
+  <div class="places" aria-label="观察部位"></div>
+  <div class="zoom"><button id="minus" aria-label="缩小">−</button><output id="power">100%</output><button id="plus" aria-label="放大">＋</button></div>
+ </div>
+ <footer><p id="description"></p><div><a id="saveA">保存左图 ↓</a><a id="saveB">保存右图 ↓</a>
+ <a target="_blank" rel="noopener" href="https://www.formula1.com/en/latest/article/gallery-check-out-every-angle-of-red-bulls-new-f1-car-the-rb20.5DopaBmqEY9SvzsrEbWrJt">F1 官方图集 ↗</a></div></footer>
+</main>
+<script type="application/json" id="shots"><!-- RB20:compare --></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const src=JSON.parse($('shots').textContent);
+// x and y mark the centre of the nose at the leading radius. Unit scale
+// is the endplate span, excluding the small outer canards. All pixels in
+// either image pass through the same uniform scale and translation.
+const assets={
+ photo:{name:'发布会参考图',width:1136,height:388,x:547,y:358,span:973},
+ old:{name:'原游戏截图',width:1412,height:426,x:698,y:319,span:1223},
+ studio:{name:'新版游戏 · 摄影棚',width:2560,height:910,x:1280,y:852,span:2382},
+ circuit:{name:'新版游戏 · 赛道',width:2560,height:910,x:1280,y:852,span:2382}
+};
+const pairs=[
+ ['photo','studio',-.352,.023,'画面 A 为你提供的发布会截图，画面 B 为游戏摄影棚实机画面。按前翼宽度等比例显示，鼻锥下缘居中。拍摄角度和镜头透视存在差异。'],
+ ['old','circuit',-.255,.023,'画面 A 为你提供的旧版游戏截图，画面 B 为新版赛道实机画面。旧版机位更低，画面展示两张图片都能看到的范围。'],
+ ['studio','circuit',-.352,.023,'两张截图都来自同一份离线游戏。使用相同的模型、贴图和机位，在摄影棚与赛道之间切换光照。']
+];
+const details=[['全景',1,0,0],['鼻锥',2.25,0,-.087],['Red 字样',2.66,-.286,-.077],
+ ['Bull 字样',2.66,.304,-.079],['上层翼片',2.62,.241,-.144],['连接件',3.76,-.3,-.094],
+ ['端板',1.88,-.474,-.177],['胎肩',2.89,.371,-.279]];
+const stage=$('stage'),guide=$('guide'),tabs=[...document.querySelectorAll('.tabs button')];
+const tick=(v,a,b)=>Math.min(b,Math.max(a,v));
+const splitWidth=1.065;
+let pair=0,focus=0,zoom=1,cx=0,cy=0,bound=.5,drag=null,dual=false;
+const choices=details.map(([name],i)=>{
+ const btn=document.createElement('button');btn.textContent=name;btn.type='button';
+ btn.onclick=()=>locate(i);document.querySelector('.places').append(btn);return btn;
+});
+function divide(t){
+ bound=tick(t,0,1);
+ stage.style.setProperty('--split',(100*bound)+'%');
+ stage.toggleAttribute('data-end',bound===0||bound===1);
+ const n=Math.round(bound*100);
+ guide.setAttribute('aria-valuenow',n);
+ guide.setAttribute('aria-valuetext','左图 '+n+'%，右图 '+(100-n)+'%');
+ $('mid').textContent=dual?'滑动对照':n+' / '+(100-n);
+}
+function layout(next){
+ dual=next;drag=null;
+ stage.toggleAttribute('data-dual',dual);
+ $('dual').setAttribute('aria-pressed',String(dual));
+ $('dual').title=dual?'返回滑动对照 (V)':'上下对照 (V)';
+ $('hint').textContent=dual?'同步缩放　·　放大后拖动　·　双击复位':'拖动分界线　·　滚轮缩放　·　双击复位';
+ $('showA').title='只看画面 A';$('showB').title='只看画面 B';
+ divide(bound);draw()
+}
+function draw(){
+ const [a,b,y0,y1]=pairs[pair];
+ const w=splitWidth/zoom,h=(y1-y0)/zoom;
+ cx=tick(cx,(w-splitWidth)/2,(splitWidth-w)/2);
+ cy=tick(cy,y0+h/2,y1-h/2);
+ for(const [id,key] of [['left',a],['right',b]]){
+   const p=assets[key],s=$(id).style;
+   s.width=100*p.width/p.span/w+'%';
+   s.left=100*(.5-(p.x/p.span+cx)/w)+'%';
+   s.top=100*(.5-(p.y/p.span+cy)/h)+'%';
+ }
+ choices.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===focus)));
+ stage.style.cursor=drag?.pan?'grabbing':zoom>1?'grab':dual?'default':'ew-resize';
+ $('power').value=Math.round(zoom*100)+'%';$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=6;
+}
+function locate(i){
+ focus=i;[,zoom,cx,cy]=details[i];
+ if(bound===1||bound===0)divide(.5);
+ draw()
+}
+function select(i){
+ pair=i;
+ const [a,b,y0,y1,desc]=pairs[i];
+ for(const [side,key,letter] of [['left',a,'A'],['right',b,'B']]){
+   const image=$(side),link=$('save'+letter);
+   image.src=link.href=src[key];image.alt=assets[key].name;
+   link.download='RB20-'+key+(key==='old'||key==='photo'?'.png':'.jpg');
+   $('show'+letter).querySelector('span').textContent=assets[key].name;
+ }
+ stage.style.setProperty('--ratio',splitWidth/(y1-y0));
+ $('description').textContent=desc+' 放大后可拖动画面。';
+ tabs.forEach((button,k)=>button.setAttribute('aria-pressed',String(i===k)));
+ divide(.5);locate(Math.max(0,focus))
+}
+function magnify(amount,x=.5,y=.5){
+ const [, ,t,b]=pairs[pair];
+ const target=tick(amount,1,6);
+ cx+=(x-.5)*splitWidth*(1/zoom-1/target);
+ cy+=(y-.5)*(b-t)*(1/zoom-1/target);
+ zoom=target;focus=zoom===1?0:-1;draw()
+}
+function at(e){
+ const b=stage.getBoundingClientRect();return [(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height];
+}
+stage.onwheel=e=>{
+ e.preventDefault();
+ const [x,y]=at(e);
+ magnify(zoom*Math.exp(-tick(e.deltaY*(e.deltaMode?16:1),-180,180)*.0027),x,dual?(y>=.5?y*2-1:y*2):y);
+};
+stage.ondblclick=()=>{divide(.5);locate(0)};
+stage.onpointerdown=e=>{
+ if(drag||e.button!==0)return;
+ const [x,y]=at(e);
+ if(dual&&zoom===1)return;
+ const pan=dual||zoom>1&&Math.abs(x-bound)*stage.clientWidth>24&&!e.target.closest('#guide');
+ drag={id:e.pointerId,pan,x,y,cx,cy};
+ stage.setPointerCapture(e.pointerId);if(!pan)divide(x);else draw()
+};
+stage.onpointermove=e=>{
+ if(!drag||drag.id!==e.pointerId)return;
+ const [x,y]=at(e);
+ if(!drag.pan){divide(x);return}
+ cx=drag.cx-(x-drag.x)*splitWidth/zoom;
+ cy=drag.cy-(y-drag.y)*(dual?2:1)*(pairs[pair][3]-pairs[pair][2])/zoom;
+ focus=-1;draw()
+};
+stage.onlostpointercapture=()=>{drag=null;draw()};
+tabs.forEach((b,i)=>b.onclick=()=>select(i));
+$('plus').onclick=()=>magnify(zoom*1.4);$('minus').onclick=()=>magnify(zoom/1.4);
+$('dual').onclick=()=>layout(!dual);
+$('mid').onclick=()=>{if(dual)layout(false);divide(.5)};
+function solo(n){const reset=!dual&&bound===n;if(dual)layout(false);divide(reset?.5:n)}
+$('showA').onclick=()=>solo(1);$('showB').onclick=()=>solo(0);
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key.toLowerCase()==='v'){e.preventDefault();if(!e.repeat)layout(!dual);return}
+ if(dual&&['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+ const action={ArrowLeft:()=>divide(bound-(e.shiftKey?.1:.02)),ArrowRight:()=>divide(bound+(e.shiftKey?.1:.02)),
+   Home:()=>divide(0),End:()=>divide(1),'0':()=>{locate(0);divide(.5)},'=':()=>magnify(zoom*1.4),'-':()=>magnify(zoom/1.4)}[e.key];
+ if(action){e.preventDefault();action()}
+});
+select(0);
+</script>
+</html>

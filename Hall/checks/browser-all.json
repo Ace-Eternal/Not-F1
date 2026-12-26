@@ -1,0 +1,50 @@
+{
+  "network": "offline",
+  "modes": [
+    "all"
+  ],
+  "hd": [
+    "x01",
+    "mp421",
+    "e20",
+    "w11",
+    "w14",
+    "rb20",
+    "w17",
+    "sf26",
+    "r26",
+    "r26-27",
+    "rb22",
+    "mac26"
+  ],
+  "photographs": 80,
+  "checks": [
+    "WASD w",
+    "WASD a",
+    "WASD s",
+    "WASD d",
+    "floor plan",
+    "mouse",
+    "crouch",
+    "hide",
+    "navigation",
+    "catalogue",
+    "tour",
+    "return",
+    "car approach",
+    "HD geometry swaps",
+    "inspection presets",
+    "print gallery",
+    "photo hotspots",
+    "magnification",
+    "decode",
+    "desktop",
+    "tablet",
+    "portrait",
+    "landscape"
+  ],
+  "failures": [],
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "pointerLock": "relative + edge",
+  "fullscreen": true
+}

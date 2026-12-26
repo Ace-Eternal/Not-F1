@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+for group in 'weave lock ignition shutter escape hub visor' 'forest shoulder kerb pursuit' 'vanes mercury pan silver das drs' 'bull tunnel apex titanium gold unlimited velocity' 'aerial grid pass signature';do
+ /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P src/proxy.py -- ${=group} >>logs/proxy.log 2>&1
+done

@@ -1,0 +1,52 @@
+00:00.244  blend            | Read blend: "/Users/masaka/iscas2026/code/1996uno/R26/R26.blend"
+00:01.685  blend            | Read blend: "/Users/masaka/iscas2026/code/1996uno/R26/R26-27.blend"
+R26 Bounds (-0.95, -2.45185, 0.0) (0.95, 2.931, 1.132385)
+Dimensions [1.9, 5.3828499999999995, 1.132385]
+FL tyre [(-0.9336, 1.346, 0.0), (-0.6744, 2.054, 0.708)] center (-0.804, 1.7, 0.354)
+FR tyre [(0.6744, 1.346, 0.0), (0.9336, 2.054, 0.708)] center (0.804, 1.7, 0.354)
+RL tyre [(-0.9336, -2.054, 0.0), (-0.5904, -1.346, 0.708)] center (-0.762, -1.7, 0.354)
+RR tyre [(0.5904, -2.054, 0.0), (0.9336, -1.346, 0.708)] center (0.762, -1.7, 0.354)
+R26 Verified 12 drivers 1300 meshes 39 packed images
+Cameras: 30
+  frame Berlin [0.088 0.09 ] [0.881 0.837]
+  frame Profile [0.052 0.104] [0.948 0.869]
+  frame Right [0.052 0.104] [0.948 0.869]
+  frame Plan [0.054 0.071] [0.947 0.929]
+  frame Face [0.054 0.057] [0.946 0.907]
+  frame Tail [0.058 0.069] [0.942 0.896]
+  frame Front [0.156 0.08 ] [0.844 0.874]
+  frame High [0.233 0.049] [0.767 0.904]
+  frame Rear [0.105 0.139] [0.922 0.787]
+  frame Apex [0.05  0.195] [0.953 0.802]
+  frame Chase [0.083 0.098] [0.853 0.861]
+  frame Perspective [0.079 0.105] [0.947 0.867]
+  frame Premiere [0.141 0.096] [0.893 0.904]
+  frame Stage [0.078 0.209] [0.936 0.802]
+GLB R26 1007079 triangles
+R26-27 Bounds (-0.95, -2.45185, 0.0) (0.95, 2.963454, 1.195052)
+Dimensions [1.9, 5.415304, 1.195052]
+FL tyre [(-0.9336, 1.346, 0.0), (-0.6744, 2.054, 0.708)] center (-0.804, 1.7, 0.354)
+FR tyre [(0.6744, 1.346, 0.0), (0.9336, 2.054, 0.708)] center (0.804, 1.7, 0.354)
+RL tyre [(-0.9336, -2.054, 0.0), (-0.5904, -1.346, 0.708)] center (-0.762, -1.7, 0.354)
+RR tyre [(0.5904, -2.054, 0.0), (0.9336, -1.346, 0.708)] center (0.762, -1.7, 0.354)
+R26-27 Verified 12 drivers 670 meshes 31 packed images
+Cameras: 30
+  frame Berlin [0.076 0.13 ] [0.881 0.837]
+  frame Profile [0.047 0.104] [0.948 0.912]
+  frame Right [0.052 0.104] [0.953 0.912]
+  frame Plan [0.049 0.071] [0.947 0.929]
+  frame Face [0.054 0.057] [0.946 0.954]
+  frame Tail [0.058 0.069] [0.942 0.942]
+  frame Front [0.155 0.163] [0.845 0.901]
+  frame High [0.224 0.07 ] [0.776 0.904]
+  frame Rear [0.102 0.139] [0.922 0.809]
+  frame Apex [0.04  0.204] [0.953 0.827]
+  frame Chase [0.083 0.098] [0.856 0.887]
+  frame Perspective [0.079 0.161] [0.961 0.894]
+  frame Premiere [0.141 0.133] [0.908 0.904]
+  frame Stage [0.078 0.209] [0.944 0.83 ]
+GLB R26-27 658355 triangles
+R26 checks passed
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

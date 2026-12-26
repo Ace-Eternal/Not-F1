@@ -1,0 +1,17 @@
+[
+  {
+    "route": "../../Play/Hall.html",
+    "action": "redirect",
+    "walk": true
+  },
+  {
+    "route": "../../Garage/index.html",
+    "action": "link",
+    "walk": true
+  },
+  {
+    "route": "../../index.html#w11",
+    "action": "pause",
+    "walk": true
+  }
+]

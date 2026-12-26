@@ -1,0 +1,261 @@
+{
+ "weave": {
+  "range": [
+   1,
+   24
+  ],
+  "cars": [
+   "UNO X-01 Unlimited • 01"
+  ]
+ },
+ "lock": {
+  "range": [
+   25,
+   44
+  ],
+  "cars": [
+   "W11"
+  ]
+ },
+ "ignition": {
+  "range": [
+   45,
+   72
+  ],
+  "cars": [
+   "W11"
+  ]
+ },
+ "shutter": {
+  "range": [
+   73,
+   110
+  ],
+  "cars": [
+   "W11"
+  ]
+ },
+ "escape": {
+  "range": [
+   111,
+   144
+  ],
+  "cars": [
+   "W11"
+  ]
+ },
+ "hub": {
+  "range": [
+   145,
+   160
+  ],
+  "cars": [
+   "MP421"
+  ]
+ },
+ "visor": {
+  "range": [
+   161,
+   181
+  ],
+  "cars": [
+   "MP421"
+  ]
+ },
+ "forest": {
+  "range": [
+   182,
+   216
+  ],
+  "cars": [
+   "RB20"
+  ]
+ },
+ "shoulder": {
+  "range": [
+   217,
+   236
+  ],
+  "cars": [
+   "RB20"
+  ]
+ },
+ "kerb": {
+  "range": [
+   237,
+   255
+  ],
+  "cars": [
+   "RB20"
+  ]
+ },
+ "pursuit": {
+  "range": [
+   256,
+   288
+  ],
+  "cars": [
+   "MP421"
+  ]
+ },
+ "vanes": {
+  "range": [
+   289,
+   310
+  ],
+  "cars": [
+   "MP421"
+  ]
+ },
+ "mercury": {
+  "range": [
+   311,
+   336
+  ],
+  "cars": [
+   "MP421"
+  ]
+ },
+ "pan": {
+  "range": [
+   337,
+   360
+  ],
+  "cars": [
+   "MP421"
+  ]
+ },
+ "silver": {
+  "range": [
+   361,
+   391
+  ],
+  "cars": [
+   "W11"
+  ]
+ },
+ "das": {
+  "range": [
+   392,
+   409
+  ],
+  "cars": [
+   "W11"
+  ]
+ },
+ "drs": {
+  "range": [
+   410,
+   432
+  ],
+  "cars": [
+   "W11"
+  ]
+ },
+ "bull": {
+  "range": [
+   433,
+   449
+  ],
+  "cars": [
+   "RB20"
+  ]
+ },
+ "tunnel": {
+  "range": [
+   450,
+   466
+  ],
+  "cars": [
+   "RB20"
+  ]
+ },
+ "apex": {
+  "range": [
+   467,
+   488
+  ],
+  "cars": [
+   "RB20"
+  ]
+ },
+ "titanium": {
+  "range": [
+   489,
+   504
+  ],
+  "cars": [
+   "RB20"
+  ]
+ },
+ "gold": {
+  "range": [
+   505,
+   524
+  ],
+  "cars": [
+   "UNO X-01 Unlimited • 01"
+  ]
+ },
+ "unlimited": {
+  "range": [
+   525,
+   560
+  ],
+  "cars": [
+   "UNO X-01 Unlimited • 01"
+  ]
+ },
+ "velocity": {
+  "range": [
+   561,
+   600
+  ],
+  "cars": [
+   "UNO X-01 Unlimited • 01"
+  ]
+ },
+ "aerial": {
+  "range": [
+   601,
+   632
+  ],
+  "cars": [
+   "MP421",
+   "RB20",
+   "UNO X-01 Unlimited • 01",
+   "W11"
+  ]
+ },
+ "grid": {
+  "range": [
+   633,
+   662
+  ],
+  "cars": [
+   "MP421",
+   "RB20",
+   "UNO X-01 Unlimited • 01",
+   "W11"
+  ]
+ },
+ "pass": {
+  "range": [
+   663,
+   684
+  ],
+  "cars": [
+   "MP421",
+   "RB20",
+   "UNO X-01 Unlimited • 01",
+   "W11"
+  ]
+ },
+ "signature": {
+  "range": [
+   685,
+   720
+  ],
+  "cars": []
+ }
+}

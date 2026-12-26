@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0e">
+<title>赛车展厅 · Vale Dourado — 1996UNO</title>
+<link rel="preload" href="plates/Arrival.webp" as="image">
+<link rel="stylesheet" href="exhibit.css">
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="0 0 48 26"><path fill="currentColor" stroke="none" d="M0 1h7l9 16L25 1h7L18 25h-5zm21 24L35 1h6L27 25zm9 0L44 1h4L34 25z"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M8.6 5.1 15.5 12l-6.9 6.9"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 1.8 9 5.1v10.2l-9 5.1-9-5.1V6.9zm0 20.4V12L3 6.9m18 0L12 12"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="contract" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6"/></symbol>
+<symbol id="hide" viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8.9 9.1a3.15 3.15 0 1 1 4.9 2.5c-1.5.95-1.8 1.3-1.8 2.35M12 17v.18"/></symbol>
+<symbol id="photo" viewBox="0 0 24 24"><rect x="2.6" y="4" width="18.8" height="16" rx="2"/><path d="m3 17 5.5-5.5 4 4 3-3 5.9 5.9"/><circle cx="15" cy="8.7" r="1.2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5.6 3.6v16.8L20 12Z"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="1"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M4 3h16v18H4zm4 5h8m-8 4h8m-8 4h5"/></symbol>
+<symbol id="mapFold" viewBox="0 0 24 24"><path d="m2 5 6-2 8 2 6-2v16l-6 2-8-2-6 2ZM8 3v16m8-14v16"/></symbol>
+<symbol id="walk" viewBox="0 0 24 24"><path d="M4 19 12 3l8 16-8-4z"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1.2 7M4 4v6h6"/></symbol>
+</defs></svg>
+<main id="screen">
+ <div id="stage">
+  <div id="print"><img id="picture" src="plates/Arrival.webp" alt="十二辆赛车在弧形展厅分层陈列" draggable="false"><div id="picks"></div></div>
+  <canvas id="world" hidden tabindex="0" aria-label="三维展厅，按问号键查看操作"></canvas>
+ </div>
+ <div id="reticle" hidden></div>
+ <div id="actionHint" hidden></div>
+ <header class="ui">
+  <button id="home" title="回到展厅入口" aria-label="展厅入口">
+   <svg class="mark"><use href="#mark"/></svg><span class="logo">1996<span>UNO</span></span><span class="name">赛车展厅</span>
+  </button>
+  <button id="back" class="text" hidden><svg class="flip"><use href="#arr"/></svg>返回全景</button>
+  <nav>
+   <button id="catalog" class="text" title="展车目录 (M)"><svg><use href="#grid"/></svg>展车目录 <small>12</small></button>
+   <i></i>
+   <button id="plan" title="展厅导览图 (G)" aria-label="展厅导览图" aria-pressed="false" hidden><svg><use href="#mapFold"/></svg></button>
+   <button id="guide" title="操作与署名 (?)" aria-label="操作与署名"><svg><use href="#help"/></svg></button>
+   <button id="clean" title="隐藏界面 (H)" aria-label="隐藏界面"><svg><use href="#hide"/></svg></button>
+   <button id="full" title="全屏 (F)" aria-label="全屏"><svg><use href="#expand"/></svg></button>
+  </nav>
+ </header>
+ <aside id="floorplan" hidden></aside>
+ <div id="tip" hidden></div>
+ <button id="restore" aria-label="恢复界面" hidden><svg><use href="#hide"/></svg></button>
+ <div id="progress" role="status" hidden><span></span><div><i></i></div></div>
+ <div id="toast" role="status" hidden></div>
+ <section id="hud" class="ui">
+  <div class="readout">
+   <div id="byline"></div>
+   <div class="title"><h1 id="title"></h1><div class="pair">
+    <button id="prev" aria-label="上一个"><svg class="flip"><use href="#arr"/></svg></button>
+    <button id="next" aria-label="下一个"><svg><use href="#arr"/></svg></button></div></div>
+  </div>
+  <div id="middle">
+   <div id="lenses" role="group" aria-label="机位"></div>
+   <div id="instructions"></div>
+  </div>
+  <div id="actions">
+   <button id="resetView" class="round" title="复位 (R)" aria-label="恢复视角" hidden><svg><use href="#reset"/></svg></button>
+   <button id="details" class="outline" hidden><svg><use href="#file"/></svg>展车资料</button>
+   <button id="walkMode" class="outline" hidden><svg><use href="#walk"/></svg>到车旁</button>
+   <button id="tour" class="outline"><svg><use href="#play"/></svg>自动导览</button>
+   <button id="mode" class="gold"></button>
+  </div>
+ </section>
+ <div id="track"><i></i></div>
+ <div id="mobileControls" class="ui" hidden><button id="low" class="round">低视角</button><button id="examine" class="round">近看</button></div>
+ <div id="touchStick" hidden><i></i></div>
+</main>
+<dialog id="overlay">
+ <div class="dialogHead"><div><small id="kicker"></small><h2 id="panelTitle"></h2></div><button id="dismiss" class="round" title="关闭 (Esc)" aria-label="关闭"><svg><use href="#cross"/></svg></button></div>
+ <div id="panel"></div>
+</dialog>
+<noscript>请启用 JavaScript 后打开赛车展厅。</noscript>
+<script src="gallery.js" defer></script>
+</body></html>

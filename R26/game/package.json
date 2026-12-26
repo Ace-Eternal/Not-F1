@@ -1,0 +1,6 @@
+{
+  "name": "audi-r26-track",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {"meshoptimizer": "1.3.0", "playwright": "1.59.1"}
+}

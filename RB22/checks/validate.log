@@ -1,0 +1,18 @@
+RB22 0 errors 0 warnings {
+  UNUSED_MESH_TANGENT: [
+    47,
+    '/meshes/27/primitives/0/attributes/TANGENT',
+    'Tangents are not used because the material has no normal texture.'
+  ],
+  UNUSED_OBJECT: [
+    4,
+    '/meshes/340/primitives/0/attributes/TEXCOORD_0',
+    'This object may be unused.'
+  ],
+  NODE_EMPTY: [ 4, '/nodes/1108', 'Empty node encountered.' ],
+  IMAGE_NPOT_DIMENSIONS: [
+    4,
+    '/images/21',
+    'Image has non-power-of-two dimensions: 1024x528.'
+  ]
+}

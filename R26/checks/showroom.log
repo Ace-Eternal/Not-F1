@@ -1,0 +1,15 @@
+start 1.31s
+zoom 1.64s
+warning [.WebGL-0x10c00440200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x10c00440200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x10c00440200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x10c00440200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+model 9.46s
+action 10.57s
+model27 16.68s
+panel27 17.85s
+plan 18.80s
+back 27.44s
+All 32 embedded renders 27.70s
+mobile 28.12s
+Offline check passed 28.19s

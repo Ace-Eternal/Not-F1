@@ -1,0 +1,161 @@
+{
+  "packed": 379,
+  "unpacked": [],
+  "external_libraries": [],
+  "cameras": [
+    "Hall",
+    "Arrival",
+    "Balcony",
+    "East",
+    "West",
+    "Timeline",
+    "Six",
+    "Twins",
+    "x01_portrait",
+    "x01_tail",
+    "x01_front",
+    "x01_plan",
+    "x01_cockpit",
+    "x01_wing",
+    "mp421_portrait",
+    "mp421_tail",
+    "mp421_front",
+    "mp421_plan",
+    "mp421_cockpit",
+    "mp421_wing",
+    "e20_portrait",
+    "e20_tail",
+    "e20_front",
+    "e20_plan",
+    "e20_cockpit",
+    "e20_wing",
+    "w11_portrait",
+    "w11_tail",
+    "w11_front",
+    "w11_plan",
+    "w11_cockpit",
+    "w11_wing",
+    "w14_portrait",
+    "w14_tail",
+    "w14_front",
+    "w14_plan",
+    "w14_cockpit",
+    "w14_wing",
+    "rb20_portrait",
+    "rb20_tail",
+    "rb20_front",
+    "rb20_plan",
+    "rb20_cockpit",
+    "rb20_wing",
+    "w17_portrait",
+    "w17_tail",
+    "w17_front",
+    "w17_plan",
+    "w17_cockpit",
+    "w17_wing",
+    "sf26_portrait",
+    "sf26_tail",
+    "sf26_front",
+    "sf26_plan",
+    "sf26_cockpit",
+    "sf26_wing",
+    "r26_portrait",
+    "r26_tail",
+    "r26_front",
+    "r26_plan",
+    "r26_cockpit",
+    "r26_wing",
+    "r26-27_portrait",
+    "r26-27_tail",
+    "r26-27_front",
+    "r26-27_plan",
+    "r26-27_cockpit",
+    "r26-27_wing",
+    "rb22_portrait",
+    "rb22_tail",
+    "rb22_front",
+    "rb22_plan",
+    "rb22_cockpit",
+    "rb22_wing",
+    "mac26_portrait",
+    "mac26_tail",
+    "mac26_front",
+    "mac26_plan",
+    "mac26_cockpit",
+    "mac26_wing"
+  ],
+  "models": [
+    {
+      "key": "x01",
+      "parts": 135,
+      "floor_clearance_mm": -0.0,
+      "height": 1.10809
+    },
+    {
+      "key": "mp421",
+      "parts": 1995,
+      "floor_clearance_mm": -0.0029,
+      "height": 1.05146
+    },
+    {
+      "key": "e20",
+      "parts": 26,
+      "floor_clearance_mm": 0.0046,
+      "height": 1.08099
+    },
+    {
+      "key": "w11",
+      "parts": 2217,
+      "floor_clearance_mm": -0.0,
+      "height": 1.045
+    },
+    {
+      "key": "w14",
+      "parts": 180,
+      "floor_clearance_mm": 0.0009,
+      "height": 1.13486
+    },
+    {
+      "key": "rb20",
+      "parts": 1830,
+      "floor_clearance_mm": 0.0024,
+      "height": 1.19847
+    },
+    {
+      "key": "w17",
+      "parts": 29,
+      "floor_clearance_mm": -0.0015,
+      "height": 1.20141
+    },
+    {
+      "key": "sf26",
+      "parts": 33,
+      "floor_clearance_mm": -0.0034,
+      "height": 1.22406
+    },
+    {
+      "key": "r26",
+      "parts": 1300,
+      "floor_clearance_mm": -0.0001,
+      "height": 1.13238
+    },
+    {
+      "key": "r26-27",
+      "parts": 670,
+      "floor_clearance_mm": -0.0001,
+      "height": 1.19505
+    },
+    {
+      "key": "rb22",
+      "parts": 2672,
+      "floor_clearance_mm": -0.0001,
+      "height": 1.18471
+    },
+    {
+      "key": "mac26",
+      "parts": 29,
+      "floor_clearance_mm": -0.0001,
+      "height": 1.20459
+    }
+  ]
+}

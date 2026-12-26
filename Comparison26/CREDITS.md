@@ -1,0 +1,3 @@
+- [2026 Redbull RB22](https://sketchfab.com/3d-models/2026-redbull-rb22-0a3d24a58e0549d591a5a48c22eec383) — Dave Love SketchFab. [CC Attribution](http://creativecommons.org/licenses/by/4.0/). Local file: rb22_2026.glb.
+- [2026 Ferrari SF-26](https://sketchfab.com/3d-models/2026-ferrari-sf-26-e5ca6cecdc42449283f4bed27360f2a7) — Dave Love SketchFab. [CC Attribution](http://creativecommons.org/licenses/by/4.0/). Local file: ferrari_sf26.glb.
+Unmodified GLBs from [student07](https://github.com/kiberonepattaya-lgtm/student07/tree/43b7bd11b17a1afbe4f0d0ccf763536544e22b24/f1-game/models). Blender scenes rotate and center the cars for comparison.

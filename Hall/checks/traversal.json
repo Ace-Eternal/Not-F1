@@ -1,0 +1,66 @@
+[
+  {
+    "side": "right",
+    "dest": {
+      "pos": [
+        17.015,
+        -22.115,
+        -62.02
+      ],
+      "zone": "2026 赛季"
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "size": [
+      2541,
+      1526
+    ],
+    "n": 800,
+    "elapsedMS": 6892,
+    "medianMS": 8.3,
+    "p95MS": 9.3,
+    "p99MS": 9.4,
+    "maxMS": 58.4,
+    "over50": [
+      [
+        58,
+        ""
+      ]
+    ],
+    "cars": [
+      "x01",
+      "rb20"
+    ]
+  },
+  {
+    "side": "left",
+    "dest": {
+      "pos": [
+        -16.805,
+        -22.286,
+        60.38
+      ],
+      "zone": "2026 赛季"
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "size": [
+      2541,
+      1526
+    ],
+    "n": 793,
+    "elapsedMS": 6892,
+    "medianMS": 8.3,
+    "p95MS": 9.3,
+    "p99MS": 17.5,
+    "maxMS": 66.7,
+    "over50": [
+      [
+        67,
+        ""
+      ]
+    ],
+    "cars": [
+      "x01",
+      "w17"
+    ]
+  }
+]

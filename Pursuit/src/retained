@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+for group in 'vanes mercury silver bull tunnel gold unlimited signature' 'pan das drs' 'apex titanium velocity';do
+ /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P src/proxy.py -- ${=group} >>logs/four.log 2>&1
+done

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>RB20 1 号车 · 发布会涂装</title>
+<style>
+:root{--bg:#090d18;--panel:#121a2b;--hair:#293348;--muted:#a1afc7;--gold:#ffc025;--red:#f42743;--text:#f4f7fe;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+*{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100vh;height:100dvh}h1,p,h2{margin:0}a,button{color:inherit;font:inherit;border:0;text-decoration:none;cursor:pointer;transition:color .18s,background-color .18s}button{padding:0;background:transparent}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button:hover,a:hover{color:var(--gold)}button:disabled{opacity:.4;cursor:default}svg{display:block}
+header{border-bottom:1px solid var(--hair);display:flex;align-items:center;gap:22px;padding:17px 3vw;background:#0d1320}
+.brand{display:flex;align-items:center;gap:9px;font:italic 1000 32px/1 Arial,sans-serif;letter-spacing:-1.8px}.brand span{transform:skew(-11deg);background:var(--red);padding:4px 10px 4px 8px;font:900 23px/1 Arial}
+h1{font-size:15px;font-weight:600}small{display:block;letter-spacing:1.8px;font-size:10px;color:var(--muted);font-weight:600}
+nav{display:flex;justify-content:center;gap:22px;margin-left:auto;align-self:stretch}nav button{position:relative;color:#bac6d9;font-weight:500;white-space:nowrap}
+nav [aria-pressed=true]{color:white}nav [aria-pressed=true]::after{content:"";position:absolute;bottom:-17px;left:0;right:0;height:3px;background:var(--gold)}
+.play{display:flex;gap:.7em;align-items:center;font-weight:650;border-radius:4px;color:#101527;background:var(--gold);padding:9px 16px;white-space:nowrap;margin-left:1vw}.play:hover{background:#ffdb74;color:#101527}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) clamp(235px,21vw,310px);padding:2.4vh 3vw 1.8vh;min-height:0;gap:2.3vw}
+.viewer{display:flex;flex-direction:column;min-width:0;min-height:0;gap:12px}
+#stage{background-color:#0c1220;background-image:linear-gradient(#141f30 1px,transparent 1px),linear-gradient(to right,#141f30 1px,transparent 1px);background-size:32px 32px;flex:1;position:relative;overflow:hidden;touch-action:none;user-select:none;cursor:zoom-in;border-radius:5px;box-shadow:0 0 0 1px var(--hair)}
+#art{transform-origin:0 0;position:absolute;top:0;left:0;max-width:none;pointer-events:none;user-select:none;-webkit-user-drag:none}
+#stage.busy #art{visibility:hidden}#status{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);pointer-events:none}
+.toolrow{display:flex;align-items:center;gap:6px;min-height:38px;flex-wrap:wrap}
+#size{color:var(--muted);font:12px ui-monospace,Menlo,monospace;margin-right:auto}
+.toolrow button,.toolrow a{min-width:34px;min-height:34px;padding:5px 10px;border-radius:4px;background:#151d2f;font-size:13px;text-align:center;display:grid;place-items:center}
+#factor{font:12px ui-monospace,Menlo,monospace;min-width:52px;text-align:center;color:white}
+aside{display:flex;flex-direction:column;gap:16px;min-height:0;padding-top:1px}
+.kicker{display:flex;align-items:center;justify-content:space-between;color:var(--gold);font:600 11px/1.1 ui-monospace,Menlo,monospace;letter-spacing:1.4px;margin-bottom:13px}
+h2{font-size:clamp(20px,1.6vw,27px);letter-spacing:.25px;line-height:1.25;font-weight:650}
+#detail{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.6}
+#channels{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#channels:empty{display:none}
+#channels button{background:var(--panel);border:1px solid var(--hair);height:34px;border-radius:3px;font-size:13px}
+#channels [aria-pressed=true]{background:#f9bd25;color:#131923;border-color:var(--gold);font-weight:600}
+#list{overflow:auto;flex:1;scrollbar-width:thin;overscroll-behavior:contain;border-top:1px solid var(--hair);padding-right:4px}
+#list button{display:flex;width:100%;align-items:center;text-align:left;padding:9px;gap:12px;color:#c5cfe0;border-bottom:1px solid #222d41;font-size:13px;min-height:43px}
+#list button img{width:74px;aspect-ratio:1.96;object-fit:cover;border-radius:2px;pointer-events:none}
+#list button:hover{background:#161e30}
+#list button[aria-pressed=true]{box-shadow:inset 3px 0 var(--red);background:var(--panel);color:#fff;font-weight:650}
+#list i{font:11px ui-monospace,Menlo,monospace;color:#8897ae}
+#list [aria-pressed=true] i{color:var(--gold)}
+footer{display:flex;flex-wrap:wrap;gap:8px 17px;align-items:center;padding:14px 3vw;color:var(--muted);border-top:1px solid var(--hair);font-size:12px}footer span{margin-right:auto}footer a{white-space:nowrap;color:#d6deea}
+@media(max-height:670px) and (min-width:801px){header{padding-block:10px}nav [aria-pressed=true]::after{bottom:-10px}aside{gap:9px}footer{padding-block:7px}#detail{font-size:12px}}
+@media(max-width:800px){
+body{display:block;height:auto}header{padding:14px 16px 0;display:grid;grid-template-columns:auto 1fr auto;gap:10px 14px}.brand{font-size:24px}.brand span{font-size:17px;padding:4px 7px}
+h1{font-size:13px}small{font-size:8px;letter-spacing:1px}.play{font-size:13px;padding:8px 11px;margin:0}nav{grid-row:2;grid-column:1/-1;width:100%;justify-content:space-around}nav button{padding:6px 0 12px}nav [aria-pressed=true]::after{bottom:0}
+main{display:flex;flex-direction:column;padding:16px;gap:18px}.viewer{gap:10px}#stage{min-height:clamp(210px,40svh,540px);flex:none}
+#size{width:100%;margin-bottom:4px}.toolrow{justify-content:space-between;gap:4px}.toolrow button,.toolrow a{font-size:12px;padding:5px 8px;min-height:32px;min-width:31px}
+aside{gap:12px}.kicker{margin-bottom:6px}#detail{margin-top:5px}#channels{display:flex;flex-wrap:wrap}#channels button{flex:1;padding:0 6px;min-width:56px}
+#list{display:flex;flex-wrap:wrap;overflow:visible;padding-right:0}#list button{width:50%;padding:8px 6px;gap:7px;font-size:12px}#list button img{width:52px}
+footer{flex-wrap:wrap;padding:12px 16px;gap:8px 18px}footer span{width:100%}}
+@media(max-width:420px){header{column-gap:8px}.brand{font-size:21px}.play{padding:8px}small{letter-spacing:.5px}#list i{display:none}#channels button{font-size:12px}}
+@media(max-width:370px){nav{gap:6px;font-size:13px}#channels{gap:3px}#channels button{min-width:0;padding:0 2px}#factor{min-width:38px}.toolrow{gap:3px}.toolrow button,.toolrow a{min-width:27px;padding:5px 4px;font-size:11px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="rough" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix type="matrix" values="0 1 0 0 0  0 1 0 0 0  0 1 0 0 0  0 0 0 1 0"/></filter>
+<filter id="metal" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix type="matrix" values="0 0 1 0 0  0 0 1 0 0  0 0 1 0 0  0 0 0 1 0"/></filter>
+</defs></svg>
+<header>
+<div class="brand">RB20 <span>1</span></div>
+<div><h1>发布会涂装</h1><small>RB20 LAUNCH &nbsp; / &nbsp; 2024</small></div>
+<nav id="tabs" aria-label="查看内容"></nav>
+<a class="play" href="../Play/RB20.html#rb20">进入游戏 <svg width="15" height="15" viewBox="0 0 20 20"><path d="M2 10h15M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+</header>
+<main>
+<section class="viewer" aria-label="缩放查看">
+<div id="stage"><img id="art" alt="" draggable="false"><div id="status" role="status"></div></div>
+<div class="toolrow">
+<span id="size"></span>
+<button id="minus" aria-label="缩小" title="缩小">−</button><output id="factor">100%</output><button id="plus" aria-label="放大" title="放大">＋</button>
+<button id="fit">适应窗口</button><button id="one">1 : 1</button>
+<a id="raw" target="_blank" rel="noopener">打开原图 ↗</a>
+</div>
+</section>
+<aside>
+<div aria-live="polite"><div class="kicker"><span id="category"></span><span id="sequence"></span></div><h2 id="title"></h2><p id="detail"></p></div>
+<div id="channels" aria-label="材质通道"></div>
+<div id="list" aria-label="选择视图"></div>
+</aside>
+</main>
+<footer><span>滚轮缩放 · 拖动平移 · 双击切换原始尺寸 · 左右方向键切换视图</span>
+<a href="compare.html">前翼对照 ↗</a><a href="previews/RB20-FrontWing.mp4">前翼动态特写 ↗</a><a href="../Play/RB20.html#rb20-front">游戏内前翼 ↗</a><a href="../Play/RB20.html#rb20-studio">整车摄影棚 ↗</a><a href="../Play/RB20.zip" download>离线游戏 ↓</a>
+<a href="https://www.formula1.com/en/latest/article/gallery-check-out-every-angle-of-red-bulls-new-f1-car-the-rb20.5DopaBmqEY9SvzsrEbWrJt" target="_blank" rel="noopener">F1 官方图集 ↗</a><a href="../Play/Pit.html">进站练习 ↗</a><a href="../Circuit/track.html">维修区与赛道 ↗</a>
+<a href="previews/RB20-360.mp4">环绕视频 ↗</a><a href="previews/RB20-onboard.mp4">驾驶视频 ↗</a><a href="RB20-textures.zip" download>完整贴图 ↓</a><a href="RB20.blend" download>Blender ↓</a><a href="RB20.glb" download>GLB ↓</a>
+<a href="RB20-Launch-Complete.zip" download>游戏与模型合集 ↓</a><a href="RB20-Launch-2024.zip" download>完整模型工程 ↓</a><a href="Silverstone-2024.zip" download>银石特别涂装存档 ↓</a>
+</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const pages=[
+ ['整车渲染','STUDIO',[
+  ['launch','发布会视角','红牛 RB20 1 号车。查看侧箱的深蓝色哑光漆、明黄色进气口、碳纤维前翼和黄色中性胎标线。'],
+  ['profile','左侧车身','空气入口、侧箱下切线、底板边缘和后轮前方的收束曲面。'],
+  ['right','右侧车身','车身两侧独立排版，文字保持正向。'],
+  ['top','整车俯视','沿中线查看鼻锥、座舱、双侧进气道和发动机盖上的黄色描边。'],
+  ['front','前翼与鼻锥','四层前翼、1 号车号和鼻锥上的纵向标识。'],
+  ['aft','右后方','尾翼端板、雨灯、后悬架和扩散器。'],
+  ['steering','方向盘','模式旋钮、按键、换挡提示灯和显示屏。'],
+  ['wing-front','前翼正面','放大查看前缘的碳纤维纹理、四层翼片的缝隙和连接件。左侧 Red 字母的末笔延伸至第三层翼片。'],
+  ['wing-angle','前翼侧前方','内侧端板上的 Claro、外侧的 Mobil 和飞马图案分别沿端板的曲面展开。'],
+  ['front-high','正前方俯视','从上方观察鼻锥和前翼的连接、前轮导流片以及前悬架。'],
+  ['RB20','左前方','从较低机位查看鼻锥、左右进气口与侧箱轮廓。'],
+  ['tyre','前轮','黄色中性胎标线沿胎肩弯曲，转向时导流片与制动组件一起转动。'],
+  ['tyre-macro','胎面细节','放大检查胎面磨痕、测量孔与胎侧刻字。']]],
+ ['游戏画面','IN GAME',[
+  ['in-game','发车区','起步前按 P 查看车身，拖动鼠标旋转，按 C 切换细节。'],
+  ['side','左侧车身','查看赛道光线下的哑光漆、碳纤维和轮胎。'],
+  ['nose','前翼与鼻锥','鼻锥两侧的公牛图案及分布在翼面上的标识。'],
+  ['wheel','前轮与制动','轮胎侧壁、轮罩、中央锁紧螺母和导流片。'],
+  ['pod','左侧侧箱','侧箱进气口、ORACLE 字样和底板上的斜纹碳纤维。'],
+  ['cover','发动机盖','公牛图案的轮廓沿着发动机盖的曲面延伸。'],
+  ['controls','方向盘','按键、旋钮和换挡提示灯。'],
+  ['wing','活动尾翼','在查看模式中点击 DRS 按钮可以开合上翼片。'],
+  ['diffuser','扩散器','后翼背面的字样、排气口、雨灯和底板通道。'],
+  ['cockpit','驾驶舱','按 C 进入驾驶舱，按住 Q 或 E 向左右观察。'],
+  ['racing','赛道驾驶','按 O 观看自动驾驶，方向盘显示实时挡位和能量。'],
+  ['wing-studio','前翼 · 摄影棚','实际游戏画面。发车前按 G 查看前翼，按 L 切换摄影棚灯光，按 H 隐藏操作栏。'],
+  ['wing-track','前翼 · 赛道','同一辆车，同一机位。赛道的天空与周围景物倒映在树脂涂层上。'],
+  ['launch-game','整车 · 摄影棚','游戏中从前翼视角按一次 C 查看左前方，拖动鼠标可以绕车旋转。'],
+  ['launch-front','正面 · 摄影棚','游戏中从前翼视角按两次 C 查看整车正面。按 L 切换到赛道上相同的角度。']]],
+ ['材质贴图','MATERIALS',[
+  ['Body_L','左侧车身','上半部分对应发动机盖，下半部分沿左侧箱展开。'],
+  ['Body_R','右侧车身','右侧独立绘制了赞助商文字、车号和小型标识。'],
+  ['Nose','鼻锥','纵向展开的鼻锥顶面与两侧图案，颜色原图宽 6144 像素。'],
+  ['Markings','翼面与标识','包含尾翼、导流片、轮罩、端板和方向盘按键。'],
+  ['Carbon','碳纤维','斜纹纤维的交错方向通过法线与粗糙度表现。'],
+  ['Slick','轮胎胎面','胎面磨痕、细小孔隙与沿滚动方向的条纹。'],
+  ['Sidewall','轮胎侧壁','黄色中性胎标线、模具刻字及胎圈。'],
+  ['Glove1','赛车手套','手背、掌心、指节和腕口的分区。'],
+  ['Nomex1','赛车服','衣袖、缝线和印字。'],
+  ['Microfibre','方向盘握把','可平铺的微纤维握把表面。'],
+  ['FrontWing','前翼','4096 × 4096 颜色贴图。上半部分对应 Red 和 Bull，下半部分对应左右两组 BYBIT，法线和粗糙度独立记录编织方向。']]],
+ ['赛道追拍','TRACKSIDE',[
+  ['pass','林间直道','七挡，227 km/h。游戏中的追拍相机跟随赛车，保留车轮和路旁景物的运动模糊。'],
+  ['water','路面倒影','七挡，247 km/h。左侧车身和前翼倒映在积水中。'],
+  ['profile-speed','左侧追拍','六挡，183 km/h。左侧箱、发动机盖和轮胎在阳光下的效果。'],
+  ['bend','弯道入口','三挡，114 km/h。左前方视角下的鼻锥、轮胎和湿滑路面。'],
+  ['low','低速弯道','二挡，98 km/h。可以放大查看公牛图案及侧箱底部的标识。'],
+  ['away','右后方追拍','二挡，100 km/h。观察尾翼背面与端板的涂装。'],
+  ['right-speed','右侧追拍','四挡，162 km/h。侧箱下切面与底板边缘的反光。'],
+  ['exit','路肩旁','四挡，167 km/h。后轮、扩散器、尾翼和车尾灯光。'],
+  ['green','林间弯道','五挡，215 km/h。左前方的低角度跟随镜头。']]]
+];
+const labels=['颜色','法线','粗糙度','金属度','合并图'];
+const stage=$('stage'),art=$('art'),list=$('list');
+let mode=0,part=0,map=0,zoom=1,left=0,topY=0,ready=false,drag=null;
+const pad=n=>String(n).padStart(2,'0');
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+function button(text,selected,fn){
+ const b=document.createElement('button');b.type='button';b.textContent=text;
+ b.setAttribute('aria-pressed',selected?'true':'false');b.onclick=fn;return b
+}
+function draw(){
+ if(!ready)return;
+ const w=art.naturalWidth*zoom,h=art.naturalHeight*zoom,W=stage.clientWidth,H=stage.clientHeight;
+ left=w<=W?(W-w)/2:clamp(left,W-w,0);
+ topY=h<=H?(H-h)/2:clamp(topY,H-h,0);
+ art.style.transform='translate('+left+'px,'+topY+'px) scale('+zoom+')';
+ $('factor').value=(zoom*100).toFixed(zoom<.1?1:0)+'%';
+ stage.style.cursor=drag?'grabbing':w>W+1||h>H+1?'grab':'zoom-in';
+ $('minus').disabled=zoom<=fitScale()+.0001;$('plus').disabled=zoom>=8;
+}
+function fitScale(){return Math.min(stage.clientWidth/art.naturalWidth,stage.clientHeight/art.naturalHeight,1)}
+function scaleAt(v,x=stage.clientWidth/2,y=stage.clientHeight/2){
+ if(!ready)return;
+ const next=clamp(v,fitScale(),8),k=next/zoom;
+ left=x-(x-left)*k;topY=y-(y-topY)*k;zoom=next;draw()
+}
+function fit(){if(ready){zoom=fitScale();left=0;topY=0;draw()}}
+new ResizeObserver(fit).observe(stage);
+$('plus').onclick=()=>scaleAt(zoom*1.5);$('minus').onclick=()=>scaleAt(zoom/1.5);
+$('fit').onclick=fit;$('one').onclick=()=>scaleAt(1);
+stage.onwheel=e=>{
+ e.preventDefault();const r=stage.getBoundingClientRect();scaleAt(zoom*Math.exp(clamp(-e.deltaY*(e.deltaMode?.06:.0026),-.45,.45)),e.clientX-r.left,e.clientY-r.top)
+};
+stage.ondblclick=e=>{
+ const r=stage.getBoundingClientRect();if(zoom>fitScale()+.001)fit();else scaleAt(Math.max(1,zoom*2),e.clientX-r.left,e.clientY-r.top)
+};
+stage.onpointerdown=e=>{
+ if(!ready||e.button!==0||drag)return;
+ drag=[e.pointerId,e.clientX-left,e.clientY-topY];stage.setPointerCapture(e.pointerId);draw()
+};
+stage.onpointermove=e=>{
+ if(!drag||e.pointerId!==drag[0])return;
+ left=e.clientX-drag[1];topY=e.clientY-drag[2];draw()
+};
+stage.onlostpointercapture=()=>{drag=null;draw()};
+function show(newMode,newPart,newMap=0,record=true){
+ const same=mode===newMode&&part===newPart&&ready;
+ const prev=same?[zoom*art.naturalWidth,left,topY]:null;
+ const scroll=mode===newMode?list.scrollTop:0;
+ mode=newMode;part=newPart;map=newMap;
+ const [,name,items]=pages[mode], [file,title,description]=items[part],mr=mode===2&&['Body_L','Body_R','Nose','Markings','FrontWing'].includes(file);
+ if(mode!==2||(!mr&&map>2))map=0;
+ const base=mode===2?'textures/'+file+(['','_N',mr?'_MR':'_R','_MR','_MR'][map])+'.png':'previews/'+file+(mode?'.jpg':'.png');
+ $('category').textContent=name;$('sequence').textContent=pad(part+1)+' / '+pad(items.length);
+ $('title').textContent=title;
+ $('detail').textContent=mr&&map>1?['','','读取合并贴图的绿色通道。数值越高，反光越柔和。','读取合并贴图的蓝色通道。数值越高，金属感越强。','绿色通道保存粗糙度，蓝色通道保存金属度。'][map]:description;
+ $('raw').href=base;$('raw').textContent=mr&&(map===2||map===3)?'打开合并图 ↗':'打开原图 ↗';
+ $('tabs').replaceChildren(...pages.map(([title],i)=>button(title,i===mode,()=>show(i,0))));
+ $('channels').replaceChildren(...labels.slice(0,mode===2?(mr?5:3):0).map((t,i)=>button(t,i===map,()=>show(mode,part,i))));
+ list.replaceChildren(...items.map(([id,caption],i)=>{
+  const b=button('',i===part,()=>show(mode,i,map));
+  const n=document.createElement('i');n.textContent=pad(i+1);b.append(n);
+  if(mode!==2){const thumb=new Image();thumb.src='previews/'+id+(mode?'.jpg':'.png');thumb.alt='';thumb.loading='lazy';b.append(thumb)}
+  b.append(document.createTextNode(caption));return b
+ }));
+ list.scrollTop=scroll;const chosen=list.children[part];
+ if(list.scrollHeight>list.clientHeight){
+  const r=chosen.getBoundingClientRect(),q=list.getBoundingClientRect();
+  if(r.bottom>q.bottom)list.scrollTop+=r.bottom-q.bottom;
+  if(r.top<q.top)list.scrollTop+=r.top-q.top;
+ }
+ if(record){try{history.replaceState(null,'','#'+[mode,part,map].join('-'))}catch{}}
+ ready=false;drag=null;stage.classList.add('busy');$('status').textContent='正在读取原图';$('size').textContent='';
+ art.alt=title+(mode===2?' · '+labels[map]:'');
+ art.style.filter=mr&&(map===2||map===3)?'url(#'+(map===2?'rough':'metal')+')':'none';
+ art.onload=()=>{
+  ready=true;stage.classList.remove('busy');$('status').textContent='';
+  $('size').textContent=base.split('/').pop()+'  ·  '+art.naturalWidth+' × '+art.naturalHeight;
+  if(prev){zoom=clamp(prev[0]/art.naturalWidth,fitScale(),8);left=prev[1];topY=prev[2];draw()}else fit()
+ };
+ art.onerror=()=>{$('status').textContent='无法读取 '+base};
+ art.src=base;
+}
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault();const n=pages[mode][2].length;show(mode,(part+(e.key==='ArrowLeft'?-1:1)+n)%n,map)
+ }else if(e.key==='0'||e.key==='Escape')fit();
+ else if(e.key==='1')scaleAt(1);else if(e.key==='+'||e.key==='=')scaleAt(zoom*1.5);else if(e.key==='-')scaleAt(zoom/1.5)
+});
+function route(){
+ const [m,p,k]=location.hash.slice(1).split('-').map(Number);
+ if(Number.isInteger(m)&&Number.isInteger(p)&&Number.isInteger(k)&&k>=0&&k<5&&pages[m]?.[2][p])show(m,p,k,false);
+ else show(0,0,0,false)
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>

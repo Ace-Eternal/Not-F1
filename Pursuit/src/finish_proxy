@@ -1,0 +1,16 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+if [[ -n "$1" ]]; then
+ .venv/bin/python - "$1" <<'PY'
+import select,sys
+pid=int(sys.argv[1])
+ev=select.kevent(pid,filter=select.KQ_FILTER_PROC,flags=select.KQ_EV_ADD|select.KQ_EV_ONESHOT,fflags=select.KQ_NOTE_EXIT)
+try:select.kqueue().control([ev],1)
+except ProcessLookupError:pass
+PY
+fi
+src/remainder
+.venv/bin/python src/preview.py > logs/master.log 2>&1
+.venv/bin/python src/validate.py >logs/validate.log 2>&1
+cat logs/validate.log

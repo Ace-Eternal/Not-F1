@@ -1,0 +1,220 @@
+Hero  0.000  0.000  0.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000  6
+Aurora Serra  0.000  0.000  0.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Hero 25
+Prancha  0.017 -0.392  1.602  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Aurora Serra 6
+Serra • helmet and collar  0.000  0.000  0.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Aurora Serra 4
+Serra / interior  0.000  0.000  0.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Aurora Serra 18
+Steering column -0.361  0.394  0.928  0.980 -0.201  0.000  0.000  1.000  1.000  1.000 Serra / interior 3
+Wheel -0.361  0.394  0.928  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Steering column 6
+Suit / knee panels and outside braid  0.000  0.000  0.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Serra / interior 5
+Centre console  0.000  0.000  0.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Serra / interior 5
+Gear lever -0.038  0.131  0.485  0.990 -0.108 -0.092  0.010  1.000  1.000  1.000 Serra / interior 4
+Left glove -0.526  0.410  0.965  0.973 -0.199  0.118 -0.024  1.000  1.000  1.000 Serra / interior 1
+Upper arm -0.533 -0.074  0.943  0.510 -0.838 -0.195  0.000  1.000  1.000  0.918 Serra / interior 4
+Forearm -0.586  0.155  0.814  0.906 -0.409  0.109  0.000  1.000  1.000  0.936 Serra / interior 7
+Right glove -0.196  0.410  0.965  0.973 -0.199 -0.118  0.024  1.000  1.000  1.000 Serra / interior 1
+Upper arm.001 -0.189 -0.074  0.943  0.510 -0.838  0.195  0.000  1.000  1.000  0.918 Serra / interior 4
+Forearm.001 -0.136  0.155  0.814  0.906 -0.409 -0.109  0.000  1.000  1.000  0.936 Serra / interior 7
+Instrument cluster -0.361  0.506  0.968  0.989 -0.147  0.000  0.000  1.000  1.000  1.000 Serra / interior 14
+Needle km/h -0.416  0.475  0.977  0.390  0.000 -0.921  0.000  1.000  1.000  1.000 Instrument cluster 3
+Needle ×1000 rpm -0.306  0.475  0.977  0.625  0.000 -0.780  0.000  1.000  1.000  1.000 Instrument cluster 3
+Needle TEMP °C -0.509  0.475  0.976  0.973  0.000  0.232  0.000  1.000  1.000  1.000 Instrument cluster 3
+Needle OIL bar -0.213  0.475  0.976  0.850  0.000 -0.528  0.000  1.000  1.000  1.000 Instrument cluster 3
+Chronometer  0.084  0.532  0.899  0.989 -0.094  0.011 -0.117  1.000  1.000  1.000 Serra / interior 5
+Vents and trim / Serra  0.000  0.000  0.000  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Serra / interior 6
+Interior mirror -0.057  0.569  1.310  0.992  0.043 -0.005 -0.116  1.000  1.000  1.000 Serra / interior 2
+Door mirror -1 -0.906  0.628  1.007  0.995 -0.027 -0.002  0.091  1.000  1.000  1.000 Serra / interior 2
+Door mirror 1  0.906  0.628  1.007  0.995 -0.027  0.002 -0.091  1.000  1.000  1.000 Serra / interior 2
+Node_145 -0.714  1.180  0.294  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Hero 1
+SpinFL -0.714  1.180  0.294  1.000  0.000  0.000  0.000 -1.000  1.000  1.000 Node_145 6
+Node_153  0.714  1.180  0.294  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Hero 1
+SpinFR  0.714  1.180  0.294  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Node_153 6
+Node_161 -0.714 -1.180  0.294  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Hero 1
+SpinRL -0.714 -1.180  0.294  1.000  0.000  0.000  0.000 -1.000  1.000  1.000 Node_161 6
+Node_169  0.714 -1.180  0.294  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Hero 1
+SpinRR  0.714 -1.180  0.294  1.000  0.000  0.000  0.000  1.000  1.000  1.000 Node_169 6
+Mesh Mesh_0  0.017 -0.392  1.675  0.651  2.536  0.213 Prancha MeshPhysicalMaterial ed4217 6824
+Mesh Mesh_1  0.017 -0.389  1.626  0.553  2.490  0.117 Prancha MeshPhysicalMaterial f3e9cf 1008
+Mesh Mesh_2  0.017 -0.392  1.693  0.658  2.535  0.190 Prancha MeshStandardMaterial a3160b 2752
+Mesh Mesh_3  0.017 -0.498  1.579  0.591  1.291  0.142 Prancha MeshStandardMaterial 141414 704
+Mesh Mesh_4  0.017 -0.498  1.577  0.595  1.296  0.037 Prancha MeshStandardMaterial bdbdb6 432
+Mesh Mesh_5  0.017 -0.771  1.638  0.163  0.163  0.000 Prancha MeshStandardMaterial ffffff 2
+Mesh Mesh_6 -0.367  0.015  0.919  0.428  0.242  0.472 Serra • helmet and collar MeshStandardMaterial 18191b 396
+Mesh Mesh_7 -0.367  0.070  1.140  0.256  0.290  0.298 Serra • helmet and collar MeshPhysicalMaterial f3e9cf 396
+Mesh Mesh_8 -0.367  0.125  1.144  0.252  0.223  0.146 Serra • helmet and collar MeshStandardMaterial 414346 396
+Mesh Mesh_9 -0.367  0.069  1.109  0.264  0.264  0.015 Serra • helmet and collar MeshStandardMaterial a3160b 320
+Mesh Mesh_10 -0.000  0.051  0.790  1.389  3.709  1.281 Aurora Serra MeshStandardMaterial 08090a 2180
+Mesh Mesh_11  0.000  0.020  0.820  1.353  3.391  0.891 Aurora Serra MeshStandardMaterial 343638 2808
+Mesh Mesh_12 -0.000  0.053  0.778  1.641  3.595  1.265 Aurora Serra MeshStandardMaterial 18191b 5916
+Mesh Mesh_13  0.000  0.053  0.983  1.697  3.698  1.702 Aurora Serra MeshStandardMaterial 414346 3748
+Mesh Mesh_14 -0.000  0.063  0.873  1.684  3.681  1.368 Aurora Serra MeshStandardMaterial 141414 17172
+Mesh Mesh_15  0.000  0.041  0.834  1.660  3.545  1.235 Aurora Serra MeshPhysicalMaterial efe6d2 20178
+Mesh Mesh_16 -0.000  0.063  0.887  1.986  3.681  1.371 Aurora Serra MeshStandardMaterial 28292a 7328
+Mesh Mesh_17  0.000  0.063  0.549  1.677  3.686  0.295 Aurora Serra MeshStandardMaterial a3160b 272
+Mesh Mesh_18  0.000  0.037  0.531  1.683  3.678  0.600 Aurora Serra MeshStandardMaterial ededed 680
+Mesh Mesh_19  0.000 -0.403  1.128  1.572  2.637  0.457 Aurora Serra Window glass 2376
+Mesh Mesh_20  0.000  0.047  0.689  1.663  3.589  0.320 Aurora Serra MeshPhysicalMaterial ffffff 1248
+Mesh Mesh_21 -0.000 -1.651  1.127  1.391  0.148  0.455 Aurora Serra MeshBasicMaterial ffffff 1144
+Mesh Mesh_22 -0.546 -1.620  1.229  0.135  0.028  0.089 Aurora Serra MeshStandardMaterial ffffff.001 2
+Mesh Mesh_23  0.000 -1.671  0.994  1.622  0.154  0.652 Aurora Serra MeshPhysicalMaterial ffffff.001 540
+Mesh Mesh_24 -0.000 -0.803  1.002  1.344  1.875  0.977 Aurora Serra MeshStandardMaterial bdbdb6 268
+Mesh Mesh_25  0.000  0.086  0.456  0.449  3.657  0.414 Aurora Serra MeshStandardMaterial ffffff.002 4
+Mesh Mesh_26  0.000 -1.745  0.652  1.312  0.015  0.096 Aurora Serra MeshPhysicalMaterial ffffff.002 432
+Mesh Mesh_27 -0.403 -1.732  0.728  0.211  0.004  0.044 Aurora Serra MeshStandardMaterial ffffff.003 2
+Mesh Mesh_28  0.403 -1.732  0.728  0.211  0.004  0.044 Aurora Serra MeshStandardMaterial ffffff.004 2
+Mesh Mesh_29 -0.000  0.072  0.700  0.121  3.612  0.253 Aurora Serra MeshStandardMaterial ffffff.005 4
+Mesh Mesh_30  0.000 -1.716  0.516  1.622  0.130  0.293 Aurora Serra MeshPhysicalMaterial ffffff.003 1080
+Mesh Mesh_31 -0.000  1.850  0.487  1.402  0.115  0.377 Aurora Serra MeshPhysicalMaterial ffffff.004 432
+Mesh Wheel leather -0.361  0.386  0.932  0.372  0.049  0.372 Wheel Wheel leather 2508
+Mesh Natural stitch -0.361  0.378  0.935  0.323  0.015  0.323 Wheel Natural stitch 4752
+Mesh Laminated trim -0.361  0.385  0.906  0.308  0.033  0.053 Wheel Laminated trim 588
+Mesh Neoprene -0.361  0.361  0.922  0.263  0.031  0.066 Wheel Neoprene 792
+Mesh Brushed aluminium -0.361  0.346  0.929  0.055  0.003  0.055 Wheel Brushed aluminium 1040
+Mesh Horn badge -0.361  0.346  0.929  0.050  0.000  0.050 Wheel Horn badge 56
+Mesh Black anodised alloy -0.361  0.472  0.895  0.090  0.090  0.171 Steering column Black anodised alloy 156
+Mesh Neoprene.001 -0.361  0.434  0.911  0.114  0.114  0.051 Steering column Neoprene 184
+Mesh Quilted sleeve -0.361  0.313  0.600  0.372  0.685  0.360 Suit / knee panels and outside braid Quilted sleeve 10248
+Mesh Suede palm -0.360  0.375  0.744  0.352  0.184  0.077 Suit / knee panels and outside braid Suede palm 1292
+Mesh Gauntlet piping -0.360  0.306  0.645  0.352  0.656  0.278 Suit / knee panels and outside braid Gauntlet piping 2588
+Mesh Natural stitch.001 -0.360  0.307  0.626  0.354  0.656  0.244 Suit / knee panels and outside braid Natural stitch 1176
+Mesh Neoprene.002 -0.361  0.646  0.472  0.315  0.223  0.143 Suit / knee panels and outside braid Neoprene 1344
+Mesh Neoprene.003 -0.005 -0.088  0.559  0.239  0.800  0.305 Centre console Neoprene 6140
+Mesh Laminated trim.001  0.008  0.025  0.581  0.231  0.890  0.304 Centre console Laminated trim 2976
+Mesh Black anodised alloy.001 -0.011  0.164  0.601  0.197  0.238  0.200 Centre console Black anodised alloy 2088
+Mesh Brushed aluminium.001 -0.000  0.139  0.635  0.194  0.226  0.117 Centre console Brushed aluminium 1032
+Mesh Natural stitch.002 -0.003  0.265  0.644  0.165  0.033  0.094 Centre console Natural stitch 636
+Mesh Black anodised alloy.002 -0.049  0.144  0.544  0.019  0.019  0.124 Gear lever Black anodised alloy 80
+Mesh Wheel leather.001 -0.062  0.158  0.609  0.052  0.052  0.050 Gear lever Wheel leather 672
+Mesh Brushed aluminium.002 -0.065  0.163  0.628  0.034  0.034  0.002 Gear lever Brushed aluminium 560
+Mesh H-pattern -0.066  0.164  0.633  0.031  0.031  0.000 Gear lever H-pattern 32
+Mesh Racing glove / serra -0.524  0.392  0.966  0.095  0.111  0.098 Left glove Racing glove / serra 29656
+Mesh Quilted sleeve.001 -0.552  0.006  0.898  0.141  0.135  0.349 Upper arm Quilted sleeve 7200
+Mesh Suede palm.001 -0.560  0.041  0.879  0.140  0.132  0.268 Upper arm Suede palm 2028
+Mesh Gauntlet piping.001 -0.544 -0.023  0.914  0.133  0.128  0.006 Upper arm Gauntlet piping 360
+Mesh Fireproof twill -0.547 -0.018  0.911  0.133  0.128  0.006 Upper arm Fireproof twill 360
+Mesh Quilted sleeve.002 -0.565  0.232  0.881  0.113  0.110  0.289 Forearm Quilted sleeve 8088
+Mesh Natural stitch.003 -0.560  0.247  0.894  0.111  0.095  0.249 Forearm Natural stitch 2128
+Mesh Gauntlet piping.002 -0.562  0.247  0.894  0.120  0.111  0.249 Forearm Gauntlet piping 3288
+Mesh Suede palm.002 -0.560  0.254  0.899  0.119  0.108  0.248 Forearm Suede palm 4548
+Mesh Glove facing -0.556  0.269  0.913  0.121  0.108  0.008 Forearm Glove facing 1008
+Mesh Neoprene.004 -0.541  0.327  0.963  0.104  0.094  0.032 Forearm Neoprene 1456
+Mesh Embroidered patch -0.550  0.292  0.933  0.049  0.105  0.022 Forearm Embroidered patch 768
+Mesh Racing glove / serra.001 -0.198  0.392  0.966  0.095  0.111  0.098 Right glove Racing glove / serra 29656
+Mesh Quilted sleeve.003 -0.170  0.006  0.898  0.141  0.135  0.349 Upper arm.001 Quilted sleeve 7200
+Mesh Suede palm.003 -0.162  0.041  0.879  0.140  0.132  0.268 Upper arm.001 Suede palm 2028
+Mesh Gauntlet piping.003 -0.177 -0.023  0.914  0.133  0.128  0.006 Upper arm.001 Gauntlet piping 360
+Mesh Fireproof twill.001 -0.176 -0.017  0.911  0.134  0.128  0.006 Upper arm.001 Fireproof twill 360
+Mesh Quilted sleeve.004 -0.156  0.232  0.881  0.113  0.109  0.289 Forearm.001 Quilted sleeve 8088
+Mesh Natural stitch.004 -0.160  0.247  0.894  0.109  0.095  0.249 Forearm.001 Natural stitch 2128
+Mesh Gauntlet piping.004 -0.161  0.247  0.894  0.119  0.112  0.249 Forearm.001 Gauntlet piping 3288
+Mesh Suede palm.004 -0.162  0.253  0.900  0.118  0.109  0.248 Forearm.001 Suede palm 4548
+Mesh Glove facing.001 -0.166  0.269  0.913  0.121  0.108  0.008 Forearm.001 Glove facing 1008
+Mesh Neoprene.005 -0.182  0.327  0.963  0.104  0.094  0.032 Forearm.001 Neoprene 1456
+Mesh Embroidered patch.001 -0.172  0.292  0.933  0.049  0.106  0.022 Forearm.001 Embroidered patch 768
+Mesh Mesh_78 -0.426  0.472  0.968  0.003  0.002  0.048 Needle km/h MeshBasicMaterial fa4d1d 12
+Mesh Black anodised alloy.003 -0.416  0.474  0.978  0.013  0.013  0.005 Needle km/h Black anodised alloy 72
+Mesh Brushed aluminium.003 -0.416  0.472  0.978  0.006  0.006  0.001 Needle km/h Brushed aluminium 64
+Mesh Mesh_81 -0.320  0.474  0.974  0.003  0.002  0.048 Needle ×1000 rpm MeshBasicMaterial fa4d1d 12
+Mesh Black anodised alloy.004 -0.306  0.474  0.978  0.013  0.013  0.005 Needle ×1000 rpm Black anodised alloy 72
+Mesh Brushed aluminium.004 -0.306  0.472  0.978  0.006  0.006  0.001 Needle ×1000 rpm Brushed aluminium 64
+Mesh Mesh_84 -0.504  0.478  0.985  0.002  0.002  0.034 Needle TEMP °C MeshBasicMaterial fa4d1d 12
+Mesh Black anodised alloy.005 -0.509  0.474  0.977  0.009  0.009  0.005 Needle TEMP °C Black anodised alloy 72
+Mesh Brushed aluminium.005 -0.509  0.472  0.977  0.005  0.005  0.001 Needle TEMP °C Brushed aluminium 64
+Mesh Mesh_87 -0.222  0.476  0.981  0.002  0.002  0.034 Needle OIL bar MeshBasicMaterial fa4d1d 12
+Mesh Black anodised alloy.006 -0.213  0.474  0.977  0.009  0.009  0.005 Needle OIL bar Black anodised alloy 72
+Mesh Brushed aluminium.006 -0.213  0.472  0.977  0.005  0.005  0.001 Needle OIL bar Brushed aluminium 64
+Mesh Textured vinyl -0.361  0.551  0.942  0.449  0.196  0.169 Instrument cluster Textured vinyl 1176
+Mesh Neoprene.006 -0.361  0.499  0.967  0.412  0.023  0.128 Instrument cluster Neoprene 588
+Mesh Instrument shadow -0.361  0.494  0.969  0.385  0.017  0.115 Instrument cluster Instrument shadow 588
+Mesh Natural stitch.005 -0.361  0.477  1.013  0.407  0.013  0.074 Instrument cluster Natural stitch 672
+Mesh Black anodised alloy.007 -0.361  0.483  0.975  0.372  0.016  0.101 Instrument cluster Black anodised alloy 6000
+Mesh km/h dial -0.416  0.478  0.976  0.088  0.000  0.088 Instrument cluster km/h dial 66
+Mesh ×1000 rpm dial -0.306  0.478  0.976  0.088  0.000  0.088 Instrument cluster ×1000 rpm dial 66
+Mesh TEMP °C dial -0.509  0.478  0.976  0.064  0.000  0.064 Instrument cluster TEMP °C dial 66
+Mesh OIL bar dial -0.213  0.478  0.976  0.064  0.000  0.064 Instrument cluster OIL bar dial 66
+Mesh Brushed aluminium.007 -0.361  0.484  0.974  0.370  0.004  0.098 Instrument cluster Brushed aluminium 192
+Mesh Neoprene.007  0.087  0.543  0.897  0.190  0.051  0.069 Chronometer Neoprene 588
+Mesh Black anodised alloy.008  0.081  0.519  0.902  0.177  0.008  0.056 Chronometer Black anodised alloy 300
+Mesh LCD / speed and gear  0.080  0.514  0.903  0.164  0.000  0.049 Chronometer LCD / speed and gear 2
+Mesh Brushed aluminium.008 -0.006  0.535  0.902  0.005  0.005  0.003 Chronometer Brushed aluminium 32
+Mesh Brushed aluminium.009  0.165  0.494  0.902  0.005  0.005  0.003 Chronometer Brushed aluminium 32
+Mesh Textured vinyl.001  0.000  0.610  1.109  1.559  0.591  0.701 Vents and trim / Serra Textured vinyl 3204
+Mesh Neoprene.008 -0.206  0.369  0.799  1.005  0.015  0.066 Vents and trim / Serra Neoprene 600
+Mesh Laminated trim.002 -0.206  0.358  0.799  0.992  0.014  0.054 Vents and trim / Serra Laminated trim 3000
+Mesh Black anodised alloy.009  0.000  0.596  1.101  1.455  0.558  0.663 Vents and trim / Serra Black anodised alloy 2008
+Mesh Brushed aluminium.010 -0.216  0.348  0.804  0.913  0.009  0.008 Vents and trim / Serra Brushed aluminium 600
+Mesh Instrument shadow.001  0.000  0.746  0.858  0.865  0.043  0.005 Vents and trim / Serra Instrument shadow 12000
+Mesh Neoprene.009 -0.054  0.581  1.311  0.249  0.021  0.076 Interior mirror Neoprene 588
+Mesh Mesh_112 -0.057  0.567  1.310  0.235  0.000  0.062 Interior mirror MeshBasicMaterial e4eeed 98
+Mesh Neoprene.010 -0.057  0.538  1.356  0.016  0.136  0.100 Serra / interior Neoprene 216
+Mesh Black anodised alloy.010 -0.057  0.488  1.396  0.070  0.042  0.035 Serra / interior Black anodised alloy 300
+Mesh Neoprene.011 -0.908  0.640  1.006  0.165  0.021  0.089 Door mirror -1 Neoprene 588
+Mesh Mesh_116 -0.906  0.626  1.007  0.151  0.000  0.075 Door mirror -1 MeshBasicMaterial e4eeed.001 98
+Mesh Neoprene.012  0.908  0.640  1.006  0.165  0.021  0.089 Door mirror 1 Neoprene 588
+Mesh Mesh_118  0.906  0.626  1.007  0.151  0.000  0.075 Door mirror 1 MeshBasicMaterial e4eeed.002 98
+Mesh Mesh_119 -0.714  1.180  0.294  0.174  0.586  0.586 SpinFL MeshStandardMaterial 1c1d1e 968
+Mesh Mesh_120 -0.808  1.180  0.294  0.019  0.536  0.533 SpinFL MeshStandardMaterial 18191b 1092
+Mesh Mesh_121 -0.714  1.180  0.294  0.158  0.590  0.590 SpinFL MeshStandardMaterial 08090a 1832
+Mesh Mesh_122 -0.734  1.180  0.294  0.150  0.348  0.348 SpinFL MeshStandardMaterial 414346 436
+Mesh Mesh_123 -0.772  1.180  0.294  0.057  0.368  0.368 SpinFL MeshStandardMaterial bdbdb6 1892
+Mesh Mesh_124 -0.802  1.180  0.294  0.016  0.361  0.360 SpinFL MeshStandardMaterial ededed 516
+Mesh Mesh_119.001  0.714  1.180  0.294  0.174  0.586  0.586 SpinFR MeshStandardMaterial 1c1d1e 968
+Mesh Mesh_120.001  0.808  1.180  0.294  0.019  0.536  0.533 SpinFR MeshStandardMaterial 18191b 1092
+Mesh Mesh_121.001  0.714  1.180  0.294  0.158  0.590  0.590 SpinFR MeshStandardMaterial 08090a 1832
+Mesh Mesh_122.001  0.734  1.180  0.294  0.150  0.348  0.348 SpinFR MeshStandardMaterial 414346 436
+Mesh Mesh_123.001  0.772  1.180  0.294  0.057  0.368  0.368 SpinFR MeshStandardMaterial bdbdb6 1892
+Mesh Mesh_124.001  0.802  1.180  0.294  0.016  0.361  0.360 SpinFR MeshStandardMaterial ededed 516
+Mesh Mesh_119.002 -0.714 -1.180  0.294  0.174  0.586  0.586 SpinRL MeshStandardMaterial 1c1d1e 968
+Mesh Mesh_120.002 -0.808 -1.180  0.294  0.019  0.536  0.533 SpinRL MeshStandardMaterial 18191b 1092
+Mesh Mesh_121.002 -0.714 -1.180  0.294  0.158  0.590  0.590 SpinRL MeshStandardMaterial 08090a 1832
+Mesh Mesh_122.002 -0.734 -1.180  0.294  0.150  0.348  0.348 SpinRL MeshStandardMaterial 414346 436
+Mesh Mesh_123.002 -0.772 -1.180  0.294  0.057  0.368  0.368 SpinRL MeshStandardMaterial bdbdb6 1892
+Mesh Mesh_124.002 -0.802 -1.180  0.294  0.016  0.361  0.360 SpinRL MeshStandardMaterial ededed 516
+Mesh Mesh_119.003  0.714 -1.180  0.294  0.174  0.586  0.586 SpinRR MeshStandardMaterial 1c1d1e 968
+Mesh Mesh_120.003  0.808 -1.180  0.294  0.019  0.536  0.533 SpinRR MeshStandardMaterial 18191b 1092
+Mesh Mesh_121.003  0.714 -1.180  0.294  0.158  0.590  0.590 SpinRR MeshStandardMaterial 08090a 1832
+Mesh Mesh_122.003  0.734 -1.180  0.294  0.150  0.348  0.348 SpinRR MeshStandardMaterial 414346 436
+Mesh Mesh_123.003  0.772 -1.180  0.294  0.057  0.368  0.368 SpinRR MeshStandardMaterial bdbdb6 1892
+Mesh Mesh_124.003  0.802 -1.180  0.294  0.016  0.361  0.360 SpinRR MeshStandardMaterial ededed 516
+Mesh Mesh_125  0.000  0.000  0.014  3.080  0.000  5.650 Hero MeshBasicMaterial ffffff.001 2
+Material Black anodised alloy  0.021  0.024  0.027  1.000 0.32 0.66 1.0
+Material Brushed aluminium  0.474  0.479  0.445  1.000 0.283 0.807 1.0
+Material Embroidered patch  0.800  0.800  0.800  1.000 0.726 0.0 1.0
+Material Fireproof twill  0.800  0.800  0.800  1.000 0.804 0.0 1.0
+Material Gauntlet piping  0.800  0.800  0.800  1.000 0.804 0.0 1.0
+Material Glove facing  0.800  0.800  0.800  1.000 0.804 0.0 1.0
+Material H-pattern  0.800  0.800  0.800  1.000 0.429 0.08 1.0
+Material Horn badge  0.800  0.800  0.800  1.000 0.293 0.237 1.0
+Material Instrument shadow  0.002  0.003  0.004  1.000 0.88 0.0 1.0
+Material Laminated trim  0.091  0.056  0.028  1.000 0.339 0.284 1.0
+Material MeshPhysicalMaterial ed4217  0.847  0.054  0.009  1.000 0.28 0.15 1.0
+Material MeshPhysicalMaterial efe6d2  0.863  0.791  0.644  1.000 0.255 0.15 1.0
+Material MeshPhysicalMaterial f3e9cf  0.896  0.815  0.624  1.000 0.27 0.15 1.0
+Material MeshPhysicalMaterial ffffff  0.800  0.800  0.800  1.000 0.22 0.17 1.0
+Material MeshPhysicalMaterial ffffff.001  0.800  0.800  0.800  1.000 0.22 0.17 1.0
+Material MeshPhysicalMaterial ffffff.002  0.800  0.800  0.800  1.000 0.22 0.17 1.0
+Material MeshPhysicalMaterial ffffff.003  0.800  0.800  0.800  1.000 0.22 0.17 1.0
+Material MeshPhysicalMaterial ffffff.004  0.800  0.800  0.800  1.000 0.22 0.17 1.0
+Material MeshStandardMaterial 08090a  0.002  0.003  0.003  1.000 0.82 0.0 1.0
+Material MeshStandardMaterial 141414  0.007  0.007  0.007  1.000 0.49 0.0 1.0
+Material MeshStandardMaterial 18191b  0.009  0.010  0.011  1.000 0.73 0.0 1.0
+Material MeshStandardMaterial 1c1d1e  0.012  0.012  0.013  1.000 0.79 0.02 1.0
+Material MeshStandardMaterial 28292a  0.021  0.022  0.023  1.000 0.608 0.05 1.0
+Material MeshStandardMaterial 343638  0.034  0.037  0.040  1.000 0.97 0.0 1.0
+Material MeshStandardMaterial 414346  0.053  0.056  0.061  1.000 0.44 0.6 1.0
+Material MeshStandardMaterial a3160b  0.366  0.008  0.003  1.000 0.26 0.24 1.0
+Material MeshStandardMaterial bdbdb6  0.509  0.509  0.468  1.000 0.286 0.72 1.0
+Material MeshStandardMaterial ededed  0.847  0.847  0.847  1.000 0.136 0.91 1.0
+Material MeshStandardMaterial ffffff  0.800  0.800  0.800  1.000 0.39 0.06 1.0
+Material MeshStandardMaterial ffffff.001  0.800  0.800  0.800  1.000 0.39 0.06 1.0
+Material MeshStandardMaterial ffffff.002  0.800  0.800  0.800  1.000 0.43 0.12 1.0
+Material MeshStandardMaterial ffffff.003  0.800  0.800  0.800  1.000 0.39 0.06 1.0
+Material MeshStandardMaterial ffffff.004  0.800  0.800  0.800  1.000 0.39 0.06 1.0
+Material MeshStandardMaterial ffffff.005  0.800  0.800  0.800  1.000 0.39 0.06 1.0
+Material Natural stitch  0.644  0.591  0.462  1.000 0.76 0.0 1.0
+Material Neoprene  0.005  0.006  0.008  1.000 0.69 0.0 1.0
+Material Quilted sleeve  0.800  0.800  0.800  1.000 0.804 0.0 1.0
+Material Racing glove / serra  0.800  0.800  0.800  1.000 0.5 0.0 1.0
+Material Suede palm  0.800  0.800  0.800  1.000 0.804 0.0 1.0
+Material Textured vinyl  0.800  0.800  0.800  1.000 0.804 0.0 1.0
+Material Wheel leather  0.033  0.032  0.027  1.000 0.652 0.045 1.0
+Material Window glass  0.030  0.053  0.054  1.000 0.116 0.23 0.55

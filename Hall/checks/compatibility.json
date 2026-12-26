@@ -1,0 +1,11 @@
+{
+  "photoFallback": "WebGL disabled, gallery, R26 #27 and deep link passed",
+  "touch": {
+    "start": "translate(0.000 -0.370) rotate(0.00)",
+    "moved": "translate(0.000 -2.980) rotate(0.00)",
+    "turned": "translate(0.000 -2.980) rotate(11.88)",
+    "low": true,
+    "focus": true,
+    "photo": true
+  }
+}

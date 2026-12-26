@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vale Dourado · 12 号工位</title>
+<style>
+:root{color-scheme:dark;--base:#0e1315;--card:#181f21;--line:#303a3b;--light:#f2f1eb;--muted:#a8b5b7;--gold:#ffc043;--green:#7ce2c6;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{background:var(--base);margin:0;color:var(--light);font:15px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--gold)}
+button{cursor:pointer;border:0;padding:0;background:none;color:inherit;font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header,main,footer{width:min(1450px,91vw);margin:auto}
+header,nav,.heading,footer,.actions,.stripe,.pager,.legend,.chapter{display:flex;align-items:center}
+header,footer,.heading{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line);gap:15px}
+.logo{font:italic 940 18px/1 Arial,sans-serif;letter-spacing:-.55px;display:flex;align-items:center;gap:10px}
+.logo i{display:inline-block;background:linear-gradient(90deg,#de4936 24%,transparent 24% 37%,#f4882e 37% 62%,transparent 62% 74%,#ffc043 74%);width:20px;height:16px;transform:skew(-24deg)}
+.logo small{color:var(--gold);font:italic bold 14px var(--mono)}
+nav{gap:26px;font-size:14px}
+nav a:last-child{color:var(--green)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) clamp(292px,25vw,364px);gap:clamp(24px,3.4vw,72px);padding:clamp(32px,4vw,65px) 0;align-items:center}
+h1,h2,p,figure{margin:0}
+.kicker,.technical,time,.location,.count{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.kicker{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.9px;line-height:1.3;color:var(--green)}
+.kicker i{background:currentColor;width:7px;height:7px;border-radius:50%}
+h1{font-size:clamp(31px,2.85vw,45px);letter-spacing:-1.2px;line-height:1.22;margin:14px 0}
+h1 em{font:italic 900 1.19em/.94 Arial,sans-serif;color:var(--gold)}
+.intro p{color:#c6d0d0;line-height:1.85;font-size:clamp(14px,1.04vw,16px)}
+kbd{display:inline-block;min-width:1.67em;text-align:center;border:1px solid #435053;border-bottom-width:2px;border-radius:4px;font:bold .88em/1.55 var(--mono);background:var(--card);color:#fff7df;margin-inline:2px}
+.actions{flex-wrap:wrap;gap:12px 24px;margin-top:22px}
+.primary{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 20px;background:var(--gold);color:#171717;border-radius:4px;font-weight:780}
+.primary:hover{background:#ffcf6b;color:#131512}
+.primary svg{width:19px}
+.secondary{color:#c4d0cf;font-size:13px;border-bottom:1px solid #647071}
+video,.split{display:block;width:100%;aspect-ratio:16/9;background:#060b0d;border-radius:6px}
+.chapters{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px}
+.chapter{justify-content:flex-start;gap:12px;padding:12px 3px 0;border-top:2px solid var(--line);font-weight:600;font-size:14px;text-align:left}
+time{font-weight:500;font-size:12px;color:var(--muted)}
+.chapter:is(:hover,[aria-current=true]){color:var(--gold);border-color:currentColor}
+.chapter[aria-current=true] time{color:inherit}
+.legend{margin-top:25px;padding-top:16px;border-top:1px solid var(--line);gap:8px 14px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.legend span{white-space:nowrap}
+#compare{scroll-margin-top:16px;border-top:1px solid var(--line);padding-top:33px}
+.heading{gap:17px;padding-bottom:18px}
+h2{font-size:clamp(23px,2.1vw,34px);line-height:1.32;margin-top:8px;letter-spacing:-.4px}
+.technical{color:var(--muted);font-size:12px;letter-spacing:1.3px}
+.pager{gap:15px}
+.pager button{height:39px;width:44px;background:var(--card);border-radius:4px;color:var(--light);font-size:22px;line-height:1}
+.pager button:hover{color:var(--gold)}
+.count{font-size:14px;color:#bcc9c8}
+.comparison{display:grid;grid-template-columns:minmax(0,1fr) clamp(259px,21vw,326px);align-items:start;gap:clamp(19px,2.5vw,40px)}
+.split{--cut:37%;position:relative;overflow:hidden;user-select:none;isolation:isolate}
+.split img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#after{clip-path:inset(0 0 0 var(--cut))}
+.split .tag{position:absolute;top:16px;border-radius:3px;background:#0b1215d9;padding:4px 12px;color:#fff;font-size:13px}
+.tag.old{left:16px}.tag.new{right:16px;color:var(--green)}
+.divider{position:absolute;top:0;bottom:0;width:2px;left:var(--cut);background:#fffeef;box-shadow:0 0 9px #15131375;transform:translateX(-1px)}
+.divider b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:100%;color:#131a1d;background:#fffdf4;display:grid;place-content:center;box-shadow:0 3px 14px #0004}
+.divider svg{width:24px}
+#cut{position:absolute;inset:0;cursor:ew-resize;width:100%;height:100%;margin:0;opacity:0;touch-action:pan-y}
+.split:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+#locations{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.location{min-width:0;position:relative;display:block;text-align:left;overflow:hidden;border-radius:4px;aspect-ratio:1.85;background:var(--card)}
+.location img{width:100%;height:100%;object-fit:cover;display:block;opacity:.72}
+.location span{position:absolute;inset:auto 0 0;display:block;font:600 13px/1.4 system-ui,sans-serif;padding:26px 9px 8px;background:linear-gradient(transparent,#091012ef);white-space:nowrap}
+.location:is(:hover,[aria-pressed=true]) img{opacity:1}
+.location[aria-pressed=true]::after{content:"";position:absolute;inset:0;border:2px solid var(--gold);border-radius:4px}
+.location[aria-pressed=true] span{color:var(--gold)}
+.stripe{justify-content:space-between;gap:12px;margin-top:15px}
+.stripe h3{font-size:19px;margin:0}
+.stripe a{color:var(--green);font-size:13px}
+#caption{color:var(--muted);margin-top:6px;font-size:14px}
+footer{padding:23px 0 37px;margin-top:45px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);gap:12px 24px;flex-wrap:wrap}
+footer a:first-child{margin-right:auto;color:var(--light)}
+@media(min-width:1500px){.location{aspect-ratio:1.65}}
+@media(max-width:1050px){.intro{grid-template-columns:minmax(0,1fr) 273px;gap:23px}.chapter{display:grid;gap:3px}.legend{margin-top:15px}.actions{gap:15px;margin-top:16px}.primary{gap:11px;padding:9px 13px}.comparison{display:block}#locations{margin-top:17px;grid-template-columns:repeat(6,1fr)}}
+@media(max-width:830px){
+ header{padding:18px 0}.logo{font-size:16px}.logo small{display:none}nav{gap:15px;font-size:13px}
+ .intro{display:flex;flex-direction:column;align-items:stretch;padding:27px 0 31px;gap:23px}.intro article{order:-1}h1{margin:10px 0}
+ .legend{padding-top:0;border:0}.chapter{display:flex;gap:9px;font-size:13px}
+ .heading{padding-bottom:15px}.pager{gap:9px}.pager button{width:37px;height:37px}.count{font-size:12px}
+ #locations{grid-template-columns:repeat(4,1fr)}.technical{font-size:10px;letter-spacing:.7px}
+}
+@media(max-width:565px){
+ .logo{font-size:14px;gap:6px}.logo i{width:15px;height:11px}nav{gap:13px}nav a:nth-child(2){display:none}nav a{font-size:12px}
+ h1{font-size:32px}.kicker{font-size:11px}.intro p{font-size:14px}.intro{gap:17px}
+ .chapter{display:grid;gap:4px;line-height:1.28;padding-top:8px}.chapters{margin-top:9px}.count{display:none}
+ .location span{padding:17px 6px 5px;font-size:12px}#locations{grid-template-columns:repeat(3,1fr);gap:6px}
+ .split .tag{top:9px;font-size:11px;padding:2px 8px}.tag.old{left:9px}.tag.new{right:9px}
+ .divider b{width:33px;height:33px}.stripe{margin-top:11px}.stripe h3{font-size:17px}
+ .technical{letter-spacing:0}footer{margin-top:29px}footer a:first-child{width:100%}
+}
+</style>
+<header>
+ <a class="logo" href="../index.html"><i></i>VALE DOURADO <small>1997</small></a>
+ <nav><a href="woodland.html">树林与轮胎</a><a href="#compare">赛道对比</a><a href="../RB20/livery.html">查看涂装</a><a href="../Play/RB20.html#rb20">正常发车 ↗</a></nav>
+</header>
+<main>
+ <section class="intro" aria-label="维修区进站练习">
+  <div>
+   <video id="film" controls playsinline preload="metadata" aria-label="红牛 RB20 驶入 12 号工位换胎并返回赛道的游戏实录" poster="previews/Box12-service.jpg" src="previews/RB20-pit.mp4"></video>
+   <div class="chapters" aria-label="播放片段">
+    <button class="chapter" data-t="0" aria-current="true"><time>00:00</time>驶入维修区</button>
+    <button class="chapter" data-t="12.7"><time>00:12</time>转入车库</button>
+    <button class="chapter" data-t="17.6"><time>00:17</time>停车换胎</button>
+    <button class="chapter" data-t="21.03"><time>00:21</time>绿灯放行</button>
+   </div>
+  </div>
+  <article>
+   <div class="kicker"><i></i>RB20 &nbsp;/&nbsp; PIT PRACTICE</div>
+   <h1>驶入 <em>12</em> 号工位</h1>
+   <p>按住 <kbd>W</kbd>，沿黄线进入右侧车库。停稳后，八名技师会在 3.4 秒内换好四个车轮。绿灯亮起后继续加速，沿出口标线向左并回赛道。</p>
+   <div class="actions">
+    <a class="primary" href="../Play/Pit.html">开始进站练习 <svg viewBox="0 0 22 16" aria-hidden="true"><path d="M1 8h19M13 1l7 7-7 7" stroke="currentColor" fill="none" stroke-width="2"/></svg></a>
+    <a class="secondary" href="../Play/RB20.zip" download>下载离线游戏 ↓</a>
+   </div>
+   <div class="legend"><span><kbd>A</kbd><kbd>D</kbd> 接管转向</span><span><kbd>S</kbd> 制动或倒车</span><span><kbd>C</kbd> 切换视角</span><span><kbd>B</kbd> 跑圈时预约进站</span></div>
+  </article>
+ </section>
+ <section id="compare" aria-label="同一机位的游戏画面对比">
+  <div class="heading">
+   <div><div class="technical">VALE DOURADO &nbsp; / &nbsp; 3.134 KM</div><h2>拖动对比赛道画面</h2></div>
+   <div class="pager"><span class="count" id="count"></span><button id="prev" aria-label="上一个机位">←</button><button id="next" aria-label="下一个机位">→</button></div>
+  </div>
+  <div class="comparison">
+   <figure>
+    <div class="split" id="split">
+     <img id="before" src="previews/compare/before-approach.jpg" alt="维修通道原来的卷帘门">
+     <img id="after" src="previews/compare/after-approach.jpg" alt="开放的 12 号工位">
+     <span class="tag old">原场景</span><span class="tag new">更新后</span>
+     <span class="divider"><b><svg viewBox="0 0 24 18" aria-hidden="true"><path d="M8 4L3 9l5 5m8-10 5 5-5 5" stroke="currentColor" stroke-width="2" fill="none"/></svg></b></span>
+     <input type="range" id="cut" min="0" max="100" value="37" aria-label="拖动查看原场景与更新后的画面">
+    </div>
+    <figcaption aria-live="polite"><div class="stripe"><h3 id="place"></h3><a id="full" href="previews/compare/after-approach.jpg">查看原图 ↗</a></div><p id="caption"></p></figcaption>
+   </figure>
+   <div id="locations" aria-label="选择机位"></div>
+  </div>
+ </section>
+</main>
+<footer>
+ <a href="../RB20/livery.html">RB20 车身与贴图 ↗</a>
+ <a href="previews/RB20-pit.mp4">进站录像</a><a href="../RB20/previews/RB20-onboard.mp4">RB20 完整一圈</a>
+ <a href="previews/W11-onboard.mp4">W11 完整一圈</a><a href="previews/Track-plan.png">赛道俯视图</a><a href="ValeDourado.blend">Blender 工程</a>
+</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const film=$('film'),chapters=Array.from(document.querySelectorAll('.chapter'));
+for(const button of chapters){
+ button.addEventListener('click',()=>{
+   film.currentTime=Number(button.dataset.t);
+   film.play().catch(()=>{if(film.error)location.href=film.src})
+ })
+}
+function markTime(){
+ const chapter=chapters.filter(item=>Number(item.dataset.t)<=film.currentTime+.01).pop();
+ for(const item of chapters)item.setAttribute('aria-current',String(item===chapter))
+}
+film.addEventListener('timeupdate',markTime);
+film.addEventListener('seeked',markTime);
+const shots=[
+ ['approach','12 号工位','沿着黄线右转，可以直接开进车库。停车框位于两排技师之间。'],
+ ['in2','进站分岔','在最后一个弯道后靠右，沿黄线通过 PIT IN 标牌。限速线在分隔墙的起点。'],
+ ['lane2','维修通道','黄线通往换胎工位。想直接通过维修区，可以沿着白色虚线左侧直行。'],
+ ['grid','发车直道','看台阴影下的行车线更干燥，路面两侧还留着积水和倒影。'],
+ ['hill','山坡弯道','坡上的树丛投下长短不同的阴影，透过树冠的阳光落在右边的草地上。'],
+ ['forest','林间路段','道路两侧的灌木填补了树干下方的空隙，远处的护栏仍然清晰。'],
+ ['town','林荫下坡','留意左侧救护车后方的林地，以及右侧树干和地面接触处的阴影。'],
+ ['valley','岩壁弯道','两侧岩壁增加了表面起伏和明暗变化，弯道外侧的积水映出广告牌。'],
+ ['lake','湖畔回头弯','沿着车轮轨迹的橡胶痕延伸到弯心。积水集中在行车线外侧。'],
+ ['dam','大桥方向','观察坡顶的积水边缘、粗糙的沥青和远处泛着雾气的山脊。'],
+ ['coast','林间拱架','树冠遮住部分阳光，横跨赛道的广告架在路面留下整片阴影。'],
+ ['finish','最后直道','逆光下的薄水层映出两侧树木。前方计时塔右侧就是维修区入口。']
+];
+const picker=$('locations'),cut=$('cut'),split=$('split');
+const path=(key,side)=>'previews/compare/'+side+'-'+key+'.jpg';
+let current=0,revision=0;
+function show(index){
+ current=(index+shots.length)%shots.length;
+ const [key,title,desc]=shots[current],seq=++revision;
+ [...picker.children].forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===current)));
+ $('count').textContent=String(current+1).padStart(2,'0')+' / '+shots.length;
+ const pair=['before','after'].map(id=>{const img=new Image();img.src=path(key,id);return img});
+ Promise.all(pair.map(img=>img.decode())).then(()=>{
+   if(seq!==revision)return;
+   $('before').src=pair[0].src;$('after').src=pair[1].src;
+   $('before').alt=title+'原场景';$('after').alt=title+'更新后的画面';
+   $('place').textContent=title;$('caption').textContent=desc;
+   $('full').href=pair[1].src;
+ }).catch(()=>{if(seq===revision)$('caption').textContent='未能读取画面，请检查 previews/compare 文件夹。'})
+}
+for(const [i,[key,label]] of shots.entries()){
+ const btn=document.createElement('button'),img=new Image(),text=document.createElement('span');
+ img.alt='';img.src=path(key,'after');img.loading='lazy';
+ text.textContent=label;btn.className='location';btn.append(img,text);
+ btn.addEventListener('click',()=>show(i));picker.append(btn)
+}
+$('prev').addEventListener('click',()=>show(current-1));
+$('next').addEventListener('click',()=>show(current+1));
+function reveal(){
+ split.style.setProperty('--cut',cut.value+'%');
+ document.querySelector('.tag.old').hidden=cut.valueAsNumber<18;
+ document.querySelector('.tag.new').hidden=cut.valueAsNumber>82;
+ cut.setAttribute('aria-valuetext','原场景 '+cut.value+'%，更新后 '+(100-cut.valueAsNumber)+'%')
+}
+cut.addEventListener('input',reveal);
+picker.addEventListener('keydown',e=>{
+ if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1));picker.children[current].focus()
+});
+show(0);reveal();
+</script>
+</html>

@@ -1,0 +1,112 @@
+{
+  "sf25_paints": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "sf25_decals2": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "sf25_decals": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "numbers": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      1024,
+      1024
+    ]
+  },
+  "sf25_details": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  },
+  "tyre_sides": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "sf25_wheel_hub": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  },
+  "tyre_tread": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "sf25_sw_decals": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  },
+  "sf25_generics": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "triangles": 968372,
+  "meshes": 2782,
+  "preserved": 195572,
+  "groups": {
+    "2": {
+      "source_faces": 6806,
+      "faces": 6806,
+      "max_position_error_m": 5.435943606357796e-08,
+      "printed_UV_checked": false
+    },
+    "0": {
+      "source_faces": 16649,
+      "faces": 16649,
+      "max_position_error_m": 5.435943606357796e-08,
+      "printed_UV_checked": false
+    },
+    "3": {
+      "source_faces": 8028,
+      "faces": 8028,
+      "max_position_error_m": 2.4557113675882647e-08,
+      "printed_UV_checked": false
+    },
+    "4": {
+      "source_faces": 76046,
+      "faces": 76046,
+      "max_position_error_m": 5.435943606357796e-08,
+      "printed_UV_checked": false
+    },
+    "1": {
+      "source_faces": 25998,
+      "faces": 25990,
+      "max_position_error_m": 5.435943606357796e-08,
+      "printed_UV_checked": false
+    },
+    "5": {
+      "source_faces": 49356,
+      "faces": 49356,
+      "max_position_error_m": 5.435943606357796e-08,
+      "printed_UV_checked": true
+    },
+    "17": {
+      "source_faces": 11911,
+      "faces": 11911,
+      "max_position_error_m": 5.435943606357796e-08,
+      "printed_UV_checked": true
+    },
+    "16": {
+      "source_faces": 176,
+      "faces": 176,
+      "max_position_error_m": 5.2452087118126656e-09,
+      "printed_UV_checked": false
+    },
+    "25": {
+      "source_faces": 84,
+      "faces": 84,
+      "max_position_error_m": 5.2452087118126656e-09,
+      "printed_UV_checked": false
+    },
+    "15": {
+      "source_faces": 204,
+      "faces": 204,
+      "max_position_error_m": 5.2452087118126656e-09,
+      "printed_UV_checked": true
+    },
+    "20": {
+      "source_faces": 322,
+      "faces": 322,
+      "max_position_error_m": 5.435943606357796e-08,
+      "printed_UV_checked": false
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name":"vale-dourado-exhibition",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "dependencies":{"three":"0.180.0","esbuild":"0.25.12","meshoptimizer":"0.25.0","sharp":"0.34.5","playwright":"1.59.1"}
+}

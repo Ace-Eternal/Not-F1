@@ -1,0 +1,101 @@
+{
+  "mercedes_paint": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "mercedes_paint2": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "mercedes_decals": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "mercedes_number_63": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      512
+    ],
+    "full": [
+      1024,
+      512
+    ]
+  },
+  "mercedes_detail": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  },
+  "mercedes_wheel_hub": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  },
+  "sidewall": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "tread_medium": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      4096,
+      4096
+    ]
+  },
+  "sw_decals": {
+    "max_position_uv_difference": 0.0,
+    "original": [
+      1024,
+      1024
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  }
+}

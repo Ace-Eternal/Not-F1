@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+for group in 'shutter escape hub visor' 'forest shoulder kerb pursuit';do
+ /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P src/proxy.py -- ${=group} >>logs/recut.log 2>&1
+done

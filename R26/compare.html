@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Audi R26 · 柏林发布会照片对照</title>
+<style>
+:root{color-scheme:dark;background:#090a0d;color:#eeeeec;font:15px -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC",sans-serif;--line:#ffffff25;--red:#ff4b24}*{box-sizing:border-box}body{margin:0}main{margin:auto;max-width:1800px;padding:0 4vw 28px}header,nav,aside,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid var(--line)}h1{font-size:24px;font-weight:500;letter-spacing:-.6px;margin:0 auto 0 0}h1 span{color:var(--red);margin:0 8px}a{font-size:14px;text-underline-offset:5px;color:#ebecec;text-decoration-color:#686b70}a:hover{color:white;text-decoration-color:var(--red)}
+nav{padding:17px 0;gap:4px}button,select{font:inherit;color:#d7d8db;background:none;border:1px solid transparent;cursor:pointer;padding:8px 15px;border-radius:24px}button:hover,select{border-color:#ffffff43}button.active{background:#f2f3f4;color:#121315}select{margin-left:auto;font-size:14px;background:#17181b}
+#stage{--x:50%;display:grid;position:relative;isolation:isolate;overflow:hidden;background:#030407;aspect-ratio:16/9;max-height:calc(100dvh - 285px);margin:auto;touch-action:none;cursor:ew-resize}
+figure{margin:0;min-width:0;display:grid;position:relative;grid-area:1/1}
+img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
+figcaption{position:absolute;top:16px;font-size:12px;letter-spacing:1px;background:#16171ad9;border:1px solid #fff2;border-radius:5px;padding:6px 11px;color:#eeeff0;white-space:nowrap}
+#real{background:#040405;clip-path:inset(0 calc(100% - var(--x)) 0 0)}#real figcaption{left:15px}#copy figcaption{right:15px}
+#blade{position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:#ffffffba;box-shadow:0 0 7px #000;z-index:4}
+#blade::after{content:'‹   ›';position:absolute;left:0;top:50%;transform:translate(-50%,-50%);border:1px solid #fff9;border-radius:50%;display:grid;place-items:center;background:#15161aca;width:38px;height:38px;font-size:20px}
+#stage.pair{max-height:none;aspect-ratio:32/9;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;cursor:auto;touch-action:auto}
+.pair #real{clip-path:none}.pair #real figcaption{left:14px}.pair #copy{grid-area:1/2}.pair #blade,.solo #blade,.solo #real,#stage.solo+aside,.pair+aside{display:none}#stage.solo{cursor:auto}
+aside{padding:15px 0;gap:15px;max-width:840px;margin:auto;font-size:13px}input{flex:1;min-width:100px;accent-color:var(--red);cursor:ew-resize}
+footer{padding-top:14px;border-top:1px solid var(--line);color:#a3a7b1;line-height:1.6;font-size:13px}footer p{flex:1;min-width:240px;margin:0}#network{color:#ffac96;text-align:center;font-size:14px}
+@media(max-width:690px){header{padding:16px 0}h1{width:100%;font-size:20px}nav{gap:1px}button,select{font-size:13px;padding:7px 9px}figcaption{font-size:10px;top:5px;padding:3px 6px}#stage.pair{aspect-ratio:8/9;grid-template-columns:1fr;grid-template-rows:1fr 1fr}.pair #copy{grid-area:2/1}#blade::after{width:30px;height:30px}}
+</style>
+<main>
+<header><h1>Audi R26 <span>/</span> 柏林发布会</h1><a href="Showroom.html">三维展厅</a><a href="https://www.formula1.com/en/latest/article/gallery-all-the-angles-of-audis-2026-f1-car.4i5FnqGOoH5jo67PRpyEud" target="_blank" rel="noopener">F1 官方图集 ↗</a></header>
+<nav aria-label="镜头"><button data-key="39">右前斜俯</button><button data-key="34">正面俯视</button><button data-key="35">右侧低机位</button><select id="layout" aria-label="对照方式"><option value="">滑动对照</option><option value="pair">并排查看</option><option value="solo">仅看模型</option></select></nav>
+<div id="stage">
+<figure id="copy"><img id="render" alt="R26 柏林发布版 Blender 渲染"><figcaption>BLENDER · 模型</figcaption></figure>
+<figure id="real"><img id="ref" referrerpolicy="no-referrer" alt="F1 官方发布会原图"><figcaption>F1 · 发布会照片</figcaption></figure>
+<div id="blade"></div>
+</div>
+<aside><span>模型</span><input id="ratio" type="range" value="50" min="0" max="100" aria-label="原图所占比例"><span>发布会照片</span></aside>
+<p id="network" hidden>官方照片未能加载，当前显示本地模型。可联网后刷新，或直接打开官方图集。</p>
+<footer><p>根据轮心、进气口和鼻尖估算相机位置。镜头畸变、光照和部件形状会影响重合程度。官方照片需联网加载。</p><a id="full" target="_blank">打开渲染原图 ↗</a><a id="outside" target="_blank" rel="noopener">打开官方照片 ↗</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),stage=$('stage'),buttons=[...document.querySelectorAll('[data-key]')],ratio=$('ratio')
+function set(n){
+ $('network').hidden=true
+ $('ref').onerror=()=>{stage.className='solo';$('network').hidden=false}
+ $('ref').onload=()=>{stage.className=$('layout').value;$('network').hidden=true}
+ $('full').href=$('render').src='previews/Studio-'+n+'.png'
+ $('outside').href=$('ref').src='https://media.formula1.com/image/upload/c_fit,w_3200,h_1800/q_auto/v1740000001/fom-website/2026/Audi/16x9%20single%20image%20('+n+').webp'
+ for(let b of buttons){b.classList.toggle('active',b.dataset.key===n);b.setAttribute('aria-pressed',String(b.dataset.key===n))}
+}
+for(let b of buttons)b.onclick=()=>set(b.dataset.key)
+ratio.oninput=()=>stage.style.setProperty('--x',ratio.value+'%')
+function move(e){let r=stage.getBoundingClientRect();ratio.value=(e.clientX-r.left)*100/r.width;ratio.oninput()}
+stage.onpointerdown=e=>{if(stage.className)return;stage.setPointerCapture(e.pointerId);move(e)}
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))move(e)}
+$('layout').onchange=e=>stage.className=$('network').hidden?e.target.value:'solo'
+set('39')
+</script></html>

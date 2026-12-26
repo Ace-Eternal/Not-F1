@@ -1,0 +1,282 @@
+X01/UNO-X01.blend 182 780256 1 250 Studio | neutral AgX - Medium High Contrast 0.0
+Collection Studio | softboxes, backdrop, lenses 15 False
+E UNO X-01 Unlimited • 01  0.000  0.000  0.000  0.000  0.000  0.000 QUATERNION  5 False
+E Monocoque  0.000  0.000  0.000  0.000  0.000  0.000 QUATERNION UNO X-01 Unlimited • 01 16 False
+E Crimson / woven carbon  0.000  0.000  0.000  0.000  0.000  0.000 QUATERNION Monocoque 12 False
+E Servo flap  0.000 -1.914  0.974  0.000  0.000  0.000 QUATERNION Monocoque 3 False
+E Extractor -1 -0.238 -1.991  0.359  0.000  0.000  0.000 QUATERNION Monocoque 2 False
+E Extractor 1  0.238 -1.991  0.359  0.000  0.000  0.000 QUATERNION Monocoque 2 False
+E Seat / cowl  0.000  0.000  0.000  0.000  0.000  0.000 QUATERNION Monocoque 8 False
+E Helmet  0.000  0.418  0.685  0.000  0.000  0.000 QUATERNION Monocoque 9 False
+E Column  0.000  0.857  0.562  0.000  0.000  0.000 QUATERNION Monocoque 1 False
+E UNOwheel  0.000  0.857  0.562  0.000  0.000  0.000 QUATERNION Column 16 False
+E Paddle -1 -0.059  0.894  0.553  0.000  0.000  0.000 QUATERNION UNOwheel 2 False
+E Left glove -0.123  0.858  0.564  0.000  0.000  0.000 QUATERNION UNOwheel 1 False
+E Paddle 1  0.059  0.894  0.553  0.000  0.000  0.000 QUATERNION UNOwheel 2 False
+E Right glove  0.123  0.858  0.564  0.000  0.000  0.000 QUATERNION UNOwheel 1 False
+E Upper arm -0.149  0.392  0.536  0.000  0.000  0.000 QUATERNION Monocoque 4 False
+E Forearm -0.160  0.599  0.442  0.000  0.000  0.000 QUATERNION Monocoque 7 False
+E Upper arm.001  0.149  0.392  0.536  0.000  0.000  0.000 QUATERNION Monocoque 4 False
+E Forearm.001  0.160  0.599  0.442  0.000  0.000  0.000 QUATERNION Monocoque 7 False
+E Digital rear view -1 -0.255  0.947  0.549  0.000  0.000  0.000 QUATERNION Monocoque 2 False
+E Digital rear view 1  0.255  0.947  0.549  0.000  0.000  0.000 QUATERNION Monocoque 2 False
+E Upright FL -0.856  1.550  0.336  0.000  0.000  0.000 QUATERNION UNO X-01 Unlimited • 01 4 False
+E SpinFL -0.856  1.550  0.336  0.000  0.000  0.000 QUATERNION Upright FL 8 False
+E RotorFL -0.856  1.550  0.336  0.000  0.000  0.000 QUATERNION Upright FL 3 False
+E Upright RL -0.836 -1.490  0.336  0.000  0.000  0.000 QUATERNION UNO X-01 Unlimited • 01 4 False
+E SpinRL -0.836 -1.490  0.336  0.000  0.000  0.000 QUATERNION Upright RL 8 False
+E RotorRL -0.836 -1.490  0.336  0.000  0.000  0.000 QUATERNION Upright RL 3 False
+E Upright FR  0.856  1.550  0.336  0.000  0.000  0.000 QUATERNION UNO X-01 Unlimited • 01 4 False
+E SpinFR  0.856  1.550  0.336  0.000  0.000  0.000 QUATERNION Upright FR 8 False
+E RotorFR  0.856  1.550  0.336  0.000  0.000  0.000 QUATERNION Upright FR 3 False
+E Upright RR  0.836 -1.490  0.336  0.000  0.000  0.000 QUATERNION UNO X-01 Unlimited • 01 4 False
+E SpinRR  0.836 -1.490  0.336  0.000  0.000  0.000 QUATERNION Upright RR 8 False
+E RotorRR  0.836 -1.490  0.336  0.000  0.000  0.000 QUATERNION Upright RR 3 False
+MESH Crimson / woven carbon / e7e6e3  0.000  0.264  0.516  2.055  4.671  0.967 Crimson / woven carbon False 2 × 2 carbon / satin resin 147416
+MESH Crimson / woven carbon / 161820  0.000  0.265  0.522  2.066  4.647  0.931 Crimson / woven carbon False Crimson / woven carbon / 161820 31068
+MESH Crimson / woven carbon / 40444a  0.000  0.273  0.519  2.059  4.660  0.947 Crimson / woven carbon False Crimson / woven carbon / 40444a 58720
+MESH Crimson / woven carbon / ffc86a  0.000  0.247  0.535  2.071  4.666  0.940 Crimson / woven carbon False Brushed champagne 34476
+MESH Crimson / woven carbon / a41024  0.000  0.215  0.583  2.046  4.651  1.050 Crimson / woven carbon False Oxblood / metallic candy 60120
+MESH Crimson / woven carbon / 08090c  0.000  0.257  0.503  2.046  4.551  0.943 Crimson / woven carbon False Crimson / woven carbon / 08090c 38480
+MESH Crimson / woven carbon / 780f19 -0.000  0.257  0.366  2.046  4.551  0.660 Crimson / woven carbon False Garnet 11944
+MESH Crimson / woven carbon / ffffff  0.000  2.233  0.339  0.179  0.199  0.061 Crimson / woven carbon False Crimson / woven carbon / ffffff 768
+MESH Crimson / woven carbon / bdc6c9  0.000  0.114  0.616  2.017  4.365  0.964 Crimson / woven carbon False Crimson / woven carbon / bdc6c9 12488
+MESH Crimson / woven carbon / f4f9ff  0.000  2.263  0.300  1.757  0.068  0.067 Crimson / woven carbon False Crimson / woven carbon / f4f9ff 1144
+MESH Crimson / woven carbon / ffffff.001  0.000 -0.035  0.369  1.916  0.723  0.148 Crimson / woven carbon False Crimson / woven carbon / ffffff.001 2304
+MESH Crimson / woven carbon / ff1d0c  0.000 -2.007  0.437  1.905  0.118  0.391 Crimson / woven carbon False Crimson / woven carbon / ff1d0c 4596
+MESH Optical canopy -0.000  0.608  0.679  0.704  1.524  0.434 Monocoque False Canopy / smoked laminate 8192
+MESH Servo flap / e7e6e3  0.000 -2.008  1.009  1.988  0.187  0.095 Servo flap False 2 × 2 carbon / satin resin.001 3240
+MESH Servo flap / 161820 -0.000 -1.919  0.991  1.988  0.016  0.041 Servo flap False Servo flap / 161820 672
+MESH Servo flap / ffc86a -0.000 -2.097  1.037  1.988  0.016  0.041 Servo flap False Brushed champagne.001 672
+MESH Extractor -1 / 40444a -0.238 -1.991  0.359  0.402  0.026  0.403 Extractor -1 False Extractor -1 / 40444a 728
+MESH Extractor -1 / bdc6c9 -0.239 -2.004  0.361  0.399  0.003  0.401 Extractor -1 False Extractor -1 / bdc6c9 832
+MESH Mesh_18 -0.249 -1.890  0.816  0.027  0.028  0.452 Monocoque False Monocoque 64
+MESH Extractor 1 / 40444a  0.238 -1.991  0.359  0.402  0.026  0.403 Extractor 1 False Extractor 1 / 40444a 728
+MESH Extractor 1 / bdc6c9  0.236 -2.004  0.358  0.399  0.003  0.401 Extractor 1 False Extractor 1 / bdc6c9 832
+MESH Mesh_21  0.249 -1.890  0.816  0.027  0.028  0.452 Monocoque False Monocoque 64
+MESH Seat / cowl / 181719 -0.000  0.281  0.469  0.477  0.470  0.556 Seat / cowl False Seat / cowl / 181719 1200
+MESH Seat / cowl / 28222a -0.000  0.358  0.398  0.467  0.305  0.429 Seat / cowl False Seat / cowl / 28222a 2160
+MESH Seat / cowl / 08090c  0.000  0.299  0.592  0.239  0.208  0.184 Seat / cowl False Seat / cowl / 08090c 720
+MESH Seat / cowl / cd1223  0.000  0.352  0.491  0.322  0.388  0.240 Seat / cowl False Seat / cowl / cd1223 1040
+MESH Seat / cowl / 780f19 -0.000  0.353  0.492  0.319  0.390  0.243 Seat / cowl False Garnet.001 1680
+MESH Seat / cowl / 40444a  0.000  0.762  0.530  0.632  0.556  0.116 Seat / cowl False Seat / cowl / 40444a 1352
+MESH Seat / cowl / e7e6e3  0.000  1.108  0.488  0.633  0.520  0.167 Seat / cowl False 2 × 2 carbon / satin resin.002 2236
+MESH Seat / cowl / ffc86a  0.000  0.885  0.551  0.073  0.030  0.077 Seat / cowl False Brushed champagne.002 96
+MESH Helmet / 780f19 -0.000  0.425  0.690  0.259  0.315  0.280 Helmet False Garnet.002 4608
+MESH Helmet / 08090c -0.000  0.435  0.651  0.265  0.306  0.203 Helmet False Helmet / 08090c 2836
+MESH Helmet / ffc86a -0.000  0.428  0.706  0.269  0.322  0.243 Helmet False Brushed champagne.003 3964
+MESH Helmet / e7e6e3 -0.000  0.426  0.701  0.262  0.316  0.218 Helmet False 2 × 2 carbon / satin resin.003 1216
+MESH Helmet / 171624 -0.001  0.519  0.696  0.272  0.143  0.098 Helmet False Helmet / 171624 972
+MESH Helmet / bdc6c9 -0.000  0.445  0.702  0.271  0.033  0.033 Helmet False Helmet / bdc6c9 128
+MESH Helmet / 40444a -0.001  0.514  0.655  0.275  0.154  0.108 Helmet False Helmet / 40444a 164
+MESH Helmet / ffffff -0.001  0.549  0.759  0.062  0.014  0.020 Helmet False Crimson / woven carbon / ffffff.001 176
+MESH Helmet / 161820 -0.001  0.584  0.610  0.058  0.010  0.026 Helmet False Helmet / 161820 300
+MESH Mesh_39 -0.082  0.909  0.571  0.066  0.007  0.021 Paddle -1 False Monocoque 300
+MESH Mesh_40 -0.071  0.903  0.562  0.007  0.008  0.016 Paddle -1 False Paddle -1 40
+MESH Racing glove / x01 -0.120  0.856  0.559  0.084  0.137  0.092 Left glove False Racing glove / x01 24116
+MESH Mesh_42  0.082  0.909  0.571  0.066  0.007  0.021 Paddle 1 False Monocoque 300
+MESH Mesh_43  0.071  0.903  0.562  0.007  0.008  0.016 Paddle 1 False Paddle -1 40
+MESH Racing glove / x01.001  0.120  0.856  0.559  0.084  0.137  0.092 Right glove False Racing glove / x01 24116
+MESH UNOwheel / e7e6e3  0.000  0.858  0.567  0.210  0.031  0.147 UNOwheel False 2 × 2 carbon / satin resin.004 300
+MESH UNOwheel / 08090c  0.000  0.851  0.565  0.280  0.043  0.179 UNOwheel False UNOwheel / 08090c 1868
+MESH UNOwheel / 40444a  0.000  0.842  0.585  0.156  0.004  0.090 UNOwheel False Paddle -1 300
+MESH Telemetry LCD -0.000  0.839  0.586  0.152  0.000  0.086 UNOwheel False Telemetry LCD 2
+MESH UNOwheel / bdc6c9  0.000  0.882  0.556  0.125  0.028  0.008 UNOwheel False Monocoque 80
+MESH UNOwheel / 780f19 -0.000  0.877  0.629  0.277  0.032  0.045 UNOwheel False Garnet.003 640
+MESH UNOwheel / 161820  0.000  0.840  0.568  0.205  0.010  0.117 UNOwheel False UNOwheel / 161820 640
+MESH UNOwheel / cd1223  0.000  0.847  0.615  0.201  0.004  0.018 UNOwheel False UNOwheel / cd1223 128
+MESH UNOwheel / ffc86a -0.000  0.828  0.554  0.199  0.004  0.080 UNOwheel False Brushed champagne.004 256
+MESH UNOwheel / fff9ef -0.000  0.828  0.554  0.199  0.004  0.018 UNOwheel False UNOwheel / fff9ef 128
+MESH UNOwheel / a41024 -0.000  0.820  0.527  0.152  0.004  0.024 UNOwheel False Oxblood / metallic candy.001 128
+MESH UNOwheel / ffffff  0.000  0.828  0.524  0.038  0.000  0.013 UNOwheel False Crimson / woven carbon / ffffff.001 40
+MESH Quilted sleeve -0.153  0.464  0.503  0.136  0.135  0.297 Upper arm False Quilted sleeve 7200
+MESH Suede palm -0.154  0.496  0.489  0.135  0.132  0.228 Upper arm False Suede palm 2028
+MESH Gauntlet piping -0.151  0.438  0.515  0.128  0.128  0.005 Upper arm False Gauntlet piping 360
+MESH Fireproof twill -0.152  0.443  0.513  0.128  0.128  0.005 Upper arm False Fireproof twill 360
+MESH Quilted sleeve.001 -0.147  0.680  0.491  0.109  0.110  0.265 Forearm False Quilted sleeve 8088
+MESH Natural stitch -0.143  0.696  0.500  0.107  0.095  0.228 Forearm False Natural stitch 2128
+MESH Gauntlet piping.001 -0.145  0.696  0.500  0.116  0.111  0.228 Forearm False Gauntlet piping 3288
+MESH Suede palm.001 -0.143  0.702  0.504  0.115  0.108  0.227 Forearm False Suede palm 4548
+MESH Glove facing -0.140  0.718  0.514  0.117  0.108  0.007 Forearm False Glove facing 1008
+MESH Neoprene -0.131  0.779  0.550  0.100  0.094  0.030 Forearm False Neoprene 1456
+MESH Embroidered patch -0.136  0.742  0.528  0.047  0.105  0.020 Forearm False Embroidered patch 768
+MESH Quilted sleeve.002  0.153  0.464  0.503  0.136  0.135  0.297 Upper arm.001 False Quilted sleeve 7200
+MESH Suede palm.002  0.154  0.496  0.489  0.135  0.132  0.228 Upper arm.001 False Suede palm 2028
+MESH Gauntlet piping.002  0.152  0.438  0.515  0.129  0.128  0.005 Upper arm.001 False Gauntlet piping 360
+MESH Fireproof twill.001  0.151  0.443  0.513  0.129  0.128  0.005 Upper arm.001 False Fireproof twill 360
+MESH Quilted sleeve.003  0.147  0.680  0.491  0.109  0.109  0.265 Forearm.001 False Quilted sleeve 8088
+MESH Natural stitch.001  0.145  0.696  0.500  0.105  0.095  0.228 Forearm.001 False Natural stitch 2128
+MESH Gauntlet piping.003  0.144  0.696  0.500  0.115  0.112  0.228 Forearm.001 False Gauntlet piping 3288
+MESH Suede palm.003  0.144  0.702  0.504  0.114  0.109  0.227 Forearm.001 False Suede palm 4548
+MESH Glove facing.001  0.141  0.719  0.513  0.117  0.108  0.007 Forearm.001 False Glove facing 1008
+MESH Neoprene.001  0.130  0.779  0.550  0.100  0.094  0.030 Forearm.001 False Neoprene 1456
+MESH Embroidered patch.001  0.137  0.743  0.528  0.047  0.106  0.020 Forearm.001 False Embroidered patch 768
+MESH Mesh_79 -0.255  0.947  0.549  0.138  0.021  0.064 Digital rear view -1 False UNOwheel / 161820 300
+MESH Mesh_80 -0.251  0.937  0.552  0.128  0.000  0.053 Digital rear view -1 False UNOwheel / 08090c 2
+MESH Mesh_81  0.255  0.947  0.549  0.138  0.021  0.064 Digital rear view 1 False UNOwheel / 161820 300
+MESH Mesh_82  0.251  0.937  0.552  0.128  0.000  0.053 Digital rear view 1 False UNOwheel / 08090c 2
+MESH SpinFL / e2e0df -0.856  1.550  0.336  0.318  0.672  0.672 SpinFL False SpinFL / e2e0df 12992
+MESH SpinFL / 40444a -0.856  1.550  0.336  0.326  0.492  0.492 SpinFL False SpinFL / 40444a 7944
+MESH SpinFL / 272429 -0.856  1.550  0.336  0.323  0.498  0.498 SpinFL False SpinFL / 272429 6032
+MESH SpinFL / ffc86a -0.856  1.550  0.336  0.332  0.502  0.502 SpinFL False Brushed champagne.005 3632
+MESH SpinFL / 201e1e -1.012  1.550  0.336  0.009  0.630  0.630 SpinFL False SpinFL / 201e1e 10752
+MESH SpinFL / 161820 -0.980  1.550  0.336  0.067  0.468  0.469 SpinFL False SpinFL / 161820 1376
+MESH SpinFL / bdc6c9 -1.012  1.550  0.336  0.005  0.047  0.047 SpinFL False SpinFL / bdc6c9 1792
+MESH SpinFL / 08090c -1.002  1.550  0.336  0.023  0.116  0.116 SpinFL False SpinFL / 08090c 320
+MESH RotorFL / 433e3c -0.933  1.550  0.336  0.025  0.396  0.396 RotorFL False RotorFL / 433e3c 256
+MESH RotorFL / 40444a -0.946  1.550  0.336  0.002  0.390  0.390 RotorFL False Paddle -1 7168
+MESH RotorFL / 08090c -0.946  1.550  0.336  0.001  0.341  0.340 RotorFL False UNOwheel / 08090c 768
+MESH Upright FL / 780f19 -0.921  1.367  0.342  0.076  0.074  0.180 Upright FL False Garnet.004 300
+MESH Upright FL / 40444a -0.955  1.367  0.342  0.012  0.051  0.111 Upright FL False Upright FL / 40444a 1500
+MESH SpinRL / e2e0df -0.836 -1.490  0.336  0.367  0.672  0.672 SpinRL False SpinRL / e2e0df 12992
+MESH SpinRL / 40444a -0.836 -1.490  0.336  0.375  0.492  0.492 SpinRL False SpinRL / 40444a 7944
+MESH SpinRL / 272429 -0.837 -1.490  0.336  0.372  0.498  0.498 SpinRL False SpinRL / 272429 6032
+MESH SpinRL / ffc86a -0.836 -1.490  0.336  0.380  0.502  0.502 SpinRL False Brushed champagne.006 3632
+MESH SpinRL / 201e1e -1.017 -1.490  0.336  0.009  0.630  0.630 SpinRL False SpinRL / 201e1e 10752
+MESH SpinRL / 161820 -0.985 -1.490  0.336  0.067  0.468  0.469 SpinRL False SpinRL / 161820 1376
+MESH SpinRL / bdc6c9 -1.017 -1.490  0.336  0.005  0.047  0.047 SpinRL False SpinRL / bdc6c9 1792
+MESH SpinRL / 08090c -1.004 -1.490  0.336  0.026  0.116  0.116 SpinRL False SpinRL / 08090c 320
+MESH RotorRL / 433e3c -0.938 -1.490  0.336  0.025  0.396  0.396 RotorRL False RotorFL / 433e3c 256
+MESH RotorRL / 40444a -0.951 -1.490  0.336  0.002  0.390  0.390 RotorRL False Paddle -1 7168
+MESH RotorRL / 08090c -0.951 -1.490  0.336  0.001  0.341  0.340 RotorRL False UNOwheel / 08090c 768
+MESH Upright RL / 780f19 -0.925 -1.673  0.342  0.076  0.074  0.180 Upright RL False Garnet.005 300
+MESH Upright RL / 40444a -0.959 -1.673  0.342  0.012  0.051  0.111 Upright RL False Upright RL / 40444a 1500
+MESH SpinFR / e2e0df  0.856  1.550  0.336  0.318  0.672  0.672 SpinFR False SpinFR / e2e0df 12992
+MESH SpinFR / 40444a  0.856  1.550  0.336  0.326  0.492  0.492 SpinFR False SpinFR / 40444a 7944
+MESH SpinFR / 272429  0.856  1.550  0.336  0.323  0.498  0.498 SpinFR False SpinFR / 272429 6032
+MESH SpinFR / ffc86a  0.856  1.550  0.336  0.332  0.502  0.502 SpinFR False Brushed champagne.007 3632
+MESH SpinFR / 201e1e  1.012  1.550  0.336  0.009  0.630  0.630 SpinFR False SpinFR / 201e1e 10752
+MESH SpinFR / 161820  0.980  1.550  0.336  0.067  0.468  0.469 SpinFR False SpinFR / 161820 1376
+MESH SpinFR / bdc6c9  1.012  1.550  0.336  0.005  0.047  0.047 SpinFR False SpinFR / bdc6c9 1792
+MESH SpinFR / 08090c  1.002  1.550  0.336  0.023  0.116  0.116 SpinFR False SpinFR / 08090c 320
+MESH RotorFR / 433e3c  0.933  1.550  0.336  0.025  0.396  0.396 RotorFR False RotorFL / 433e3c 256
+MESH RotorFR / 40444a  0.946  1.550  0.336  0.002  0.390  0.390 RotorFR False Paddle -1 7168
+MESH RotorFR / 08090c  0.946  1.550  0.336  0.001  0.341  0.340 RotorFR False UNOwheel / 08090c 768
+MESH Upright FR / 780f19  0.921  1.367  0.342  0.076  0.074  0.180 Upright FR False Garnet.006 300
+MESH Upright FR / 40444a  0.955  1.367  0.342  0.012  0.051  0.111 Upright FR False Upright FR / 40444a 1500
+MESH SpinRR / e2e0df  0.836 -1.490  0.336  0.367  0.672  0.672 SpinRR False SpinRR / e2e0df 12992
+MESH SpinRR / 40444a  0.836 -1.490  0.336  0.375  0.492  0.492 SpinRR False SpinRR / 40444a 7944
+MESH SpinRR / 272429  0.837 -1.490  0.336  0.372  0.498  0.498 SpinRR False SpinRR / 272429 6032
+MESH SpinRR / ffc86a  0.836 -1.490  0.336  0.380  0.502  0.502 SpinRR False Brushed champagne.008 3632
+MESH SpinRR / 201e1e  1.017 -1.490  0.336  0.009  0.630  0.630 SpinRR False SpinRR / 201e1e 10752
+MESH SpinRR / 161820  0.985 -1.490  0.336  0.067  0.468  0.469 SpinRR False SpinRR / 161820 1376
+MESH SpinRR / bdc6c9  1.017 -1.490  0.336  0.005  0.047  0.047 SpinRR False SpinRR / bdc6c9 1792
+MESH SpinRR / 08090c  1.004 -1.490  0.336  0.026  0.116  0.116 SpinRR False SpinRR / 08090c 320
+MESH RotorRR / 433e3c  0.938 -1.490  0.336  0.025  0.396  0.396 RotorRR False RotorFL / 433e3c 256
+MESH RotorRR / 40444a  0.950 -1.490  0.336  0.002  0.390  0.390 RotorRR False Paddle -1 7168
+MESH RotorRR / 08090c  0.951 -1.490  0.336  0.001  0.341  0.340 RotorRR False UNOwheel / 08090c 768
+MESH Upright RR / 780f19  0.925 -1.673  0.342  0.076  0.074  0.180 Upright RR False Garnet.007 300
+MESH Upright RR / 40444a  0.959 -1.673  0.342  0.012  0.051  0.111 Upright RR False Upright RR / 40444a 1500
+CAMERA 01 | Front three-quarter  3.631  10.442  1.411  0.000  0.000  0.000  False  
+CAMERA 02 | Rear three-quarter -4.800 -7.600  2.260  0.000  0.000  0.000  False  
+CAMERA 03 | Side profile  10.000  0.220  1.130  0.000  0.000  0.000  False  
+CAMERA 04 | Cockpit  0.000  0.442  0.750  0.000  0.000  0.000  False  
+CAMERA 05 | Paddles and telemetry  0.000  0.442  0.750  0.000  0.000  0.000  False  
+CAMERA 06 | Double extractor  0.310 -4.000  0.640  0.000  0.000  0.000  False  
+CAMERA 07 | Front wheel  2.480  2.440  0.666  0.000  0.000  0.000  False  
+LIGHT Top diffusion  0.000  0.000  5.500  0.000  0.000  0.000  False  
+LIGHT Port strip -2.860 -0.321  2.400  0.000  0.000  0.000  False  
+LIGHT Starboard strip  3.480  1.000  2.690  0.000  0.000  0.000  False  
+LIGHT Rim  0.720 -3.860  1.530  0.000  0.000  0.000  False  
+LIGHT Lens fill -2.600  4.600  2.900  0.000  0.000  0.000  False  
+LIGHT Side fill  3.410 -0.053  0.751  0.000  0.000  0.000  False  
+MESH Graphite studio floor  0.000  0.000 -0.001  200.000  200.000  0.000  False Slate 1
+MESH Cyclorama  0.000 -8.500  17.498  150.000  5.000  35.000  False Slate 41
+Mat 2 × 2 carbon / satin resin [('Roughness', 0.36), ('Metallic', 0.17), ('Coat Weight', 0.38), ('Alpha', 1.0)]
+Mat 2 × 2 carbon / satin resin.001 [('Roughness', 0.36), ('Metallic', 0.17), ('Coat Weight', 0.38), ('Alpha', 1.0)]
+Mat 2 × 2 carbon / satin resin.002 [('Roughness', 0.36), ('Metallic', 0.17), ('Coat Weight', 0.38), ('Alpha', 1.0)]
+Mat 2 × 2 carbon / satin resin.003 [('Roughness', 0.36), ('Metallic', 0.17), ('Coat Weight', 0.38), ('Alpha', 1.0)]
+Mat 2 × 2 carbon / satin resin.004 [('Roughness', 0.36), ('Metallic', 0.17), ('Coat Weight', 0.38), ('Alpha', 1.0)]
+Mat Brushed champagne [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.001 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.002 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.003 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.004 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.005 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.006 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.007 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Brushed champagne.008 [('Roughness', 0.218), ('Metallic', 0.78), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Canopy / smoked laminate [('Roughness', 0.029), ('Metallic', 0.0), ('Coat Weight', 0.13), ('Alpha', 1.0)]
+Mat Crimson / woven carbon / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Crimson / woven carbon / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Crimson / woven carbon / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Crimson / woven carbon / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Crimson / woven carbon / f4f9ff [('Roughness', 0.11), ('Metallic', 0.1), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Crimson / woven carbon / ff1d0c [('Roughness', 0.19), ('Metallic', 0.22), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Crimson / woven carbon / ffffff [('Roughness', 0.28), ('Metallic', 0.16), ('Coat Weight', 0.0), ('Alpha', '*')]
+Mat Crimson / woven carbon / ffffff.001 [('Roughness', 0.28), ('Metallic', 0.16), ('Coat Weight', 0.0), ('Alpha', '*')]
+Mat Embroidered patch [('Roughness', 0.726), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Extractor -1 / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Extractor -1 / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Extractor 1 / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Extractor 1 / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Fireproof twill [('Roughness', 0.804), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Garnet [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Garnet.001 [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Garnet.002 [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Garnet.003 [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Garnet.004 [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Garnet.005 [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Garnet.006 [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Garnet.007 [('Roughness', 0.29), ('Metallic', 0.46), ('Coat Weight', 0.74), ('Alpha', 1.0)]
+Mat Gauntlet piping [('Roughness', 0.804), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Glove facing [('Roughness', 0.804), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Helmet / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Helmet / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Helmet / 171624 [('Roughness', 0.164), ('Metallic', 0.61), ('Coat Weight', 0.4), ('Alpha', 1.0)]
+Mat Helmet / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Helmet / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Monocoque [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Natural stitch [('Roughness', 0.76), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Neoprene [('Roughness', 0.69), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Oxblood / metallic candy [('Roughness', 0.254), ('Metallic', 0.565), ('Coat Weight', 0.96), ('Alpha', 1.0)]
+Mat Oxblood / metallic candy.001 [('Roughness', 0.254), ('Metallic', 0.565), ('Coat Weight', 0.96), ('Alpha', 1.0)]
+Mat Paddle -1 [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Quilted sleeve [('Roughness', 0.804), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Racing glove / x01 [('Roughness', '*'), ('Metallic', '*'), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat RotorFL / 433e3c [('Roughness', 0.57), ('Metallic', 0.49), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Seat / cowl / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Seat / cowl / 181719 [('Roughness', 0.87), ('Metallic', 0.02), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Seat / cowl / 28222a [('Roughness', 0.84), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Seat / cowl / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Seat / cowl / cd1223 [('Roughness', 0.68), ('Metallic', 0.02), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Servo flap / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Slate [('Roughness', 0.427), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFL / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFL / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFL / 201e1e [('Roughness', 0.54), ('Metallic', 0.04), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFL / 272429 [('Roughness', 0.229), ('Metallic', 0.77), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFL / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFL / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFL / e2e0df [('Roughness', 0.61), ('Metallic', 0.045), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFR / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFR / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFR / 201e1e [('Roughness', 0.54), ('Metallic', 0.04), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFR / 272429 [('Roughness', 0.229), ('Metallic', 0.77), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFR / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFR / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinFR / e2e0df [('Roughness', 0.61), ('Metallic', 0.045), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRL / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRL / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRL / 201e1e [('Roughness', 0.54), ('Metallic', 0.04), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRL / 272429 [('Roughness', 0.229), ('Metallic', 0.77), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRL / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRL / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRL / e2e0df [('Roughness', 0.61), ('Metallic', 0.045), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRR / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRR / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRR / 201e1e [('Roughness', 0.54), ('Metallic', 0.04), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRR / 272429 [('Roughness', 0.229), ('Metallic', 0.77), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRR / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRR / bdc6c9 [('Roughness', 0.19), ('Metallic', 0.88), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat SpinRR / e2e0df [('Roughness', 0.61), ('Metallic', 0.045), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Suede palm [('Roughness', 0.804), ('Metallic', 0.0), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Telemetry LCD 
+Mat UNOwheel / 08090c [('Roughness', 0.72), ('Metallic', 0.035), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat UNOwheel / 161820 [('Roughness', 0.32), ('Metallic', 0.43), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat UNOwheel / cd1223 [('Roughness', 0.68), ('Metallic', 0.02), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat UNOwheel / fff9ef [('Roughness', 0.31), ('Metallic', 0.22), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Upright FL / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Upright FR / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Upright RL / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]
+Mat Upright RR / 40444a [('Roughness', 0.31), ('Metallic', 0.76), ('Coat Weight', 0.0), ('Alpha', 1.0)]

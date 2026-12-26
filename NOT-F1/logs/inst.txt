@@ -1,0 +1,9 @@
+for idx,o in enumerate(roots):
+ group=b.data.collections.new('static'+str(idx))
+ for child in [o,*o.children_recursive]:
+  for col in list(child.users_collection):col.objects.unlink(child)
+  group.objects.link(child)
+ empty=b.data.objects.new('car'+str(idx),None)
+ empty.instance_type='COLLECTION';empty.instance_collection=group
+ s.collection.objects.link(empty);roots[idx]=empty
+ o.location=(0,0,0);o.rotation_euler=(0,0,0)

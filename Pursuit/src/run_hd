@@ -1,0 +1,5 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+ONLY=616,617,348,349,34,35 src/render aerial pan lock
+src/render weave lock ignition shutter escape hub visor forest shoulder kerb pursuit vanes mercury pan silver das drs bull tunnel apex titanium gold unlimited velocity aerial grid pass signature

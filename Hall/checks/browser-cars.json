@@ -1,0 +1,28 @@
+{
+  "network": "offline",
+  "modes": [
+    "cars"
+  ],
+  "hd": [
+    "x01",
+    "mp421",
+    "e20",
+    "w11",
+    "w14",
+    "rb20",
+    "w17",
+    "sf26",
+    "r26",
+    "r26-27",
+    "rb22",
+    "mac26"
+  ],
+  "photographs": 0,
+  "checks": [
+    "car approach",
+    "HD geometry swaps",
+    "inspection presets"
+  ],
+  "failures": [],
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)"
+}

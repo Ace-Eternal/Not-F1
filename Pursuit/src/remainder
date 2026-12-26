@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+for group in 'das drs' 'apex titanium velocity' 'aerial grid pass';do
+ /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P src/proxy.py -- ${=group} >>logs/remainder.log 2>&1
+done

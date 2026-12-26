@@ -1,0 +1,16 @@
+{
+  "network": "offline",
+  "modes": [
+    "layout"
+  ],
+  "hd": [],
+  "photographs": 0,
+  "checks": [
+    "desktop",
+    "tablet",
+    "portrait",
+    "landscape"
+  ],
+  "failures": [],
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)"
+}

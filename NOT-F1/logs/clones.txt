@@ -1,0 +1,4 @@
+for o in list(keep):
+ if o.type=='MESH' and o.data.users==1:
+  dupe=b.data.objects.new('ref',o.data);s.collection.objects.link(dupe)
+  dupe.location=(0,0,-300);dupe.scale=(.01,)*3

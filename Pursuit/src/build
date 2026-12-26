@@ -1,0 +1,4 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+exec /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P src/film.py -- "$@"

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>McLaren MP4-21 · 2006</title>
+<style>
+:root{--bg:#0c0d10;--panel:#1b1e23;--hair:#32353a;--muted:#a5afb9;--gold:#ecedf0;--red:#ff2019;--text:#f4f7fe;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+*{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100vh;height:100dvh}h1,p,h2{margin:0}a,button{color:inherit;font:inherit;border:0;text-decoration:none;cursor:pointer;transition:color .18s,background-color .18s}button{padding:0;background:transparent}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button:hover,a:hover{color:var(--gold)}button:disabled{opacity:.4;cursor:default}svg{display:block}
+header{border-bottom:1px solid var(--hair);display:flex;align-items:center;gap:22px;padding:17px 3vw;background:#111317}
+.brand{display:flex;align-items:center;gap:9px;font:italic 1000 32px/1 Arial,sans-serif;letter-spacing:-1.8px}.brand span{transform:skew(-11deg);background:var(--red);padding:4px 10px 4px 8px;font:900 23px/1 Arial}
+h1{font-size:15px;font-weight:600}small{display:block;letter-spacing:1.8px;font-size:10px;color:var(--muted);font-weight:600}
+nav{display:flex;justify-content:center;gap:22px;margin-left:auto;align-self:stretch}nav button{position:relative;color:#bac6d9;font-weight:500;white-space:nowrap}
+nav [aria-pressed=true]{color:white}nav [aria-pressed=true]::after{content:"";position:absolute;bottom:-17px;left:0;right:0;height:3px;background:var(--gold)}
+.play{display:flex;gap:.7em;align-items:center;font-weight:650;border-radius:4px;color:#101527;background:var(--gold);padding:9px 16px;white-space:nowrap;margin-left:1vw}.play:hover{background:#ffdb74;color:#101527}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) clamp(235px,21vw,310px);padding:2.4vh 3vw 1.8vh;min-height:0;gap:2.3vw}
+.viewer{display:flex;flex-direction:column;min-width:0;min-height:0;gap:12px}
+#stage{background-color:#0c1220;background-image:linear-gradient(#141f30 1px,transparent 1px),linear-gradient(to right,#141f30 1px,transparent 1px);background-size:32px 32px;flex:1;position:relative;overflow:hidden;touch-action:none;user-select:none;cursor:zoom-in;border-radius:5px;box-shadow:0 0 0 1px var(--hair)}
+#altArt,#art{transform-origin:0 0;position:absolute;top:0;left:0;max-width:none;pointer-events:none;user-select:none;-webkit-user-drag:none}
+#stage.busy #art,#stage.busy #altArt{visibility:hidden}#status{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);pointer-events:none}
+.toolrow{display:flex;align-items:center;gap:6px;min-height:38px;flex-wrap:wrap}
+#size{color:var(--muted);font:12px ui-monospace,Menlo,monospace;margin-right:auto}
+.toolrow button,.toolrow a{min-width:34px;min-height:34px;padding:5px 10px;border-radius:4px;background:#202429;font-size:13px;text-align:center;display:grid;place-items:center}
+#factor{font:12px ui-monospace,Menlo,monospace;min-width:52px;text-align:center;color:white}
+aside{display:flex;flex-direction:column;gap:16px;min-height:0;padding-top:1px}
+.kicker{display:flex;align-items:center;justify-content:space-between;color:var(--gold);font:600 11px/1.1 ui-monospace,Menlo,monospace;letter-spacing:1.4px;margin-bottom:13px}
+h2{font-size:clamp(20px,1.6vw,27px);letter-spacing:.25px;line-height:1.25;font-weight:650}
+#detail{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.6}
+#channels{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#channels:empty{display:none}
+#channels button{background:var(--panel);border:1px solid var(--hair);height:34px;border-radius:3px;font-size:13px}
+#channels [aria-pressed=true]{background:#e7ebef;color:#131923;border-color:var(--gold);font-weight:600}
+#list{overflow:auto;flex:1;scrollbar-width:thin;overscroll-behavior:contain;border-top:1px solid var(--hair);padding-right:4px}
+#list button{display:flex;width:100%;align-items:center;text-align:left;padding:9px;gap:12px;color:#c5cfe0;border-bottom:1px solid #222d41;font-size:13px;min-height:43px}
+#list button img{width:74px;aspect-ratio:1.96;object-fit:cover;border-radius:2px;pointer-events:none}
+#list button:hover{background:#161e30}
+#list button[aria-pressed=true]{box-shadow:inset 3px 0 var(--red);background:var(--panel);color:#fff;font-weight:650}
+#list i{font:11px ui-monospace,Menlo,monospace;color:#8897ae}
+#list [aria-pressed=true] i{color:var(--gold)}
+footer{display:flex;flex-wrap:wrap;gap:8px 17px;align-items:center;padding:14px 3vw;color:var(--muted);border-top:1px solid var(--hair);font-size:12px}footer span{margin-right:auto}footer a{white-space:nowrap;color:#d6deea}
+@media(max-height:670px) and (min-width:801px){header{padding-block:10px}nav [aria-pressed=true]::after{bottom:-10px}aside{gap:9px}footer{padding-block:7px}#detail{font-size:12px}}
+@media(max-width:800px){
+body{display:block;height:auto}header{padding:14px 16px 0;display:grid;grid-template-columns:auto 1fr auto;gap:10px 14px}.brand{font-size:24px}.brand span{font-size:17px;padding:4px 7px}
+h1{font-size:13px}small{font-size:8px;letter-spacing:1px}.play{font-size:13px;padding:8px 11px;margin:0}nav{grid-row:2;grid-column:1/-1;width:100%;justify-content:space-around}nav button{padding:6px 0 12px}nav [aria-pressed=true]::after{bottom:0}
+main{display:flex;flex-direction:column;padding:16px;gap:18px}.viewer{gap:10px}#stage{min-height:clamp(210px,40svh,540px);flex:none}
+#size{width:100%;margin-bottom:4px}.toolrow{justify-content:space-between;gap:4px}.toolrow button,.toolrow a{font-size:12px;padding:5px 8px;min-height:32px;min-width:31px}
+aside{gap:12px}.kicker{margin-bottom:6px}#detail{margin-top:5px}#channels{display:flex;flex-wrap:wrap}#channels button{flex:1;padding:0 6px;min-width:56px}
+#list{display:flex;flex-wrap:wrap;overflow:visible;padding-right:0}#list button{width:50%;padding:8px 6px;gap:7px;font-size:12px}#list button img{width:52px}
+footer{flex-wrap:wrap;padding:12px 16px;gap:8px 18px}footer span{width:100%}}
+@media(max-width:420px){header{column-gap:8px}.brand{font-size:21px}.play{padding:8px}small{letter-spacing:.5px}#list i{display:none}#channels button{font-size:12px}}
+@media(max-width:370px){nav{gap:6px;font-size:13px}#channels{gap:3px}#channels button{min-width:0;padding:0 2px}#factor{min-width:38px}.toolrow{gap:3px}.toolrow button,.toolrow a{min-width:27px;padding:5px 4px;font-size:11px}}
+#split{display:flex;align-items:center;gap:14px;font-weight:500;font-size:12px;color:#ddd;min-height:27px;white-space:nowrap;padding:0 3px}
+#split input{flex:1;min-width:25px;accent-color:#ff372b;cursor:ew-resize}
+#split button{background:#1b1e23;border:1px solid var(--hair);border-radius:4px;padding:5px 10px;color:#e7eaee;font-weight:600}
+#split button:hover{border-color:#a5afb9}
+#split button[aria-pressed=true]{background:#e7ebef;color:#131923;border-color:#e7ebef}
+#division{position:absolute;inset:0 auto 0 50%;width:2px;pointer-events:none;background:#fefefe;box-shadow:0 0 4px #0006}
+#division:after{content:'↔';display:grid;place-items:center;position:absolute;top:50%;left:1px;background:#17181d;border:2px solid white;border-radius:50%;width:28px;height:28px;transform:translate(-50%,-50%);font:19px/1 Arial}
+[hidden]{display:none!important}
+@media(max-width:1100px){nav{gap:12px}header{column-gap:12px}.brand{font-size:24px}nav button{font-size:13px}}
+@media(max-width:930px){header>div:nth-child(2){display:none}}
+@media(max-width:800px){nav{width:100%;gap:6px;justify-content:space-between;overflow:auto}nav button{font-size:12px}header>div:nth-child(2){display:block}.brand{font-size:22px}}
+@media(max-width:410px){header>div:nth-child(2){display:none}header .play{grid-column:3}nav button{font-size:11px;padding-inline:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="rough" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix type="matrix" values="0 1 0 0 0  0 1 0 0 0  0 1 0 0 0  0 0 0 1 0"/></filter>
+<filter id="metal" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix type="matrix" values="0 0 1 0 0  0 0 1 0 0  0 0 1 0 0  0 0 0 1 0"/></filter>
+</defs></svg>
+<header>
+<div class="brand">MP4-21 <span>3</span></div>
+<div><h1>迈凯伦梅赛德斯</h1><small>MP4-21A-03 &nbsp; / &nbsp; 2006</small></div>
+<nav id="tabs" aria-label="查看内容"></nav>
+<a class="play" href="../Play/MP421.html#mp421">进入游戏 <svg width="15" height="15" viewBox="0 0 20 20"><path d="M2 10h15M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+</header>
+<main>
+<section class="viewer" aria-label="缩放查看">
+<div id="stage"><img id="art" alt="" draggable="false"><img hidden id="altArt" alt="" draggable="false"><div hidden id="division"></div><div id="status" role="status"></div></div>
+<div id="split" hidden><button type="button" id="first"></button><input aria-label="移动两幅图像之间的分界线" type="range" min="0" max="100" value="50" id="handle"><button type="button" id="second"></button></div>
+<div class="toolrow">
+<span id="size"></span>
+<button id="minus" aria-label="缩小" title="缩小">−</button><output id="factor">100%</output><button id="plus" aria-label="放大" title="放大">＋</button>
+<button id="fit">适应窗口</button><button id="one">1 : 1</button>
+<a id="raw" target="_blank" rel="noopener">打开原图 ↗</a>
+</div>
+</section>
+<aside>
+<div aria-live="polite"><div class="kicker"><span id="category"></span><span id="sequence"></span></div><h2 id="title"></h2><p id="detail"></p></div>
+<div id="channels" aria-label="材质通道"></div>
+<div id="list" aria-label="选择视图"></div>
+</aside>
+</main>
+<footer><span>滚轮缩放 · 拖动平移 · 双击切换原始尺寸 · 左右方向键切换视图</span>
+<a href="../Play/MP421-Middle.html">中层翼片 ↗</a><a href="../Play/MP421-Wing.html">前翼全景 ↗</a><a href="../Play/MP421-Front.html">正面摄影棚 ↗</a><a href="../Play/MP421.html#mp421-pit">进站练习 ↗</a><a href="../Circuit/track.html">维修区与赛道 ↗</a>
+<a href="previews/MP421-middle.mp4">侧板倒影 ↗</a><a href="previews/MP421-wing.mp4">前翼录像 ↗</a><a href="previews/MP421-studio.mp4">车头环绕 ↗</a><a href="previews/MP421-360.mp4">环绕视频 ↗</a><a href="previews/MP421-onboard.mp4">驾驶视频 ↗</a><a href="MP421-textures.zip" download>完整贴图 ↓</a><a href="MP421.blend" download>Blender ↓</a><a href="MP421.glb" download>GLB ↓</a>
+</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const pages=[
+ ['整车渲染','STUDIO',[
+  ['MP421','左前方','2006 年迈凯伦 MP4-21，3 号车。观察银色镀铬面上映出的灯带。'],
+  ['profile','左侧车身','沿鼻锥的红线查看座舱、百叶和排气口。'],
+  ['right','右侧车身','右侧的赞助商文字和图形采用独立排版。'],
+  ['top','整车俯视','鼻锥、开放式座舱、侧箱冷却通道和发动机盖。'],
+  ['front','前翼与鼻锥','前翼中央下凹，两侧翼片抬高。'],
+  ['aft','右后方','固定尾翼、双侧排气管、雨灯和后悬架。'],
+  ['steering','方向盘','中央星徽、握把、旋钮和独立分段仪表。'],
+  ['plate','侧板内侧','沿着银色顶边观察前端的转折。镀铬面映出了翼片的红漆和白色字母。'],
+  ['plate-outer','侧板外侧','从轮胎一侧观察竖直板面、圆角顶边和下部的 Mobil 图案。'],
+  ['middle','中层翼片与镜面接缝','镀铬内壁高于中层翼片。沿深色密封条观察翼片的实际末端和反向的亮条。']]],
+ ['游戏画面','IN GAME',[
+  ['studio-front','摄影棚正面','在游戏中按 L 切换光照，按 H 隐藏控制条。'],
+  ['wing-studio','前翼正面','从下凹主翼面往上看，红色中层翼片伸入带有 Emirates 字样的上层翼片下方。按 G 切换特写。'],
+  ['wing-right','画面右侧的镀铬板','上层翼片末尾的 s 映在朝向车身内侧的镀铬面上。转动游戏里的相机，倒影会随视角移动。'],
+  ['wing-left','画面左侧的镀铬板','查看镀铬面中开头字母 E 的倒影和侧板高出红翼的部分。'],
+  ['wing-layers','翼片间隙','从低角度查看向前下倾的上层翼片、支承件和两片红翼之间的通道。'],
+  ['circuit-front','赛道正面','保持相同焦距和相机高度，切换为赛道环境光。'],
+  ['studio-angle','摄影棚左前方','使用游戏模型查看鼻锥、前翼和整车曲面。'],
+  ['studio-wheel','轮胎与轮辋','前轮负外倾、Avon 胎纹和 Enkei 轮辋。'],
+  ['in-game','发车区','起步前按 P 查看车身，拖动鼠标旋转，按 C 切换细节。'],
+  ['side','左侧车身','在维修区外侧观察车身与路面的反射。'],
+  ['three-quarter','右后方','观察尾翼端板、车身曲面和排气出口。'],
+  ['bow','正前方','下凹式前翼和双侧进气口。'],
+  ['wheel','左前轮','轮胎侧壁、开放式轮辋、中央螺母和制动导风口。'],
+  ['pod','左侧侧箱','侧箱进气口、冷却百叶和碳纤维底板。'],
+  ['cover','发动机盖','发动机盖上缘的红色条纹从进气口延伸到车尾。'],
+  ['controls','方向盘','可转动的方向盘和固定在前方的换挡提示灯。'],
+  ['wing','固定尾翼','双层翼片与开槽端板。'],
+  ['side-detail','右侧侧箱','发动机盖和侧箱表面反射的差别。'],
+  ['overhead','俯视','前后轮的位置、驾驶舱开口与车身的收束。'],
+  ['nose','前翼','主翼、红色翼片和鼻锥支柱。'],
+  ['diffuser','扩散器','后翼背面的字样、双排气口、雨灯和底板通道。'],
+  ['starboard','右侧车身','维修墙和看台在银色曲面上的反射。'],
+  ['gills','散热百叶','观察红线在各层散热片之间的延续。'],
+  ['lance','鼻锥','沿车身中线查看 3 号车号、空速管和星徽。'],
+  ['tyre','前轮胎面','前轮的胎冠和肩部弧度。'],
+  ['tread','轮胎近景','横向切槽延伸到胎肩，中心胎肋保持连续。'],
+  ['rear-wheel','后轮近景','后轮、轮辋与尾翼端板。'],
+  ['cockpit','驾驶舱','按 C 进入驾驶舱，按住 Q 或 E 向左右观察。'],
+  ['service','驶入 12 号工位','换胎期间车身抬高，技师卸下旧车轮。'],
+  ['crew','安装车轮','车轮装好后，等待车库的绿灯亮起。'],
+  ['racing','赛道驾驶','按 O 观看自动驾驶。橙色仪表从左到右显示时速、挡位、发动机转速。'],
+  ['wing-inner','侧板内侧','竖直的内壁映出红色翼片和白色字母。银色顶边从后端向前下降，在字母旁边转折。'],
+  ['wing-outer','侧板外侧','沿顶边查看板面厚度。平直段约厚 11 毫米，前端转折处逐渐加宽。尺寸按照片估算。'],
+  ['middle-right','画面右侧的中层翼片','从上层的 s 沿弧形接缝向下看。接缝右侧是镀铬板中的倒影。拖动游戏镜头可以看到倒影移动。'],
+  ['middle-left','画面左侧的中层翼片','在 E 的下方，中层翼片向外延伸到密封条。左侧银色内壁反射了红色翼面和黑色下缘。']]],
+ ['材质贴图','MATERIALS',[
+  ['Body_L','左侧车身','上半部分对应发动机盖，下半部分沿左侧箱展开。'],
+  ['Body_R','右侧车身','右侧独立绘制的赞助商文字和小型标识。'],
+  ['Deck_L','左侧箱顶部','左侧进气口、检修盖、紧固件和百叶的涂装。'],
+  ['Deck_R','右侧箱顶部','右侧的涂装在观察方向上保持文字正向。'],
+  ['Nose','鼻锥','连续展开的鼻锥顶面与两侧图案，颜色原图宽 6144 像素。'],
+  ['Markings','翼面与标识','前后翼、轮辋、端板、按键和标牌。'],
+  ['Carbon','碳纤维','斜纹纤维的交错方向通过法线与粗糙度表现。'],
+  ['Slick','轮胎胎面','六道纵向沟槽、横向切槽和中央胎肋。'],
+  ['Sidewall','轮胎侧壁','Avon 胎壁字样、模具刻字及胎圈。'],
+  ['Glove1','赛车手套','手背、掌心、指节和腕口的分区。'],
+  ['Nomex1','赛车服','衣袖、缝线和印字。'],
+  ['Microfibre','方向盘握把','可平铺的微纤维握把表面。']]],
+ ['赛道追拍','TRACKSIDE',[
+  ['pass','林间直道','游戏中的追拍相机跟随赛车，保留车轮和路旁景物的运动模糊。'],
+  ['water','赛道起伏','阳光越过车身时，侧箱反射随车身姿态改变。'],
+  ['profile-speed','左侧追拍','左侧箱、发动机盖和轮胎在阳光下的效果。'],
+  ['bend','弯道入口','左前方视角下的鼻锥和轮胎。'],
+  ['low','低速弯道','观察轮胎的转向角度和前悬架。'],
+  ['away','右后方追拍','尾翼背面与端板的涂装。'],
+  ['right-speed','右侧追拍','侧箱下切面与底板边缘的反光。'],
+  ['exit','路肩旁','后轮、扩散器、尾翼和车尾灯光。'],
+  ['green','林间弯道','左前方的低角度跟随镜头。']]],
+ ['镀铬对照','CHROME',[
+  ['studio-front','实车与游戏正面对照','拖动分界线比较车身轮廓。点击图下按钮单独查看游戏或实车，再次点击恢复对照。切换时保留缩放和位置。','reference','游戏模型','实车参考'],
+  ['studio-front','摄影棚与发车区','同一辆车和同一个机位，分别使用摄影棚灯光和赛道环境反射。','circuit-front','摄影棚','发车区'],
+  ['sun','林间阳光与桥下阴影','移动分界线，观察银色车身上映出的树木、护栏和桥面。','bridge','林间阳光','桥下阴影'],
+  ['straight','发车区与林间直道','两张游戏画面使用相同的车身相对机位。放大鼻锥可以看到周围环境随路段变化。','oak','发车区','林间直道'],
+  ['canopy','林荫与路面积水','比较镜面金属、深色涂层和红色翼片在两处光线下的明暗变化。','sun','林荫','路面积水'],
+  ['hill','右侧车身','对照两段弯道中车身和轮辋上的亮部。','cloud','上坡','缓弯'],
+  ['wing-match','前翼与参考照片','两张图片均为 1156 × 344 像素。拖动分界线，比较中层翼片的弧形接缝、下缘和镀铬侧板。','reference-wing','游戏模型','参考照片'],
+  ['wing-match','画面右侧的弧形接缝','从 s 下方的接缝向外观察。红翼在接缝处结束，银色顶边下方的红色来自倒影。','reference-wing','游戏模型','参考照片',[965,136,246,166]],
+  ['wing-match','画面左侧的弧形接缝','从 E 下方向左看。比较中层翼片的末端、镀铬内壁上的红色以及下缘的反光。','reference-wing','游戏模型','参考照片',[190,130,246,166]],
+  ['wing-studio','前翼光照对照','保持机位不变，查看两种光照下三层翼片的轮廓和接缝。','wing-span','摄影棚','发车区'],
+  ['wing-right','右侧板光照对照','银色板面映出不同的环境，翼片上白色字母的倒影依旧可见。','wing-r','摄影棚','发车区'],
+  ['wing-left','左侧板光照对照','沿着反向字母和银色顶边，比较摄影棚灯光和赛道天空的倒影。','wing-l','摄影棚','发车区'],
+  ['wing-layers','翼片间隙光照对照','比较红翼下方的阴影和竖直侧板的外侧反光。','wing-gap','摄影棚','发车区'],
+  ['wing-inner','竖直内壁光照对照','比较翼片涂装映入侧板的颜色和方向。','wing-inner-day','摄影棚','发车区'],
+  ['wing-outer','侧板厚度光照对照','观察竖直侧板的上缘、转折和下方安装位置。','wing-outer-day','摄影棚','发车区'],
+  ['middle-right','右侧中层翼片光照对照','保持拍摄位置不变，观察接缝右侧的红翼倒影和下缘的银色亮条。','middle-right-day','摄影棚','发车区'],
+  ['middle-left','左侧中层翼片光照对照','观察接缝左侧的镀铬面。切换灯光时，金属内壁反射同一片红翼。','middle-left-day','摄影棚','发车区']]]
+];
+const labels=['颜色','法线','粗糙度','金属度','合并图'];
+const stage=$('stage'),art=$('art'),list=$('list');
+let mode=0,part=0,map=0,zoom=1,left=0,topY=0,ready=false,drag=null;
+const split=$('split'),alt=$('altArt'),division=$('division'),handle=$('handle');
+function divide(){
+ if(mode!==4)return;
+ const amount=Number(handle.value),x=stage.clientWidth*amount/100;
+ division.hidden=amount===0||amount===100;
+ $('first').setAttribute('aria-pressed',String(amount===100));
+ $('second').setAttribute('aria-pressed',String(amount===0));
+ handle.setAttribute('aria-valuetext',amount+'% '+$('first').textContent+' · '+(100-amount)+'% '+$('second').textContent);
+ division.style.left=x+'px';
+ alt.style.width=art.naturalWidth+'px';
+ alt.style.height='auto';
+ alt.style.transform=art.style.transform;
+ alt.style.clipPath='inset(0 0 0 '+Math.max(0,(x-left)/zoom)+'px)';
+}
+handle.oninput=divide;
+for(const [id,edge] of [['first',100],['second',0]]){
+ $(id).onclick=()=>{handle.value=Number(handle.value)===edge?50:edge;divide()};
+}
+const pad=n=>String(n).padStart(2,'0');
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+function button(text,selected,fn){
+ const b=document.createElement('button');b.type='button';b.textContent=text;
+ b.setAttribute('aria-pressed',selected?'true':'false');b.onclick=fn;return b
+}
+function draw(){
+ if(!ready)return;
+ const w=art.naturalWidth*zoom,h=art.naturalHeight*zoom,W=stage.clientWidth,H=stage.clientHeight;
+ left=w<=W?(W-w)/2:clamp(left,W-w,0);
+ topY=h<=H?(H-h)/2:clamp(topY,H-h,0);
+ art.style.transform='translate('+left+'px,'+topY+'px) scale('+zoom+')';
+ divide();
+ $('factor').value=(zoom*100).toFixed(zoom<.1?1:0)+'%';
+ stage.style.cursor=drag?'grabbing':w>W+1||h>H+1?'grab':'zoom-in';
+ $('minus').disabled=zoom<=fitScale()+.0001;$('plus').disabled=zoom>=8;
+}
+function fitScale(){return Math.min(stage.clientWidth/art.naturalWidth,stage.clientHeight/art.naturalHeight,1)}
+function scaleAt(v,x=stage.clientWidth/2,y=stage.clientHeight/2){
+ if(!ready)return;
+ const next=clamp(v,fitScale(),8),k=next/zoom;
+ left=x-(x-left)*k;topY=y-(y-topY)*k;zoom=next;draw()
+}
+function fit(){
+ if(!ready)return;
+ zoom=fitScale();left=0;topY=0;
+ const box=mode===4&&pages[mode][2][part][6];
+ if(box){
+  // Both wing crops are on the same 1156 × 344 pixel grid.
+  const [cx,cy,w,h]=box;
+  zoom=clamp(Math.min(stage.clientWidth/w,stage.clientHeight/h),zoom,8);
+  left=stage.clientWidth/2-cx*zoom;
+  topY=stage.clientHeight/2-cy*zoom;
+ }
+ draw()
+}
+new ResizeObserver(fit).observe(stage);
+$('plus').onclick=()=>scaleAt(zoom*1.5);$('minus').onclick=()=>scaleAt(zoom/1.5);
+$('fit').onclick=fit;$('one').onclick=()=>scaleAt(1);
+stage.onwheel=e=>{
+ e.preventDefault();const r=stage.getBoundingClientRect();scaleAt(zoom*Math.exp(clamp(-e.deltaY*(e.deltaMode?.06:.0026),-.45,.45)),e.clientX-r.left,e.clientY-r.top)
+};
+stage.ondblclick=e=>{
+ const r=stage.getBoundingClientRect();if(zoom>fitScale()+.001)fit();else scaleAt(Math.max(1,zoom*2),e.clientX-r.left,e.clientY-r.top)
+};
+stage.onpointerdown=e=>{
+ if(!ready||e.button!==0||drag)return;
+ if(mode===4&&!division.hidden&&Math.abs(e.clientX-division.getBoundingClientRect().left)<26){
+  drag=[e.pointerId,'divider'];stage.setPointerCapture(e.pointerId);return
+ }
+ drag=[e.pointerId,e.clientX-left,e.clientY-topY];stage.setPointerCapture(e.pointerId);draw()
+};
+stage.onpointermove=e=>{
+ if(!drag||e.pointerId!==drag[0])return;
+ if(drag[1]==='divider'){handle.value=100*(e.clientX-stage.getBoundingClientRect().left)/stage.clientWidth;divide();return}
+ left=e.clientX-drag[1];topY=e.clientY-drag[2];draw()
+};
+stage.onlostpointercapture=()=>{drag=null;draw()};
+function preview(id,group=mode){
+ const png=group===0||['reference','reference-wing','wing-match'].includes(id);
+ return 'previews/'+id+(png?'.png':'.jpg')
+}
+function show(newMode,newPart,newMap=0,record=true){
+ const same=mode===newMode&&part===newPart&&ready;
+ const prev=same?[zoom*art.naturalWidth,left,topY]:null;
+ const scroll=mode===newMode?list.scrollTop:0;
+ mode=newMode;part=newPart;map=newMap;
+ const [,name,items]=pages[mode], [file,title,description]=items[part],mr=mode===2&&part<6;
+ const front=(mode===4&&part<2)||(mode===1&&part===0);
+ const lens=mode===4&&part===7?'middle-right':mode===4&&part===8?'middle-left':{
+   'wing-right':'right','wing-left':'left','wing-layers':'gap','wing-inner':'inner','wing-outer':'outer',
+   'plate':'inner','plate-outer':'outer','middle':'middle-right',
+   'middle-left':'middle-left','middle-right':'middle-right'
+ }[file];
+ const wing=lens||file==='wing-studio'||(mode===4&&part===6);
+ const play=document.querySelector('a.play');
+ play.href=lens==='middle-right'?'../Play/MP421-Middle.html':lens?'../Play/MP421.html#mp421-wing-'+lens:wing?'../Play/MP421-Wing.html':front?'../Play/MP421-Front.html':'../Play/MP421.html#mp421';
+ play.firstChild.nodeValue=lens?.startsWith('middle-')?'中层翼片 ':wing?'前翼特写 ':front?'正面摄影棚 ':'进入游戏 ';
+ if(mode!==2||(!mr&&map>2))map=0;
+ const base=mode===2?'textures/'+file+(['','_N',mr?'_MR':'_R','_MR','_MR'][map])+'.png':preview(file);
+ $('category').textContent=name;$('sequence').textContent=pad(part+1)+' / '+pad(items.length);
+ $('title').textContent=title;
+ $('detail').textContent=mr&&map>1?['','','读取合并贴图的绿色通道。数值越高，反光越柔和。','读取合并贴图的蓝色通道。数值越高，金属感越强。','绿色通道保存粗糙度，蓝色通道保存金属度。'][map]:description;
+ $('raw').href=base;$('raw').textContent=mr&&(map===2||map===3)?'打开合并图 ↗':'打开原图 ↗';
+ $('tabs').replaceChildren(...pages.map(([title],i)=>button(title,i===mode,()=>show(i,0))));
+ $('channels').replaceChildren(...labels.slice(0,mode===2?(mr?5:3):0).map((t,i)=>button(t,i===map,()=>show(mode,part,i))));
+ list.replaceChildren(...items.map(([id,caption],i)=>{
+  const b=button('',i===part,()=>show(mode,i,map));
+  const n=document.createElement('i');n.textContent=pad(i+1);b.append(n);
+  if(mode!==2){const thumb=new Image();thumb.src=preview(id);thumb.alt='';thumb.loading='lazy';b.append(thumb)}
+  b.append(document.createTextNode(caption));return b
+ }));
+ list.scrollTop=scroll;const chosen=list.children[part];
+ if(list.scrollHeight>list.clientHeight){
+  const r=chosen.getBoundingClientRect(),q=list.getBoundingClientRect();
+  if(r.bottom>q.bottom)list.scrollTop+=r.bottom-q.bottom;
+  if(r.top<q.top)list.scrollTop+=r.top-q.top;
+ }
+ if(record){try{history.replaceState(null,'','#'+[mode,part,map].join('-'))}catch{}}
+ ready=false;drag=null;stage.classList.add('busy');$('status').textContent='正在读取原图';$('size').textContent='';
+ split.hidden=division.hidden=alt.hidden=mode!==4;
+ if(mode===4){
+  const row=items[part];$('first').textContent=row[4];$('second').textContent=row[5];
+  alt.src=preview(row[3]);alt.alt=row[5];handle.value=part===7||part===8?80:50;
+  alt.onload=divide;
+ }
+ art.alt=title+(mode===2?' · '+labels[map]:'');
+ art.style.filter=mr&&(map===2||map===3)?'url(#'+(map===2?'rough':'metal')+')':'none';
+ art.onload=()=>{
+  ready=true;stage.classList.remove('busy');$('status').textContent='';
+  $('size').textContent=base.split('/').pop()+'  ·  '+art.naturalWidth+' × '+art.naturalHeight;
+  if(prev){zoom=clamp(prev[0]/art.naturalWidth,fitScale(),8);left=prev[1];topY=prev[2];draw()}else fit()
+ };
+ art.onerror=()=>{$('status').textContent='无法读取 '+base};
+ art.src=base;
+}
+document.addEventListener('keydown',e=>{
+ if(e.target===handle||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault();const n=pages[mode][2].length;show(mode,(part+(e.key==='ArrowLeft'?-1:1)+n)%n,map)
+ }else if(e.key==='0'||e.key==='Escape')fit();
+ else if(e.key==='1')scaleAt(1);else if(e.key==='+'||e.key==='=')scaleAt(zoom*1.5);else if(e.key==='-')scaleAt(zoom/1.5)
+});
+function route(){
+ const [m,p,k]=location.hash.slice(1).split('-').map(Number);
+ if(Number.isInteger(m)&&Number.isInteger(p)&&Number.isInteger(k)&&k>=0&&k<5&&pages[m]?.[2][p])show(m,p,k,false);
+ else show(0,0,0,false)
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>

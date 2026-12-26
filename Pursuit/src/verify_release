@@ -1,0 +1,21 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+B=/Applications/Blender.app/Contents/MacOS/Blender
+.venv/bin/python src/proxy_media.py
+.venv/bin/python - <<'PY'
+from pathlib import Path
+import sys
+sys.path.insert(0,'src')
+from timeline import cuts
+for name,(_,a,b) in cuts.items():
+ for i in range(a,b+1):
+  f=Path('proxy')/f'{i:04d}.jpg'
+  assert f.is_file() and f.stat().st_mtime>=Path('shots',name+'.blend').stat().st_mtime,(i,name)
+  assert (Path('edit')/f'{i:04d}.png').is_file()
+print('All shots current.')
+PY
+$B -b --factory-startup --python-exit-code 1 -P src/edit.py >logs/cut.log 2>&1
+$B -b The-Pursuit-Edit.blend --python-exit-code 1 -P src/verify_edit.py -o "$PWD/review/preview-edit-####" -F PNG -f 641 >>logs/cut.log 2>&1
+tail -6 logs/cut.log
+.venv/bin/python src/rough.py

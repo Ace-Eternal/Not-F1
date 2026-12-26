@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -e
+cd "${0:A:h:h}"
+for shot in "$@"; do
+ [[ -e logs/pause ]] && exit 0
+ printf '%s starting %s\n' "$(date)" "$shot"
+ caffeinate -i /Applications/Blender.app/Contents/MacOS/Blender -b "shots/$shot.blend" --python-exit-code 1 -P src/render.py -- "$shot" >> "logs/$shot-render.log" 2>&1
+done
