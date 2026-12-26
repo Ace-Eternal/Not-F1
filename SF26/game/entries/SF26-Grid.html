@@ -5,6 +5,6 @@
 <a href="../index.html#sf26">Ferrari SF-26 · 44　进入发车位</a>
 <script>
 const mode=location.hash.slice(1)||'grid';
-const entry=/^(inspect|cockpit|pit|wing|tyre|driver|tail|studio|grid)$/.test(mode)?mode:'grid';
+const entry=/^(inspect|cockpit|pit|wing|tyre|driver|tail|controls|studio|grid)$/.test(mode)?mode:'grid';
 location.replace('../index.html#sf26'+(entry==='grid'?'':'-'+entry))
 </script></html>

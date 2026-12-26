@@ -18,7 +18,7 @@ function makeSF26(remote=false){
  /*ARM_KINEMATICS*/
  /*CONTACT*/
  const wheels=['FL','FR','RL','RR'].map(t=>({t,front:t[0]==='F',pivot:rig['King'+t],spin:rig['Spin'+t],x:rig['King'+t].position.x,z:rig['King'+t].position.z}));
- let mode=2,prev=-1,prior=0,gear=1,up=1,down=1;
+ let mode=2,prev=-1,prior=NaN,gear=1,up=1,down=1;
  const result={root,body,helmet,rig,patches,display,modelKey:'sf26',opponent:()=>makeSF26(true),eyeY:.846,eyeZ:-.026,ready:false,update,
   reflectionDetail(on){select(on?0:mode)}};
  const note=document.createElement('div');
@@ -46,9 +46,21 @@ function makeSF26(remote=false){
  function setup(asset){
    arms=asset.arms;matrices=new Float32Array(arms.bones.length*12);
    connect(asset.aero);
-   for(const {node,tag,mat,lod} of asset.parts){
-     if(remote&&/^(Sleeve|Hand|Rev|LCD|Paddle|Ankle|Pedal|Footwell|DRSButton|Actuator|Piston)/.test(node))continue;
+   for(const {node,tag,mat,lod:levels} of asset.parts){
+     if(remote&&/^(Rev|Ankle|Pedal|Footwell)/.test(node))continue;
      const light=node.startsWith('Rev'),sleeve=node.startsWith('Sleeve');
+     // Only the two sleeve attributes deform on the CPU. Keep the bind
+     // pose immutable so every nearby driver can turn independently.
+     let lod=levels;
+     if(sleeve){
+       const pos=levels[0].attributes.position.clone(),norm=levels[0].attributes.normal.clone();
+       lod=levels.map(g=>{
+         const mesh=new T.BufferGeometry();
+         mesh.attributes={...g.attributes,position:pos,normal:norm};
+         mesh.setIndex(g.index);mesh.boundingSphere=g.boundingSphere;
+         return mesh
+       })
+     }
      const material=mat.name==='Red diode'?mat.clone():tag==='LCD'?display.mat:light?mat.clone():mat;
      const m=new T.Mesh(lod[2],material);m.name=tag||node+' · '+mat.name;
      m.receiveShadow=true;m.castShadow=!mat.alphaTest&&!light&&tag!=='LCD';
@@ -91,7 +103,8 @@ function makeSF26(remote=false){
       moveTyre(w,s,w.pivot.position.x,speed,dt);
     }
     rack.rotation.z=-1.4*Math.atan(6.57*Math.atan(steer));
-    if(!remote&&Math.abs(rack.rotation.z-prior)>.0005){suit();prior=rack.rotation.z}
+    const near=!remote||root.position.distanceToSquared(car.root.position)<400;
+    if(near&&(!Number.isFinite(prior)||Math.abs(rack.rotation.z-prior)>(remote?.012:.0005))){suit();prior=rack.rotation.z}
     rig.FrontFlap.rotation.x=s.drs*sf26Asset.aero.front;
     rig.RearFlap.rotation.x=s.drs*sf26Asset.aero.rear;
     for(const follow of linkage)follow();
@@ -109,7 +122,7 @@ function makeSF26(remote=false){
     helmet.visible=!fp;rig.SuitTorso.visible=!fp;
     if(!remote)for(let i=0;i<15;i++)lamp[i].emissiveIntensity=s.rpm>9550+232*i?2.56:.018;
     for(const m of rain)m.emissiveIntensity=viewing?1.86:s.brake>.1?4.3:.52+.45*Math.cos(t*13);
-    if(fp||viewing)display.draw(s,t);
+    if(fp||viewing||remote&&near)display.draw(s,t);
     ao.visible=remote||!s.pit?.service
  }
  return result

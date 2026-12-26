@@ -1,6 +1,7 @@
 // Offline local release harness. Only a temporary sibling copy exposes diagnostics.
 const {chromium}=require('playwright-core'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{pathToFileURL}=require('node:url');
 const home=path.resolve(__dirname,'..'),out=path.join(home,'work/game'),source=path.resolve(process.env.ENTRY||'work/site/index.html');
+fs.mkdirSync(out,{recursive:true});
 const marker='tick(0);\n\n\n})';
 const code=`window.sf={
  get car(){return car},get state(){return state},get index(){return selection},get gp(){return grandPrix},get dynamics(){return dynamics},get n(){return frame},

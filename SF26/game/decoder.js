@@ -1,7 +1,7 @@
 // 1996uno SF-26 · 44 | Dave Love SketchFab / CC BY 4.0 • see SF26/CREDITS.md
 const sf26Contact={x:.763569,z:2.010998,r:.35792,width:.40644,front:{x:.800125,z:-1.521979,r:.35792,width:.33756}};
 const sf26Wheelbase=sf26Contact.z-sf26Contact.front.z;
-const sf26Link=/^#sf26(?:-(inspect|cockpit|pit|wing|tyre|driver|tail|studio))?$/.exec(location.hash);
+const sf26Link=/^#sf26(?:-(inspect|cockpit|pit|wing|tyre|driver|tail|controls|studio))?$/.exec(location.hash);
 const sf26Active=()=>carKeys[selection]==='sf26';
 let sf26Asset,sf26Loading;
 const sf26Track={value:1};
@@ -121,10 +121,23 @@ async function prepareSF26(){
  sf26Loading=request;
  try{return await request}finally{sf26Loading=null}
 }
+// Place the controls lens between the driver's eyes and the wheel.
+// A long lens from behind the car catches the T camera and air intake.
+function sf26Controls(p){
+  const [a,b,f,x,y,z]=p;
+  const q=car.root.quaternion,aim=vec(x,y,z).applyQuaternion(q).add(car.root.position);
+  const yaw=clamp(Math.atan2(Math.sin(a),Math.cos(a)),-.28,.28),pitch=clamp(b,.313,.649);
+  car.helmet.visible=car.rig.SuitTorso.visible=false;
+  camera.position.set(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch))
+    .multiplyScalar(.424).applyQuaternion(q).add(aim);
+  camera.up.set(0,1,0).applyQuaternion(q);camera.lookAt(aim);
+  camera.fov=2*Math.atan(Math.tan(clamp(f,12,68)*Math.PI/360)*Math.max(1,1.64/camera.aspect))*180/Math.PI;
+  camera.updateProjectionMatrix();camera.updateMatrixWorld()
+}
 function sf26Views(){
  return [[-2.422,.246,33.1,0,.434,-.63],[-1.583,.113,36.2,0,.529,-.055],[.808,.23,33.9,0,.493,.534],
  [Math.PI,.149,20.8,0,.404,-1.926],[-1.864,.176,9.63,-.815,.355,-1.521979],[-2.116,.32,12.2,-.455,.591,.132],
- [-1.11,.367,13.46,-.101,.739,.557],[-.018,.474,6.21,0,.698,-.441],[.058,.187,15.8,0,.603,2.345],
+ [-1.11,.367,13.46,-.101,.739,.557],[0,.463,34.1,0,.687,-.45],[.058,.187,15.8,0,.603,2.345],
  [1.501,.211,18.7,.219,.554,.558],[Math.PI,1.553,57.1,0,.395,-.041],
  [-2.871,.318,13.71,0,.319,-2.398],[-.516,.3,12.37,.012,.704,2.412],
  [-2.551,.127,7.24,-.067,.82,-.138],[-.446,.313,7.05,0,.521,2.548],

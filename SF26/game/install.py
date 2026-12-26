@@ -47,7 +47,7 @@ def patch(v,file):
         edit("const navy=0x10213b,blue=0x1c3458,red=0xd83823,yellow=0xfcc442,white=0xf4eee3,black=0x13171e,grey=0x939a9d;",
              "const black=0x13171e,grey=0x939a9d;")
         edit("function mechanic(base,z,phase,front,side,carrier,clock,axle,rim,station){","""function mechanic(base,z,phase,front,side,carrier,clock,axle,rim,station){
-   const ferrari=vehicle?.modelKey==='sf26';
+   const ferrari=car?.modelKey==='sf26';
    const [navy,blue,red,yellow,white]=ferrari?[0xba0b18,0xea1623,0xf2f2e9,0xfdd032,0x191a20]:[0x10213b,0x1c3458,0xd83823,0xfcc442,0xf4eee3];
    const driveReach=ferrari?(front?.369:.354):.242;""")
         edit("axle+.242,phase.wrench","axle+driveReach,phase.wrench",2)
@@ -89,10 +89,12 @@ def patch(v,file):
         edit("if(rb22Link?.[1]==='pit'||", "if(sf26Link?.[1]==='pit'||rb22Link?.[1]==='pit'||")
         edit("if(rb22Active())await prepareRB22();","if(sf26Active())await prepareSF26();\nif(rb22Active())await prepareRB22();")
         edit("if(rb22Link?.[1]==='studio')","""if(sf26Link?.[1]==='studio'){inspection.toggle();options.studio=true}
-if(sf26Link&&['wing','tyre','driver','tail'].includes(sf26Link[1])){
- inspection.toggle();inspection.sf26View({wing:11,tyre:15,driver:13,tail:12}[sf26Link[1]])
+if(sf26Link&&['wing','tyre','driver','tail','controls'].includes(sf26Link[1])){
+ inspection.toggle();inspection.sf26View({wing:11,tyre:15,driver:13,tail:12,controls:7}[sf26Link[1]])
 }
 if(rb22Link?.[1]==='studio')""")
+        edit("part=n;lensCut=cut;goal.set(views[selection][part]);","if(state.sf26&&(part===7||n===7))cut=true;\n  part=n;lensCut=cut;goal.set(views[selection][part]);")
+        edit("const wing=state.rb20&&part===launchWing,wide=state.rb20&&part===launchWide;", "if(state.sf26&&part===7)return sf26Controls(p);\n  const wing=state.rb20&&part===launchWing,wide=state.rb20&&part===launchWide;")
         edit("tyre:()=>setView(state.formula?", "tyre:()=>setView(state.sf26?15:state.formula?")
         edit("return {toggle,orbit,stop,rb22View:", "return {toggle,orbit,stop,sf26View:i=>setView(i,true),rb22View:")
         edit("fleet.push([a[2],a[0]==='rb22'||","fleet.push([a[2],a[0]==='sf26'||a[0]==='rb22'||")

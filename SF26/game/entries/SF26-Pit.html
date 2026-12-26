@@ -5,6 +5,6 @@
 <a href="../index.html#sf26-pit">Ferrari SF-26 · 44　进入进站练习</a>
 <script>
 const mode=location.hash.slice(1)||'pit';
-const entry=/^(inspect|cockpit|pit|wing|tyre|driver|tail|studio|grid)$/.test(mode)?mode:'pit';
+const entry=/^(inspect|cockpit|pit|wing|tyre|driver|tail|controls|studio|grid)$/.test(mode)?mode:'pit';
 location.replace('../index.html#sf26'+(entry==='grid'?'':'-'+entry))
 </script></html>

@@ -3,7 +3,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parent/'entries';root.mkdir(exist_ok=True)
 for name,mode,caption in [
     ('','studio','摄影棚'),('-Cockpit','cockpit','驾驶舱起步'),('-Studio','studio','环绕摄影棚'),
-    ('-Wing','wing','前翼特写'),('-Tyre','tyre','左前轮特写'),('-Pit','pit','进站练习'),('-Grid','grid','发车位')]:
+    ('-Wing','wing','前翼特写'),('-Tyre','tyre','左前轮特写'),('-Controls','controls','方向盘特写'),('-Pit','pit','进站练习'),('-Grid','grid','发车位')]:
     suffix='' if mode=='grid' else '-'+mode
     (root/('SF26'+name+'.html')).write_text(f"""<!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,7 +12,7 @@ for name,mode,caption in [
 <a href="../index.html#sf26{suffix}">Ferrari SF-26 · 44　进入{caption}</a>
 <script>
 const mode=location.hash.slice(1)||'{mode}';
-const entry=/^(inspect|cockpit|pit|wing|tyre|driver|tail|studio|grid)$/.test(mode)?mode:'{mode}';
+const entry=/^(inspect|cockpit|pit|wing|tyre|driver|tail|controls|studio|grid)$/.test(mode)?mode:'{mode}';
 location.replace('../index.html#sf26'+(entry==='grid'?'':'-'+entry))
 </script></html>
 """)
