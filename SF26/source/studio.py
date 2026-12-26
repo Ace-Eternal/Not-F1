@@ -1,6 +1,12 @@
 import bpy as b,os
 from mathutils import Vector,Matrix
 s=b.context.scene
+import json
+neutral={}
+if b.data.objects.get('SF26') is not None:
+    neutral={key:float(b.data.objects['SF26'][key]) for key in ('Steer','Roll','Brake','Throttle','Upshift','Downshift','Service','Aero')}
+    assert all(v==0 for v in neutral.values()),neutral
+pairs={}
 s.render.engine='CYCLES'
 p=b.context.preferences.addons['cycles'].preferences
 try:
@@ -41,7 +47,22 @@ for name,(point,v,scale) in shots.items():
     for o in s.objects:
         if o.type=='MESH' and o.parent and o.parent.name in ['Helmet','SuitTorso']:o.hide_render=True
  s.render.filepath=str(r/os.getenv('FOLDER','work')/(os.getenv('OUT','base')+name+'.png'))
+ b.context.view_layer.update()
+ pairs[name]=dict(lens=cam.data.lens,projection=cam.data.type,ortho_scale=cam.data.ortho_scale,
+    clip=[cam.data.clip_start,cam.data.clip_end],sensor=cam.data.sensor_width,
+    matrix=[list(line) for line in cam.matrix_world],
+    lights=[dict(matrix=[list(line) for line in x.matrix_world],watts=x.data.energy,box=[x.data.size,x.data.size_y]) for x in s.objects if x.type=='LIGHT'],
+    world=list(s.world.node_tree.nodes.get('Background').inputs[0].default_value),
+    transform=[s.view_settings.view_transform,s.view_settings.look,s.view_settings.exposure,s.view_settings.gamma],
+    size=[s.render.resolution_x,s.render.resolution_y],samples=s.cycles.samples,seed=s.cycles.seed)
  b.ops.render.render(write_still=True)
  if name=='Cockpit':
     for o in s.objects:
         if o.type=='MESH' and o.parent and o.parent.name in ['Helmet','SuitTorso']:o.hide_render=False
+
+if os.getenv('OUT') in ['Before','After'] and not os.getenv('SHOTS'):
+ audit_file=r/'checks'/('studio-'+os.getenv('OUT')+'.json')
+ if os.getenv('OUT')=='After':
+    before=json.loads((r/'checks/studio-Before.json').read_text())
+    assert before['views']==pairs,'Camera, exposure or lighting changed'
+ audit_file.write_text(json.dumps(dict(neutral=neutral,views=pairs),indent=2))

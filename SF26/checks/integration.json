@@ -1,0 +1,64 @@
+{
+  "shared": {
+    "index.html": {
+      "before": "cdad0e7747c60b5bdaaa6b2515162bc3200adf50843cb77869b0b6f315ebc635",
+      "after": "1ef24d4aaa4df930bb72ce69ebe437475135d94986f88bb0138cdde421d89451"
+    },
+    "Garage/source/cars.js": {
+      "before": "1e2f9c3668e0c140a0db67125649e19121038164a3f21410b9586f7c444858e7",
+      "after": "b121caf6e70f9ee9814a6a81ca84f46034e3338c1b1586a756cc509b3562b247"
+    },
+    "Garage/index.html": {
+      "before": "01084f8af61e676522988ff0be22fa1263f530319357d3def22c71fefb18c371",
+      "after": "e8f12152ae61805a77d78024c61f724150a43bbced3c6ccf50456d639d601268"
+    },
+    "Garage/CREDITS.md": {
+      "before": "0fb72bb7ab359004b151e309133b22cc6d99dfcc0d58f88534fe01e02bde899b",
+      "after": "818009bab39bc387f768a8297a6b8c30b743d54b438b62361c2e4c83f3f68e89"
+    },
+    "Circuit/source/acoustics.js": {
+      "before": "41ee60d20b312e1761ff841fb394ce75157e40c0241d933a7c19b9ac58c5054e",
+      "after": "570e17084c8d1432d27aff31d7fc4fca973388a76fff72e37db30c0bb7f878c1"
+    },
+    "Circuit/source/camera.js": {
+      "before": "00f0978645f10ac1fe27a911801d012b8a2432cb4fcfac321da9b87072e2803e",
+      "after": "a911067f1262e4c098ca6c933d4b0deccf287eae710cbd635d73520aa08190f6"
+    },
+    "Circuit/source/dynamics.js": {
+      "before": "84aa9a730c9eeff9267580e1ef261bdeedc91eef1c634a5817bb77727c7896ab",
+      "after": "a5e184e2285a47d6e132417dbe0411f33351c99636ceb29ccf7cc22dd7a6631b"
+    },
+    "Circuit/source/pitmap.js": {
+      "before": "b058822d6b695e086ef0f5d83c66756e758a657dda9c1b8a1be297cac30439ce",
+      "after": "b94e64c3dd169f73a2907a40d92e56794c35de8b692ed402373913b584711c30"
+    },
+    "Circuit/source/pitcrew.js": {
+      "before": "8bb189ffd4195b8576a36126f0f7a0b3d18e3d5404cd11d4f9c7cb71c0a8dce1",
+      "after": "a71d9a9b8dc43ef6ee4f26538f56c5da1c0678df268efd396a888af34821971b"
+    },
+    "Circuit/source/grandprix.js": {
+      "before": "2290bf4f74216e78b5f6f39c2bc9712ed6d382ba01d74f22ad07f1a3bd81f303",
+      "after": "7d023c3915a9d4751b271c5d11b5c41363a1ad8649ed028e67be68cea6d15954"
+    },
+    "Circuit/source/raceui.js": {
+      "before": "ea263980997288b2496ac77a29cd5cfb7ef6c0b25e7ba0f5aafecab89a628450",
+      "after": "9221cc1ca6cc8f44af494556fbe32dbb6a6a54751a737394f89a16f662969771"
+    },
+    "Circuit/source/rendering.js": {
+      "before": "45565b1ec2664b3210ba38d60a35df0c11e08a88cc0390b8955c58eeae1b960b",
+      "after": "6bb27dfc3e898d0ff9180066b32fe11a69b8b44b2ba424fc658254a36dafc52f"
+    }
+  },
+  "isolated": {
+    "Garage/data/ferrari_sf26_44.js": "5e359b1424ae88b8b3f7a429308e4cb5b38cb7791b03c7830f17added896ff89",
+    "Play/SF26-Cockpit.html": "14164cd57690a715488766d7a1f14c5359f3bce51826e60f7d6f5a5dd56b89fd",
+    "Play/SF26-Controls.html": "709533e2514c4cf9645d456a80de4d6581f8c21e5ebc6c0b61b3392ce7f2391c",
+    "Play/SF26-Grid.html": "79f63f4623f16bf3bac9b6b8782e35e3603064e25bcf3f15a04b85c0b9b144be",
+    "Play/SF26-Pit.html": "d8ae0de57677225d83a2114c61512797dbf3006e0a58918ecbcc022033b65f7e",
+    "Play/SF26-Studio.html": "d4803995e11139fdfc0a51d106a1fe94d2f0dca78805c29d9eb7e742462834e4",
+    "Play/SF26-Tyre.html": "bb27d950fae52a9ee0f399391c7b69e93f0ef4b1181c4dcba78c2ab17d4e99d7",
+    "Play/SF26-Wing.html": "0648e453b42c6d5fad6b1e7ba9ff208e6ceaaeeac07c46f54518304944008670",
+    "Play/SF26.html": "7fef6485795ed7b7f25a3c57303ea96f7230d2dffed5d7c748d6b02e63566f70",
+    "Garage/previews/sf26-44.jpg": "58a649d63dc26257d0d49fe8827cc62864d01e8ccded1dbcd179622c006b231d"
+  }
+}

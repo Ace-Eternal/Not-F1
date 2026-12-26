@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090a0b">
+<meta name="description" content="法拉利 SF-26 44 号车。原始红白涂装、重建模型、同机位对比与 Vale Dourado 驾驶。">
+<title>SF-26　/　44　·　Scuderia Ferrari</title>
+<link rel="stylesheet" href="gallery/style.css">
+<link rel="preload" href="previews/frames/Hero.webp" as="image">
+<script defer src="gallery/viewer.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-7 7 7-7 7"/></symbol>
+<symbol id="larger" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="export" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="start" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9z"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 17v4h16v-4"/></symbol>
+</svg>
+<header id="topbar">
+ <a class="brand" href="#studio" aria-label="法拉利 SF-26 展车"><i class="flag"></i> SCUDERIA <b>FERRARI</b></a>
+ <nav aria-label="图集导航"><a href="#studio">摄影棚</a><a href="#compare">重制对比</a><a href="#track">赛道实拍</a><a href="#files">工程文件</a></nav>
+ <a class="enter" href="../Play/SF26-Cockpit.html"><svg><use href="#start"/></svg> 进入驾驶舱</a>
+</header>
+<main>
+ <section id="studio" aria-label="摄影棚">
+  <div id="scene">
+   <button id="see" class="photo" aria-label="放大整车图"><img id="hero" src="previews/frames/Hero.webp" alt="法拉利 SF-26 44 号红白赛车左前方全景" fetchpriority="high"></button>
+   <div id="logotype">
+    <div class="eyebrow"><span class="rule"></span>FORMULA 1 <span class="muted">/</span> 2026</div>
+    <h1>SF-26</h1>
+   </div>
+   <div id="numeral">44</div>
+   <div class="photo-tools">
+    <button id="prev" class="circle back" aria-label="上一张"><svg><use href="#arrow"/></svg></button>
+    <span id="counter">01 <span>/ 27</span></span>
+    <button id="next" class="circle" aria-label="下一张"><svg><use href="#arrow"/></svg></button>
+   </div>
+   <button class="circle" id="enlarge" aria-label="全屏看图"><svg><use href="#larger"/></svg></button>
+  </div>
+  <div class="catalog">
+   <div class="scenebar">
+    <div class="sceneTitle"><h2 id="shot-title" aria-live="polite">左前全景</h2><a id="source" href="previews/Hero.png" target="_blank" rel="noopener"><span>5,120 px</span> <svg><use href="#export"/></svg></a></div>
+    <div id="groups" class="pills" aria-label="摄影主题"></div>
+   </div>
+   <div id="negatives" aria-label="摄影棚机位"></div>
+   <p id="legend">肩线上的高光从鼻锥延伸到侧箱。白色发动机盖下保留原车的 44 号与赞助商图案。</p>
+  </div>
+ </section>
+ <section id="compare" class="chapter">
+  <div class="intro"><div><div class="eyebrow"><span class="rule"></span>01　/　BEFORE &amp; AFTER</div>
+   <h2>同机位对比</h2></div>
+   <p>两辆车共用相机、灯光和曝光设置。拖动分界线，查看同一处细节。</p></div>
+  <div class="pills" id="choices" aria-label="对比机位"></div>
+  <div id="split" role="slider" tabindex="0" aria-label="原车画面占比" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45">
+   <img id="after" alt="重制版" draggable="false" src="previews/AfterCockpit.png">
+   <img id="before" alt="原车" draggable="false" src="previews/BeforeCockpit.png">
+   <div class="marker"><span><svg viewBox="0 0 44 24"><path d="m14 7-5 5 5 5m16-10 5 5-5 5M22 4v16"/></svg></span></div>
+   <span class="tag original">原车</span><span class="tag rebuilt">重制版</span>
+  </div>
+  <div class="pairbar"><p id="change" aria-live="polite"></p><div class="textlinks"><a id="old" href="previews/BeforeCockpit.png" target="_blank" rel="noopener">原车大图 <svg><use href="#export"/></svg></a>
+   <a id="new" href="previews/AfterCockpit.png" target="_blank" rel="noopener">重制大图 <svg><use href="#export"/></svg></a></div></div>
+ </section>
+ <section id="track" class="chapter">
+  <div class="intro"><div><div class="eyebrow"><span class="rule"></span>02　/　VALE DOURADO</div>
+   <h2>驾驶舱视角</h2></div>
+   <p>全长 3.134 公里。从发车位出发，经过湿滑路段，驾驶一圈回到起终点。</p></div>
+  <video id="film" aria-label="第一人称游戏录像，含赛车与赛道环境音" controls playsinline preload="none" poster="previews/game/Helmet.jpg" src="previews/SF26-Onboard.mp4"></video>
+  <div class="pairbar"><p>游戏实录　·　1080p / 60 fps　·　发动机、轮胎与赛道环境声</p><div class="textlinks"><a href="previews/SF26-Onboard.mp4" target="_blank" rel="noopener">打开录像 <svg><use href="#export"/></svg></a></div></div>
+  <div class="startgrid">
+   <div><h3>选择起点</h3><p>驾驶时按住 W 加速，使用 A、D 转向，按住 S 制动。直道上按住 Shift 调整前后翼，按住 X 使用电力加速。</p>
+    <p>静止时按 P 查看模型，按 L 切换灯光，按 C 切换机位。按 B 练习进站，按 J 设置正赛。</p></div>
+   <div class="entries">
+    <a href="../Play/SF26-Cockpit.html">驾驶舱 <svg><use href="#arrow"/></svg></a>
+    <a href="../Play/SF26-Grid.html">发车位 <svg><use href="#arrow"/></svg></a>
+    <a href="../Play/SF26-Pit.html">进站练习 <svg><use href="#arrow"/></svg></a>
+    <a href="../Play/SF26-Studio.html">摄影棚 <svg><use href="#arrow"/></svg></a>
+    <a href="../Play/SF26-Controls.html">方向盘 <svg><use href="#arrow"/></svg></a>
+    <a href="../Play/SF26-Wing.html">主动翼 <svg><use href="#arrow"/></svg></a>
+    <a href="../Play/SF26-Tyre.html">左前轮 <svg><use href="#arrow"/></svg></a>
+    <a href="../Play/Race.html">正赛设置 <svg><use href="#arrow"/></svg></a>
+   </div>
+  </div>
+  <div class="subhead"><h3>游戏实拍</h3><span>WEBGL　/　离线运行</span></div>
+  <div id="captures"></div>
+ </section>
+ <section id="files" class="chapter">
+  <div class="intro"><div><div class="eyebrow"><span class="rule"></span>03　/　MODEL FILES</div><h2>工程文件</h2></div>
+  <p>机械内部、部件行程和车手动作依据可见结构制作。车辆采用游戏中的 2026 混动参数。</p></div>
+  <div class="specs">
+   <div><b>1,194,626</b><span>最高精度三角形</span></div>
+   <div><b>41</b><span>内嵌贴图</span></div>
+   <div><b>8</b><span>动作控制器</span></div>
+   <div><b>27</b><span>摄影棚机位</span></div>
+  </div>
+  <div class="downloads">
+   <a href="SF26.blend" download><span>Blender 原生工程<small>可编辑模型、控制器与摄影棚</small></span><i>.BLEND</i><svg><use href="#save"/></svg></a>
+   <a href="SF26.glb" download><span>通用三维模型<small>保留材质、贴图与部件层级，静止姿态</small></span><i>.GLB</i><svg><use href="#save"/></svg></a>
+   <a id="zip" href="../Play/SF26.zip" download><span>完整离线包<small>模型、游戏、图库、录像、生成脚本与校验记录</small></span><i>.ZIP</i><svg><use href="#save"/></svg></a>
+  </div>
+  <div class="notes"><a href="README.md">使用说明</a><a href="source/BUILD.md">重建步骤</a><a href="checks/geometry.json">车身校验</a><a href="checks/clearance.json">动作校验</a><a href="checks/bundle.json">游戏模型校验</a><a href="CREDITS.md">来源与授权</a></div>
+ </section>
+</main>
+<footer><div><b>SF-26　/　44</b><span>原始模型　Dave Love SketchFab　·　CC BY 4.0</span></div><a href="#studio">返回摄影棚 ↑</a></footer>
+<dialog id="lightbox" aria-label="高清图像查看器">
+ <div class="lightbar"><span id="lighttitle"></span><div><a href="previews/Hero.png" id="original" target="_blank" rel="noopener">查看原图 <svg><use href="#export"/></svg></a><button id="closebox" class="circle" aria-label="关闭"><svg><use href="#close"/></svg></button></div></div>
+ <div id="lightstage"><img id="lightimage" alt="" draggable="false"></div>
+ <div id="lightnav"><button class="circle back" id="lightprev" aria-label="上一张"><svg><use href="#arrow"/></svg></button><button id="zoom">放大细节</button><button class="circle" id="lightnext" aria-label="下一张"><svg><use href="#arrow"/></svg></button></div>
+</dialog>
+</body>
+</html>

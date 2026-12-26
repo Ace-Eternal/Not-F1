@@ -238,6 +238,7 @@ const raceUI=(()=>{
      if(entries.some(e=>e.model==='w17'))await prepareW17();
      if(entries.some(e=>e.model==='mac26'))await prepareMAC26();
      if(entries.some(e=>e.model==='w14'))await prepareW14();
+     if(entries.some(e=>e.model==='sf26'))await prepareSF26();
      if(entries.some(e=>e.model==='rb22'))await prepareRB22();
      const gp=makeGrandPrix(entries,laps,Math.floor(Math.random()*0x7fffffff));
      if(spectator){

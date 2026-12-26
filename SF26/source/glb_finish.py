@@ -34,8 +34,8 @@ for mesh in doc['meshes']:
             repairs+=1
 # Preserve the donor's original split normals even where Blender compresses a
 # custom normal at a zero-area/near-zero-area surface. Match full-precision
-# local point and source UV, disambiguating folded seams by normal direction.
-from scipy.spatial import cKDTree
+# local corners in the source face order, including coincident UV seams.
+order=np.load(path.resolve().parent/'work'/'corner_order.npz')
 vectors=np.load(path.resolve().parent/'work'/'vectors.npz')
 for o in doc['nodes']:
     if 'source_index' not in o.get('extras',{}):continue
@@ -46,14 +46,14 @@ for o in doc['nodes']:
         uv=view(a.get('TEXCOORD_1',a['TEXCOORD_0']))
         norm=view(a['NORMAL'])
         pts=np.c_[pos,uv]
-        lookup=cKDTree(v[:,:5])
-        ds,ids=lookup.query(pts)
-        assert ds.max()<.000001,(o['name'],ds.max())
+        corners=order[o['name']][:,1:].ravel()
+        exported=view(p['indices']).ravel()
+        assert len(corners)==len(exported) and np.max(np.abs(pts[exported]-v[corners,:5]))<1.e-6,o['name']
+        idx=np.full(len(pts),-1,'i');idx[exported]=corners
+        assert np.all(idx>=0)
         raw=v[:,5:]/np.linalg.norm(v[:,5:],axis=1,keepdims=True)
-        for j in np.where((raw[ids]*norm).sum(1)<.9999999999)[0]:
-            candidates=lookup.query_ball_point(pts[j],1.e-6)
-            ids[j]=candidates[np.argmax(raw[candidates]@norm[j])]
-        nxt=raw[ids]/np.linalg.norm(raw[ids],axis=1,keepdims=True)
+        nxt=raw[idx]
+        assert np.max(abs(nxt[exported]-raw[corners]))<1.e-7,('split-normal collapse',o['name'])
         repairs+=np.count_nonzero(np.linalg.norm(nxt-norm,axis=1)>1.e-6)
         norm[:]=nxt
         if 'TANGENT' in a:

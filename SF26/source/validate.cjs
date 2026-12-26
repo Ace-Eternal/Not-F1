@@ -7,6 +7,6 @@ for(const car of ['SF26']){
  for(const m of issues.messages)if(!summary[m.code])summary[m.code]=[1,m.pointer,m.message];else summary[m.code][0]++;
  console.log(car,issues.numErrors,'errors',issues.numWarnings,'warnings',summary)
  fs.writeFileSync('work/'+car+'.validation.json',JSON.stringify(report))
- if(issues.numErrors)process.exitCode=1
+ if(issues.numErrors||issues.numWarnings)process.exitCode=1
 }}
 check()

@@ -12,7 +12,7 @@ const mp421Contact={x:.7095,z:1.48,r:.33,width:.336,
 const x01Contact={x:.83614,z:1.49,r:.336,width:.36472,
   front:{x:.85554,z:-1.55,r:.336,width:.31622}};
 const audiContact={x:.762,z:1.70,r:.354,width:.376,front:{x:.804,z:-1.70,r:.354,width:.292}};
-function contactFor(s){return s.w17?w17Contact:s.mac26?mac26Contact:s.w14?w14Contact:s.rb22?rb22Contact:s.r26?audiContact:s.x01?x01Contact:s.mp421?mp421Contact:s.rb20?rb20Contact:s.hybrid?w11Contact:s.formula?f97Contact:s.sport?veloceContact:hatchContact}
+function contactFor(s){return s.sf26?sf26Contact:s.w17?w17Contact:s.mac26?mac26Contact:s.w14?w14Contact:s.rb22?rb22Contact:s.r26?audiContact:s.x01?x01Contact:s.mp421?mp421Contact:s.rb20?rb20Contact:s.hybrid?w11Contact:s.formula?f97Contact:s.sport?veloceContact:hatchContact}
 function tireMoisture(s,offset,axle){
   if(!s.sport)return wetness(s.s+axle,s.d+offset);
   // The rear axle can move well outside the car's line during a power slide.

@@ -14,7 +14,7 @@ async function run(tag,hash,job,modify=s=>s){
   let data=fs.readFileSync(source,'utf8');assert.ok(data.includes(marker));
   tmp=path.join(path.dirname(source),'.sf26-'+tag+'-'+process.pid+'.html');
   fs.writeFileSync(tmp,modify(data.replace(marker,code+marker)));data=null;
-  b=await chromium.launch({headless:true,executablePath:process.env.VD_CHROMIUM,args:['--enable-gpu','--ignore-gpu-blocklist','--use-angle=metal','--enable-unsafe-swiftshader']});
+  b=await chromium.launch({headless:true,executablePath:process.env.VD_CHROMIUM,args:['--enable-gpu','--ignore-gpu-blocklist',...(process.platform==='darwin'?['--use-angle=metal']:[]),'--enable-unsafe-swiftshader']});
   const errors=[],warnings=[],requests=[];
   p=await b.newPage({offline:true,viewport:{width:+process.env.WIDTH||1600,height:+process.env.HEIGHT||900},deviceScaleFactor:1});
   p.setDefaultTimeout(90000);

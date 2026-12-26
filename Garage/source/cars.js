@@ -4,7 +4,7 @@ const additions=[
  ['mac26','cadillac_mac26_detail','CADILLAC • MAC-26  11',2026,1.700035,-1.700035,1,.622691,.65905],
  ['w14','mercedes_w14_detail','MERCEDES • W14  44',2023,1.995634,-1.594779,1,.856494,.536817],
  ['e20','lotus_e20','LOTUS • E20',2012,1.486,-1.762,1,.56,.56],
- ['sf26','ferrari_sf26','FERRARI • SF-26',2026,1.518,-2.007,1,.44,.65],
+ ['sf26','ferrari_sf26_44','FERRARI • SF-26  44',2026,1.521979,-2.010998,1,.452,.6668],
  ['rb22','rb22_03','RED BULL • RB22  3',2026,1.70,-1.70,1,.679,.613],
  ['r26','audi_r26','AUDI • R26 BERLIN',2026,1.7,-1.7,1,.635,.605],
  ['r26-27','audi_r26_27','AUDI • R26  27',2026,1.7,-1.7,1,.635,.645]
@@ -24,6 +24,7 @@ function getGLB(id){
  })
 }
 function importedCar(spec){
+ if(spec[0]==='sf26')return makeSF26();
  if(spec[0]==='w17')return makeW17();
  if(spec[0]==='mac26'&&spec[1]==='cadillac_mac26_detail')return makeMAC26();
  if(spec[0]==='w14')return makeW14();

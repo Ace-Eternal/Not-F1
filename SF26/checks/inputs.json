@@ -1,0 +1,887 @@
+{
+  "original": "1e748c772c6d87b7f46f3af0c89577310e9a62fe87d90f758151723e50e054b3",
+  "high_resolution_source": "ed671317baa51cc334573d466779c10be8fc0cd9a20521944ac68daec17131d4",
+  "original_to_cache": "(-x, -z, -y), Y up, -Z forward. The exported car stays in this coordinate frame.",
+  "hull_translation_m": [
+    0,
+    0.0268,
+    0
+  ],
+  "wheelbase_m": 3.5329770085906373,
+  "islands": 989,
+  "meshes": [
+    {
+      "mesh": 0,
+      "material": "sf25_carbon1",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 180,
+      "source": 72331,
+      "retained": 70447
+    },
+    {
+      "mesh": 1,
+      "material": "sf25_details",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 217,
+      "source": 14184,
+      "retained": 10112
+    },
+    {
+      "mesh": 2,
+      "material": "sf25_decals2",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 57,
+      "source": 5530,
+      "retained": 5530
+    },
+    {
+      "mesh": 3,
+      "material": "discs.008",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 8,
+      "source": 136,
+      "retained": 0
+    },
+    {
+      "mesh": 4,
+      "material": "tyre_sides",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          1,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 8,
+      "source": 17664,
+      "retained": 0
+    },
+    {
+      "mesh": 5,
+      "material": "sf25_wheel_hub",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 90,
+      "source": 23656,
+      "retained": 16578
+    },
+    {
+      "mesh": 6,
+      "material": "tyre_tread",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          1,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 4,
+      "source": 25392,
+      "retained": 0
+    },
+    {
+      "mesh": 7,
+      "material": "chrome.005",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 18,
+      "source": 4731,
+      "retained": 4731
+    },
+    {
+      "mesh": 8,
+      "material": "black_s.002",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 50,
+      "retained": 50
+    },
+    {
+      "mesh": 9,
+      "material": "kers_green.004",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 42,
+      "retained": 0
+    },
+    {
+      "mesh": 10,
+      "material": "kers_red.004",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 20,
+      "retained": 0
+    },
+    {
+      "mesh": 11,
+      "material": "kers_blue",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 22,
+      "retained": 0
+    },
+    {
+      "mesh": 12,
+      "material": "chrome_ao.002",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 2,
+      "source": 4,
+      "retained": 4
+    },
+    {
+      "mesh": 13,
+      "material": "CLEARLED.004",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 21,
+      "source": 2202,
+      "retained": 2202
+    },
+    {
+      "mesh": 14,
+      "material": "plastic_interior.002",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 1084,
+      "retained": 1084
+    },
+    {
+      "mesh": 15,
+      "material": "sf25_lcd",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 4,
+      "retained": 4
+    },
+    {
+      "mesh": 16,
+      "material": "CLARED",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 25,
+      "source": 5630,
+      "retained": 5630
+    },
+    {
+      "mesh": 17,
+      "material": "sf25_sw_carbon",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 4,
+      "source": 7620,
+      "retained": 7620
+    },
+    {
+      "mesh": 18,
+      "material": "sf25_sw",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          1,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 64,
+      "source": 10695,
+      "retained": 10695
+    },
+    {
+      "mesh": 19,
+      "material": "sf25_sw_decals",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 53,
+      "source": 567,
+      "retained": 567
+    },
+    {
+      "mesh": 20,
+      "material": "numbers",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 7,
+      "source": 288,
+      "retained": 288
+    },
+    {
+      "mesh": 21,
+      "material": "gp21_cinture.005",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 17,
+      "source": 12760,
+      "retained": 12760
+    },
+    {
+      "mesh": 22,
+      "material": "sf25_paints",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 42,
+      "source": 30900,
+      "retained": 30900
+    },
+    {
+      "mesh": 23,
+      "material": "sf25_decals",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 19,
+      "source": 1811,
+      "retained": 1811
+    },
+    {
+      "mesh": 24,
+      "material": "sf25_carbon1_white",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 5,
+      "source": 1014,
+      "retained": 1014
+    },
+    {
+      "mesh": 25,
+      "material": "rear_light.001",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          1,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 3,
+      "source": 378,
+      "retained": 378
+    },
+    {
+      "mesh": 26,
+      "material": "sf25_generics",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 116,
+      "source": 12696,
+      "retained": 12696
+    },
+    {
+      "mesh": 27,
+      "material": "sf25_carbon2",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 14,
+      "source": 18995,
+      "retained": 18995
+    },
+    {
+      "mesh": 28,
+      "material": "sf25_carbon3",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 132,
+      "retained": 132
+    },
+    {
+      "mesh": 29,
+      "material": "sf25_mirrorl",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [],
+      "components": 2,
+      "source": 114,
+      "retained": 114
+    },
+    {
+      "mesh": 30,
+      "material": "driver_color",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "specularTexture",
+          0,
+          1,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 3,
+      "source": 294,
+      "retained": 294
+    },
+    {
+      "mesh": 31,
+      "material": "mirrorlight",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TANGENT",
+        "TEXCOORD_0",
+        "TEXCOORD_1"
+      ],
+      "uv_access": [
+        [
+          "normalTexture",
+          0,
+          0.0,
+          null
+        ],
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 2,
+      "source": 44,
+      "retained": 44
+    },
+    {
+      "mesh": 32,
+      "material": "glass",
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "uv_access": [
+        [
+          "baseColorTexture",
+          0,
+          1,
+          null
+        ]
+      ],
+      "components": 1,
+      "source": 1048,
+      "retained": 1048
+    }
+  ],
+  "uv_access_key": [
+    "usage",
+    "TEXCOORD",
+    "scale",
+    "transform"
+  ],
+  "source24": {
+    "name": "sf25_carbon1_white",
+    "sRGB_8bit_min_max": [
+      [
+        25,
+        44
+      ],
+      [
+        27,
+        45
+      ],
+      [
+        25,
+        44
+      ]
+    ],
+    "check": "Dark carbon weave. The name includes white but none of the pixels is white. White lettering and paint use separate layers."
+  },
+  "source20": [
+    "20.000 and 20.006 follow Rack",
+    "Remaining numbers follow Chassis"
+  ],
+  "textures": {
+    "CLARED_16.png": "594750abad2373383f6a49596f11bcf907d21895f31ba1203361b52c205e87ae",
+    "CLEARLED_13.png": "594750abad2373383f6a49596f11bcf907d21895f31ba1203361b52c205e87ae",
+    "Carbon.png": "4a03d4b20a89769a02d1ec6c9a1198b8ae693ccea734f04f3266161f8d23a0ad",
+    "Carbon_N.png": "24cbc81cda7b7eee85c87bfa78a633de67eec4ac372a8f6197a4a1de9eaa1032",
+    "Carbon_R.png": "e8373c3834fb96e028e1f028796b6c394d02fc151c34be46a65da86a30ae974d",
+    "Glove1.png": "38f9d5d4b9c8a4a0088e9699d945f032435d63e78500063e56ca7594bfed6dc0",
+    "Glove1_N.png": "b28add9b573af1c926ee562fb0272466a62fda9c284b76939038e5b97989e79c",
+    "Glove1_R.png": "aed035342d2044436d6ec58925340a93424a1c3b127aa1ed15761d1ff1861ab0",
+    "Identity.png": "4f730adcb3b850b872351c2660c60ff9150771d6a1549e6726b648c301bfd9a7",
+    "Microfibre.png": "6c9b310ed54be6fb35da24b5ca5c9c6cb248a3917f215328a21366d35f735ec2",
+    "Microfibre_N.png": "a88ebb12380654dabb66b577d118fd48f14c852a3ff74bb51ab25463bdf6203c",
+    "Microfibre_R.png": "4d342f8cbb66cde8d7c403efb4f8d46f57cbe9cfd49c7ce6c9c0616c0a62046f",
+    "Nomex1.png": "5ab87b7c731c2793cdd293bd9aa9ad2956042196ed9fc38f689c5556f85088fb",
+    "Nomex1_N.png": "15331f4c48fbda9a841062e825166e80fd6b52f0c57da36e9d4d61faa2e59a5e",
+    "Nomex1_R.png": "1c8150af4d5b77748f2e2712765c98311a0668d9fc1b8b09c307a582b37f944e",
+    "RotorFace.png": "589deba845ec67aacd24bf1524f7a381276e1a17d4d52b54592247c4dc851ef2",
+    "RotorFace_N.png": "d4aca6c624e1aa91af73e26d9ea5c0e5b65f65442623d209882301634ad8de72",
+    "RotorFace_R.png": "2b1df45fa8c47f5a8bce44ba535a19f8d0c9b4712b5d8dead27aff37791786bf",
+    "Roundel.png": "3dc36747de2ede7e74d5ed5ae3986b02d911a3fb3bf034e04512fffc1ea9d4eb",
+    "Sidewall.png": "832df5b64826689cdac2a9ea67ce3d34e498616fa5be673540a2324be77aa296",
+    "Sidewall_N.png": "7aa2ce5aed0cbe8b7acb3ac894f857e12c1f0c26a422b075b72af04b30b2f6f1",
+    "Sidewall_R.png": "9a766225039e5a18ec5c39cf5a90791c587c693da12c922e2fe1a2916ee533d8",
+    "Slick.png": "8340f59ee20bfd262b3fb623f0d9b5e21d20a424385e04a9a496220603e60c00",
+    "Slick_N.png": "45efb6e5b19a33a7ba34c4069e6c5349661d7b05594b4b6e1a88528546c74c63",
+    "Slick_R.png": "03eb392a093222f97d99ad80fdcd84226c1c92616ce4019f2d9ea467c73e34c8",
+    "Telemetry.png": "0d28f99f6df7be6e2069570a1428895d355a87a11eff92a62a7e285e8dcd34a3",
+    "Titania.png": "87b8d91f182c19c2faa9db740ccebbcb887aa9d3c0c8cc4365d570c37f61532f",
+    "Titania_N.png": "f7a2133e61e3626f38c94f48c600b253450318f23358218bf0bb45e330fecf68",
+    "Titania_R.png": "dd8e8707836f5b705a2403f34b043498dfe9c46629731f860120df7694aff649",
+    "VisorTape.png": "3f6df4af3c3fefa26c93a22f491b35a391205d33eb832237c92c088933570c44",
+    "black_s_08.png": "51820ba213c7ec8bb305d6b5445171924624df3c88caabf375d3c274a783c3c5",
+    "chrome_07.png": "001206e028147ff15ad686629d51cec302e8a26a8fb5696319efc503fb3a694a",
+    "chrome_ao_12.png": "dcee88a4fac0a80f3a0b411fffc53cf634fc396793486251cb1427b0980e45b4",
+    "discs_03.png": "dc4551a550ee75ca9d339d972597f111857cd149d3af16b6bc3a58abae80c12e",
+    "driver_color_30.png": "6ad5a0c6aa0cd91c1eef22bc129b3d31c985967b29b01c2d9c53d2aeba31e2c8",
+    "glass_32.png": "f869f0862e068c10bd35725be674d3acb55e06d3bc201a81e333d6f6fa738ecc",
+    "gp21_cinture_21.png": "7cad300b22788fd6c7121e4a9964fee4b1c2371a97d9ee70de91cee9db67d014",
+    "kers_blue_11.png": "d627e3d48af0e61b0f3d440aed31cbdeec572f40356d00f2cb435ff5ec719529",
+    "kers_green_09.png": "211c150f72feeee07ff6142bdf6851a950609985403970637bd2f751c9462543",
+    "kers_red_10.png": "759911153c3fb7704f97c0d8d4614e0212daebcc9d0d21a78f2f021b7aa7c9cd",
+    "mirrorlight_31.png": "c50e656b5c33f1430faf40e4fba620962c856fd487c37612d7b1317dbb8bc336",
+    "normal04.png": "510f4c648c58b2105862d702dc438a93ffce47516a8dfcfdad898e0d6ab421de",
+    "normal06.png": "510f4c648c58b2105862d702dc438a93ffce47516a8dfcfdad898e0d6ab421de",
+    "normal25.png": "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8",
+    "numbers_20.png": "3f85fe299e4d69b80a3a2cec2a0756cff22477f9edc015476037938fe1a59b37",
+    "plastic_interior_14.png": "51820ba213c7ec8bb305d6b5445171924624df3c88caabf375d3c274a783c3c5",
+    "rear_light_25.png": "663aeb5520b38e33d51d66c96081f5731e03cfe8f4cc731e2f9b96208a746cb0",
+    "sf25_carbon1_00.png": "9ee443998e69ac173295e2f74daa7aa4b3dd7b84d9c9b3a0160ccc8cae0a2fb0",
+    "sf25_carbon1_white_24.png": "9ee443998e69ac173295e2f74daa7aa4b3dd7b84d9c9b3a0160ccc8cae0a2fb0",
+    "sf25_carbon2_27.png": "0d57624a520120ddf843c91eb4ede4eab4d6cdf950e61d186ffe68ceb9a7b990",
+    "sf25_carbon3_28.png": "3f63cefa41ed1b98117114e25f48defe5a0a3186815d99845475d6a183feaac4",
+    "sf25_decals2_02.png": "2504f04a84b624e4658dd0d8e8f77431af079e6e97fd156b8af6492464785748",
+    "sf25_decals_23.png": "55280d715cbeab35d5bd83326aebeff24190f82b395fec37e968a570e936b76f",
+    "sf25_details_01.png": "76765a90674b0690c2ce3898849e9b1533a309f6bd1c1ede00a9605c3dac2a75",
+    "sf25_generics_26.png": "2019db1c4b30392d9914c2da6bb9f2256bfc71a4aefffdcc01ec1144b191246d",
+    "sf25_lcd_15.png": "1e27a732bbd2b19c9b740d70a150ec8b8090f92afd82f1ab2205a2a115b57c57",
+    "sf25_paints_22.png": "64b6c1d6bcf659939764dab4fd2a9e34d50e6fa2d30b7a6be92214231bf52178",
+    "sf25_sw_18.png": "01f41a12481988b83efebbf59cb68ccaf384702df0aa059caaa8199eaa3ca769",
+    "sf25_sw_carbon_17.png": "bd210f58f6c8552fb5d886b0a5e7d6e6d04b0e3425a792d25c5c36a00d9b7b4f",
+    "sf25_sw_decals_19.png": "edc44201c66f5bc17f3fc30193483005882cd3259a1c278da7a88c4b3cd650f2",
+    "sf25_wheel_hub_05.png": "3bf169d3d1ff80f944efb7d1c8d2416b5ac5d5ba5eb4fb673daa56490a7bc01a",
+    "tyre_sides_04.png": "039ea816204dba0b13274373966c1f5aa03412b99f7c256001a8e35b6ac35385",
+    "tyre_tread_06.png": "039ea816204dba0b13274373966c1f5aa03412b99f7c256001a8e35b6ac35385"
+  }
+}

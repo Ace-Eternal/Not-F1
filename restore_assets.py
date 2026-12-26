@@ -71,7 +71,7 @@ def main():
             try:
                 with tempfile.NamedTemporaryFile(dir=cache,delete=False) as f:
                     tmp=Path(f.name)
-                    base = UPDATE if name.startswith('v2-') or name.endswith('.zip') else BASE
+                    base = UPDATE if name.startswith('v2-') or (name.endswith('.zip') and name not in data.get('raw_parts', ())) else BASE
                     with urllib.request.urlopen(base+name,timeout=180) as response:
                         shutil.copyfileobj(response,f,BLOCK)
                 if tmp.stat().st_size!=size or digest(tmp)!=sha:raise ValueError('Digest mismatch: '+name)
@@ -94,16 +94,23 @@ def main():
                 for h in r['chunks']:
                     part,off,size=pieces[h]
                     # 独立离线包直接按流复制，避免将整个压缩包读入内存。
-                    if part.endswith('.zip'):
+                    if part.endswith('.zip') and part not in data.get('raw_parts', ()):
                         with safe(cache,part).open('rb') as src:
                             shutil.copyfileobj(src,f,BLOCK)
                         continue
                     with safe(cache,part).open('rb') as src:
                         src.seek(off);block=src.read(size)
-                    raw=zlib.decompress(block[1:]) if block[:1]==b'1' else block[1:]
+                    if part in data.get('raw_parts', ()):
+                        raw=block
+                    else:
+                        raw=zlib.decompress(block[1:]) if block[:1]==b'1' else block[1:]
                     if hashlib.sha256(raw).hexdigest()!=h:raise ValueError('Corrupt piece: '+h)
                     f.write(raw)
                 f.close()
+                # 在三车版网页上应用法拉利模块，最终结果仍按清单校验。
+                if r.get('transform') == 'sf26':
+                    from SF26.game.install import patch
+                    tmp.write_bytes(patch(tmp.read_bytes(), 'index.html'))
                 if tmp.stat().st_size!=r['size'] or digest(tmp)!=r['sha256']:raise ValueError('Bad file: '+str(dest))
                 tmp.chmod(r['mode']&0o777)
                 if dest.exists():raise FileExistsError(dest)

@@ -51,7 +51,9 @@
          const nx=(bb*cc-bc*cb)*i0+(bc*ca-ba*cc)*i1+(ba*cb-bb*ca)*i2;
          const ny=(ac*cb-ab*cc)*i0+(aa*cc-ac*ca)*i1+(ab*ca-aa*cb)*i2;
          const nz=(ab*bc-ac*bb)*i0+(ba*ac-aa*bc)*i1+(aa*bb-ab*ba)*i2;
-         const scale=1/Math.sqrt(Math.max(.00001,nx*nx+ny*ny+nz*nz));
+         const length2=nx*nx+ny*ny+nz*nz;
+         if(length2<1.e-18){normal.setXYZ(i/3,n[i],n[i+1],n[i+2]);continue}
+         const scale=1/Math.sqrt(length2);
          normal.setXYZ(i/3,nx*scale*side,ny*scale,nz*scale)
        }
        position.needsUpdate=normal.needsUpdate=true

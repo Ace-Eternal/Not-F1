@@ -14,6 +14,7 @@ async function prepareSF26(){
    const raw=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
    const size=new DataView(raw).getUint32(0,true),base=(size+7)&~3;
    const data=JSON.parse(new TextDecoder().decode(new Uint8Array(raw,4,size)));
+   if(!data.arms.poses[0].every(row=>row.length===data.arms.bones.length*12))throw Error("Incomplete SF-26 forearm pose data");
    const T=THREE,loader=new T.TextureLoader();
    const textures=await Promise.all(data.maps.map(async([offset,len])=>{
       const url=URL.createObjectURL(new Blob([new Uint8Array(raw,base+offset,len)],{type:'image/webp'}));

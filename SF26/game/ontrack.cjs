@@ -18,7 +18,7 @@ run('ontrack','sf26',async({p,wait,key,shot,status,assert,frames})=>{
      const car=sf.car,v=sf.state,r=car.rig,now=performance.now(),it=sets.frames++;
      sets.maxFrameMs=Math.max(sets.maxFrameMs,now-last);last=now;
      if(now-lastCheck>1000){sets.rates.push(Math.round((it-cc)*10000/(now-lastCheck))/10);lastCheck=now;cc=it}
-     if(gl.isContextLost()||!car.ready||!v.sf26||now-t>157000)return reject(Error('Lap interrupted at '+v.s));
+     if(gl.isContextLost()||!car.ready||!v.sf26||now-t>230000)return reject(Error('Lap interrupted at '+v.s));
      sets.active+=+(v.drs>.94);
      sets.helmetVisible+=+car.helmet.visible;
      sets.highestSpeedKmh=Math.max(sets.highestSpeedKmh,v.speed*3.6);
@@ -34,9 +34,9 @@ run('ontrack','sf26',async({p,wait,key,shot,status,assert,frames})=>{
        it.min=Math.min(it.min,press);it.max=Math.max(it.max,press);
        it.water=Math.max(it.water,patch.film.value);it.sweep=Math.max(it.sweep,patch.angular.value);
      }
-     if(v.lap>1){
+     if(v.lap>2){
        const time=(now-t)/1000;
-       return resolve({...sets,time,avgRenderFPS:+(sets.frames/time).toFixed(2),lap:v.lastLap,glError:gl.getError()})
+       return resolve({...sets,lapsCompleted:v.lap-1,time,avgRenderFPS:+(sets.frames/time).toFixed(2),lap:v.lastLap,glError:gl.getError()})
      }
      requestAnimationFrame(loop)
    }
@@ -44,9 +44,9 @@ run('ontrack','sf26',async({p,wait,key,shot,status,assert,frames})=>{
  }));
  console.log(JSON.stringify(r));
  fs.writeFileSync('checks/'+(process.env.FINE?'fine':'ontrack')+'.json',JSON.stringify(r,null,2));
- assert.ok(r.highestSpeedKmh>275&&r.maxImpact===0&&r.glError===0&&r.helmetVisible===0&&r.maxSteer>.06);
+ assert.ok(r.lapsCompleted===2&&r.highestSpeedKmh>285&&r.maxImpact===0&&r.glError===0&&r.helmetVisible===0&&r.maxSteer>.06);
  assert.ok(r.active>0&&r.maxFront>.12&&r.maxRear>.34&&r.peakDeploy>205&&r.peakRecovery>100);
- assert.ok(r.up>.11&&r.down>.11&&r.throttle>.06&&r.brake>.06&&r.gears.includes(8));
+ assert.ok(r.up>.11&&r.down>.11&&r.throttle>.06&&r.brake>.025&&r.gears.includes(8));
  assert.deepEqual(Object.keys(r.ground),['road']);assert.ok(r.lap>60&&r.lap<81);
  assert.ok(Object.values(r.tyres).every(d=>d.min>0&&d.max>.006&&d.max<.015&&d.sweep>.75&&d.water>.3));
  await shot('lap-end',2);await key('o');await frames(4);

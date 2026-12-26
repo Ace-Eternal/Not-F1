@@ -4,6 +4,8 @@ const {MeshoptSimplifier:S}=require('meshoptimizer');
 function pack(file){
  const dir=path.resolve(process.argv[2],file),read=f=>fs.readFileSync(path.join(dir,f));
  const data=JSON.parse(read('parts.json')),ao=read('ao'),chunks=[];
+ if(data.arms.poses.length!==1||data.arms.poses[0].length!==data.arms.count*2+1||
+    !data.arms.poses[0].every(row=>row.length===12*data.arms.bones.length&&row.every(Number.isFinite)))throw Error('Incomplete SF26 arm rig');
  let cursor=0,base=0;
  function store(b){
    const n=b.byteLength,at=cursor,pad=(4-n%4)%4;
@@ -47,9 +49,21 @@ function pack(file){
        levels.push(full);counts[l]+=inds.length/3;continue;
      }
      const ratio=l?.278:.059,err=l?.00136:.006;
-     const [simp]=S.simplifyWithAttributes(inds,xyz,8,attr,5,[.002,.002,.002,.0002,.0002],null,
+     let [simp]=S.simplifyWithAttributes(inds,xyz,8,attr,5,[.002,.002,.002,.0002,.0002],null,
        3*Math.max(32,Math.round(inds.length*ratio/3)),err,['ErrorAbsolute','Prune']);
+     // Very small disconnected components (notably the red LEDs) can
+     // disappear in the pruning pass. Preserve at least one contour on
+     // each element of any erased batch, including on the opponent car.
+     if(simp.length===0||name==='Red diode'||name==='Red lens'){
+       const [whole]=S.simplifyWithAttributes(inds,xyz,8,attr,5,[.002,.002,.002,.0002,.0002],null,
+          3*Math.max(32,Math.round(inds.length*ratio/3)),err,['ErrorAbsolute']);
+       simp=whole.length>0?whole:inds;
+     }
      levels.push(simp.length===inds.length?full:store(large?simp:Uint16Array.from(simp)));counts[l]+=simp.length/3;
+   }
+   if(levels[0][1]>levels[1][1]){
+     counts[0]-=(levels[0][1]-levels[1][1])/(large?12:6);
+     levels[0]=levels[1]
    }
    return [parent,mat,tag,n,min,span,pos,levels,exact];
  });

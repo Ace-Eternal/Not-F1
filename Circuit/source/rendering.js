@@ -21,6 +21,9 @@ function paint(dt,vehicle=state){
  }else if(state.w14&&options.inspect&&options.studio){
    (w14Studio??=makeW14Studio())();
    lastReflection=false;lastShadow=-1;
+ }else if(state.sf26&&options.inspect&&options.studio){
+   (sf26Studio??=makeSF26Studio())();
+   lastReflection=false;lastShadow=-1;
  }else if(state.rb22&&options.inspect&&options.studio){
    (rb22Studio??=makeRB22Studio())();
    lastReflection=false;lastShadow=-1;
