@@ -1,8 +1,8 @@
 // key, source, display, year, wheelbase reference coordinates in file, scale, steering wheel z/y
 const additions=[
- ['w17','mercedes_w17','MERCEDES • W17',2026,1.61,-1.78,1,.57,.56],
- ['mac26','cadillac_mac26','CADILLAC • MAC-26',2026,1.60,-1.79,1,.53,.62],
- ['w14','mercedes_w14','MERCEDES • W14',2023,2.542,-2.031,.785,1.08,.75],
+ ['w17','mercedes_w17_detail','MERCEDES • W17  63',2026,1.615316,-1.784914,1,.585,.597],
+ ['mac26','cadillac_mac26_detail','CADILLAC • MAC-26  11',2026,1.700035,-1.700035,1,.622691,.65905],
+ ['w14','mercedes_w14_detail','MERCEDES • W14  44',2023,1.995634,-1.594779,1,.856494,.536817],
  ['e20','lotus_e20','LOTUS • E20',2012,1.486,-1.762,1,.56,.56],
  ['sf26','ferrari_sf26_44','FERRARI • SF-26  44',2026,1.521979,-2.010998,1,.452,.6668],
  ['rb22','rb22_03','RED BULL • RB22  3',2026,1.70,-1.70,1,.679,.613],
@@ -25,13 +25,16 @@ function getGLB(id){
 }
 function importedCar(spec){
  if(spec[0]==='sf26')return makeSF26();
+ if(spec[0]==='w17')return makeW17();
+ if(spec[0]==='mac26'&&spec[1]==='cadillac_mac26_detail')return makeMAC26();
+ if(spec[0]==='w14')return makeW14();
  if(spec[0]==='rb22')return makeRB22();
  if(audiKey(spec[0]))return makeAudi(spec);
  const [key,file,label,year,front,rear,scale,sw,sy]=spec,T=THREE;
  const root=new T.Group(),body=new T.Group(),rack=new T.Group(),wheels=[];
  root.name=label;root.add(body);body.add(rack);
  const shift=(front+rear)*scale/2-.10;
- const ground={w14:.036,e20:-.001,w17:-.044,mac26:-.040,sf26:-.027,rb22:-.032}[key];
+ const ground={'w14-original':.036,w14:.036,e20:-.001,w17:-.044,mac26:-.040,sf26:-.027,rb22:-.032}[key];
  const eyeZ=shift-sw*scale+.277,eyeY=(sy-ground)*scale+.174;
  rack.position.set(0,(sy-ground)*scale,shift-sw*scale);
  const note=document.createElement('div');

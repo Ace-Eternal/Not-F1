@@ -1,0 +1,189 @@
+{
+ "meshes": 2471,
+ "cameras": [
+  "Hero",
+  "Flank",
+  "Ground",
+  "Tail",
+  "Inlet",
+  "Front",
+  "Rim",
+  "Halo",
+  "Rear",
+  "Driver",
+  "Controls",
+  "Left",
+  "Right",
+  "HelmetDetail",
+  "Tyre",
+  "Lock",
+  "Outlet",
+  "RearWing",
+  "Shoulder",
+  "Deck",
+  "Brake",
+  "Spine",
+  "HeadOn",
+  "Top",
+  "Sculpt",
+  "Suspension",
+  "Trackside",
+  "Service"
+ ],
+ "packed": [
+  "Carbon.png",
+  "Carbon_N.png",
+  "Carbon_R.png",
+  "chrome_15.png",
+  "generics_00.png",
+  "Glove1.png",
+  "Glove1_N.png",
+  "Glove1_R.png",
+  "gp21_cinture_16.png",
+  "mercedes_colordriver_17.png",
+  "mercedes_decals_01.png",
+  "mercedes_detail_03.png",
+  "mercedes_number_63_06.png",
+  "mercedes_paint2_09.png",
+  "mercedes_paint2_09_MR.png",
+  "mercedes_paint_08.png",
+  "mercedes_paint_08_MR.png",
+  "mercedes_sw_19.png",
+  "mercedes_wheel_hub_11.png",
+  "Microfibre.png",
+  "Microfibre_N.png",
+  "Microfibre_R.png",
+  "Nomex1.png",
+  "Nomex1_N.png",
+  "Nomex1_R.png",
+  "rear_light_2_05.png",
+  "Roundel.png",
+  "Sidewall.png",
+  "Sidewall_N.png",
+  "Sidewall_R.png",
+  "Slick.png",
+  "Slick_N.png",
+  "Slick_R.png",
+  "sw_decals_20.png",
+  "Telemetry.png",
+  "VisorBand.png"
+ ],
+ "steering": [
+  [
+   -18,
+   0.33761,
+   -1.56749,
+   0.27925,
+   0.7737
+  ],
+  [
+   -9,
+   0.16289,
+   -1.12161,
+   0.13963,
+   0.96705
+  ],
+  [
+   0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   9,
+   -0.15167,
+   1.12161,
+   0.13963,
+   0.96705
+  ],
+  [
+   18,
+   -0.29367,
+   1.56749,
+   0.27925,
+   0.7737
+  ]
+ ],
+ "paddle_travel_mm": [
+  [
+   -0.0,
+   -0.0
+  ],
+  [
+   1.04214,
+   1.04214
+  ],
+  [
+   2.09128,
+   2.09128
+  ],
+  [
+   3.14688,
+   3.14688
+  ],
+  [
+   4.20838,
+   4.20838
+  ],
+  [
+   5.2752,
+   5.2752
+  ],
+  [
+   6.3468,
+   6.3468
+  ],
+  [
+   7.42259,
+   7.42259
+  ],
+  [
+   8.50202,
+   8.50202
+  ],
+  [
+   9.58451,
+   9.58451
+  ],
+  [
+   10.66949,
+   10.66949
+  ]
+ ],
+ "full_stroke_samples": 11,
+ "invalid_drivers": [],
+ "driver_count": 574,
+ "collections": [
+  "00  •  Moving assemblies",
+  "01  •  Original paint",
+  "02  •  Factory decals",
+  "03  •  Exposed composite",
+  "04  •  Front wing",
+  "05  •  Suspension and uprights",
+  "06  •  Rear wing",
+  "07  •  Mechanical fittings",
+  "08  •  Optics",
+  "09  •  Bodywork hardware",
+  "10  •  Wheel assembly    /    FL",
+  "10  •  Wheel assembly    /    FR",
+  "10  •  Wheel assembly    /    RL",
+  "10  •  Wheel assembly    /    RR",
+  "11  •  Carbon brakes    /    FL",
+  "11  •  Carbon brakes    /    FR",
+  "11  •  Carbon brakes    /    RL",
+  "11  •  Carbon brakes    /    RR",
+  "11B  •  Brake shields    /    FL",
+  "11B  •  Brake shields    /    FR",
+  "11B  •  Brake shields    /    RL",
+  "11B  •  Brake shields    /    RR",
+  "12  •  Rain light clusters",
+  "13  •  Thermal protection",
+  "14  •  Steering wheel and displays",
+  "15  •  Driver  |  optional",
+  "16  •  Cockpit and trim",
+  "90  •  Softboxes",
+  "91  •  Cameras",
+  "92  •  Stage"
+ ]
+}

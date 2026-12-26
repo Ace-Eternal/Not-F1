@@ -1,0 +1,401 @@
+[
+  {
+    "frame": 0,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4088897705078125
+  },
+  {
+    "frame": 0,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4088897705078125,
+    "thumb_mm": 0.4828849136829376
+  },
+  {
+    "frame": 1,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40831059217453003
+  },
+  {
+    "frame": 1,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40831059217453003,
+    "thumb_mm": 0.4500732123851776
+  },
+  {
+    "frame": 2,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4079195559024811
+  },
+  {
+    "frame": 2,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40791577100753784,
+    "thumb_mm": 0.4525446891784668
+  },
+  {
+    "frame": 3,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4076862335205078
+  },
+  {
+    "frame": 3,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4076862335205078,
+    "thumb_mm": 0.46469202637672424
+  },
+  {
+    "frame": 4,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4075991213321686
+  },
+  {
+    "frame": 4,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4075991213321686,
+    "thumb_mm": 0.47486889362335205
+  },
+  {
+    "frame": 5,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4076317548751831
+  },
+  {
+    "frame": 5,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40763145685195923,
+    "thumb_mm": 0.49929773807525635
+  },
+  {
+    "frame": 6,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4077645242214203
+  },
+  {
+    "frame": 6,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4077610671520233,
+    "thumb_mm": 0.5321102142333984
+  },
+  {
+    "frame": 7,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40797170996665955
+  },
+  {
+    "frame": 7,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40797170996665955,
+    "thumb_mm": 0.5589962005615234
+  },
+  {
+    "frame": 8,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40824878215789795
+  },
+  {
+    "frame": 8,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4082449674606323,
+    "thumb_mm": 0.5381026864051819
+  },
+  {
+    "frame": 9,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4085543155670166
+  },
+  {
+    "frame": 9,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4085543155670166,
+    "thumb_mm": 0.46252408623695374
+  },
+  {
+    "frame": 10,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4088878929615021
+  },
+  {
+    "frame": 10,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40888407826423645,
+    "thumb_mm": 0.38484254479408264
+  },
+  {
+    "frame": 11,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40922024846076965
+  },
+  {
+    "frame": 11,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4092158079147339,
+    "thumb_mm": 0.304372638463974
+  },
+  {
+    "frame": 12,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40952304005622864
+  },
+  {
+    "frame": 12,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40952304005622864,
+    "thumb_mm": 0.22081246972084045
+  },
+  {
+    "frame": 13,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40978938341140747
+  },
+  {
+    "frame": 13,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40978482365608215,
+    "thumb_mm": 0.13524861633777618
+  },
+  {
+    "frame": 14,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4099957346916199
+  },
+  {
+    "frame": 14,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4099957346916199,
+    "thumb_mm": 0.0638953447341919
+  },
+  {
+    "frame": 15,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.41012313961982727
+  },
+  {
+    "frame": 15,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.41012313961982727,
+    "thumb_mm": 0.12026023864746094
+  },
+  {
+    "frame": 16,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.410148024559021
+  },
+  {
+    "frame": 16,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.41015180945396423,
+    "thumb_mm": 0.1975574493408203
+  },
+  {
+    "frame": 17,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4100600481033325
+  },
+  {
+    "frame": 17,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.41005903482437134,
+    "thumb_mm": 0.2645835876464844
+  },
+  {
+    "frame": 18,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40983253717422485
+  },
+  {
+    "frame": 18,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4098287522792816,
+    "thumb_mm": 0.32122039794921875
+  },
+  {
+    "frame": 19,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40944474935531616
+  },
+  {
+    "frame": 19,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4094458520412445,
+    "thumb_mm": 0.3675270080566406
+  },
+  {
+    "frame": 20,
+    "side": "L",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.40888431668281555
+  },
+  {
+    "frame": 20,
+    "side": "R",
+    "self_hits": 0,
+    "grip": 0,
+    "paddle": 0,
+    "button": 0,
+    "finger_mm": 0.4088805615901947,
+    "thumb_mm": 0.4035663604736328
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "entry": "W14.html",
+  "states": [
+    {
+      "tag": "Start",
+      "model": "MERCEDES • W14 44",
+      "power": "2023 / V6 HYBRID / 8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "SHIFT · DRS",
+      "clock": "0:00.000",
+      "pitBoard": ""
+    },
+    {
+      "tag": "Power",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 98%",
+      "flap": "DRS OPEN / X",
+      "clock": "0:02.677",
+      "pitBoard": ""
+    },
+    {
+      "tag": "Brake",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 99%",
+      "flap": "DRS —",
+      "clock": "0:03.168",
+      "pitBoard": ""
+    },
+    {
+      "tag": "PIT IN",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:00.000",
+      "pitBoard": "PIT IN 115 m\nASSIST · 60 km/h at the line"
+    },
+    {
+      "tag": "BOX",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:00.000",
+      "pitBoard": "BOX 111 m\nASSIST · 60 km/h · A / D to steer"
+    },
+    {
+      "tag": "Stop",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:06.580",
+      "pitBoard": "HOLD 2.3 s\nService in progress"
+    },
+    {
+      "tag": "GO",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:08.872",
+      "pitBoard": "GO · 3.4 s\nW to leave the box"
+    },
+    {
+      "tag": "MERGE LEFT",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:16.880",
+      "pitBoard": "MERGE LEFT\nASSIST · Follow the exit line"
+    },
+    {
+      "tag": "PIT OUT",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:20.339",
+      "pitBoard": "PIT OUT\nBack on circuit"
+    }
+  ],
+  "errors": []
+}

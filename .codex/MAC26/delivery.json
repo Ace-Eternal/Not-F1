@@ -1,0 +1,111 @@
+{
+  "id": "MAC26-11",
+  "by": "Codex",
+  "time": "2026-12-26T12:44:35+08:00",
+  "files": {
+    "Garage/models/cadillac_mac26.glb": {
+      "bytes": 19634708,
+      "sha256": "cdfd23ddf1d2c0466a776ba4a90729cce5c67f46048418d8ad5a44385d909263"
+    },
+    "MAC26/work/full.glb": {
+      "bytes": 41598564,
+      "sha256": "53ac923f13fc53571b7086c7941da335ce85703751fda14ed75605abb3c923b9"
+    },
+    "MAC26/MAC26.blend": {
+      "bytes": 75688951,
+      "sha256": "d4c1c0c2111ca67c30606c6afd1ac5379c49afd763ec392d1c29c42f7c9cac11"
+    },
+    "MAC26/MAC26.glb": {
+      "bytes": 95873496,
+      "sha256": "b6dddfd949553a4b87a26639cb9f549f8552281dc54405a76bdf4b81844be214"
+    },
+    "Garage/data/cadillac_mac26_detail.js": {
+      "bytes": 34215812,
+      "sha256": "8bf36e474252f79bdff2ac44488167a7ba365c81ca004bf973eefa50f4c612b0"
+    },
+    "Play/MAC26.html": {
+      "bytes": 621,
+      "sha256": "c29f734fd702e1b68ca899619c7e389d48fe28d90ec43eb05b7968b442779424"
+    },
+    "MAC26/index.html": {
+      "bytes": 20412,
+      "sha256": "fe39dddde74b4a570e8dc94c5b30966ca92f815c4372f5d2b3683a2097e3e322"
+    },
+    "Play/MAC26.zip": {
+      "bytes": 793354219,
+      "sha256": "15c582c863f79ae6c5a2fa6f09dc71020d1eb4caefaa43770df31ffc25ddbf25"
+    }
+  },
+  "package": {
+    "time": "2026-12-26T12:40:18.414661+08:00",
+    "by": "Codex",
+    "bytes": 793354219,
+    "sha256": "15c582c863f79ae6c5a2fa6f09dc71020d1eb4caefaa43770df31ffc25ddbf25",
+    "archive_members": 294,
+    "match": 293,
+    "extracted": "work/unpacked"
+  },
+  "rebuild": {
+    "matched": {
+      "game/groups.json": "identical bytes",
+      "checks/blend.json": "identical bytes",
+      "checks/geometry.json": "identical bytes",
+      "checks/parts.csv": "identical bytes",
+      "checks/calibration.json": "identical bytes",
+      "checks/axles.json": "identical bytes",
+      "checks/seats.json": "identical bytes",
+      "checks/asset.json": "identical bytes",
+      "checks/lod.json": "identical bytes",
+      "checks/clearance.json": "equivalent JSON",
+      "checks/maps.json": "equivalent JSON",
+      "work/cadillac_mac26_detail.js": "identical bytes"
+    },
+    "textures_equal": 55,
+    "same_gltf_json": true,
+    "buffer_views": 7626,
+    "differences": [
+      {
+        "view": 33,
+        "attribute": "TANGENT",
+        "name": "Composite",
+        "components": 3,
+        "maximum": 0.00010001659393310547
+      },
+      {
+        "view": 812,
+        "attribute": "TANGENT",
+        "name": "Monocoque • sidepods • nose",
+        "components": 1,
+        "maximum": 0.00010001659393310547
+      },
+      {
+        "view": 2892,
+        "attribute": "TANGENT",
+        "name": "Racing glove L",
+        "components": 4,
+        "maximum": 0.00010001659393310547
+      },
+      {
+        "view": 2900,
+        "attribute": "TANGENT",
+        "name": "Racing glove R",
+        "components": 4,
+        "maximum": 0.00010001659393310547
+      },
+      {
+        "view": 6283,
+        "attribute": "TANGENT",
+        "name": "P Zero • tread RL",
+        "components": 1,
+        "maximum": 9.998679161071777e-05
+      },
+      {
+        "view": 7166,
+        "attribute": "TANGENT",
+        "name": "P Zero • tread RR",
+        "components": 1,
+        "maximum": 0.00010001659393310547
+      }
+    ]
+  }
+}

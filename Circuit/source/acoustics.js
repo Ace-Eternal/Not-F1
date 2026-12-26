@@ -12,7 +12,7 @@ const mp421Contact={x:.7095,z:1.48,r:.33,width:.336,
 const x01Contact={x:.83614,z:1.49,r:.336,width:.36472,
   front:{x:.85554,z:-1.55,r:.336,width:.31622}};
 const audiContact={x:.762,z:1.70,r:.354,width:.376,front:{x:.804,z:-1.70,r:.354,width:.292}};
-function contactFor(s){return s.sf26?sf26Contact:s.rb22?rb22Contact:s.r26?audiContact:s.x01?x01Contact:s.mp421?mp421Contact:s.rb20?rb20Contact:s.hybrid?w11Contact:s.formula?f97Contact:s.sport?veloceContact:hatchContact}
+function contactFor(s){return s.sf26?sf26Contact:s.w17?w17Contact:s.mac26?mac26Contact:s.w14?w14Contact:s.rb22?rb22Contact:s.r26?audiContact:s.x01?x01Contact:s.mp421?mp421Contact:s.rb20?rb20Contact:s.hybrid?w11Contact:s.formula?f97Contact:s.sport?veloceContact:hatchContact}
 function tireMoisture(s,offset,axle){
   if(!s.sport)return wetness(s.s+axle,s.d+offset);
   // The rear axle can move well outside the car's line during a power slide.
@@ -213,7 +213,7 @@ function makeAudio() {
   function updateHybrid(s,t,rev,hz,load,doppler){
     const m=hybrid,shifting=s.shifting>0;
     ease(m.rush.freq,860+rev*1260,t,.086);ease(m.rush.amp,.055+.23*rev*load,t,.087);
-    ease(m.gearbox.freq,s.rb20?675+2010*rev:620+1840*rev,t,.018);ease(m.gearbox.amp,.035+.074*rev,t,.031);
+    ease(m.gearbox.freq,s.w14?644+1950*rev:s.rb20?675+2010*rev:620+1840*rev,t,.018);ease(m.gearbox.amp,.035+.074*rev,t,.031);
     ease(m.compressor.freq,(440+rev*1020+load*444)*doppler,t,load>.2?.12:.24);
     ease(m.compressor.amp,.006+.019*load*rev,t,.11);
     ease(m.ers.freq,20*hz,t,.027);

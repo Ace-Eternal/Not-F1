@@ -1,0 +1,581 @@
+{
+ "dimensions": [
+  {
+   "width": 1440,
+   "overflow": 0,
+   "cut": []
+  },
+  {
+   "width": 1180,
+   "overflow": 0,
+   "cut": []
+  },
+  {
+   "width": 820,
+   "overflow": 0,
+   "cut": []
+  },
+  {
+   "width": 390,
+   "overflow": 0,
+   "cut": []
+  },
+  {
+   "width": 360,
+   "overflow": 0,
+   "cut": []
+  },
+  {
+   "width": 320,
+   "overflow": 0,
+   "cut": []
+  }
+ ],
+ "tested": [
+  "左前",
+  "右前",
+  "前轮",
+  "座舱",
+  "车尾"
+ ],
+ "files": [
+  [
+   "Hero.png",
+   4096,
+   2048
+  ],
+  [
+   "Flank.png",
+   4096,
+   1736
+  ],
+  [
+   "Starboard.png",
+   4096,
+   1736
+  ],
+  [
+   "Ground.png",
+   4096,
+   1905
+  ],
+  [
+   "Tail.png",
+   4096,
+   1988
+  ],
+  [
+   "Top.png",
+   4096,
+   1743
+  ],
+  [
+   "HeadOn.png",
+   4096,
+   1969
+  ],
+  [
+   "Trackside.png",
+   4096,
+   1862
+  ],
+  [
+   "Spine.png",
+   3504,
+   1788
+  ],
+  [
+   "Front.png",
+   3200,
+   1600
+  ],
+  [
+   "Hardware.png",
+   2880,
+   1582
+  ],
+  [
+   "Suspension.png",
+   3000,
+   1622
+  ],
+  [
+   "Inlet.png",
+   3200,
+   1758
+  ],
+  [
+   "Carbon.png",
+   2880,
+   1618
+  ],
+  [
+   "Sculpt.png",
+   3200,
+   1356
+  ],
+  [
+   "Rear.png",
+   3200,
+   1684
+  ],
+  [
+   "DRS.png",
+   3200,
+   1633
+  ],
+  [
+   "Exhaust.png",
+   3000,
+   1852
+  ],
+  [
+   "Rim.png",
+   3200,
+   2000
+  ],
+  [
+   "Brake.png",
+   3200,
+   1893
+  ],
+  [
+   "Service.png",
+   3200,
+   2013
+  ],
+  [
+   "Axle.png",
+   2880,
+   1745
+  ],
+  [
+   "Rotor.png",
+   2880,
+   1800
+  ],
+  [
+   "Driver.png",
+   3840,
+   2157
+  ],
+  [
+   "Hands.png",
+   2880,
+   1811
+  ],
+  [
+   "Shift.png",
+   2880,
+   1627
+  ],
+  [
+   "Halo.png",
+   3200,
+   1788
+  ],
+  [
+   "Helmet44.png",
+   3000,
+   1923
+  ],
+  [
+   "Crown.png",
+   2880,
+   1811
+  ],
+  [
+   "Deck.png",
+   3504,
+   2124
+  ],
+  [
+   "Speed.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Brake.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Chase.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Cockpit.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Launch.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Grid.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Studio.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Hero.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Rear.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Left.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Right.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Driver.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Helmet.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Dashboard.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Tyre.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Service.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Front.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Wing.jpg",
+   1920,
+   1080
+  ],
+  [
+   "DRS.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Tail.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Approach.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Hold.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Pit.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Release.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Merge.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Race.jpg",
+   1920,
+   1080
+  ],
+  [
+   "RaceGrid.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Lights.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Go.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Battle.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Turn.jpg",
+   1920,
+   1080
+  ],
+  [
+   "Result.jpg",
+   1920,
+   1080
+  ]
+ ],
+ "studio": [
+  {
+   "tag": "Hero",
+   "width": 4096,
+   "height": 2048,
+   "mean": 0.003331957113551034,
+   "peak": 1
+  },
+  {
+   "tag": "Flank",
+   "width": 4096,
+   "height": 1736,
+   "mean": 0,
+   "peak": 0
+  },
+  {
+   "tag": "Starboard",
+   "width": 4096,
+   "height": 1736,
+   "mean": 0.0006495381062355658,
+   "peak": 1
+  },
+  {
+   "tag": "Ground",
+   "width": 4096,
+   "height": 1905,
+   "mean": 0.0008461117006151648,
+   "peak": 1
+  },
+  {
+   "tag": "Tail",
+   "width": 4096,
+   "height": 1988,
+   "mean": 0.0014633272278410448,
+   "peak": 1
+  },
+  {
+   "tag": "Top",
+   "width": 4096,
+   "height": 1743,
+   "mean": 0.001805928898648393,
+   "peak": 1
+  },
+  {
+   "tag": "HeadOn",
+   "width": 4096,
+   "height": 1969,
+   "mean": 0.0016616091089747033,
+   "peak": 1
+  },
+  {
+   "tag": "Trackside",
+   "width": 4096,
+   "height": 1862,
+   "mean": 0.0006304991569730373,
+   "peak": 1
+  },
+  {
+   "tag": "Spine",
+   "width": 3504,
+   "height": 1788,
+   "mean": 0.0008550082661315766,
+   "peak": 1
+  },
+  {
+   "tag": "Front",
+   "width": 3200,
+   "height": 1600,
+   "mean": 0.002154644096662237,
+   "peak": 1
+  },
+  {
+   "tag": "Hardware",
+   "width": 2880,
+   "height": 1582,
+   "mean": 0.0006183983775102285,
+   "peak": 1
+  },
+  {
+   "tag": "Suspension",
+   "width": 3000,
+   "height": 1622,
+   "mean": 0.0005788591104666082,
+   "peak": 1
+  },
+  {
+   "tag": "Inlet",
+   "width": 3200,
+   "height": 1758,
+   "mean": 0.0011049108451249106,
+   "peak": 1
+  },
+  {
+   "tag": "Carbon",
+   "width": 2880,
+   "height": 1618,
+   "mean": 0.0005400835955478326,
+   "peak": 1
+  },
+  {
+   "tag": "Sculpt",
+   "width": 3200,
+   "height": 1356,
+   "mean": 0.0005849641424577611,
+   "peak": 1
+  },
+  {
+   "tag": "Rear",
+   "width": 3200,
+   "height": 1684,
+   "mean": 0.000970957051231002,
+   "peak": 1
+  },
+  {
+   "tag": "DRS",
+   "width": 3200,
+   "height": 1633,
+   "mean": 0.0015901260742816037,
+   "peak": 1
+  },
+  {
+   "tag": "Exhaust",
+   "width": 3000,
+   "height": 1852,
+   "mean": 0.00037091748859831894,
+   "peak": 1
+  },
+  {
+   "tag": "Rim",
+   "width": 3200,
+   "height": 2000,
+   "mean": 0,
+   "peak": 0
+  },
+  {
+   "tag": "Brake",
+   "width": 3200,
+   "height": 1893,
+   "mean": 0.0012238313337907248,
+   "peak": 1
+  },
+  {
+   "tag": "Service",
+   "width": 3200,
+   "height": 2013,
+   "mean": 0.0006404571879002857,
+   "peak": 1
+  },
+  {
+   "tag": "Axle",
+   "width": 2880,
+   "height": 1745,
+   "mean": 0.0002879637482120932,
+   "peak": 1
+  },
+  {
+   "tag": "Rotor",
+   "width": 2880,
+   "height": 1800,
+   "mean": 0.0005253540429419827,
+   "peak": 1
+  },
+  {
+   "tag": "Driver",
+   "width": 3840,
+   "height": 2157,
+   "mean": 0.00025243037617996526,
+   "peak": 1
+  },
+  {
+   "tag": "Hands",
+   "width": 2880,
+   "height": 1811,
+   "mean": 0.0007455578546326404,
+   "peak": 1
+  },
+  {
+   "tag": "Shift",
+   "width": 2880,
+   "height": 1627,
+   "mean": 0,
+   "peak": 0
+  },
+  {
+   "tag": "Halo",
+   "width": 3200,
+   "height": 1788,
+   "mean": 0.0008696210436619801,
+   "peak": 1
+  },
+  {
+   "tag": "Helmet44",
+   "width": 3000,
+   "height": 1923,
+   "mean": 0.0016549413735343383,
+   "peak": 1
+  },
+  {
+   "tag": "Crown",
+   "width": 2880,
+   "height": 1811,
+   "mean": 0.001018162708969685,
+   "peak": 1
+  },
+  {
+   "tag": "Deck",
+   "width": 3504,
+   "height": 2124,
+   "mean": 0,
+   "peak": 0
+  }
+ ],
+ "film": {
+  "width": 1920,
+  "height": 1080,
+  "duration": 42,
+  "positions": [
+   1.6,
+   11.2,
+   16.5,
+   27.5,
+   36,
+   41.5,
+   2
+  ]
+ },
+ "errors": [],
+ "touch": true
+}

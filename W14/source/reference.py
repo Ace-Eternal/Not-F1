@@ -2,27 +2,26 @@ import bpy as b,sys,os
 from pathlib import Path
 from mathutils import Vector
 r=Path(__file__).resolve().parents[1]
-b.ops.wm.read_factory_settings(use_empty=True)
-b.ops.import_scene.gltf(filepath=str(r.parent/'Garage/models/mercedes_w14.glb'))
-obs=list(b.context.scene.objects)
-root=b.data.objects.new('Original',None);b.context.scene.collection.objects.link(root)
-for o in obs:
- if not o.parent:o.parent=root
-root.rotation_euler.z=3.141592653589793
-root.scale=(0.785,)*3
-root.location.z=-0.028
-for o in obs:
- if o.type=='MESH' and o.active_material and 'BLUR' in o.active_material.name.upper():o.hide_render=True
+# 原始模式按交接机位导入。精修模式直接使用 build.py 当前场景。
+if 'CORNERS' not in globals():
+    b.ops.wm.read_factory_settings(use_empty=True)
+    b.ops.import_scene.gltf(filepath=str(r.parent/'Garage/models/mercedes_w14.glb'))
+    obs=list(b.context.scene.objects)
+    root=b.data.objects.new('Original',None);b.context.scene.collection.objects.link(root)
+    for o in obs:
+     if not o.parent:o.parent=root
+    root.rotation_euler.z=3.141592653589793
+    root.scale=(0.785,)*3
+    root.location.z=-0.028
+    for o in obs:
+     if o.type=='MESH' and o.active_material and 'BLUR' in o.active_material.name.upper():o.hide_render=True
+else:
+ r=ROOT
 import bpy as b,os
 from mathutils import Vector,Matrix
 s=b.context.scene
 s.render.engine='CYCLES'
-p=b.context.preferences.addons['cycles'].preferences
-try:
- p.compute_device_type='METAL';p.refresh_devices()
- for d in p.devices:d.use=d.type=='METAL'
- if any(d.use for d in p.devices):s.cycles.device='GPU'
-except:pass
+exec(compile((r/'source/device.py').read_text(encoding='utf8'),'device.py','exec'))
 s.cycles.samples=int(os.getenv('SPP','12'));s.cycles.use_denoising=True;s.cycles.max_bounces=5;s.cycles.transparent_max_bounces=16
 s.render.resolution_x=int(os.getenv('WIDTH','1100'));s.render.resolution_y=int(s.render.resolution_x*.5625);s.render.resolution_percentage=100
 s.render.use_persistent_data=True
@@ -40,5 +39,5 @@ for name,(point,v,scale) in shots.items():
  conv=lambda p:Vector((p[0],-p[2],p[1]))
  b.ops.object.camera_add();cam=s.camera=b.context.object
  cam.name=name;cam.data.type='ORTHO';cam.data.ortho_scale=scale;cam.location=conv(point)+conv(v);cam.rotation_euler=(-conv(v)).to_track_quat('-Z','Y').to_euler()
- s.render.filepath=str(r/os.getenv('FOLDER','reference')/(os.getenv('OUT','Original')+name+'.jpg'))
+ s.render.filepath=str(r/os.getenv('FOLDER','reference')/(os.getenv('OUT','After' if 'CORNERS' in globals() else 'Original')+name+'.jpg'))
  b.ops.render.render(write_still=True)

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "by": "Codex",
+  "id": "MAC26-11",
+  "priority": "高",
+  "question": "怎样确认驾驶舱和实时驾驶中转向、袖口与镜面可用",
+  "evidence": [
+    "MAC26/source/arms.py",
+    "MAC26/source/driver.py",
+    "MAC26/source/glove.py",
+    "MAC26/game/decoder.js",
+    "MAC26/checks/blend.json",
+    "MAC26/checks/race.log",
+    "MAC26/checks/entry.log"
+  ],
+  "findings": [
+    "原握把横向中心 ±0.124677 米，依据车型局部坐标校正手腕。袖口中心在手套内部最小余量约 16.14 毫米，满按按钮测点约 1.57 毫米。",
+    "以两块镜面单独测出的中心和法向计算反射，驾驶视角隐藏头盔与躯干，保留手套和袖口。",
+    "实拍 Q/E/Z 和正赛第一人称，核对独立实例。远景简化修正后尾灯保留 15,300 个索引。"
+  ]
+}

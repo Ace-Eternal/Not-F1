@@ -1,0 +1,18 @@
+{
+  "日期": "2026-12-26",
+  "执行者": "Codex",
+  "任务": "W14-44",
+  "阶段": "关键疑问 1",
+  "优先级": "高",
+  "问题": "原车外倾、翼片和束带如何在保留原车漆面的条件下装配",
+  "用途": "避免重复缩放、转向穿插和后翼贴花错位，确保导回后可核查源面。",
+  "证据": [
+    "W14/source/calibrate.py:10 SCALE = .785",
+    "W14/source/calibrate.py:49 face=rim_norm[(rim_norm[:,0]*sign>.995)&(np.abs(rim_norm[:,2])<.001)]",
+    "W14/source/calibrate.py:109 spec['seat_fit']={'translation':[0,-.050,.086],'scale':[.66,1.,1.]}",
+    "W14/source/calibrate.py:115–124 按原始 99 号网格的岛记录独立刚体。",
+    "W14/source/check_clearance.py:65,74,95 range(-18,19,step)",
+    "W14/source/check_clearance.py:127–156 遍历 95、99、102 和分离后的限位座，断言 assert not contacts,contacts[:5]"
+  ],
+  "结果": "后轮圈端面左右角度不同，重制轮组按原胎冠统一约 1.5°。轮心轴距 3.5904123 m。原圈盖外观不变。座椅束带和三处后翼限位块新增可反查的装配变换，翼面和原件贴花保持闭合坐标。306 组后翼与 76 组轮胎无指定干涉。详见 W14/checks/calibration.json、geometry.json、clearance.json。"
+}

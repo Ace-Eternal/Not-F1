@@ -1,0 +1,1446 @@
+{
+  "meshes": 3185,
+  "triangles": 1167312,
+  "preserved": 311666,
+  "groups_checked": 159,
+  "bijective": true,
+  "source_pixels_checked": 73,
+  "textures_checked": 73,
+  "max_position_m": 2.592831907767321e-07,
+  "max_uv": 0.0,
+  "max_normal_deg": 0.03282565201789775,
+  "normal_p99_deg": 0.011520923246905684,
+  "groups": {
+    "0": {
+      "source": 4742,
+      "exported": 4742,
+      "max_position_m": 1.0326356376744153e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.002122657458356944,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 0
+    },
+    "1": {
+      "source": 55004,
+      "exported": 55004,
+      "max_position_m": 1.1893941452625635e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "2": {
+      "source": 24314,
+      "exported": 24314,
+      "max_position_m": 1.1967195198758967e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.03282565201789775,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "3": {
+      "source": 3116,
+      "exported": 3116,
+      "max_position_m": 6.536068374593636e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "4": {
+      "source": 1512,
+      "exported": 1512,
+      "max_position_m": 3.971319676763851e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "5": {
+      "source": 472,
+      "exported": 472,
+      "max_position_m": 5.934222106119111e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 2
+    },
+    "6": {
+      "source": 2760,
+      "exported": 2760,
+      "max_position_m": 4.164911594578396e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "7": {
+      "source": 780,
+      "exported": 780,
+      "max_position_m": 9.887161208962675e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 8.537736462515939e-07,
+      "normal_p99_deg": 8.537736462515939e-07,
+      "material": 3
+    },
+    "8": {
+      "source": 200,
+      "exported": 200,
+      "max_position_m": 6.125892601007203e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.9090959104164224e-06,
+      "normal_p99_deg": 1.9090959104164224e-06,
+      "material": 4
+    },
+    "9": {
+      "source": 840,
+      "exported": 840,
+      "max_position_m": 6.40654803553214e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.9090959104164224e-06,
+      "normal_p99_deg": 1.9090959104164224e-06,
+      "material": 4
+    },
+    "10": {
+      "source": 432,
+      "exported": 432,
+      "max_position_m": 5.956418698708092e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 5
+    },
+    "11": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.6357967658919285e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 6
+    },
+    "12": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.856907153239809e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 6
+    },
+    "13": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.86158499590554e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 6
+    },
+    "14": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.7611377554132524e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 6
+    },
+    "15": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.725350761179792e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 6
+    },
+    "16": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.857440260575516e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 6
+    },
+    "17": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.861641817617944e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 6
+    },
+    "18": {
+      "source": 3135,
+      "exported": 3135,
+      "max_position_m": 5.9542950459182804e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 5
+    },
+    "19": {
+      "source": 6304,
+      "exported": 6304,
+      "max_position_m": 6.526628482947482e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 7
+    },
+    "20": {
+      "source": 216,
+      "exported": 216,
+      "max_position_m": 6.092254424886755e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 8
+    },
+    "21": {
+      "source": 1354,
+      "exported": 1354,
+      "max_position_m": 6.092254424886755e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 8
+    },
+    "22": {
+      "source": 16,
+      "exported": 16,
+      "max_position_m": 2.821063345068454e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 8.537736462515939e-07,
+      "normal_p99_deg": 4.525000325133457e-07,
+      "material": 9
+    },
+    "23": {
+      "source": 5560,
+      "exported": 5560,
+      "max_position_m": 3.3190489404618965e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 10
+    },
+    "24": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 5.5900865583687676e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 11
+    },
+    "25": {
+      "source": 10,
+      "exported": 10,
+      "max_position_m": 2.4721488997573486e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 8
+    },
+    "26": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 6.044992467932939e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.012786109649047191,
+      "normal_p99_deg": 0.011520923246905684,
+      "material": 8
+    },
+    "27": {
+      "source": 10,
+      "exported": 10,
+      "max_position_m": 3.001720099094874e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 8
+    },
+    "28": {
+      "source": 276,
+      "exported": 276,
+      "max_position_m": 5.972189285927187e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 8
+    },
+    "29": {
+      "source": 204,
+      "exported": 204,
+      "max_position_m": 5.798518206106613e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.1685173611435732e-06,
+      "material": 11
+    },
+    "30": {
+      "source": 5664,
+      "exported": 5664,
+      "max_position_m": 6.090447295196885e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 12
+    },
+    "31": {
+      "source": 644,
+      "exported": 644,
+      "max_position_m": 3.106714869798873e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 9
+    },
+    "32": {
+      "source": 40,
+      "exported": 40,
+      "max_position_m": 2.8709955577100103e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 9
+    },
+    "33": {
+      "source": 1012,
+      "exported": 1012,
+      "max_position_m": 3.4730908424673844e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 10
+    },
+    "34": {
+      "source": 72,
+      "exported": 72,
+      "max_position_m": 3.0659275841297735e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 10
+    },
+    "35": {
+      "source": 32,
+      "exported": 32,
+      "max_position_m": 2.999394620976692e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 10
+    },
+    "36": {
+      "source": 36,
+      "exported": 36,
+      "max_position_m": 3.299725465004765e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 8.537736462515939e-07,
+      "normal_p99_deg": 8.537736462515939e-07,
+      "material": 12
+    },
+    "37": {
+      "source": 16,
+      "exported": 16,
+      "max_position_m": 3.299725465004765e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 12
+    },
+    "38": {
+      "source": 16,
+      "exported": 16,
+      "max_position_m": 3.2745158487154294e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 12
+    },
+    "39": {
+      "source": 36,
+      "exported": 36,
+      "max_position_m": 3.185561583210524e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 13
+    },
+    "40": {
+      "source": 16,
+      "exported": 16,
+      "max_position_m": 2.9302837009378784e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 13
+    },
+    "41": {
+      "source": 16,
+      "exported": 16,
+      "max_position_m": 3.185561583210524e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 13
+    },
+    "42": {
+      "source": 240,
+      "exported": 240,
+      "max_position_m": 6.108822577636845e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 14
+    },
+    "43": {
+      "source": 44,
+      "exported": 44,
+      "max_position_m": 3.9123842819361925e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 15
+    },
+    "44": {
+      "source": 952,
+      "exported": 952,
+      "max_position_m": 3.473001325424847e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 3.306651113363206e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 16
+    },
+    "45": {
+      "source": 52,
+      "exported": 52,
+      "max_position_m": 3.179358908734022e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 17
+    },
+    "46": {
+      "source": 5538,
+      "exported": 5538,
+      "max_position_m": 6.07250576555303e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.4148365394514667e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 18
+    },
+    "47": {
+      "source": 2552,
+      "exported": 2552,
+      "max_position_m": 6.365695835584408e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 19
+    },
+    "48": {
+      "source": 1767,
+      "exported": 1767,
+      "max_position_m": 6.469470674019413e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.008095561902063914,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 20
+    },
+    "49": {
+      "source": 260,
+      "exported": 260,
+      "max_position_m": 6.073663595687762e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 21
+    },
+    "51": {
+      "source": 7248,
+      "exported": 7248,
+      "max_position_m": 1.2356653845876207e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.4148365394514667e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "52": {
+      "source": 243,
+      "exported": 243,
+      "max_position_m": 1.1957401864453555e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 2
+    },
+    "53": {
+      "source": 176,
+      "exported": 176,
+      "max_position_m": 1.1656821717383822e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 24
+    },
+    "55": {
+      "source": 2328,
+      "exported": 2328,
+      "max_position_m": 1.3451294725434293e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.2588727439225506e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 26
+    },
+    "60": {
+      "source": 176,
+      "exported": 176,
+      "max_position_m": 1.2217104294311815e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 24
+    },
+    "61": {
+      "source": 243,
+      "exported": 243,
+      "max_position_m": 1.2169728628027517e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 2
+    },
+    "62": {
+      "source": 7248,
+      "exported": 7248,
+      "max_position_m": 1.2344327713574987e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.699869328381916e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "64": {
+      "source": 2328,
+      "exported": 2328,
+      "max_position_m": 1.3071502255788924e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 26
+    },
+    "68": {
+      "source": 7010,
+      "exported": 7010,
+      "max_position_m": 6.959742670860274e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 23
+    },
+    "70": {
+      "source": 2328,
+      "exported": 2328,
+      "max_position_m": 9.483377714960251e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.2588727439225506e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 26
+    },
+    "75": {
+      "source": 1800,
+      "exported": 1800,
+      "max_position_m": 6.245343856684604e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "76": {
+      "source": 1884,
+      "exported": 1884,
+      "max_position_m": 7.128548545373897e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "77": {
+      "source": 1800,
+      "exported": 1800,
+      "max_position_m": 6.641386513800005e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.9090959104164224e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "78": {
+      "source": 1884,
+      "exported": 1884,
+      "max_position_m": 6.744770568758852e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "79": {
+      "source": 1280,
+      "exported": 1280,
+      "max_position_m": 1.2257045591429703e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.3729485186104404e-06,
+      "material": 23
+    },
+    "80": {
+      "source": 840,
+      "exported": 840,
+      "max_position_m": 1.226188514211757e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 23
+    },
+    "81": {
+      "source": 720,
+      "exported": 720,
+      "max_position_m": 6.457672968122486e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "82": {
+      "source": 240,
+      "exported": 240,
+      "max_position_m": 6.566257829687686e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 23
+    },
+    "83": {
+      "source": 1280,
+      "exported": 1280,
+      "max_position_m": 1.1909606517106632e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 23
+    },
+    "84": {
+      "source": 240,
+      "exported": 240,
+      "max_position_m": 6.541077493848608e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "85": {
+      "source": 840,
+      "exported": 840,
+      "max_position_m": 1.1985060921421092e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 23
+    },
+    "86": {
+      "source": 720,
+      "exported": 720,
+      "max_position_m": 6.546557508673713e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 23
+    },
+    "87": {
+      "source": 7010,
+      "exported": 7010,
+      "max_position_m": 6.957177101841157e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.2588727439225506e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 23
+    },
+    "89": {
+      "source": 2328,
+      "exported": 2328,
+      "max_position_m": 8.538767241334877e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 26
+    },
+    "94": {
+      "source": 1904,
+      "exported": 1904,
+      "max_position_m": 1.2055963148768872e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.4148365394514667e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 32
+    },
+    "95": {
+      "source": 2270,
+      "exported": 2270,
+      "max_position_m": 6.546495850189782e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.2588727439225506e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "97": {
+      "source": 1680,
+      "exported": 1680,
+      "max_position_m": 1.228607023159914e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 2
+    },
+    "98": {
+      "source": 2816,
+      "exported": 2816,
+      "max_position_m": 1.262908214403594e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.004604987702893958,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 1
+    },
+    "99": {
+      "source": 12446,
+      "exported": 12446,
+      "max_position_m": 2.592831907767321e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.4148365394514667e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "100": {
+      "source": 96,
+      "exported": 96,
+      "max_position_m": 1.2155854024822008e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 2.091309789151873e-06,
+      "material": 33
+    },
+    "101": {
+      "source": 248,
+      "exported": 248,
+      "max_position_m": 1.2088740390169e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 34
+    },
+    "102": {
+      "source": 1434,
+      "exported": 1434,
+      "max_position_m": 1.2191953432979524e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.9090959104164224e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 2
+    },
+    "103": {
+      "source": 1864,
+      "exported": 1864,
+      "max_position_m": 6.501734899786748e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "104": {
+      "source": 1776,
+      "exported": 1776,
+      "max_position_m": 4.2111809858703316e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 33
+    },
+    "105": {
+      "source": 1972,
+      "exported": 1972,
+      "max_position_m": 6.525497872373934e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "106": {
+      "source": 1488,
+      "exported": 1488,
+      "max_position_m": 4.795948390593443e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 2
+    },
+    "107": {
+      "source": 4912,
+      "exported": 4912,
+      "max_position_m": 4.91434421702571e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.4148365394514667e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "108": {
+      "source": 704,
+      "exported": 704,
+      "max_position_m": 2.9958442859251925e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 34
+    },
+    "109": {
+      "source": 644,
+      "exported": 644,
+      "max_position_m": 4.118978608349681e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 35
+    },
+    "110": {
+      "source": 26,
+      "exported": 26,
+      "max_position_m": 3.221321413250631e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.007191629219376983,
+      "normal_p99_deg": 0.005527928709732756,
+      "material": 36
+    },
+    "111": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.9661397726766158e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 37
+    },
+    "112": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7577527736104446e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "113": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7570505558029756e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "114": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.754159515069171e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "115": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.754360507436325e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "116": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7542089790048625e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "117": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.754235865856023e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "118": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7545675026615e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "119": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.754909389419019e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "120": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7542981294062587e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "121": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7568330771170455e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "122": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.757124892764046e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "123": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.755296053553573e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "124": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7577527736344745e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "125": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.8226140986849634e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "126": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.8221223914783202e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "127": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7549888505393894e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "128": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7545528331745886e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "129": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7543387907593184e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "130": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7542163721864594e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "131": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.7541239274909386e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 36
+    },
+    "132": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.827406842370379e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 37
+    },
+    "133": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.827823231472317e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 37
+    },
+    "134": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.235022028849706e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 37
+    },
+    "135": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.235514654814352e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 37
+    },
+    "136": {
+      "source": 2498,
+      "exported": 2498,
+      "max_position_m": 4.101163673957284e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0032896709592004124,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 38
+    },
+    "137": {
+      "source": 4,
+      "exported": 4,
+      "max_position_m": 2.9600586664742446e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 39
+    },
+    "138": {
+      "source": 4,
+      "exported": 4,
+      "max_position_m": 3.6031335132585814e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 39
+    },
+    "139": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.122351332317166e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "140": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.102548469871508e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "141": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.8537698836309484e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "142": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.3796520232035478e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "143": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.166963238848733e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "144": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.733463174144654e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "145": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.1177798227617825e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "146": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.739422792753384e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "147": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 3.6729369096506956e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "148": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.9688843686655896e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "149": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.771061133211327e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "150": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 4.016738000323741e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "151": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.8719571546784822e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "152": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 4.016712256520373e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "153": {
+      "source": 2,
+      "exported": 2,
+      "max_position_m": 2.0026914605602528e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.0,
+      "normal_p99_deg": 0.0,
+      "material": 40
+    },
+    "154": {
+      "source": 4,
+      "exported": 4,
+      "max_position_m": 2.4243187482804337e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 39
+    },
+    "155": {
+      "source": 305,
+      "exported": 305,
+      "max_position_m": 3.992060857066718e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 41
+    },
+    "156": {
+      "source": 273,
+      "exported": 273,
+      "max_position_m": 3.981952748925726e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.9090959104164224e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 41
+    },
+    "157": {
+      "source": 3260,
+      "exported": 3260,
+      "max_position_m": 4.1656462702284566e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.005573578293507343,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 41
+    },
+    "158": {
+      "source": 5914,
+      "exported": 5914,
+      "max_position_m": 4.1805297294462515e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.008102520537244579,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 42
+    },
+    "159": {
+      "source": 16,
+      "exported": 16,
+      "max_position_m": 3.6556348726750766e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 43
+    },
+    "160": {
+      "source": 128,
+      "exported": 128,
+      "max_position_m": 3.954463596055129e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 44
+    },
+    "161": {
+      "source": 552,
+      "exported": 552,
+      "max_position_m": 4.078142917073489e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 45
+    },
+    "162": {
+      "source": 128,
+      "exported": 128,
+      "max_position_m": 6.054174964108737e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 46
+    },
+    "163": {
+      "source": 352,
+      "exported": 352,
+      "max_position_m": 4.819078837768104e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.7075472925031877e-06,
+      "material": 47
+    },
+    "164": {
+      "source": 1728,
+      "exported": 1728,
+      "max_position_m": 4.9319520995190796e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.2588727439225506e-06,
+      "normal_p99_deg": 1.253549650562465e-06,
+      "material": 1
+    },
+    "165": {
+      "source": 432,
+      "exported": 432,
+      "max_position_m": 4.521431721462677e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4902177314226923e-06,
+      "material": 47
+    },
+    "166": {
+      "source": 1648,
+      "exported": 1648,
+      "max_position_m": 4.930799410837714e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 1
+    },
+    "167": {
+      "source": 2328,
+      "exported": 2328,
+      "max_position_m": 2.025273198850823e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "168": {
+      "source": 2328,
+      "exported": 2328,
+      "max_position_m": 2.02526848788657e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "169": {
+      "source": 1728,
+      "exported": 1728,
+      "max_position_m": 1.2169283748129918e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.2588727439225506e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 1
+    },
+    "170": {
+      "source": 1864,
+      "exported": 1864,
+      "max_position_m": 6.519148875491039e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.091309789151873e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 1
+    },
+    "171": {
+      "source": 270,
+      "exported": 270,
+      "max_position_m": 6.261288162940472e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 48
+    },
+    "172": {
+      "source": 2605,
+      "exported": 2605,
+      "max_position_m": 3.566591787545177e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 0.007257971752151861,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 49
+    },
+    "173": {
+      "source": 4320,
+      "exported": 4320,
+      "max_position_m": 4.2135056347568844e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 1
+    },
+    "174": {
+      "source": 778,
+      "exported": 778,
+      "max_position_m": 1.2154117217059376e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.2074182697257333e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 24
+    },
+    "175": {
+      "source": 5480,
+      "exported": 5480,
+      "max_position_m": 1.2111042312325494e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 2
+    },
+    "176": {
+      "source": 44422,
+      "exported": 44422,
+      "max_position_m": 1.3202879882737342e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 2.2588727439225506e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 1
+    },
+    "177": {
+      "source": 2176,
+      "exported": 2176,
+      "max_position_m": 1.201226626328574e-07,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 34
+    },
+    "178": {
+      "source": 5925,
+      "exported": 5925,
+      "max_position_m": 6.658349072802708e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.7075472925031877e-06,
+      "normal_p99_deg": 1.4787793334710982e-06,
+      "material": 2
+    },
+    "179": {
+      "source": 516,
+      "exported": 516,
+      "max_position_m": 4.91533814662547e-08,
+      "max_uv": 0.0,
+      "max_normal_deg": 1.4787793334710982e-06,
+      "normal_p99_deg": 1.2074182697257333e-06,
+      "material": 1
+    }
+  }
+}

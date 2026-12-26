@@ -1,0 +1,49 @@
+{
+  "vertices": 828225,
+  "triangles": [
+    194961,
+    447637,
+    1167312
+  ],
+  "protected_batches": 61,
+  "batches": 397,
+  "vertex_max_component_m": 4.202127456665039e-05,
+  "uv_max_component": 0.0009700264781713486,
+  "grain_max_component": 0.0009700264781713486,
+  "normal_max_component": 1.525920744283038e-05,
+  "ao": [
+    38,
+    255
+  ],
+  "original_rgba": {
+    "BODY_01": {
+      "size": [
+        1024,
+        1024
+      ],
+      "rgba_sha256": "4cac7cf27d8da7107e57b1c330f3b0a01b5340aa105d79e3358dc7adc634d149"
+    },
+    "STICKERS_02": {
+      "size": [
+        1024,
+        1024
+      ],
+      "rgba_sha256": "1e8e0802bfb6a19a691943c3485ad7ca8292c928c6a43c7bc5c1da5354ab0e40"
+    },
+    "GLASS_33": {
+      "size": [
+        32,
+        32
+      ],
+      "rgba_sha256": "9de7d6a2f0ed7d56ec87b26592720d325385b00ed0b22c9f161609d98cfe3746"
+    },
+    "NUMBERS_24": {
+      "size": [
+        1024,
+        1024
+      ],
+      "rgba_sha256": "0750b0c8f01057153a9c954002968e0d33168577000f03e79b3abda51f5376f0"
+    }
+  },
+  "sha256": "48cd42a6d93e1d2bd41ebf48989140ce0c76832ab7d28d6c8f700723fb1db177"
+}

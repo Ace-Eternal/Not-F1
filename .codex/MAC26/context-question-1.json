@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-26",
+  "by": "Codex",
+  "id": "MAC26-11",
+  "priority": "高",
+  "question": "轮轴、接地及主动翼的归属如何从本车证据确定",
+  "evidence": [
+    "MAC26/source/parts.py",
+    "MAC26/checks/calibration.json",
+    "MAC26/checks/axles.json",
+    "MAC26/checks/parts.csv",
+    "MAC26/checks/clearance.json"
+  ],
+  "findings": [
+    "轮辋圆拟合确定前后轴距约 3.400071 米和约 2.90° 前轮外倾，前轮心高 0.356859 米，静态四轮接地。",
+    "01.000 按索引共边分出单侧 432 面上翼。08.050、051、053、054 上连接片随翼运动。02 留在 Chassis。后翼 136 面的两片赞助标识随 RearFlap。",
+    "重新核验后 21 个开度未新增主翼与固定区域接触，保留原来端板和支座的重叠。"
+  ]
+}

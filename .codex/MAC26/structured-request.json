@@ -1,0 +1,7 @@
+{
+  "date":"2026-12-26","by":"Codex","id":"MAC26-11","scope":"按本轮明确点名先完成 MAC-26，保留其他并行任务。",
+  "contract":"MAC26/HANDOFF.md",
+  "inputs":["Garage/models/cadillac_mac26.glb","MAC26/work","MAC26/textures","MAC26/reference",".codex/MAC26.csv"],
+  "deliverables":["MAC26/MAC26.blend","MAC26/MAC26.glb","MAC26/index.html","MAC26/README.md","MAC26/CREDITS.md","MAC26/source","MAC26/game","MAC26/checks","Play/MAC26.html","Play/MAC26.zip"],
+  "checks":["原版游戏基准","原壳、非对称 UV 与车号","转向及运动全行程","禁用脚本重载","glTF Validator","离线 WebGL 与双车、进站","Cycles 4K、同机位对照","解压运行"]
+}

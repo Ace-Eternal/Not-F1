@@ -1,0 +1,61 @@
+{
+  "time": "2026-12-26T13:15:09.253259+08:00",
+  "author": "Codex",
+  "inputs": "source, game, textures, CREDITS.md, HANDOFF.md, checks/parts.log, source GLB",
+  "preexisting_work_cache": false,
+  "stage": "rebuild.py model, prepare.py, pack.cjs, check_pack.py",
+  "original": "060eed0b0c6234cbc1617ecb5344f52d624d82d64c1788b6658bb3c88ae67f80",
+  "match": [
+    "geometry",
+    "calibration",
+    "wheels",
+    "fasteners",
+    "clearance",
+    "hands",
+    "blend",
+    "maps",
+    "W14.validation",
+    "packed",
+    "payload"
+  ],
+  "validation_excluded": "validatedAt",
+  "json_equal": true,
+  "attributes_tested": 10065,
+  "glb_images_equal": 69,
+  "textures_equal": 97,
+  "tangent_differences": {
+    "002 | 车身与底板": {
+      "components": 3,
+      "maximum": 9.149312973022461e-05
+    },
+    "Racing glove L": {
+      "components": 6,
+      "maximum": 0.00010001659393310547
+    },
+    "Racing glove R": {
+      "components": 4,
+      "maximum": 0.00010001659393310547
+    },
+    "P Zero • tread RL": {
+      "components": 3,
+      "maximum": 0.00010001659393310547
+    },
+    "P Zero • tread RR": {
+      "components": 1,
+      "maximum": 0.00010001659393310547
+    },
+    "P Zero • tread FR": {
+      "components": 1,
+      "maximum": 0.00010001659393310547
+    }
+  },
+  "other_differences": 0,
+  "reference_glb": "72b46a92e07b6080165defeb28aae68ccffbc7b1467ff7d3deed6d3660efb893",
+  "repeat_glb": "549eb626ca588a3fdac5b565e5ebbe0b88c9be6920dd19a988195d5d37eb6826",
+  "reference_blend": "34c82a6f39ff2c2b650c997ff292d429076f5f6f7d6c514b30789e69819b5220",
+  "repeat_blend": "a791af213ab2ae53a9211e7a8cdfb00aa1120bf9a1c202b9bfe8a30a14784e82",
+  "game_sha256": "48cd42a6d93e1d2bd41ebf48989140ce0c76832ab7d28d6c8f700723fb1db177",
+  "repeat_game_sha256": "48cd42a6d93e1d2bd41ebf48989140ce0c76832ab7d28d6c8f700723fb1db177",
+  "ao_equal": true,
+  "game_equal": true
+}

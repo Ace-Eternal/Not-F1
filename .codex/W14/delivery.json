@@ -1,0 +1,615 @@
+{
+  "task": "W14-44",
+  "author": "Codex",
+  "time": "2026-12-26T13:41:03+08:00",
+  "status": "PASS",
+  "archive": {
+    "time": "2026-12-26T13:34:09.224068+08:00",
+    "author": "Codex",
+    "archive": "W14.zip",
+    "bytes": 1006571095,
+    "sha256": "4c85020af69c720708a8d261b3d7d548dedf47891603097337f316cbd1cfa18a",
+    "files": 456,
+    "verified": 455,
+    "crc_errors": 0,
+    "unpacked_bytes": 1208514293
+  },
+  "zip_root_sha256sums": "00f5100fa4352f43060153f8146fc5649a8a6d8c4bc5a68e91109055ea304863",
+  "local_verified": 454,
+  "local_manifest_sha256": "bdf366507f3dd184b3be4330200035dd1b1d4ae89223222792867c3677020bde",
+  "shared_files": 13,
+  "portable_adaptations": [
+    "Garage/index.html",
+    "index.html"
+  ],
+  "extra_file": "打开说明.txt",
+  "post_launch_hash_errors": 0,
+  "deliverables": {
+    "W14/W14.blend": {
+      "sha256": "34c82a6f39ff2c2b650c997ff292d429076f5f6f7d6c514b30789e69819b5220",
+      "bytes": 76779717
+    },
+    "W14/W14.glb": {
+      "sha256": "72b46a92e07b6080165defeb28aae68ccffbc7b1467ff7d3deed6d3660efb893",
+      "bytes": 88695640
+    },
+    "Garage/models/mercedes_w14.glb": {
+      "sha256": "060eed0b0c6234cbc1617ecb5344f52d624d82d64c1788b6658bb3c88ae67f80",
+      "bytes": 27289920
+    },
+    "Garage/data/mercedes_w14_detail.js": {
+      "sha256": "48cd42a6d93e1d2bd41ebf48989140ce0c76832ab7d28d6c8f700723fb1db177",
+      "bytes": 29576762
+    },
+    "W14/previews/Hero.png": {
+      "sha256": "d0d5c271158f0cbf2d1fe2d655311d03be8502aecaab58fb4a89b2a31b7eb8e0",
+      "bytes": 8436077
+    },
+    "W14/index.html": {
+      "sha256": "3db8012cda51fc0e96931e152db3cb3b7f76c450b088d562f8611e201c349e08",
+      "bytes": 26741
+    },
+    "Play/W14.html": {
+      "sha256": "70a2716d2b423fdc8f1d2481a5c731049ef62aac712faeb75ae4711f4d219505",
+      "bytes": 623
+    },
+    "W14/previews/W14.mp4": {
+      "sha256": "7f43353febd0382c2fca9a4c9380964882ba6453c0f2958a6acd23c4c06b1a30",
+      "bytes": 166855148
+    }
+  },
+  "geometry": {
+    "meshes": 3185,
+    "triangles": 1167312,
+    "preserved": 311666,
+    "groups_checked": 159,
+    "bijective": true,
+    "source_pixels_checked": 73,
+    "textures_checked": 73,
+    "max_position_m": 2.592831907767321e-07,
+    "max_uv": 0.0,
+    "max_normal_deg": 0.03282565201789775,
+    "normal_p99_deg": 0.011520923246905684
+  },
+  "validator": {
+    "numWarnings": 0,
+    "numErrors": 0,
+    "numInfos": 129
+  },
+  "poses": {
+    "turning": 76,
+    "wrist": 74,
+    "look": 185,
+    "service": 44,
+    "hands": 42,
+    "drs": 306,
+    "contacts": 0
+  },
+  "blend": {
+    "version": "5.3.1",
+    "autoexec": false,
+    "images": 69,
+    "missing": [],
+    "cameras": 30,
+    "collections": 34,
+    "drivers": 702,
+    "invalid": [],
+    "props": [
+      "Steer",
+      "Roll",
+      "Throttle",
+      "Brake",
+      "DRS",
+      "Upshift",
+      "Downshift",
+      "Service"
+    ],
+    "brake_closes": true,
+    "service_m": {
+      "FL": 0.7100000370703103,
+      "FR": 0.7099999629580209,
+      "RL": 0.7099999709308312,
+      "RR": 0.7099999740461709
+    },
+    "max_actuator_error_m": 2.384185791015625e-07,
+    "drs_steps": 31,
+    "front_wing_static": [
+      "175 | 固定前翼及鼻锥",
+      "176 | 固定前翼及鼻锥",
+      "177 | 固定前翼及鼻锥"
+    ],
+    "steering": true,
+    "neutral": true
+  },
+  "reimport": true,
+  "packed_game": {
+    "id": "mercedes_w14_detail",
+    "triangles": [
+      194961,
+      447637,
+      1167312
+    ],
+    "vertices": 828225,
+    "bytes": 22182479,
+    "batches": 397,
+    "maps": 69,
+    "groups": 59
+  },
+  "browser": "159.0.8154.113",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "performance": [
+    {
+      "mode": "AUTO",
+      "view": "cockpit",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "count": 679,
+      "ms": 6011.100000000002,
+      "averageFPS": 112.95769493104419,
+      "p95ms": 11.200000000000728,
+      "over50ms": 0
+    },
+    {
+      "mode": "AUTO",
+      "view": "chase",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "count": 626,
+      "ms": 6000.199999999997,
+      "averageFPS": 104.32985567147767,
+      "p95ms": 11.200000000004366,
+      "over50ms": 0
+    },
+    {
+      "mode": "FAST",
+      "view": "chase",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "count": 812,
+      "ms": 6000.0999999999985,
+      "averageFPS": 135.33107781536978,
+      "p95ms": 11.19999999999709,
+      "over50ms": 0
+    },
+    {
+      "mode": "FINE",
+      "view": "chase",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "count": 635,
+      "ms": 6005.700000000004,
+      "averageFPS": 105.73288709059719,
+      "p95ms": 11.200000000004366,
+      "over50ms": 0
+    },
+    {
+      "mode": "FINE",
+      "view": "cockpit",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "count": 609,
+      "ms": 6000.100000000006,
+      "averageFPS": 101.49830836152721,
+      "p95ms": 16.599999999998545,
+      "over50ms": 0
+    },
+    {
+      "mode": "AUTO",
+      "view": "cockpit",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "count": 637,
+      "ms": 6005.700000000004,
+      "averageFPS": 106.06590405781166,
+      "p95ms": 16.599999999998545,
+      "over50ms": 0
+    }
+  ],
+  "performance_method": "Offline Chrome requestAnimationFrame intervals over 6 s per camera and setting, W14 solo without Blender load. See viewport and drawing buffer dimensions.",
+  "road": [
+    {
+      "tag": "Start",
+      "model": "MERCEDES • W14 44",
+      "power": "2023 / V6 HYBRID / 8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "SHIFT · DRS",
+      "clock": "0:00.000",
+      "pitBoard": ""
+    },
+    {
+      "tag": "Power",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 98%",
+      "flap": "DRS OPEN / X",
+      "clock": "0:02.668",
+      "pitBoard": ""
+    },
+    {
+      "tag": "Brake",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 99%",
+      "flap": "DRS —",
+      "clock": "0:03.160",
+      "pitBoard": ""
+    },
+    {
+      "tag": "PIT IN",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:00.000",
+      "pitBoard": "PIT IN 115 m\nASSIST · 60 km/h at the line"
+    },
+    {
+      "tag": "BOX",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:00.000",
+      "pitBoard": "BOX 111 m\nASSIST · 60 km/h · A / D to steer"
+    },
+    {
+      "tag": "Stop",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:06.580",
+      "pitBoard": "HOLD 2.3 s\nService in progress"
+    },
+    {
+      "tag": "GO",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:08.864",
+      "pitBoard": "GO · 3.4 s\nW to leave the box"
+    },
+    {
+      "tag": "MERGE LEFT",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:16.889",
+      "pitBoard": "MERGE LEFT\nASSIST · Follow the exit line"
+    },
+    {
+      "tag": "PIT OUT",
+      "model": "MERCEDES • W14  44",
+      "power": "2023  /  V6 HYBRID  /  8 SPEED",
+      "hybridReadout": "ERS 100%",
+      "flap": "DRS —",
+      "clock": "0:20.347",
+      "pitBoard": "PIT OUT\nBack on circuit"
+    }
+  ],
+  "instrumented_phases": [
+    "road",
+    "pit",
+    "gp"
+  ],
+  "race": {
+    "models": [
+      "w14",
+      "w14"
+    ],
+    "result": [
+      [
+        0,
+        65.80812320963315,
+        1
+      ],
+      [
+        1,
+        71.74427532693487,
+        1
+      ]
+    ],
+    "normal_random_seed_reference": [
+      [
+        0,
+        65.5419603970794,
+        1
+      ],
+      [
+        1,
+        72.07056179773679,
+        1
+      ]
+    ],
+    "fixed_seed_44_states": 7,
+    "fixed_seed_44_result": [
+      [
+        0,
+        65.98276887306463,
+        1
+      ],
+      [
+        1,
+        71.83406145693412,
+        1
+      ]
+    ],
+    "fixed_seed_44_identical": true,
+    "independent": [
+      "RearFlap",
+      "Rack",
+      "HandL",
+      "RotorFL",
+      "SpinFR",
+      "SteerR",
+      "Red diode",
+      "Slick",
+      "Glove1",
+      "LED",
+      "LCD",
+      "SleeveR"
+    ],
+    "fixed_seed_44_file_sha256": "2603e5d43876c3d6edad516e3475a5d7527d9e369aaf94767a8403f675da4dfc",
+    "fixed_seed_44_image_comparison": {
+      "Battle.jpg": {
+        "equal_file": false,
+        "pixels_changed": 11,
+        "max_channel_change": 1,
+        "pixels": 2073600
+      },
+      "Go.jpg": {
+        "equal_file": true,
+        "pixels_changed": 0,
+        "max_channel_change": 0,
+        "pixels": 2073600
+      },
+      "Lights.jpg": {
+        "equal_file": true,
+        "pixels_changed": 0,
+        "max_channel_change": 0,
+        "pixels": 2073600
+      },
+      "Race.jpg": {
+        "equal_file": true,
+        "pixels_changed": 0,
+        "max_channel_change": 0,
+        "pixels": 2073600
+      },
+      "RaceGrid.jpg": {
+        "equal_file": true,
+        "pixels_changed": 0,
+        "max_channel_change": 0,
+        "pixels": 2073600
+      },
+      "Result.jpg": {
+        "equal_file": true,
+        "pixels_changed": 0,
+        "max_channel_change": 0,
+        "pixels": 2073600
+      },
+      "Turn.jpg": {
+        "equal_file": true,
+        "pixels_changed": 0,
+        "max_channel_change": 0,
+        "pixels": 2073600
+      }
+    },
+    "random_source": "Circuit/source/raceui.js:242, Circuit/source/grandprix.js:63-80"
+  },
+  "physics": {
+    "engine": {
+      "automatic": 81.93787538449358,
+      "manual": 119.78329909729825,
+      "firstDRS": 120.54774573567609,
+      "regen": 138.58623257403644,
+      "gears": 7,
+      "vmax": 275.53949627064935,
+      "brakingGears": [
+        5,
+        5
+      ],
+      "benchShiftAtKph": 318.6003539889136
+    },
+    "record": [
+      "vale-dourado.1997.3134.v2.w14"
+    ],
+    "lap": 62.197395953492006,
+    "stop": 1,
+    "serviceTime": 3.4,
+    "races": [
+      {
+        "fleet": [
+          "w14",
+          "w14"
+        ],
+        "session": [
+          65.44188900669549,
+          77.60128407038297
+        ],
+        "openDRSSteps": 316
+      },
+      {
+        "fleet": [
+          "w14",
+          "rb20",
+          "w11",
+          "rb22",
+          "w14"
+        ],
+        "session": [
+          65.66575174778919,
+          77.41254623952744,
+          79.29889126213779,
+          80.37765656791406,
+          82.24140539128827
+        ],
+        "openDRSSteps": 304
+      }
+    ]
+  },
+  "pit_sweep": {
+    "guided": 2482,
+    "deferred": 1718
+  },
+  "races_sweep": 50,
+  "gallery": {
+    "studio": 30,
+    "baseline": [
+      "左前",
+      "右前",
+      "前轮",
+      "座舱",
+      "车尾"
+    ],
+    "photos": 32,
+    "all": 62,
+    "widths": [
+      1440,
+      1180,
+      820,
+      390,
+      360,
+      320
+    ],
+    "touch_emulation": true,
+    "film": {
+      "width": 1920,
+      "height": 1080,
+      "duration": 42,
+      "positions": [
+        1.6,
+        11.2,
+        16.5,
+        27.5,
+        36,
+        41.5,
+        2
+      ]
+    }
+  },
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "60/1",
+        "duration": "42.000000",
+        "nb_frames": "2520",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "format": {
+      "duration": "42.000000",
+      "size": "166855148"
+    }
+  },
+  "ffmpeg_xerror": 0,
+  "offline_rebuild_test": "Passed from second extracted copy in a path with spaces and Chinese characters. Inputs, shared modules, vehicle geometry reader, physics and sweeps checked offline.",
+  "reproduction": {
+    "time": "2026-12-26T13:15:09.253259+08:00",
+    "author": "Codex",
+    "inputs": "source, game, textures, CREDITS.md, HANDOFF.md, checks/parts.log, source GLB",
+    "preexisting_work_cache": false,
+    "stage": "rebuild.py model, prepare.py, pack.cjs, check_pack.py",
+    "original": "060eed0b0c6234cbc1617ecb5344f52d624d82d64c1788b6658bb3c88ae67f80",
+    "match": [
+      "geometry",
+      "calibration",
+      "wheels",
+      "fasteners",
+      "clearance",
+      "hands",
+      "blend",
+      "maps",
+      "W14.validation",
+      "packed",
+      "payload"
+    ],
+    "validation_excluded": "validatedAt",
+    "json_equal": true,
+    "attributes_tested": 10065,
+    "glb_images_equal": 69,
+    "textures_equal": 97,
+    "tangent_differences": {
+      "002 | 车身与底板": {
+        "components": 3,
+        "maximum": 9.149312973022461e-05
+      },
+      "Racing glove L": {
+        "components": 6,
+        "maximum": 0.00010001659393310547
+      },
+      "Racing glove R": {
+        "components": 4,
+        "maximum": 0.00010001659393310547
+      },
+      "P Zero • tread RL": {
+        "components": 3,
+        "maximum": 0.00010001659393310547
+      },
+      "P Zero • tread RR": {
+        "components": 1,
+        "maximum": 0.00010001659393310547
+      },
+      "P Zero • tread FR": {
+        "components": 1,
+        "maximum": 0.00010001659393310547
+      }
+    },
+    "other_differences": 0,
+    "reference_glb": "72b46a92e07b6080165defeb28aae68ccffbc7b1467ff7d3deed6d3660efb893",
+    "repeat_glb": "549eb626ca588a3fdac5b565e5ebbe0b88c9be6920dd19a988195d5d37eb6826",
+    "reference_blend": "34c82a6f39ff2c2b650c997ff292d429076f5f6f7d6c514b30789e69819b5220",
+    "repeat_blend": "a791af213ab2ae53a9211e7a8cdfb00aa1120bf9a1c202b9bfe8a30a14784e82",
+    "game_sha256": "48cd42a6d93e1d2bd41ebf48989140ce0c76832ab7d28d6c8f700723fb1db177",
+    "repeat_game_sha256": "48cd42a6d93e1d2bd41ebf48989140ce0c76832ab7d28d6c8f700723fb1db177",
+    "ao_equal": true,
+    "game_equal": true
+  },
+  "report": "W14/checks/REPORT.md",
+  "logs": ".codex/W14/testing.md"
+}

@@ -52,6 +52,8 @@ def transforms():
     for i in source.j['scenes'][source.j.get('scene',0)]['nodes']:visit(i,np.diag([-1.,1.,-1.,1.]))
     return result
 def cache():
+    (ROOT/"work").mkdir(parents=True,exist_ok=True)
+    (ROOT/"textures").mkdir(parents=True,exist_ok=True)
     matrices=transforms()
     assert all(len(m['primitives'])==1 for m in source.j['meshes'])
     info={}

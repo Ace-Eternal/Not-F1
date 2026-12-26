@@ -1,0 +1,261 @@
+{
+  "triangles": 1165206,
+  "meshes": 3197,
+  "images": 32,
+  "preserved": 231530,
+  "zero_uv_to_weave": [
+    1,
+    2,
+    6,
+    18
+  ],
+  "replacements": {
+    "12": "保留 0 至 7 区，重建锁紧机构和气门",
+    "13-15": "制动盘及轮胎",
+    "22,24-26": "实时显示与灯珠"
+  },
+  "groups": {
+    "0": {
+      "source_faces": 506,
+      "faces": 506,
+      "unique_oriented_triangles": 506,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.024690861419062543,
+      "normal_degrees_max": 0.026376441972618223,
+      "normal_outliers_over_one_degree": 0
+    },
+    "1": {
+      "source_faces": 94869,
+      "faces": 94869,
+      "unique_oriented_triangles": 94869,
+      "repeated_triangles": 0,
+      "max_position_error_m": 6.334939125540723e-08,
+      "max_uv_error": null,
+      "normal_degrees_p99": 0.02124839683265054,
+      "normal_degrees_max": 0.48077549143585435,
+      "normal_outliers_over_one_degree": 0
+    },
+    "2": {
+      "source_faces": 567,
+      "faces": 567,
+      "unique_oriented_triangles": 567,
+      "repeated_triangles": 0,
+      "max_position_error_m": 3.814697269177714e-08,
+      "max_uv_error": null,
+      "normal_degrees_p99": 0.020648075440132432,
+      "normal_degrees_max": 0.02223653087166278,
+      "normal_outliers_over_one_degree": 0
+    },
+    "3": {
+      "source_faces": 29667,
+      "faces": 29667,
+      "unique_oriented_triangles": 29667,
+      "repeated_triangles": 0,
+      "max_position_error_m": 3.814697269177714e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.021758544102128317,
+      "normal_degrees_max": 0.21704235512588033,
+      "normal_outliers_over_one_degree": 0
+    },
+    "4": {
+      "source_faces": 2623,
+      "faces": 2623,
+      "unique_oriented_triangles": 2623,
+      "repeated_triangles": 0,
+      "max_position_error_m": 3.814697269177714e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.021050804365024822,
+      "normal_degrees_max": 0.024799865849554032,
+      "normal_outliers_over_one_degree": 0
+    },
+    "5": {
+      "source_faces": 46,
+      "faces": 46,
+      "unique_oriented_triangles": 46,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.013692437035747122,
+      "normal_degrees_max": 0.016035196537439823,
+      "normal_outliers_over_one_degree": 0
+    },
+    "6": {
+      "source_faces": 9246,
+      "faces": 9246,
+      "unique_oriented_triangles": 9246,
+      "repeated_triangles": 0,
+      "max_position_error_m": 3.814697269177714e-08,
+      "max_uv_error": null,
+      "normal_degrees_p99": 0.021211065575263338,
+      "normal_degrees_max": 0.029765127114726928,
+      "normal_outliers_over_one_degree": 0
+    },
+    "7": {
+      "source_faces": 88,
+      "faces": 88,
+      "unique_oriented_triangles": 88,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.021969828068094784,
+      "normal_degrees_max": 0.026370332866181116,
+      "normal_outliers_over_one_degree": 0
+    },
+    "8": {
+      "source_faces": 15012,
+      "faces": 15012,
+      "unique_oriented_triangles": 15012,
+      "repeated_triangles": 0,
+      "max_position_error_m": 3.814697269177714e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.021560120831300822,
+      "normal_degrees_max": 0.035226599060706056,
+      "normal_outliers_over_one_degree": 0
+    },
+    "9": {
+      "source_faces": 956,
+      "faces": 956,
+      "unique_oriented_triangles": 956,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.021221262194354974,
+      "normal_degrees_max": 0.022800147101146077,
+      "normal_outliers_over_one_degree": 0
+    },
+    "10": {
+      "source_faces": 46,
+      "faces": 46,
+      "unique_oriented_triangles": 46,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.019689974058908717,
+      "normal_degrees_max": 0.0218364306985016,
+      "normal_outliers_over_one_degree": 0
+    },
+    "11": {
+      "source_faces": 9601,
+      "faces": 9601,
+      "unique_oriented_triangles": 9601,
+      "repeated_triangles": 0,
+      "max_position_error_m": 3.814697269177714e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.021337962705674236,
+      "normal_degrees_max": 0.0350795657041418,
+      "normal_outliers_over_one_degree": 0
+    },
+    "12": {
+      "source_faces": 22900,
+      "faces": 22900,
+      "unique_oriented_triangles": 22900,
+      "repeated_triangles": 0,
+      "max_position_error_m": 1.7419221449559314e-07,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.020439180572587867,
+      "normal_degrees_max": 0.03431178521316117,
+      "normal_outliers_over_one_degree": 0
+    },
+    "16": {
+      "source_faces": 4787,
+      "faces": 4787,
+      "unique_oriented_triangles": 4787,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.145767213912464e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.020586751488793967,
+      "normal_degrees_max": 0.024550193437110925,
+      "normal_outliers_over_one_degree": 0
+    },
+    "17": {
+      "source_faces": 72,
+      "faces": 72,
+      "unique_oriented_triangles": 72,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.019893870227526037,
+      "normal_degrees_max": 0.02018376375807519,
+      "normal_outliers_over_one_degree": 0
+    },
+    "18": {
+      "source_faces": 10349,
+      "faces": 10349,
+      "unique_oriented_triangles": 10348,
+      "repeated_triangles": 1,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": null,
+      "normal_degrees_p99": 0.021025256737880842,
+      "normal_degrees_max": 0.036941116908216554,
+      "normal_outliers_over_one_degree": 0
+    },
+    "19": {
+      "source_faces": 15592,
+      "faces": 15592,
+      "unique_oriented_triangles": 15592,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.02295205585535606,
+      "normal_degrees_max": 0.03551089316342585,
+      "normal_outliers_over_one_degree": 0
+    },
+    "20": {
+      "source_faces": 96,
+      "faces": 96,
+      "unique_oriented_triangles": 96,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": null,
+      "normal_degrees_p99": 0.0,
+      "normal_degrees_max": 0.0,
+      "normal_outliers_over_one_degree": 0
+    },
+    "21": {
+      "source_faces": 124,
+      "faces": 124,
+      "unique_oriented_triangles": 124,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.019284720159835334,
+      "normal_degrees_max": 0.019284720159835334,
+      "normal_outliers_over_one_degree": 0
+    },
+    "23": {
+      "source_faces": 1388,
+      "faces": 1388,
+      "unique_oriented_triangles": 1388,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.1457672083613488e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.01936850817533372,
+      "normal_degrees_max": 0.022527874194167304,
+      "normal_outliers_over_one_degree": 0
+    },
+    "27": {
+      "source_faces": 12760,
+      "faces": 12760,
+      "unique_oriented_triangles": 12760,
+      "repeated_triangles": 0,
+      "max_position_error_m": 2.145767213912464e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.020041452340816616,
+      "normal_degrees_max": 0.026535292249954406,
+      "normal_outliers_over_one_degree": 0
+    },
+    "28": {
+      "source_faces": 235,
+      "faces": 235,
+      "unique_oriented_triangles": 235,
+      "repeated_triangles": 0,
+      "max_position_error_m": 3.814697269177714e-08,
+      "max_uv_error": 0.0,
+      "normal_degrees_p99": 0.020165725605921298,
+      "normal_degrees_max": 0.020454759194411483,
+      "normal_outliers_over_one_degree": 0
+    }
+  }
+}

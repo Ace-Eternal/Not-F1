@@ -1,0 +1,22 @@
+{
+  "日期": "2026-12-26",
+  "执行者": "Codex",
+  "任务": "W14-44",
+  "阶段": "关键疑问 2",
+  "优先级": "高",
+  "问题": "如何验证共享入口、W14 专属动力和两辆同款车的互不影响",
+  "用途": "避免并行会话被覆盖，保持 2023 版动力、仪表和后翼逻辑独立。",
+  "证据": [
+    "W14/game/install.py:180–187 保护内嵌资源并执行 assert install(path,changed,code)==changed",
+    "W14/game/install.py:212,225 写入前检查 assert all(stamp(p)==t for p,(t,b) in changes.items())",
+    "W14/game/physics.cjs:53 assert(lift.state.gear<=beforeBrake&&lift.state.harvest>0&&lift.state.drs===0)",
+    "W14/game/check.cjs:273,280,301 校验制动与转向、三档及 assert.deepEqual(grid.slots,['w14','w14']) 和独立组件。"
+  ],
+  "结果": "发布前复查 W17、MAC26、RB22 与 9 块大型资源，发布后 13 个共享文件 SHA-256 复核。另一解压目录重复装配没有改写，卡位、进站、双车与混跑回归通过。见 W14/checks/preflight.log、publish.json、physics.log、browser.json、offline-rebuild.log。",
+  "充分性": {
+    "接口": "原车 GLB、部件编号与游戏 w14 为输入，微调节点、渲染、绑定、三档内容、离线驾驶及解压校验有明确输出。",
+    "复用": "沿用 RB20、W11、RB22 的脚本和游戏运行时，以 W14 原车固有机械约束限定参数。",
+    "风险": "并行入口、原始像素、缩放、手指与翼片、旧车入口和包内相对路径逐一验证。",
+    "验证": "本地 Blender、Node、Python、Chrome 和 FFmpeg 记录。"
+  }
+}

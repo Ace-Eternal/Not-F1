@@ -4,7 +4,7 @@ const root=path.dirname(path.resolve(process.env.ENTRY||'work/site/index.html'))
 const out=path.resolve(__dirname,'../work/entry');fs.mkdirSync(out,{recursive:true});
 const full={SF26:'studio','SF26-Grid':'','SF26-Studio':'studio','SF26-Cockpit':'cockpit','SF26-Controls':'controls','SF26-Wing':'wing','SF26-Tyre':'tyre','SF26-Pit':'pit'};
 (async()=>{
- const b=await chromium.launch({executablePath:process.env.VD_CHROMIUM,args:['--enable-gpu','--ignore-gpu-blocklist','--use-angle=metal','--enable-unsafe-swiftshader']});
+ const b=await chromium.launch({executablePath:process.env.VD_CHROMIUM,args:['--enable-gpu','--ignore-gpu-blocklist',...(process.platform==='darwin'?['--use-angle=metal']:[]),'--enable-unsafe-swiftshader']});
  try{
    const errors=[],requests=[],ctx=await b.newContext({viewport:{width:+process.env.WIDTH||2048,height:+process.env.HEIGHT||1152},offline:true});
    for(const name of process.env.ENTRIES?.split(',')||Object.keys(full)){

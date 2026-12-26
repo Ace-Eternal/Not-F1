@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "by": "Codex",
+  "examples": [
+    "RB22/source/BUILD.md",
+    "RB20/source",
+    "R26"
+  ],
+  "toolchain": "Blender 5.3.1 / Python 3.12 / Node 22 / Chrome / RTX 4060",
+  "tests": [
+    "gltf-validator",
+    "Blender --disable-autoexec",
+    "Playwright offline"
+  ],
+  "questions": [
+    "高：活动翼、制动件、轮轴及座舱定位",
+    "高：独立物理和多人状态",
+    "中：跨平台依赖、离线目录结构"
+  ],
+  "files": {
+    "index.html": [
+      1798254845500845500,
+      "cdad0e7747c60b5bdaaa6b2515162bc3200adf50843cb77869b0b6f315ebc635"
+    ],
+    "Garage/index.html": [
+      1798254677920971400,
+      "01084f8af61e676522988ff0be22fa1263f530319357d3def22c71fefb18c371"
+    ],
+    "Garage/source/cars.js": [
+      1798254678347732000,
+      "1e2f9c3668e0c140a0db67125649e19121038164a3f21410b9586f7c444858e7"
+    ],
+    "Hall/src/collection.json": [
+      1798254678357049800,
+      "52b5ff8e03b74efe4d69a73532296e25f9e13d3a7e1f33ca43e398ac6871a015"
+    ],
+    "Circuit/source/dynamics.js": [
+      1798254677897442200,
+      "84aa9a730c9eeff9267580e1ef261bdeedc91eef1c634a5817bb77727c7896ab"
+    ],
+    "Circuit/source/acoustics.js": [
+      1798254677888640700,
+      "41ee60d20b312e1761ff841fb394ce75157e40c0241d933a7c19b9ac58c5054e"
+    ],
+    "Circuit/source/pitcrew.js": [
+      1798254677901327500,
+      "8bb189ffd4195b8576a36126f0f7a0b3d18e3d5404cd11d4f9c7cb71c0a8dce1"
+    ],
+    "Circuit/source/rendering.js": [
+      1798254677903327600,
+      "45565b1ec2664b3210ba38d60a35df0c11e08a88cc0390b8955c58eeae1b960b"
+    ],
+    "Circuit/source/grandprix.js": [
+      1798254677899323200,
+      "2290bf4f74216e78b5f6f39c2bc9712ed6d382ba01d74f22ad07f1a3bd81f303"
+    ],
+    "Circuit/source/raceui.js": [
+      1798254677903327600,
+      "ea263980997288b2496ac77a29cd5cfb7ef6c0b25e7ba0f5aafecab89a628450"
+    ]
+  }
+}

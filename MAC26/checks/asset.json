@@ -1,0 +1,146 @@
+{
+  "vertices": 1013518,
+  "triangles": [
+    334138,
+    543831,
+    1165206
+  ],
+  "draws": 352,
+  "images": 32,
+  "ao": [
+    38,
+    255
+  ],
+  "locked": [
+    [
+      "Chassis",
+      "gm_cadillac_decals_03",
+      ""
+    ],
+    [
+      "Chassis",
+      "Red diode",
+      ""
+    ],
+    [
+      "Chassis",
+      "Glass",
+      "Mirror L"
+    ],
+    [
+      "Chassis",
+      "Glass",
+      "Mirror R"
+    ],
+    [
+      "Chassis",
+      "gm_cadillac_number_11_06",
+      ""
+    ],
+    [
+      "RearFlap",
+      "gm_cadillac_decals_03",
+      ""
+    ],
+    [
+      "AeroButton",
+      "gm_cadillac_sw_decals_22",
+      ""
+    ],
+    [
+      "LCD",
+      "Telemetry",
+      "LCD"
+    ],
+    [
+      "Rack",
+      "gm_cadillac_sw_decals_22",
+      ""
+    ]
+  ],
+  "dimensions": {
+    "gm_cadillac_paint_02": [
+      4096,
+      4096
+    ],
+    "Woven": [
+      512,
+      512
+    ],
+    "gm_cadillac_decals_03": [
+      4096,
+      4096
+    ],
+    "gm_cadillac_detail_07": [
+      2048,
+      2048
+    ],
+    "gp21_cinture_26": [
+      1024,
+      1024
+    ],
+    "generics2_10": [
+      1024,
+      1024
+    ],
+    "gm_cadillac_number_11_06": [
+      512,
+      512
+    ],
+    "Microfibre": [
+      512,
+      512
+    ],
+    "Cheek": [
+      1024,
+      384
+    ],
+    "Roundel": [
+      1024,
+      1024
+    ],
+    "Band": [
+      2048,
+      304
+    ],
+    "Nomex1": [
+      2048,
+      2048
+    ],
+    "Carbon": [
+      512,
+      512
+    ],
+    "gm_cadillac_steeringwheel_18": [
+      1024,
+      1024
+    ],
+    "gm_cadillac_sw_decals_22": [
+      2048,
+      2048
+    ],
+    "Glove1": [
+      2048,
+      2048
+    ],
+    "Telemetry": [
+      1024,
+      528
+    ],
+    "gm_cadillac_wheel_hub_11": [
+      2048,
+      2048
+    ],
+    "Slick": [
+      4096,
+      768
+    ],
+    "Sidewall": [
+      4096,
+      4096
+    ]
+  },
+  "maxPosition": 0.000041544437408447266,
+  "maxUV": 0.0003414154052734375,
+  "filmUV": 0.000007808208465576172
+}

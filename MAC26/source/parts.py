@@ -1,4 +1,4 @@
-"""Read the licensed source GLB and identify connected parts without destroying UV seams."""
+"""从已校验 GLB 读取材质和连通区域，保留跨 UV 接缝的原始角点。"""
 from pathlib import Path
 import struct,io,json,hashlib,os
 import numpy as np
@@ -83,4 +83,101 @@ def cache():
             if m.get('normalTexture',{}).get('scale',1)>0 and 'normalTexture' in m:
                 source.image(m['normalTexture']['index']).save(ROOT/('textures/normal%02d.png'%mi))
     (ROOT/'work/info.json').write_text(json.dumps(info,indent=2))
-if __name__=='__main__':cache()
+def stamp_layout(which,center,rotation,sign):
+    # 15 号网格每片胎侧有两个反向半周。分别恢复每一圈的半径和 V，不重新绘制胎标。
+    a=np.load(ROOT/'work/15.npz')
+    ids=np.unique(a['tri'][a['index']==which])
+    x,y,z=((a['pos'][ids]-center)@rotation).T
+    outer=np.mean(x)*sign>0
+    direction=-sign if outer else sign
+    theta=np.arctan2(z,y)
+    rad=np.hypot(y,z)
+    u,v=a['uv'][ids].T
+    v=v-1
+    bands=[]
+    for flip,mask in [(1,v<.3),(-1,v>.3)]:
+        residual=theta[mask]-np.pi*u[mask]*direction*flip
+        phase=np.mean(np.exp(1j*residual))
+        assert abs(phase)>.998
+        selected=np.flatnonzero(mask)
+        order=selected[np.argsort(rad[mask])]
+        rings=np.split(order,1+np.flatnonzero(np.diff(rad[order])>.001))
+        bands.append(dict(angle=float(np.angle(phase)),radii=[float(rad[g].mean()) for g in rings],
+                          rows=[float(v[g].mean()) for g in rings]))
+    return ('outer' if outer else 'inner'),dict(source=which,direction=direction,bands=bands)
+
+def calibration():
+    """轮辋圆拟合、镜面法线及共边翼片划分，全部使用本车缓存。"""
+    def section(k,j):
+        a=np.load(ROOT/f'work/{k:02d}.npz')
+        return a['pos'][np.unique(a['tri'][a['index']==j])].astype(float)
+    result={'wheels':{},'mirrors':{},'grips':{},'lift':.04}
+    for sign,tag in [(-1,'L'),(1,'R')]:
+        for front in (True,False):
+            name=('F' if front else 'R')+tag
+            k={'FL':0,'FR':1,'RL':2,'RR':3}[name]
+            rim=section(12,k)
+            tread=section(14,{'FL':0,'FR':3,'RL':1,'RR':2}[name])
+            # 胎冠的最小主轴即轮轴，用外圈左右两道胎唇拟合圆心。
+            axis=np.linalg.svd(tread-tread.mean(0),full_matrices=False)[2][-1]
+            axis*=np.sign(axis[0])
+            angle=np.arctan2(axis[1],axis[0])
+            co,si=np.cos(angle),np.sin(angle)
+            rot=np.array([[co,-si,0],[si,co,0],[0,0,1]])
+            v=rim@rot
+            approx=(v.max(0)+v.min(0))/2
+            lip=v[np.linalg.norm(v[:,1:]-approx[1:],axis=1)>.2475]
+            y,z=lip[:,1:].T
+            cy,cz,c=np.linalg.lstsq(np.c_[2*y,2*z,np.ones_like(y)],y*y+z*z,rcond=None)[0]
+            radius=np.sqrt(c+cy*cy+cz*cz)
+            err=np.linalg.norm(lip[:,1:]-[cy,cz],axis=1)-radius
+            center=rot@np.array([approx[0],cy,cz])
+            walls={'FL':(0,2),'FR':(5,6),'RL':(1,3),'RR':(4,7)}[name]
+            sidewall=np.vstack([section(15,j) for j in walls])
+            width=np.ptp((sidewall-center)@rot[:,0])
+            result['wheels'][name]=dict(center=center.tolist(),angle=float(angle),width=float(width),
+                radius=float(radius),lip_vertices=len(lip),rms_m=float(np.sqrt(np.mean(err**2))),
+                stamps=dict(stamp_layout(j,center,rot,sign) for j in walls))
+            assert abs(cz-(-1.604 if front else 1.796))<.0005 and len(lip)>50
+        mirror=section(5 if sign<0 else 10,0)
+        normal=np.linalg.svd(mirror-mirror.mean(0),full_matrices=False)[2][-1]
+        normal*=np.sign(normal[2])
+        result['mirrors'][tag]={'center':((mirror.min(0)+mirror.max(0))/2).tolist(),'normal':normal.tolist()}
+        grip=section(19,int(sign>0))
+        grip=grip[(abs(grip[:,1]-.619)<.031)&(abs(grip[:,0])>.105)]
+        result['grips'][tag]=((grip.min(0)+grip.max(0))/2).tolist()
+    # 01.000 在空间焊接后与车鼻相连。按原始顶点索引共边分开上下表面和封边。
+    a=np.load(ROOT/'work/01.npz');mask=a['index']==0;q=a['tri'][mask]
+    edges=np.vstack([q[:,(0,1)],q[:,(1,2)],q[:,(2,0)]])
+    edges.sort(axis=1)
+    ix=np.unique(edges,axis=0,return_inverse=True)[1]
+    adj=csr_matrix((np.ones(len(ix)),(np.arange(len(ix))%len(q),ix)))
+    _,label=connected_components(adj@adj.T,directed=False)
+    part=np.zeros(len(mask),np.int8)
+    for sign,ids in [(-1,(4,5,6,7,8,32)),(1,(9,10,11,12,13,31))]:
+        select=np.flatnonzero(mask)[np.isin(label,ids)]
+        assert len(select)==432 and (a['pos'][q[np.isin(label,ids)],0]*sign>.10).all()
+        part[select]=sign
+    np.save(ROOT/'work/front.npy',part)
+    # 取两片前翼的前缘截面。沿后掠方向拟合旋转轴，后翼沿左右轴转动。
+    blade=a['pos'][np.unique(a['tri'][part==1])]
+    rows=[]
+    for x in np.linspace(.15,.535,15):
+        u=a['pos'][a['tri'][part==1]];v=np.roll(u,-1,axis=1)
+        i=(u[:,:,0]<x)&(v[:,:,0]>=x);p0,p1=u[i],v[i]
+        pts=p0+(p1-p0)*((x-p0[:,0])/(p1-p0)[:,0])[:,None]
+        rows.append(pts[np.argmin(pts[:,2])])
+    rows=np.array(rows)
+    axis=np.linalg.svd(rows-rows.mean(0),full_matrices=False)[2][0]
+    axis*=np.sign(axis[0])
+    result['fore']={'axis':axis.tolist(),'pivot':(rows.mean(0)+[0,0,.004]).tolist(),
+                    'max_residual_m':float(np.max(np.linalg.norm(np.cross(rows-rows.mean(0),axis),axis=1)))}
+    result['aft']={'axis':[1,0,0],'pivot':[0,.826,2.172]}
+    result['wheelbase']=sum(w['center'][2]*(.5 if tag[0]=='R' else -.5) for tag,w in result['wheels'].items())
+    (ROOT/'checks/calibration.json').write_text(json.dumps(result,indent=2),encoding='utf8')
+    print('MAC-26',result['wheelbase'],result['fore'])
+if __name__=='__main__':
+    (ROOT/'work').mkdir(exist_ok=True)
+    (ROOT/'checks').mkdir(exist_ok=True)
+    cache()
+    calibration()

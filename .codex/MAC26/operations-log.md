@@ -1,0 +1,327 @@
+# MAC26-11 操作日志
+
+2026-12-26 · Codex，本机时间。执行记录按阶段汇总，详细数据见 MAC26/checks。
+
+- 11:16–11:17 检索工具、exec_command 读取交接与参考工程，核对原车摘要、资源和可用环境。apply_patch 写入需求、扫描及 7 项验收计划。工作区已有 W17 任务，隔离新文件。
+- 11:17:53 exec_command · 建立 MAC26/game，复用 RB22 锁定的依赖并核对版本
+- 11:17:59 exec_command · restore_assets.py RB22/textures、参考图及检查项，独立缓存校验
+- 11:18:21 exec_command · 抽取主页面可读脚本、拍摄机位、选车和光照 API，校验原主页面文件
+- 11:18:30 exec_command · 读取 makeInspection、rb22Views 参数与 tick 调用锚点
+- 11:18:43 exec_command · 并行任务已写 Driver.png，复用本地缓存离线补齐并校验，保存旧入口和缩略图
+- 11:19:13 exec_command · apply_patch 编写 reference.cjs，Chrome 离线抓取旧版 10 机位，输出 checks/original.log
+- 11:19:30 exec_command · view_image 原车五机位判读。Python 筛选轮组、翼片和排气岛，读取 RB22 轮组、制动参考
+- 11:19:39 exec_command · 检视原版拍摄进度、轮胎截面和涂装分配脚本，检查纹理资源
+- 11:19:53 exec_command · view_image 检查图版 MAC26/reference/game/FrontLeft.jpg MAC26/reference/game/FrontRight.jpg MAC26/reference/game/Left.jpg MAC26/reference/game/Right.jpg MAC26/reference/game/Wheel.jpg MAC26/reference/game/Cockpit.jpg MAC26/reference/game/Wing.jpg MAC26/reference/game/RearWing.jpg MAC26/reference/game/Tail.jpg MAC26/reference/game/Top.jpg
+- 11:20:01 exec_command · view_image 检查图版 RB22/previews/Hero.png RB22/previews/Service.png RB22/previews/Rim.png RB22/previews/Driver.png RB22/previews/GameCockpit.jpg RB22/previews/AfterCockpit.png
+- 11:20:03 exec_command · view_image 检查图版 MAC26/textures/sidewall_14.png RB22/textures/Sidewall.png MAC26/textures/gm_cadillac_wheel_hub_11.png MAC26/textures/gm_cadillac_steeringwheel_18.png RB22/textures/Glove1.png RB22/textures/Nomex1.png MAC26/textures/gm_cadillac_sw_decals_22.png MAC26/textures/gm_cadillac_carbon2_05.png
+- 11:20:11 exec_command · 核对袖口、手臂动力学、头盔、座舱材质和仪表生成 API
+- 11:20:25 exec_command · 针对性分析 1。提取车身碳板分区和 19 号握把分区、轮组偏角与贴图通道
+- 11:20:50 exec_command · 拟合四轮胎冠、胎唇、外环和冷却罩。按原几何截取翼型与驾驶舱关键截面
+- 11:21:05 exec_command · 用面共边分区拆分 01.000 碳板，排查与鼻锥、底板的连接，定位 08 紧固件
+- 11:21:28 exec_command · 确认 01.000 两片翼栅分割数据、制动罩圈、19.002 中心和悬架截面，盘点可复用依赖
+- 11:21:43 exec_command · 确认翼型子面编号、左右轴中心、方向盘按钮位置、纹理参考脚本路径和 GPU 就绪
+- 11:22:21 exec_command · apply_patch 拆分共用 reference/studio/device。Cycles 12 张原版对照 2304×1296、48 spp
+- 11:22:34 exec_command · 精确轮胎宽及半径，方向盘按键贴花坐标和几何检验方式
+- 11:23:28 exec_command · apply_patch 追加 parts.py 校准。执行 --cache-only 重建区域并读取 calibration.json
+- 11:23:39 exec_command · 参考 RB20 织物与手套 UV 绘制程序和 RB22 胎面资产，确认生成策略
+- 11:24:36 exec_command · 审查模板移植后文件、中文说明及字体通道。web.run 查阅 FIA、Brembo、车队、头盔设计与实车照片，链接记录于 CREDITS
+- 11:24:41 exec_command · 读取项目程序化纹理生成函数及外部参考许可范围
+- 11:25:36 exec_command · apply_patch 编写 CREDITS 和 instruments.py。生成原创 11 号服装、手套、仪表、头盔及复用同款橡胶
+- 11:25:56 exec_command · 校验 29 个材质通道 UV 范围，确认胎纹和仪表可用
+- 11:25:57 exec_command · view_image 检查图版 MAC26/textures/Telemetry.png MAC26/textures/Band.png MAC26/textures/Nomex1.png MAC26/textures/Glove1.png
+- 11:28:25 exec_command · apply_patch shell.py/wheels.py 首次车架、轮毂、制动器装配，输出区域表与着地中心
+- 11:28:37 exec_command · 先验检查外形、胎侧和拆下前轮后的制动特写，Cycles 1280 快速测试
+- 11:28:50 exec_command · 针对性分析 2。原始尾灯与镜壳外轮廓、卡钳罩、后翼执行器、握把与座椅偏移
+- 11:31:54 exec_command · apply_patch 调整胎标、背板、拇指、紧固件、驾驶舱及驱动。整车 Blender 首次构建与试片
+- 11:32:01 exec_command · 检查模型全车装配、头盔与内饰过程以及转向约束公式
+- 11:32:48 exec_command · view_image 检查图版 MAC26/work/CabHero.jpg MAC26/work/CabRight.jpg MAC26/work/CabWheel.jpg MAC26/work/CabCockpit.jpg MAC26/work/CabTail.jpg MAC26/work/CabNose.jpg
+- 11:32:53 exec_command · apply_patch 棚拍舞台、相机及可拆显隐。保存打包的 MAC26.blend
+- 11:33:08 exec_command · 重载 MAC26.blend，Cycles 检查 Driver Hero Right Rim Service Disc Lid Halo Front Exhaust Ground Port Starboard TopDeck Rain
+- 11:33:12 exec_command · Blender 禁用脚本，导出中立 MAC26.glb
+- 11:33:22 exec_command · 检查首批光照试渲染及中立导出完成情况，记录驾驶室和排气位置
+- 11:33:49 exec_command · glb_finish.py 与 Khronos glTF Validator，汇总导出材质及姿态
+- 11:34:16 exec_command · apply_patch 逐度检测轮胎与固定件、安全弧、翼面，见 clearance.json
+- 11:34:22 exec_command · view_image 检查图版 MAC26/work/ProofRight.png MAC26/work/ProofRim.png MAC26/work/ProofService.png MAC26/work/ProofDisc.png MAC26/work/ProofLid.png MAC26/work/ProofHalo.png MAC26/work/ProofFront.png MAC26/work/ProofExhaust.png MAC26/work/ProofGround.png MAC26/work/ProofPort.png MAC26/work/ProofStarboard.png MAC26/work/ProofTopDeck.png MAC26/work/ProofRain.png
+- 11:34:42 exec_command · 首次间隙检查极限转角左侧 −17°、右侧 18° 胎内壁碰固定件。BVH 反定位相交到原始区域和翼端接缝
+- 11:35:10 exec_command · 以各轮转向节相对轮心的内移量、纵向偏置作参数扫描，BVH 同时覆盖前翼、叉臂与侧箱
+- 11:35:59 exec_command · 构建含原生驱动、打包贴图的工程
+- 11:36:03 exec_command · Blender 禁用脚本，导出中立 MAC26.glb
+- 11:36:07 exec_command · apply_patch 逐度检测轮胎与固定件、安全弧、翼面，见 clearance.json
+- 11:36:46 exec_command · apply_patch check_geometry.py。GLB 切线修正、逐面原件/UV/法线逆检和 glTF 校验
+- 11:36:52 exec_command · 重载 MAC26.blend，Cycles 检查 Lid Halo Driver TopDeck Rain Inlet Flank WheelNut Carbon Rear HeadOn Release
+- 11:37:03 exec_command · 按项目 RB22 机制研读 pack、decoder、flex、contact 和客户端对称车镜实现，盘点常量及材质
+- 11:37:16 exec_command · 检查摄影棚、外部导入和视觉模式常量，核对 2026 接触点和脚本依赖
+- 11:37:49 exec_command · 复用 embreex 合批烘焙，meshoptimizer 生成三档游戏包，锁定 11 号和贴花
+- 11:37:57 exec_command · view_image 检查图版 MAC26/work/BLid.png MAC26/work/BHalo.png MAC26/work/BDriver.png MAC26/work/BTopDeck.png MAC26/work/BRain.png MAC26/work/BInlet.png MAC26/work/BFlank.png MAC26/work/BWheelNut.png MAC26/work/BCarbon.png MAC26/work/BRear.png MAC26/work/BHeadOn.png MAC26/work/BRelease.png
+- 11:38:10 exec_command · 重载 MAC26.blend，Cycles 检查 Driver Halo Release Rear
+- 11:38:24 exec_command · 阶段 2–4 记录。原始 231530 个三角形逆查一致，驾驶舱与样图方向复核，读取游戏准备包
+- 11:41:29 exec_command · 复核 MAC26 交接约束、作业计划、运行状态
+- 11:41:37 exec_command · 核对手指变形、头盔字体映射、约束测试模板
+- 11:41:49 exec_command · 核对变形前后局部坐标与网格父级
+- 11:41:55 exec_command · 检查握把和拨片局部布局并核实相机名称
+- 11:42:03 exec_command · 测量手套指尖、拇指根与 OVT 按钮的实际距离
+- 11:42:12 exec_command · 测拇指曲面到按键表面的最短距离，避免仅凭渲染猜测
+- 11:42:44 exec_command · 检查 OVT 行程与手套连续性，统计拇指到按钮高度与边长变化
+- 11:42:54 exec_command · 构建含原生驱动、打包贴图的工程
+- 11:42:56 exec_command · Blender 禁用脚本，导出中立 MAC26.glb
+- 11:43:01 exec_command · 确认旋转轴符号和测试标识
+- 11:43:10 exec_command · 重载 MAC26.blend，Cycles 检查 Lid Driver
+- 11:43:17 exec_command · 定位制动器、驾驶员和载具原生材质检查点
+- 11:43:23 exec_command · apply_patch check_geometry.py。GLB 切线修正、逐面原件/UV/法线逆检和 glTF 校验
+- 11:43:31 exec_command · 查看近摄与导出的运行信息、实测颜色
+- 11:43:50 exec_command · 重载 MAC26.blend，Cycles 检查 Hero:4096 Right:4096 Port:3200 Starboard:3200 Ground:2880 Front:2560 Rear:2560 Rain:2560 Inlet:2560 Carbon:2400 Rim:2560 WheelNut:2200 Service:2560 Disc:2560 Driver:2880 Lid:2400 Halo:2400 Exhaust:2200 Release:2400 HeadOn:2800 TopDeck:3200 Tail:3200 Suspension:2400 Spine:3000
+- 11:43:53 exec_command · 复用 embreex 合批烘焙，meshoptimizer 生成三档游戏包，锁定 11 号和贴花
+- 11:43:57 exec_command · 查看图形资源余量和批渲染状态，确认首张出图后次序
+- 11:46:00 exec_command · apply_patch check.py，关闭自动脚本，重载验证车轮、手套、翼角、踏板、拨片、贴图和驱动器
+- 11:46:10 exec_command · 确认图像与测试脚本进度
+- 11:46:21 exec_command · view_image 检查图版 MAC26/previews/Hero.png
+- 11:46:26 exec_command · 测量袖口裁面和骨骼末端的相对位置，确认采样顺序与根坐标转换
+- 11:46:41 exec_command · apply_patch check.py，关闭自动脚本，重载验证车轮、手套、翼角、踏板、拨片、贴图和驱动器
+- 11:46:44 exec_command · 研读 RB22 游戏装配、驾驶员曲面和接地算法，准备独立资源名和车手蒙皮
+- 11:46:59 exec_command · 查看姿态抽查，核对 LOD 解码、材质和顶点着色器
+- 11:47:08 exec_command · 复核后翼两张贴花是否已按父级组合以及批次标签
+- 11:47:34 exec_command · apply_patch check.py，关闭自动脚本，重载验证车轮、手套、翼角、踏板、拨片、贴图和驱动器
+- 11:47:41 exec_command · 核实游戏材质名、镜面和三档模型映射，检查使用的共享常量
+- 11:48:02 exec_command · 复查前三次独立检查异常，分开验证轴向采样与只读向量行为，核对方向约定
+- 11:48:15 exec_command · apply_patch check.py，关闭自动脚本，重载验证车轮、手套、翼角、踏板、拨片、贴图和驱动器
+- 11:48:49 exec_command · apply_patch 逐度检测轮胎与固定件、安全弧、翼面，见 clearance.json
+- 11:48:56 exec_command · 缓存 RB22 代码模板并适配本车接地点、轮胎着色器、车手绑定、摄影棚，核对车辆状态和相机调用
+- 11:49:05 exec_command · 确认混动按键真实含义、摄影机变换、玻璃与贴花材料
+- 11:50:17 exec_command · 发布前重读公共源码、实测时间与相关条目，保留 W17、W14 的并发结果
+- 11:50:30 exec_command · 检查并发发布工具的锚点兼容性、旧车接口、Hall 导入方向
+- 11:50:38 exec_command · 识别转向限位、路肩触点、正赛阵容与车库选车顺序的增量装配方式
+- 11:50:45 exec_command · 核对快捷键视图下标、混动预览、Hall 方向与正赛建车条件
+- 11:51:02 exec_command · 确认正赛副本、物理参数及三档机构的调用方式
+- 11:51:16 exec_command · 从游戏最终顶点重算碰撞包络和轴距中心，校对原版摘要
+- 11:52:25 exec_command · 核实共享入口是否变化，抽查中期合批与双侧主图
+- 11:52:53 exec_command · apply_patch 独立装配器、驾驶入口。预览差异与幂等性验证，主页面暂不变
+- 11:53:05 exec_command · 定位幂等性差异，比较两次装配的文本，未修改主页面
+- 11:53:12 exec_command · apply_patch 独立装配器、驾驶入口。预览差异与幂等性验证，主页面暂不变
+- 11:53:19 exec_command · 查看本地离线渲染循环、镜面调度、车队数据和进站代码
+- 11:53:42 exec_command · 本地 Chrome 断网实测 check ../.mac26-preview.html 详见 checks/smoke.log
+- 11:53:45 exec_command · view_image 检查图版 MAC26/previews/Right.png MAC26/previews/Port.png MAC26/previews/Starboard.png MAC26/previews/Ground.png
+- 11:53:49 exec_command · view_image 检查图版 MAC26/previews/Front.png MAC26/previews/Rear.png MAC26/previews/Rim.png MAC26/previews/WheelNut.png MAC26/previews/Service.png MAC26/previews/Carbon.png
+- 11:53:58 exec_command · 检查 WebGL 载入与着色器编译结果、拆轮渲染进度
+- 11:54:05 exec_command · 核实临时副本加载和本机图形资源；检查是否有别的预览运行
+- 11:54:17 exec_command · 梳理游戏预览的选择、进站与混动阈值并查看首个状态
+- 11:54:24 exec_command · 核对冒烟测试前段图像和当前 GPU 会话
+- 11:54:37 exec_command · 排查游戏贴花锯齿与亮部细节，定位 alpha 和 GPU 混合设置
+- 11:54:42 exec_command · view_image 检查图版 MAC26/work/game/front.jpg MAC26/work/game/active.jpg MAC26/work/game/wheel.jpg MAC26/work/game/helmet.jpg
+- 11:54:57 exec_command · 比对参考车驾驶视场、视角裁切与侧视快捷键，核对车辆转向输入
+- 11:55:05 exec_command · 查看 Z 仪表聚焦和左右手选点、起步自定义摄像机支持
+- 11:55:23 exec_command · 本地 Chrome 断网实测 road ../.mac26-preview.html 详见 checks/road.log
+- 11:55:35 exec_command · 确认实机换车实测、GPU 余量与摄影棚影调；校验本地装配脚本差异
+- 11:56:05 exec_command · 比较七种同一赛车内眼点与视场，实拍左右后视镜
+- 11:56:10 exec_command · 核对输出、W17 并发编辑时序与当前三档细节
+- 11:56:29 exec_command · 更新 2–4 阶段记录，模型、和实机初测完成，格点和袖口检查差异已复核
+- 2026-12-26 · Codex · 阶段 2。apply_patch 修改 driver.py、helmet.py、glove.py。修正面罩、盔顶字向和拇指动作。Blender 后台 build/export、glb_finish、check_geometry、validate 已通过。1,148,170 面，保留 231,530 面，原有车漆、车号和贴花 UV 无误差。游戏 prepare/pack 347 个批次。
+- 阶段 3 初检。check.py 先后发现袖口无交线、贴花对象计数不同和 numpy 只读向量。逐项停止、复核，改用截面中心到手套内表面距离、原贴花三角面与不可变向量差。复测 508 个有效驱动器，37 个转向姿态与 21 个主动翼位置通过。clearance.py 轮胎、罩和盔均无撞件，铰接处另见清单。
+- 游戏装配。读取 RB22/game、W17/game/install.py 接入方式。apply_patch 生成 MAC26/game 的浏览器模块、脚本、入口和测试。第一次装配误计正赛偏移表达式，修正精确匹配后第二次字节不变。未发布的 .mac26-preview.html 上真实 Chrome 全离线 smoke、road 通过。首轮启动有图形驱动编译警告 X3595，未发现 WebGL 错误。详见 MAC26/checks。
+- 11:56:45 exec_command · 读取后视镜试拍进度和车辆状态必要字段；核对正赛按钮与控制流程
+- 11:56:50 exec_command · view_image 检查图版 MAC26/work/game/LensA.jpg MAC26/work/game/LensB.jpg MAC26/work/game/LensC.jpg MAC26/work/game/LensD.jpg MAC26/work/game/LensE.jpg MAC26/work/game/LensF.jpg MAC26/work/game/LensG.jpg MAC26/work/game/LensLeft.jpg MAC26/work/game/LensRight.jpg
+- 11:57:03 exec_command · 对照镀膜面罩范围核算真实座舱眼点，检查共用摄像机文件
+- 11:57:21 exec_command · 确定座舱和图集驾驶镜头的独立接入点，以及目前正赛逻辑入口
+- 11:57:45 exec_command · apply_patch 独立装配器、驾驶入口。预览差异与幂等性验证，主页面暂不变
+- 11:57:50 exec_command · 核对剩余渲染和导出包体积
+- 11:58:01 exec_command · 复查 W17 在本会话发布前的改动和预览页联动，确认保持选车与正赛
+- 11:58:08 exec_command · 沿用原车 12 个正交机位与四盏灯，渲染同条件对照
+- 11:58:38 exec_command · 本地 Chrome 断网实测 check ../.mac26-preview.html 详见 checks/race.log
+- 11:58:45 exec_command · 核对高分辨率最后两个机位和对照图启动日志
+- 11:58:53 exec_command · view_image 检查图版 MAC26/previews/Disc.png MAC26/previews/Exhaust.png MAC26/previews/Suspension.png MAC26/previews/Release.png MAC26/previews/Driver.png MAC26/previews/Halo.png MAC26/previews/TopDeck.png MAC26/previews/Spine.png
+- 11:59:11 exec_command · 检查正赛首发、换胎动画状态机和相机镜头
+- 11:59:38 exec_command · 本地 Chrome 断网实测 pit ../.mac26-preview.html 详见 checks/pit.log
+- 11:59:42 exec_command · view_image 检查图版 MAC26/work/game/double.jpg MAC26/work/game/start.jpg MAC26/work/game/formation.jpg
+- 11:59:53 exec_command · 检查打包与重建依赖、其他车型脚本以及本车授权清单
+- 12:00:04 exec_command · 核对工程离线依赖、签名与当前分发环境
+- 12:00:14 exec_command · 检查原版与新版 5 个机位的拍摄参数，读取进站流程状态
+- 12:00:19 exec_command · view_image 检查图版 MAC26/previews/BeforeHero.jpg MAC26/previews/AfterHero.jpg MAC26/previews/BeforeWheel.jpg MAC26/previews/AfterWheel.jpg MAC26/previews/BeforeCockpit.jpg MAC26/previews/AfterCockpit.jpg
+- 12:00:35 exec_command · 核对原车胎标图源与胎侧改造后的角度、原胎外壁 UV 参数
+- 12:00:43 exec_command · view_image 检查图版 MAC26/textures/sidewall_14.png MAC26/textures/Sidewall.png
+- 12:00:59 exec_command · 核实原胎标在条带纹理中的像素密度与四轮对应 UV，采样原车轮圈中心
+- 12:01:18 exec_command · 分析原车 14、15 号胎面与胎侧 UV 取样，区分条形码和胎肩标识
+- 12:01:38 exec_command · 测算八片胎侧的两段角相位、各半周图案方向、原始胎标与胎唇范围
+- 12:02:16 exec_command · 读取拟合实现以加入真实胎标角度，并记录安装和测试输出
+- 12:03:12 exec_command · apply_patch parts、build、tyre_profile、rubber；生成原始胎标的 UV 及独立压纹与粗糙度图
+- 12:03:21 exec_command · 小样核对新胎标位置与双侧方向，不改动工程
+- 12:03:27 exec_command · 检查胎标贴合小样和游戏着色器基准
+- 12:03:43 exec_command · 核实试拍输出与压纹采样、记录改动范围
+- 12:03:49 exec_command · view_image 检查图版 MAC26/previews/BeforeLeftSide.jpg MAC26/work/StampLeftSide.jpg MAC26/previews/BeforeRightSide.jpg MAC26/work/StampRightSide.jpg
+- 12:04:16 exec_command · 查看渲染镜头设置并比照 RB20、RB22 的棚拍特写覆盖
+- 12:04:23 exec_command · 核对镜头局部轴和精度级别参数
+- 12:04:44 exec_command · 构建含原生驱动、打包贴图的工程
+- 12:04:47 exec_command · Blender 禁用脚本，导出中立 MAC26.glb
+- 12:04:55 exec_command · 确认资源目录与增量发布状态；检查发现的路径、依赖和署名
+- 12:05:03 exec_command · 重载 MAC26.blend，Cycles 检查 TopDeck Suspension FrontLock Belt Linkage Paddle Brake
+- 12:05:11 exec_command · apply_patch check_geometry.py。GLB 切线修正、逐面原件/UV/法线逆检和 glTF 校验
+- 12:05:15 exec_command · 确认附加机位小样与 GLB 原件核对实现，审查重建命令
+- 12:05:24 exec_command · 复用 embreex 合批烘焙，meshoptimizer 生成三档游戏包，锁定 11 号和贴花
+- 12:05:27 exec_command · apply_patch check.py，关闭自动脚本，重载验证车轮、手套、翼角、踏板、拨片、贴图和驱动器
+- 12:05:37 exec_command · 查看最终胎壁试拍列表和资源进程
+- 12:05:41 exec_command · view_image 检查图版 MAC26/work/CheckTopDeck.png MAC26/work/CheckSuspension.png MAC26/work/CheckFrontLock.png MAC26/work/CheckBelt.png MAC26/work/CheckLinkage.png MAC26/work/CheckPaddle.png MAC26/work/CheckBrake.png
+- 12:06:12 exec_command · 检查双侧束带与拨片层级、原始安全带和新增肩带位置
+- 12:06:33 exec_command · 校正机构图裁切与遮挡，专拍拨片和束带
+- 12:06:40 exec_command · 核对新版胎标合批输出并抽查维修站照片
+- 12:06:41 exec_command · view_image 检查图版 MAC26/work/game/pitService.jpg MAC26/work/game/pitReturn.jpg
+- 12:06:50 exec_command · view_image 检查图版 MAC26/work/CutPaddle.png MAC26/work/CutBelt.png
+- 12:07:01 exec_command · 检查躯干曲面、肩部束带投影和原始扣具位置。按真实肩宽校正局部坐标
+- 12:07:35 exec_command · 复核织带截面与嵌入转换，定位布料法向
+- 12:08:08 exec_command · apply_patch 躯干表面重新布设双层织带、扣具和缝线，检查函数与相机路径
+- 12:08:15 exec_command · 构建含原生驱动、打包贴图的工程
+- 12:08:24 exec_command · 重载 MAC26.blend，Cycles 检查 Belt Paddle Driver
+- 12:08:42 exec_command · 核对工程写入、肩带实拍及保留网格数量
+- 12:08:49 exec_command · apply_patch check.py，关闭自动脚本，重载验证车轮、手套、翼角、踏板、拨片、贴图和驱动器
+- 12:11:04 exec_command · view_image 检查图版 MAC26/work/NewBelt.png MAC26/work/NewPaddle.png
+- 12:11:11 exec_command · 重载 MAC26.blend，Cycles 检查 Hero:4096 Right:4096 Port:3200 Starboard:3200 Ground:2880 Front:2560 Rear:2560 Rain:2560 Inlet:2560 Carbon:2400 Rim:2560 WheelNut:2200 Service:2560 Disc:2560 Driver:2880 Lid:2400 Halo:2400 Exhaust:2200 Release:2400 HeadOn:2800 TopDeck:3200 Tail:3200 Suspension:2400 Spine:3000 FrontLock:2304 Paddle:2400 Belt:2400 Linkage:2400 Brake:2500
+- 12:11:14 exec_command · Blender 禁用脚本，导出中立 MAC26.glb
+- 12:11:19 exec_command · 重读 MAC26 交接约束与完成清单
+- 12:11:25 exec_command · 核查渲染与导出进程、剩余空间与注入点
+- 12:11:31 exec_command · 检查署名、原版图像脚本、压缩格式和当前车库文本
+- 12:11:57 exec_command · 查验游戏和图集入口，坐标对位采用实际车身变换
+- 12:12:14 exec_command · apply_patch check_geometry.py。GLB 切线修正、逐面原件/UV/法线逆检和 glTF 校验
+- 12:12:18 exec_command · apply_patch 逐度检测轮胎与固定件、安全弧、翼面，见 clearance.json
+- 12:12:30 exec_command · 应用游戏署名和动态精度断言，查进程输出、车身偏移及游戏拍摄机位
+- 12:12:40 exec_command · 复用 embreex 合批烘焙，meshoptimizer 生成三档游戏包，锁定 11 号和贴花
+- 12:12:54 exec_command · 复核全程接触数据、原件分区、对位偏移与辅助检测脚本
+- 12:13:02 exec_command · 核对翼片拆分逻辑与轮轴标定参数、检查脚本
+- 12:13:26 exec_command · view_image 检查图版 MAC26/previews/Hero.png MAC26/previews/Right.png MAC26/previews/Driver.png
+- 12:13:37 exec_command · 检查原车肩带、坐标位移、贴图打包尺寸与脚本依赖
+- 12:13:46 exec_command · 追溯主动翼两个端点的接触边，映射到原始区域号
+- 12:13:57 exec_command · 核对游戏图像索引和材质清单，确认对照图垂向偏移
+- 12:14:09 exec_command · 检查翼片连接件的原始边界与制动器成形进度
+- 12:14:42 exec_command · apply_patch 逐度检测轮胎与固定件、安全弧、翼面，见 clearance.json
+- 12:14:51 exec_command · apply_patch 独立装配器、驾驶入口。预览差异与幂等性验证，主页面暂不变
+- 12:15:11 exec_command · 更新 1080p 测试，保存原版通用加载器，确认装配和渲染
+- 12:15:30 exec_command · 本地 Chrome 断网实测 check ../.mac26-preview.html 详见 checks/smoke.log
+- 12:15:40 exec_command · 分析 08.053 的形状、邻接归属和打开位置，读取前翼实测边界
+- 12:15:55 exec_command · 通过各小件到固定曲面、活动翼面距离筛查可能分配错误的连接件
+- 12:16:06 exec_command · 核实对称前翼连接片、保留面判定和当前渲染版本
+- 12:16:22 exec_command · 构建含原生驱动、打包贴图的工程
+- 12:16:36 exec_command · view_image 检查图版 MAC26/work/game/grid.jpg MAC26/work/game/wheel.jpg MAC26/work/game/active.jpg MAC26/work/game/rearOpen.jpg
+- 12:16:47 exec_command · apply_patch 逐度检测轮胎与固定件、安全弧、翼面，见 clearance.json
+- 12:16:52 exec_command · apply_patch check.py，关闭自动脚本，重载验证车轮、手套、翼角、踏板、拨片、贴图和驱动器
+- 12:17:00 exec_command · 查验主动翼操纵组件与能量、圈速 API，准备独立测试
+- 12:17:10 exec_command · Blender 禁用脚本，导出中立 MAC26.glb
+- 12:17:17 exec_command · 筛查实际驾驶控制器、赛道计时依赖和车库首屏
+- 12:17:28 exec_command · 定位自动驾驶步进与有效圈速存档条件，沿用项目模拟验证
+- 12:17:40 exec_command · apply_patch check_geometry.py。GLB 切线修正、逐面原件/UV/法线逆检和 glTF 校验
+- 12:17:48 exec_command · 复用 embreex 合批烘焙，meshoptimizer 生成三档游戏包，锁定 11 号和贴花
+- 12:18:37 exec_command · 检查单位测试断言的游戏节点和场地，核实 WebGL 警告来源
+- 12:19:18 exec_command · apply_patch 单元与圈速验证，复核原始资源贴图和数据流程
+- 12:19:24 exec_command · 本地 Chrome 断网实测 lap ../.mac26-preview.html 详见 checks/lap.log
+- 12:19:33 exec_command · 确认整车对照照片和机械特写的命名，核实材质输入
+- 12:19:38 exec_command · 本地 Chrome 断网实测 unit work/cadillac_mac26_detail.js 详见 checks/unit.log
+- 12:19:41 exec_command · apply_patch 独立装配器、驾驶入口。预览差异与幂等性验证，主页面暂不变
+- 12:19:48 exec_command · 检查单圈实测和单元日志，核对图集原图比例
+- 12:19:57 exec_command · 诊断前轮胎肩补偿的断言，提取 Blender 已测轮心与地面高度
+- 12:20:09 exec_command · 记录初测失败。用已校准的前轮心高度替代固定半径，移除跨作用域的测试变量
+- 12:20:16 exec_command · 本地 Chrome 断网实测 lap ../.mac26-preview.html 详见 checks/lap.log
+- 12:20:18 exec_command · 本地 Chrome 断网实测 unit work/cadillac_mac26_detail.js 详见 checks/unit.log
+- 12:20:31 exec_command · 定位首个空索引，核实低面数网格被精简器剔除的范围并保留原始测试输出
+- 12:20:51 exec_command · apply_patch 保留全部红色灯珠并对空批次重新简化。复查圈速日志与基准
+- 12:20:58 exec_command · 使用已烘焙的 1013518 个顶点重制索引包，重跑逐顶点和空批次测试
+- 12:21:06 exec_command · 核对视角按键的实际控制、车库入口和模板存档
+- 12:21:16 exec_command · 核实相邻车型接入锚点、HDR 提示和圈速入口，保留各自变化
+- 12:21:32 exec_command · 核实并发安装兼容，定位 W17 碰撞公式和 W14 的车身参数插入点
+- 12:21:47 exec_command · apply_patch 独立装配器、驾驶入口。预览差异与幂等性验证，主页面暂不变
+- 12:22:01 exec_command · 执行离线 Chrome 测试，按顺序处理 race road pit smoke detail lap；入口 ../.mac26-preview.html
+- 12:22:07 exec_command · 梳理项目图集结构、驾驶视角菜单与节点容量
+- 12:22:29 exec_command · 查验当前双车测试、按键触发方式与加载能力
+- 12:22:55 exec_command · apply_patch 无探针实机启动测试，跟踪当前模型验证进展
+- 12:24:15 exec_command · 查看 Chrome、Cycles 实测进度和当前多车型状态
+- 12:25:10 exec_command · 查看 Chrome、Cycles 实测进度和当前多车型状态
+- 12:25:19 exec_command · view_image 检查图版 MAC26/work/game/pitService.jpg MAC26/work/game/double.jpg MAC26/work/game/straight.jpg MAC26/work/game/formation.jpg
+- 12:25:21 exec_command · 复查进站换胎数据和原图灯光曝光
+- 12:25:51 exec_command · 查看 Chrome、Cycles 实测进度和当前多车型状态
+- 12:26:00 exec_command · view_image 检查图版 MAC26/previews/Port.png MAC26/previews/Starboard.png MAC26/previews/FrontLock.png MAC26/previews/Service.png MAC26/previews/Carbon.png MAC26/previews/Rain.png
+- 12:26:01 exec_command · 核实机械实图、车身处于哪一侧、游戏对照图状态和仍在使用的材质
+- 12:26:11 exec_command · 按机位方向核对特写名称，校正连接杆、中心锁与后翼类别
+- 12:26:33 exec_command · 查看 Chrome、Cycles 实测进度和当前多车型状态
+- 12:26:39 exec_command · 沿用原车 12 个正交机位与四盏灯，渲染同条件对照
+- 12:26:48 exec_command · 保存最新三档模型实机证据，隔离旧模板的临时胎侧贴图，保留原车贴图
+- 12:27:00 exec_command · 确认实机图像文件、摘要和增量装配差异；备份未使用的临时材质
+- 12:27:17 exec_command · 逐一确认公共接入点为纯增量、当前页面时间与三车资源并存
+- 12:27:21 exec_command · apply_patch 独立装配器、驾驶入口。校验时间戳后增量发布
+- 12:27:26 exec_command · 本地 Chrome 断网实测 entry ../Play/MAC26.html 详见 checks/entry.log
+- 12:27:34 exec_command · 确认当前工程、车库署名与已接入的图集，补齐阶段审计
+- 12:27:52 exec_command · 核对主游戏与预览一致性、资源目录和已出版缩略图
+- 12:28:05 exec_command · 渲染主动翼、转向动作，与五张 1440×810 的原始交接图对照
+- 12:28:23 exec_command · 查看无探针入口的文字与实拍、核查测试失败状态
+- 12:28:29 exec_command · view_image 检查图版 MAC26/previews/GameStudio.jpg MAC26/previews/GameDash.jpg MAC26/previews/GameMirrorL.jpg MAC26/previews/GameMirrorR.jpg MAC26/previews/Linkage.png MAC26/previews/Brake.png
+- 12:29:14 exec_command · 本地 Chrome 断网实测 gallery index.html 详见 checks/layout.log
+- 12:29:21 exec_command · 核对项目离线包结构、授权、依赖和现有图集视图
+- 12:29:32 exec_command · view_image 检查图版 MAC26/work/gallery/home1536.jpg MAC26/work/gallery/compare1536.jpg
+- 12:29:48 exec_command · 检查重建文件的读写路径、开关及离线依赖，复查素材授权
+- 12:30:19 exec_command · 确认离线重建的 Blender 参数、材质生成依赖和 Python 入口
+- 12:31:16 exec_command · apply_patch 重建入口，PowerShell 语法校验并检查并发渲染
+- 12:31:33 exec_command · PowerShell 解析和非破坏性空运行，查设备与项目内部链接
+- 12:31:46 exec_command · 核实游戏资源引用、渲染器并行负载与校验日志编码
+- 12:32:05 exec_command · 使用独立 PowerShell 进程验证重建开关还原，查验 GPU 队列
+- 12:32:14 exec_command · 修正 PowerShell 7.7 空环境变量语义，验证进程属性恢复和渲染状态
+- 12:32:30 exec_command · 检查主游戏本地跳转和独立包需带入的资产，抽取检查清单
+- 12:32:43 exec_command · 定位压缩包内展厅跳转以避免断链，核查 GPU 占用
+- 12:33:40 exec_command · view_image 检查图版 MAC26/previews/TurnDriver.png MAC26/previews/TurnRim.png MAC26/previews/Release.png MAC26/previews/ActiveRelease.png MAC26/previews/Linkage.png MAC26/previews/ActiveLinkage.png
+- 12:34:03 exec_command · 新增压缩及完整解压检查，统计素材、轮组孔位和仪表数据，获取文档所需量值
+- 12:34:10 exec_command · 核实盘体孔圈数、原车左右基准及主入口按键口径
+- 12:34:17 exec_command · 核对制动孔的真实几何数量和朝向、完整校验信息及明暗材质
+- 12:35:01 exec_command · 对照 Blender 场景中各集合的真实名称，确认离线选车和载荷
+- 12:35:54 exec_command · 本地 Chrome 断网实测 gallery index.html 详见 checks/gallery.log
+- 12:36:06 exec_command · 核对结构文件和版本号，排查注入控制模块是否重复，检查元数据
+- 12:36:17 exec_command · 记录画册分辨率断言，按文件定位低分辨率源帧
+- 12:36:27 exec_command · 进站原生 1920×1080 实机重拍与全量画册解码检查
+- 12:36:58 exec_command · 记录诊断用的独立 shader 探针并复查工程状态和依赖完整性
+- 12:37:07 exec_command · 核对本轮进站换胎、画册解码和并发软件占用，用于安排压缩和验收
+- 12:37:17 exec_command · 验证脚本特殊页替换不会改变车型表，并按报告复核转向和原件数据
+- 12:37:42 exec_command · 复查所有有向面的出现次数、法线角差和画册检查
+- 12:37:47 exec_command · 逐角点核查重复面、位置、UV 和法线，留存验证结果
+- 12:37:53 exec_command · 定位车库中缺少的旧展厅图片和循环纹理采样，评估处理范围
+- 12:38:03 exec_command · 逐个记录警告实际来源，判定是否由 MAC-26 程序触发
+- 12:38:09 exec_command · 追查车库背景 Hall/Gallery.jpg 在仓库的授权资源清单及原还原流程
+- 12:38:17 exec_command · 检查精确路径还原的覆盖规则、归档大小和已有缓存
+- 12:38:24 exec_command · 仅还原车库引用的 Hall/Gallery.jpg 原始资源，重新核验图片摘要，复跑离线画册
+- 12:38:34 exec_command · 读取 WebGL 警告的实际着色器信息、原始缺图校验和游戏状态
+- 12:38:50 exec_command · 检查游戏实际使用的公共景深着色器位置、图集路径和档案材料
+- 12:39:42 exec_command · 本机打包、压缩 CRC 检查、完整解压和所有文件 SHA-256 核验
+- 12:39:52 exec_command · 核查档案写入和离线包版本，确认并行会话的发布状态
+- 12:40:08 exec_command · 核对归档大小、CRC、解压日志及磁盘余量，准备独立副本重建
+- 12:40:29 exec_command · 无探针验证解压后的实际游戏入口和车库，核对三宽度图集以及压缩资源单元测试
+- 12:40:41 exec_command · 在另一次解压的独立副本中安装锁定的 Node 离线依赖，重提贴图并重建 Blender、GLB 与三档游戏，测试安装器
+- 12:40:51 exec_command · 监测解压入口、锁定依赖和第二副本重建，确定当前文件和时间
+- 12:40:58 exec_command · view_image 检查图版 MAC26/previews/Ground.png MAC26/previews/Tail.png MAC26/previews/TopDeck.png MAC26/previews/Spine.png MAC26/previews/HeadOn.png MAC26/previews/Front.png MAC26/previews/Rear.png MAC26/previews/Rim.png MAC26/previews/WheelNut.png MAC26/previews/Disc.png MAC26/previews/Suspension.png MAC26/previews/Inlet.png MAC26/previews/Exhaust.png MAC26/previews/Lid.png MAC26/previews/Halo.png MAC26/previews/Belt.png
+- 12:41:04 exec_command · view_image 检查图版 MAC26/reference/game/FrontLeft.jpg MAC26/previews/game/FrontLeft.jpg MAC26/reference/game/Cockpit.jpg MAC26/previews/game/Cockpit.jpg MAC26/reference/game/Wheel.jpg MAC26/previews/game/Wheel.jpg MAC26/reference/game/RearWing.jpg MAC26/previews/game/RearWing.jpg MAC26/reference/game/Right.jpg MAC26/previews/game/Right.jpg MAC26/reference/game/Top.jpg MAC26/previews/game/Top.jpg
+- 12:41:28 exec_command · apply_patch 两项关键问题依据，检查独立构建和解压包浏览器状态
+- 12:41:42 exec_command · 对照独立副本贴图重建和已打包文件的摘要，验证二次构建覆盖
+- 12:41:53 exec_command · 在实际解压游戏内，从 W17 按 V 切入，验证油门、打开主动翼、换挡、制动和回收
+- 12:42:11 exec_command · 解压版 Blender 禁用脚本重新打开、四轮运动、GLB 二次导入和父子关系检验
+- 12:42:18 exec_command · 跟踪再导入和压缩进程，一致性检查同时保留 W17 与 W14 工作
+- 12:42:35 exec_command · 检查解压后的 GLB 二次导入结果、离线发车和工作区差异
+- 12:43:09 exec_command · 核查重建结果、项目版本与交付目录，对照代码注释和资源变化
+- 12:43:22 exec_command · 归档仅本会话生成的预览副本，复核正式资源、局部源码与接入摘要
+- 12:43:32 exec_command · 比对重建副本的校准、原件、Blender 驱动、区域表和材质源精度
+- 12:43:44 exec_command · 定位二次导出 GLB 的二进制差异，分开比较节点、拓扑、图片和浮点属性
+- 12:44:00 exec_command · 逐一量化 GLB 不同缓冲区的属性类型和最大误差，对照三档游戏文件和着色器资源
+- 12:44:10 exec_command · 从重建副本运行完整 -Existing -Test，覆盖入口、选车、主动翼、实圈、换胎、双车和图集
+- 12:44:35 exec_command · 复验实际解压后的全部交付文件、可重建性和非确定切线，生成 .codex/MAC26/delivery.json
+- 12:44:52 exec_command · 复审主游戏授权和工作区变动，核对各检测阶段文件与重建入口
+- 12:45:08 exec_command · 查验独立重建实机用例和画册在宽屏与窄屏下的末次状态
+- 12:45:30 exec_command · 本地自动核验所有 Python、Node、PowerShell 文件语法，模型与车号来源、公共模块数量、交付文档链接
+- 12:45:38 exec_command · view_image 检查图版 MAC26/previews/BeforeHero.jpg MAC26/previews/AfterHero.jpg MAC26/previews/BeforeCockpit.jpg MAC26/previews/AfterCockpit.jpg MAC26/previews/BeforeHub.jpg MAC26/previews/AfterHub.jpg
+- 12:45:48 exec_command · 汇总修复与验证阶段决策，定位独立重建日志
+- 12:46:44 exec_command · 准备完整测试归档，复核第二副本驾车情况和首次项目变更
+- 12:47:19 exec_command · 跟踪实际第二副本验证状态，核对游戏未意外修改原始 CADILLAC 对照资源
+- 12:47:31 exec_command · 以项目清单和 Git 记录分开确认原始文件，复核新增 LOD 清单、保留旧版照片和发行大小
+- 12:48:05 exec_command · 查验重建后整套驾驶、画册与主程序各阶段完成状态
+- 12:48:23 exec_command · 核对一份完整交付中所有图像的尺寸与使用，确认打包时的车型模块和 Git 原始素材无变化
+- 12:48:40 exec_command · 汇总阶段交付及剩余检查，查看重建副本直接启动日志
+- 12:49:02 exec_command · 准备追加项目验证与审查，核实入口结束和最终报告路径
+- 12:49:09 exec_command · 归档主流程、解压、再重建全套测试和初测失败原文，增加项目级中文索引
+- 12:49:35 exec_command · 最终核实工作区文件、压缩内容、署名、主程序与 SHA 清单。仅清理已确认与发布字节一致的临时预览
+- 12:50:05 exec_command · 审计收尾，按阶段写入额外工具和实际结论，校对审查记录及交付路径
+## MAC26-11 阶段回顾
+
+2026-12-26 · Codex · 本机时间。前文逐条记录 exec_command 的调用目标和核心参数。每项后台任务均经 functions.wait、write_stdin 和对应 checks/*.log 核实退出状态。使用 apply_patch 修改 source、game、图集和记录，局部替换保持并发文件独立。用 view_image 和本地拼版查看机位、对照、车库、实机和 320 / 390 / 1536 像素宽度的页面。
+
+- 11:16–11:25　阶段 0、1。读取 MAC26/HANDOFF.md、RB20 与 RB22 的制作流程、W17 的增量入口和 Garage、Hall、Circuit 源码。三份工具服务和 exa 不在可用列表，目录检索与计划改用本地 PowerShell、JSON、Markdown。web.run 查实照片及制动结构，URL 列在 MAC26/CREDITS.md。
+- 11:25–12:17　阶段 2。依次开发车辆、控制器、合批和页面。关键输入为原始 GLB、work/full.glb 及 55 张源图。修改胎标与肩带，对活动翼上连接片重分组。几何、光照和控制器结果见 MAC26/checks。前翼打开后不再出现新固定区域接触。
+- 12:18–12:39　阶段 2、3。Node 单元解包发现空远景批次，修正简化与尾灯。预览后按 12 个公共路径及缩略图进行增量接入。1080p 重拍换胎。仅精确恢复原车库所需 Hall/Gallery.jpg。ANGLE 提示来自公共深度着色器，保持原实现。PowerShell 空变量及辅助查询问题已复核。分别核对原始基准与重制版、实机、机位、驾驶入口和手机宽度图集。
+- 12:39–12:49　阶段 3。Play/MAC26.zip 为 793354219 字节，294 项。原清单核查与解压的 293 个摘要一致。解压后重开 Blender，重新导入 GLB、断网启动、驾驶、查看车库与图集。第二份解压副本 npm ci --offline，重提贴图，重建模型和三档游戏，运行完整实机测试。所有正式验收最终退出码 0。游戏资源逐字节相同，重建 GLB 只出现 14 个微小切线分量差异。最后检查公开文件摘要无额外变化，git diff --check 通过，清除本会话生成且与主文件一致的临时预览。未推送或修改其他车辆工程。
+- 工具记录和完整输出分别见 testing.md、delivery.json、review-report.md。根目录 verification.md 和 .codex 下相关报告仅增补 MAC26-11 段落，既有记录保留。

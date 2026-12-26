@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercedes-AMG W17 · 63 · Vale Dourado</title>
+<style>html{color-scheme:dark;font:16px system-ui;text-align:center;padding:10vh 1rem;background:#080e11;color:#d9e6e8}a{color:#40dec8}</style>
+</head>
+<body>
+<p><a href="../index.html#w17-studio">进入 W17 63 号摄影棚</a>　按 P 返回赛道，按 W 加速</p>
+<p><a href="../W17/index.html">本地对照图集</a></p>
+<script>
+const view=location.hash.slice(1);
+location.replace('../index.html#w17'+(view==='grid'?'':'-'+(/^(inspect|cockpit|pit|wing|tyre|driver|tail|studio)$/.test(view)?view:'studio')));
+</script>
+</body></html>

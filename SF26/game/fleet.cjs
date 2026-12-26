@@ -8,7 +8,7 @@ run('fleet','e20',async({p,wait,key,status,frames,assert,requests})=>{
    await frames(6);
    const state=await status();
    assert.equal(state.id,id);assert.equal(!!state.model,id==='sf26');
-   assert.equal(!!state.hybrid,['r26','r26-27','rb22','sf26'].includes(id));
+   assert.equal(!!state.hybrid,['r26','r26-27','rb22','sf26','w17','mac26'].includes(id));
    const gl=await p.evaluate(()=>sf.renderer.getContext().getError());assert.equal(gl,0,id);
    visited.push(id);console.log(id,gl,state.model,state.hybrid,state.ready)
  }
