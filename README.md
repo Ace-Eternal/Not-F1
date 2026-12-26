@@ -13,6 +13,7 @@ python3 restore_assets.py
 python3 restore_assets.py --verify
 ```
 
+- [Ferrari SF-26 44 号完整离线包](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/SF26.zip)（1.14 GB）包含独立游戏快照、Blender 工程、GLB、图集和录像。完整解压后打开 `Play/SF26-Cockpit.html` 驾驶，打开 `SF26/index.html` 查看重制对比。[独立分支及还原说明](https://github.com/Ace-Eternal/Not-F1/tree/sf26-44) · [Blender](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/SF26.blend) · [GLB](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/SF26.glb) · [车载录像](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/SF26-Onboard.mp4)
 - [三车独立离线包](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v2) 可直接下载 [W17](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v2/W17.zip)、[MAC-26](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v2/MAC26.zip) 或 [W14](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v2/W14.zip)。完整解压后打开包内 Play 目录下的对应 HTML。各包保留制作时的游戏快照。
 - 最新三车同场版本可运行 `python3 restore_assets.py --game`，约 0.44 GB。完成后用支持 WebGL 2 的浏览器打开根目录的 `index.html` 或 `Garage/index.html`。旧工作区有改动时请先备份，建议在新目录还原。
 - 完整还原使用 [原始资源](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v1) 和 [三车增量](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v2) 的 299 个资源文件，下载约 19.63 GB，还原后约 21.59 GB。建议预留 45 GB 空间。
@@ -28,7 +29,7 @@ python3 restore_assets.py --verify
 | Cadillac MAC-26 · 2026 · 11 号 | [左右分色](MAC26/reference/OriginalRight.jpg) | [交接](MAC26/HANDOFF.md) · [重制说明](MAC26/README.md) · [对照图集](MAC26/index.html) · [驾驶入口](Play/MAC26.html) |
 | Mercedes W14 · 2023 · 44 号 | [黑色碳纤维](W14/reference/OriginalHero.jpg) | [交接](W14/HANDOFF.md) · [重制说明](W14/README.md) · [对照图集](W14/index.html) · [驾驶入口](Play/W14.html) |
 | Lotus E20 · 2012 · 9 号 | [鼻锥车号](E20/reference/OriginalNose.jpg) | [E20](E20/HANDOFF.md) |
-| Ferrari SF-26 · 2026 · 44 号 | 原版及重制资料 | [SF-26](SF26/HANDOFF.md) |
+| Ferrari SF-26 · 2026 · 44 号 | [重制整车图](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/SF26-Hero.png) | [使用说明](https://github.com/Ace-Eternal/Not-F1/blob/sf26-44/SF26/README.md) · [交接文档](SF26/HANDOFF.md) |
 
 [RB22 重制说明](RB22/README.md) · [RB20 工程](RB20/README.md) · [赛道工程](Circuit/README.md)
 
