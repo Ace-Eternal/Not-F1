@@ -2,6 +2,10 @@
 
 在 1996uno 项目中继续完成 Mercedes-AMG W17 · 63 号。用户要求保留现有车身造型、原始车号和全部涂装，达到项目 RB20 和重制版 RB22 的近景精度，重视真实光泽、驾驶舱和机械结构。请直接完成 Blender 建模、游戏接入、实机验证、渲染对照和离线交付。只处理本车型与必要的公共接入点。其他会话可能同时修改项目，保留各自工作。
 
+![原车左前视角](reference/OriginalHero.jpg)
+
+[右前视角](reference/OriginalRight.jpg) · [前轮](reference/OriginalWheel.jpg) · [驾驶舱](reference/OriginalCockpit.jpg) · [车尾](reference/OriginalTail.jpg)
+
 ## 接手状态
 
 截至本次交接，已经完成网格分析、贴图提取和部件缓存。新 Blender 工程及专用游戏模型仍待制作。以下路径相对仓库根目录，原工作区为 /Users/masaka/iscas2026/code/1996uno。若从 GitHub 克隆，请按根目录 README 还原资源。
@@ -46,3 +50,7 @@
 - 导出后逆变换核查原车壳、车号和赞助贴花的三角面集合、顶点位置与 UV，记录误差和例外。运行 glTF Validator，关闭自动脚本后重载 Blender，检查缺图和驱动器。全转向范围按 1° 间隔检查轮胎与固定件干涉，测试全行程翼片、手套、袖口、面罩、换挡与拆轮。
 - Cycles 输出至少 3840 像素宽整车主图，再制作左右侧面、低机位、翼片、尾部、轮组、拆轮制动器、方向盘、头盔、侧箱特写。原车和新版使用相同曝光、光照、机位和画幅，交付可拖动的对照页。另保存游戏实拍。
 - 离线浏览器实测直接进入、切换车辆、起步、加速、制动、转向、灯光、翼片、仪表、进站及双车同场，核对加载错误和画面遮挡。校验离线包可完整解压并运行。输出 W17/W17.blend、W17/W17.glb、W17/index.html、W17/README.md、W17/CREDITS.md、重建脚本和检查记录，以及 Play/W17.html 与 Play/W17.zip。向用户展示成图、实机截图与链接，说明近似结构及未验证之处。
+
+## 原始相机复现
+
+本目录 reference 下的原始基准图由 Blender Cycles 直接读取 Garage/models 的 GLB 生成。使用 source/reference.py 中的机位和光照，设置 WIDTH=1440、SPP=18。重制后将输出名称设为另一个前缀，保留原图供逐像素比较。参考图中的噪点只用来判断画面，不作为纹理绘制依据。
