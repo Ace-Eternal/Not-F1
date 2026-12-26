@@ -1,0 +1,65 @@
+{
+  "laps": [
+    78.63,
+    84.03,
+    0
+  ],
+  "declared": [
+    238101,
+    423352,
+    988336
+  ],
+  "chassis": {
+    "wheelbase": 3.400229575,
+    "halfTrack": 0.757712693,
+    "front": 1.615315923,
+    "halfLength": 2.585,
+    "halfWidth": 0.849
+  },
+  "tags": [
+    "LCD",
+    "Mirror L",
+    "Mirror R"
+  ],
+  "ao": [
+    0.14901960784313725,
+    1
+  ],
+  "counts": [
+    238101,
+    423352,
+    988336
+  ],
+  "retained": {
+    "mercedes_paint_08": 32207,
+    "mercedes_decals_01": 7265,
+    "mercedes_paint2_09": 6998,
+    "mercedes_number_63_06": 246,
+    "sw_decals_20": 2638
+  },
+  "decals": [
+    "FrontFlapL",
+    "FrontFlapR",
+    "RearFlap",
+    "Chassis"
+  ],
+  "eye": true,
+  "batches": 332,
+  "grip": {
+    "up": -0.23,
+    "down": 0.23,
+    "load": 0.009281833793556871
+  },
+  "wetness": {
+    "wet": 1,
+    "dry": 0.18,
+    "film": 0.9438652371658662,
+    "evaporation": 0.0111957405587918
+  },
+  "aero_samples": 21,
+  "max_degrees": [
+    8.000000000000082,
+    8.000000000000082,
+    15.999999999999961
+  ]
+}

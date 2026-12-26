@@ -1,0 +1,10 @@
+{
+  "date":"2026-12-26","by":"Codex","id":"MAC26-11",
+  "location":["MAC26/source/parts.py","MAC26/checks/parts.log","Garage/source/cars.js","Circuit/source","Hall/src/collection.json","index.html"],
+  "current":"原始 SHA-256 与交接一致，29 个网格，28 种材质，259715 面。旧入口沿用通用加载。高清、缓存及参考图在本地。发现 W17/game 同时存在，公共文件合并前须重读。",
+  "examples":["RB22/source/BUILD.md","RB22/game/install.py","RB20/source","R26/game"],
+  "stack":"Blender 5.3.1 / Cycles，RTX 4060，Python 3.12 .venv，Node 22，Chrome，Playwright Core，meshoptimizer，gltf-validator",
+  "questions":[["高","轮辋中心、胎面倾角、翼片与附属贴花、制动拆分"],["高","握把、仪表、镜面与车手空间"],["高","旧版图像、并发修改及游戏主入口"],["中","实车可证细节与视觉拟合的边界"]],
+  "tests":"沿用 RB22 的几何核查、驱动器检查、离线 Chromium 和对照页校验，补充运动及解压验收。",
+  "ready":{"contract":true,"approach":true,"risks":true,"validation":true}
+}

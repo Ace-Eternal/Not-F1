@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0c10">
+<title>Cadillac MAC-26 · 11 号｜Vale Dourado</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0c10;--ink:#f1f3f5;--muted:#a5abb4;--line:#30353d;--hi:#ddf45b;--max:1640px;--g:clamp(18px,4.4vw,80px);font:16px/1.55 Arial,"Microsoft YaHei UI","PingFang SC",sans-serif;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+body{margin-inline:auto;max-width:var(--max)}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:none;padding:0}
+button:hover,a:hover{color:var(--hi)}
+:focus-visible{outline:2px solid var(--hi);outline-offset:4px}
+img{display:block;max-width:100%}
+.row,header,nav,.brand,.tools,.tabs,.heads,.bar,.foot,.variants{display:flex;align-items:center;gap:20px}
+header,.bar,.foot,.heads{justify-content:space-between}
+header{padding:19px var(--g);background:#060910;border-bottom:1px solid #ffffff1a}
+.brand{font-size:14px;letter-spacing:.115em;font-weight:800;gap:13px;white-space:nowrap}
+.stripe{display:block;width:22px;height:16px;transform:skew(-22deg);background:linear-gradient(to right,#f5f5f5 0 28%,transparent 28% 36%,#f5f5f5 36% 64%,transparent 64% 72%,var(--hi) 72%)}
+nav{font-size:14px;gap:clamp(16px,2.05vw,34px)}
+.action{background:var(--hi);color:#15180d;font-weight:bold;padding:10px 20px;display:inline-flex;align-items:center;justify-content:center;gap:14px;border-radius:2px}
+.action:hover{background:white;color:#0b0c0f}
+.arrow{font-size:1.15em;line-height:1}
+.hero{position:relative;background:#050912}
+.hero img{width:100%;height:auto;aspect-ratio:4096/2003}
+.heroTitle{position:absolute;left:var(--g);top:6%;pointer-events:none}
+.eyebrow,.meta,.count,dt,.serial{font:700 12px/1.45 Consolas,"Courier New",monospace;letter-spacing:.135em;color:var(--muted)}
+.eyebrow,.serial{color:var(--hi)}
+h1{font:900 clamp(64px,8.55vw,138px)/.98 "Arial Black",Arial,sans-serif;letter-spacing:-.072em;transform:skew(-8deg);padding-right:.16em;margin:.056em 0 .1em -.036em}
+h1 sup{color:var(--hi);display:inline-block;font-size:.42em;vertical-align:top;line-height:1.35;margin-left:.26em;letter-spacing:-.08em}
+.heroTitle p:last-child{font-size:14px;letter-spacing:.075em;color:#dae0eb}
+.hero .full{position:absolute;right:var(--g);top:9%;font:600 13px/1.4 Arial,sans-serif;color:#e1e6ec;border-bottom:1px solid #ffffff66;padding:0 0 4px}
+.hero .full:hover{color:var(--hi)}
+.viewSwitch{position:absolute;right:var(--g);bottom:6%;display:flex;align-items:center;background:#07090de8;padding:4px;border-radius:3px;gap:2px}
+.viewSwitch button,.tabs button,.variants button{padding:10px 17px;line-height:1.2;font-size:14px;white-space:nowrap}
+.viewSwitch [aria-pressed=true]{background:white;color:#0b0c0d;font-weight:700;border-radius:2px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:30px var(--g);border-block:1px solid var(--line)}
+.stats div{padding-left:clamp(18px,3.25vw,54px);border-left:1px solid var(--line)}
+.stats div:first-child{border:0;padding-left:0}
+dt{font:14px/1.5 Arial,sans-serif;letter-spacing:.04em}
+dd{font:600 clamp(19px,2.2vw,34px)/1.16 Arial,sans-serif;letter-spacing:-.025em;margin:8px 0 0;white-space:nowrap}
+dd small{font-size:.57em;font-weight:normal}
+.block{margin:clamp(58px,6.3vw,104px) var(--g) 0}
+.heads{align-items:end;flex-wrap:wrap;gap:18px;margin-bottom:22px}
+h2{font-size:clamp(26px,2.7vw,41px);letter-spacing:-.035em;line-height:1.3;font-weight:650}
+.serial{display:block;margin-bottom:8px}
+.tabs,.variants{gap:4px;flex-wrap:wrap}
+.tabs button,.variants button{padding:10px 14px;color:var(--muted)}
+.tabs [aria-pressed=true],.variants [aria-pressed=true]{color:var(--hi);background:#232823}
+.tabs button:hover,.variants button:hover{color:white}
+.comparison{position:relative;aspect-ratio:16/9;overflow:hidden;isolation:isolate;--split:46%;background:#161a22}
+.comparison img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0;user-select:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.divider{position:absolute;top:0;bottom:0;width:2px;left:var(--split);transform:translateX(-50%);background:white;box-shadow:0 0 5px #0007}
+.divider span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:#111;background:var(--hi);font:700 22px Arial;box-shadow:0 2px 8px #0004}
+.comparison label{position:absolute;top:4.3%;left:2.5%;background:#0b0d11df;color:white;font-size:13px;font-weight:600;padding:6px 12px;border-radius:2px}
+.comparison label:last-of-type{right:2.5%;left:auto;color:var(--hi)}
+#split{position:absolute;inset:0;border:0;margin:0;appearance:none;display:block;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#split::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+#split::-moz-range-thumb{width:1px;border:0}
+.comparison:focus-within{outline:2px solid var(--hi);outline-offset:4px}
+.bar{align-items:start;flex-wrap:wrap;padding-top:18px}
+.caption{font-size:14px;color:var(--muted);max-width:60ch}
+.caption b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+.step,.tools select,.ghost{border:1px solid #454951;background:var(--bg);padding:10px 16px;line-height:1.3;font-size:14px;border-radius:2px}
+.tools{gap:8px}
+.step{font-size:17px;padding:8px 13px}
+.tools select{min-width:155px;padding-right:8px}
+a.sub{color:#dfe3ea;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#69707c}
+a.sub:hover{color:var(--hi)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(14px,2vw,30px)}
+.tile{text-align:left;display:block}
+.tile img{width:100%;height:auto;background:#12161c;object-fit:contain;aspect-ratio:1.82;object-position:center}
+.tile .frame{overflow:hidden;background:#11161c}
+.tile .line{display:flex;gap:12px;justify-content:space-between;align-items:center;padding-top:12px}
+.tile .num{color:var(--muted);font:13px Consolas,monospace;margin-right:9px}
+.tile .line b{font-weight:600}
+.tile .line i{font:16px Arial;color:var(--muted)}
+.tile:hover .line i{color:var(--hi)}
+.tile img{transition:transform 260ms ease}
+.tile:hover img{transform:scale(1.015)}
+.panel{margin-bottom:20px;color:#b9c0ca;font-size:15px;max-width:80ch}
+#files{border-top:1px solid var(--line);padding:38px 0 28px}
+#files .heads{align-items:center}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.keys{line-height:2.35;color:var(--muted);font-size:14px;word-break:keep-all}
+kbd{display:inline-block;color:var(--ink);padding:2px 6px;border:1px solid #40444d;border-radius:3px;font:13px/1.2 Consolas,monospace}
+.foot{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding:24px var(--g) 35px;flex-wrap:wrap;gap:12px}
+dialog{border:0;background:#07090d;color:var(--ink);padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+dialog::backdrop{background:#000e}
+body:has(dialog[open]){overflow:hidden}
+dialog .bar{padding:12px 22px;align-items:center;gap:12px}
+#photo{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#canvas{overflow:auto}
+#canvas.native #photo{width:auto;height:auto;max-width:none;cursor:zoom-out}
+@media(max-width:820px){
+ nav .optional{display:none}.heroTitle p:last-child{display:none}.heroTitle{top:7%}
+ .brand{font-size:12px}.action{padding:9px 13px}.hero .full{font-size:12px}
+ .heads,.bar{gap:14px}.caption{max-width:100%}.tabs button,.variants button{padding:10px 12px}
+ header{padding-block:15px}h1{font-size:8.7vw}.eyebrow{font-size:10px}
+ .stats{padding-block:24px}.tools{flex-wrap:wrap}dialog .bar{padding:12px}
+}
+@media(max-width:600px){
+ .hero{padding-top:20px}.heroTitle{position:relative;inset:auto;padding-inline:var(--g)}
+ .hero .full{top:26px}.hero img{margin-top:-12px}.hero h1{font-size:13.6vw}
+ .viewSwitch{bottom:3%;padding:2px;right:12px}.viewSwitch button{font-size:12px;padding:7px 11px}
+ nav{gap:14px;font-size:13px}.brand{letter-spacing:.03em;gap:8px}.stripe{width:16px;height:14px}
+ .action{gap:6px}.stats{grid-template-columns:repeat(2,1fr);gap:18px 0}.stats div:nth-child(3){padding:0;border:0}
+ dt{font-size:12px}dd{margin-top:4px;font-size:22px}
+ .grid{grid-template-columns:1fr;row-gap:22px}.heads{margin-bottom:16px}
+ .tabs,.variants{gap:1px}.tabs button,.variants button{padding:9px 8px;font-size:13px}
+ .comparison label{font-size:11px;padding:4px 7px}.divider span{width:33px;height:33px;font-size:18px}
+ .panel{font-size:14px}.step{padding:8px 10px}.tools select{min-width:126px;max-width:155px}
+ .ghost{padding-inline:12px}.row{gap:12px}.foot{display:block}.foot .row{margin-top:12px}
+}
+@media(max-width:360px){nav a:first-of-type{display:none}.hero .full{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="../Garage/index.html"><i class="stripe"></i>VALE DOURADO</a>
+<nav aria-label="主导航">
+<a href="#compare" class="optional">原车对照</a><a href="#archive" class="optional">图集</a><a href="../Play/MAC26.html">3D 看车</a><a class="action" href="../Play/MAC26.html#grid">上赛道 <span class="arrow">↗</span></a>
+</nav>
+</header>
+<main>
+<section class="hero" aria-label="左前与右前主图">
+<div class="heroTitle">
+<p class="eyebrow">CADILLAC FORMULA 1 &nbsp; / &nbsp; 2026</p>
+<h1>MAC-26<sup>11</sup></h1>
+<p>黑白非对称涂装　·　11 号赛车</p>
+</div>
+<img id="cover" src="previews/Hero.png" width="4096" height="2003" alt="11 号赛车左前视角，白色侧箱与银色轮圈" fetchpriority="high">
+<a class="full" id="full" href="previews/Hero.png" target="_blank">4K 原图 ↗</a>
+<div class="viewSwitch" aria-label="切换观察方向"><button aria-pressed="true" data-hero="Hero">左前</button><button aria-pressed="false" data-hero="Right">右前</button></div>
+</section>
+<dl class="stats">
+<div><dt>最高精度三角面</dt><dd>1,165,206</dd></div>
+<div><dt>轴距</dt><dd>3,400 <small>mm</small></dd></div>
+<div><dt>制动盘通风孔</dt><dd>1,008 <small>前</small> &nbsp;864 <small>后</small></dd></div>
+<div><dt>可控机构</dt><dd>8 <small>项联动</small></dd></div>
+</dl>
+<section class="block" id="compare">
+<div class="heads"><div><span class="serial">01 &nbsp;/&nbsp; COMPARE</span><h2>同机位对照</h2></div>
+<div class="variants" role="group" aria-label="对照类型"></div></div>
+<figure>
+<div class="comparison">
+<img id="after" alt="精细版" src="previews/AfterWheel.jpg">
+<img id="before" alt="原车" src="previews/BeforeWheel.jpg">
+<label id="a" for="split">原车</label><label id="b" for="split">精细版</label>
+<div class="divider" aria-hidden="true"><span>↔</span></div>
+<input id="split" type="range" min="0" max="100" value="46" aria-label="左右拖动比较两幅图">
+</div>
+<figcaption class="bar">
+<p class="caption"><b id="viewTitle" aria-live="polite">左前轮</b><span id="explanation"></span></p>
+<div class="tools"><button class="step" data-step="-1" aria-label="上一组对照">←</button><select id="view" aria-label="对照机位"></select><button class="step" data-step="1" aria-label="下一组对照">→</button></div>
+</figcaption>
+</figure>
+</section>
+<section class="block" id="archive">
+<div class="heads"><div><span class="serial">02 &nbsp;/&nbsp; PHOTO INDEX</span><h2>整车与细节</h2></div><div class="tabs" role="group" aria-label="图集分组"></div></div>
+<p id="intro" class="panel"></p>
+<div class="grid"></div>
+</section>
+<section class="block" id="files">
+<div class="heads">
+<div><span class="serial">03 &nbsp;/&nbsp; FILES</span><h2>模型与驾驶</h2></div>
+<div class="links"><a class="ghost" href="MAC26.blend" download>Blender 工程 ↓</a><a class="ghost" href="MAC26.glb" download>GLB 模型 ↓</a><a class="action" href="../Play/MAC26.html#cockpit">进入驾驶舱 ↗</a></div>
+</div>
+<p class="panel">在 Blender 中选择根对象 MAC26 可控制转向、滚动、前后翼、踏板、拨片和拆轮。GLB 保存中立姿态。盘体内部、管路、焊缝和车手造型按可见资料近似制作。</p>
+<p class="keys"><kbd>V</kbd> 选车　<kbd>P</kbd> 看车　<kbd>L</kbd> 摄影棚　<kbd>C</kbd> 切换镜头　<kbd>G</kbd> 前后翼　<kbd>Shift</kbd> 主动翼　<kbd>X</kbd> 电力加速<br>
+<kbd>W</kbd> 加速　<kbd>A</kbd> <kbd>D</kbd> 转向　<kbd>S</kbd> 制动　<kbd>Q</kbd> <kbd>E</kbd> 后视镜　<kbd>Z</kbd> 仪表　<kbd>B</kbd> 进站　<kbd>J</kbd> 正赛</p>
+</section>
+</main>
+<footer class="foot"><div>原车 Dave Love SketchFab · CC BY 4.0　/　改编 Codex · 2026-12-26</div><div class="row"><a href="CREDITS.md">来源与署名</a><a href="README.md">使用说明</a><a href="source/BUILD.md">重建指南</a></div></footer>
+<dialog id="viewer" aria-label="原图浏览">
+<div class="bar"><strong id="photoTitle"></strong>
+<div class="tools"><a class="sub" id="original" href="previews/Hero.png" target="_blank">原图 ↗</a>
+<button class="step" data-skip="-1" aria-label="上一张">←</button><button class="step" data-skip="1" aria-label="下一张">→</button><button id="close" class="step" aria-label="关闭">✕</button></div></div>
+<div id="canvas"><img id="photo" alt="图集大图" title="点击切换原始尺寸"></div>
+</dialog>
+<script>
+'use strict';
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+function activate(selector,index){
+ all(selector).forEach((button,i)=>button.setAttribute('aria-pressed',i===index?'true':'false'))
+}
+function labelButtons(where,values,select){
+ values.forEach(([name],i)=>{
+   const btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>select(i);$(where).append(btn)
+ })
+}
+all('[data-hero]').forEach((b,i)=>b.onclick=()=>{
+ $('#cover').src=$('#full').href='previews/'+b.dataset.hero+'.png';
+ $('#cover').alt='11 号赛车'+b.textContent+'视角';
+ activate('[data-hero]',i)
+});
+const angles=[['Hero','左前整车'],['Right','右前整车'],['LeftSide','左侧'],['RightSide','右侧'],['Top','车顶'],['Nose','前翼'],['Flank','侧箱'],['Wheel','左前轮'],['Hub','中心锁'],['Cockpit','驾驶舱'],['RearWing','后翼'],['Tail','车尾']];
+const comparisons=[
+ ['棚拍','拖动竖线查看原车与精细版。两张图共用正交相机、四盏灯和曝光设置。',angles,k=>['previews/Before'+k+'.jpg','previews/After'+k+'.jpg']],
+ ['赛道实拍','同一组游戏镜头。以轴距中点对齐车身，保持距离、俯仰和方位角。',[['FrontLeft','左前整车'],['FrontRight','右前整车'],['Left','左侧'],['Right','右侧'],['Top','车顶'],['Wheel','前轮'],['Cockpit','驾驶舱'],['Wing','前翼'],['RearWing','后翼'],['Tail','车尾']],k=>['reference/game/'+k+'.jpg','previews/game/'+k+'.jpg']],
+ ['交接基准','原始 1440 像素基准图与按交接参数重拍的精细版。两图均为 18 采样。',angles.filter(x=>['Hero','Right','Wheel','Cockpit','Tail'].includes(x[0])),k=>['reference/Original'+k+'.jpg','reference/Remastered'+k+'.jpg']],
+ ['主动翼','在相同机位切换弯道与直线状态，观察活动翼片、连接件和贴花。',[['Release','前翼连接件'],['Linkage','后翼执行器'],['Rear','后翼与端板']],k=>['previews/'+k+'.png','previews/Active'+k+'.png']]
+];
+let group=0;
+const range=$('#split'),view=$('#view');
+const move=()=>$('.comparison').style.setProperty('--split',range.value+'%');
+range.oninput=move;
+function begin(i,at=0){
+ group=i;activate('.variants button',i);view.replaceChildren();
+ const [,text,options]=comparisons[group];
+ for(const [k,n] of options)view.add(new Option(n,k));
+ $('#explanation').textContent=text;
+ $('#a').textContent=i===3?'弯道':'原车';$('#b').textContent=i===3?'直线':'精细版';
+ view.selectedIndex=at;change()
+}
+function change(){
+ const [key,name]=comparisons[group][2][view.selectedIndex];
+ const [a,b]=comparisons[group][3](key);
+ $('#before').src=a;$('#after').src=b;
+ $('#before').alt=name+' · '+$('#a').textContent;$('#after').alt=name+' · '+$('#b').textContent;
+ $('#viewTitle').textContent=name+'　'+String(view.selectedIndex+1).padStart(2,'0')+' / '+view.length;
+ range.value=46;move()
+}
+view.onchange=change;
+all('[data-step]').forEach(b=>b.onclick=()=>{view.selectedIndex=(view.selectedIndex+Number(b.dataset.step)+view.length)%view.length;change()});
+labelButtons('.variants',comparisons,begin);begin(0,7);
+const library=[
+ ['整车','左右侧箱保留各自的黑白分区。切换侧视与俯视，可以沿鼻锥、驾驶舱和引擎盖检查两侧交界。',[
+  ['Hero','左前侧 · 白色侧箱'],['Right','右前侧 · 黑色侧箱'],['Port','左侧全貌'],['Starboard','右侧全貌'],['TopDeck','车顶中线'],['Spine','引擎盖与散热口'],['Ground','贴地视角'],['Tail','车尾全貌']]],
+ ['轮组与制动','从胎肩、胎标到中心锁，再拆开左前轮和制动罩查看盘体、卡钳与冷却结构。',[
+  ['Rim','胎侧与轮圈'],['WheelNut','左侧中心锁与保险销'],['FrontLock','右侧中心锁'],['Brake','拆轮行程'],['Service','制动盘与卡钳'],['Disc','通风孔和浮动连接'],['Suspension','悬架与转向节'],['TurnRim','转向时的前轮']]],
+ ['翼片与车身','近看前翼分片、后翼执行器和独立贴花。车尾采用分层反光杯与灯珠，排气外壁保留焊道的热变色。',[
+  ['HeadOn','迎风面'],['Front','前翼与鼻锥'],['Release','前翼连接件'],['Rear','后翼上缘'],['Linkage','后翼执行器'],['Inlet','进气口'],['Carbon','漆面分区与碳纤维'],['Rain','车尾灯组'],['Exhaust','排气与环焊缝'],['ActiveRear','直线模式下的后翼']]],
+ ['驾驶舱','原车方向盘保留物理旋钮与独立标记。拨片和肩带两张拆解图隐藏了遮挡物。动态仪表请看实机组图。',[
+  ['Driver','握把与仪表'],['Lid','11 号头盔'],['Halo','座舱与头枕'],['TurnDriver','转向与换挡'],['Paddle','拨片与手指'],['Belt','肩带与调节扣']]],
+ ['实机','直接截取离线游戏画面，包含赛道和摄影棚、仪表与左右后视镜、进站换胎及两辆 MAC-26 同场起步。',[
+  ['GameStudio','游戏摄影棚'],['GameGrid','赛道光照'],['GameWheel','左前轮'],['GameFront','前翼展开'],['GameWing','后翼展开'],['GameCockpit','第一人称'],['GameDash','实时仪表'],['GameStraight','直线加速'],['GameMirrorL','左侧后视镜'],['GameMirrorR','右侧后视镜'],['GameBox','进站练习'],['GamePit','四轮更换'],['GameGP','正赛发车位'],['GamePair','双车暖胎圈']]]
+];
+let current=[],index=0;
+const pathFor=key=>'previews/'+key+(key.startsWith('Game')?'.jpg':'.png');
+function gallery(i){
+ activate('.tabs button',i);const [,intro,list]=library[i];
+ current=list;$('#intro').textContent=intro;
+ const grid=$('.grid');grid.replaceChildren();
+ for(const [n,[key,title]] of list.entries()){
+   const tile=document.createElement('button');
+   tile.className='tile';tile.setAttribute('aria-label','放大'+title);
+   tile.innerHTML='<div class="frame"><img loading="lazy" decoding="async" src="'+pathFor(key)+'" alt="'+title+'"></div><span class="line"><b><span class="num">'+String(n+1).padStart(2,'0')+'</span>'+title+'</b><i aria-hidden="true">↗</i></span>';
+   tile.onclick=()=>show(n);grid.append(tile)
+ }
+}
+const viewer=$('#viewer');
+function show(n){
+ index=(n+current.length)%current.length;
+ const [key,label]=current[index];
+ $('#photo').src=$('#original').href=pathFor(key);
+ $('#photo').alt=label;$('#photoTitle').textContent=label+'　'+(index+1)+' / '+current.length;
+ $('#canvas').classList.remove('native');
+ if(!viewer.open)viewer.showModal()
+}
+$('#close').onclick=()=>viewer.close();
+$('#photo').onclick=e=>{
+ const frame=$('#canvas'),f=e.offsetX/e.target.clientWidth,g=e.offsetY/e.target.clientHeight;
+ if(frame.classList.toggle('native'))frame.scrollTo(f*frame.scrollWidth-frame.clientWidth/2,g*frame.scrollHeight-frame.clientHeight/2)
+};
+viewer.onkeydown=e=>{
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(index+(e.key==='ArrowRight'?1:-1))}
+};
+all('[data-skip]').forEach(b=>b.onclick=()=>show(index+Number(b.dataset.skip)));
+labelButtons('.tabs',library,gallery);gallery(0);
+</script>
+</body></html>

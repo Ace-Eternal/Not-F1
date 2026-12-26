@@ -1,0 +1,513 @@
+{
+  "12_-_Car_Paint_36.png": [
+    [
+      512,
+      512
+    ],
+    "25fa5faebcaf8bb9b3642164945bea85835928bee2dc76425b39cec888439228"
+  ],
+  "avance_37.png": [
+    [
+      32,
+      32
+    ],
+    "a17fff8606085533811120c01712719f9ed61a373adbe12c53e09564bbe49feb"
+  ],
+  "baked_FIX_ROUE_27.png": [
+    [
+      1024,
+      1024
+    ],
+    "7abbe24f38bfc823dbeb111dace2dce456a2fa4b7c9bd9983886c2f00fac5aca"
+  ],
+  "baked_INT_OCC_Carbon3_18.png": [
+    [
+      512,
+      512
+    ],
+    "3330efb4fff45c252d46e20420a8082561752260a42db74ee5aaadd8d25ac474"
+  ],
+  "baked_REAR_LIGHT_03.png": [
+    [
+      256,
+      256
+    ],
+    "a1521794caabce290bb3e2c9d68cff59c160a5e3ecbe637cba90fcccaa065380"
+  ],
+  "BLACK_48.png": [
+    [
+      16,
+      16
+    ],
+    "51820ba213c7ec8bb305d6b5445171924624df3c88caabf375d3c274a783c3c5"
+  ],
+  "BODY_01.png": [
+    [
+      1024,
+      1024
+    ],
+    "f594a8ea6506ff68c5d4303f1d6f9f9a6504998070abdb71ada435c3e31e7396"
+  ],
+  "brakes_in_22.png": [
+    [
+      128,
+      128
+    ],
+    "267f5db5238676ff1d9db277e6763baabe3261d6ce919c090dc67295b65979bf"
+  ],
+  "cables_black_10.png": [
+    [
+      16,
+      16
+    ],
+    "51820ba213c7ec8bb305d6b5445171924624df3c88caabf375d3c274a783c3c5"
+  ],
+  "cables_red_13.png": [
+    [
+      64,
+      64
+    ],
+    "2773d870b2f5f3e6e53020b7c92efd1cfd802feebeff78c7d5c010fbf5ec7d9f"
+  ],
+  "CAMERA_TOP_05.png": [
+    [
+      512,
+      512
+    ],
+    "681365f3ec10c020fda37a29be1dcc1ac0edc6bbc004512beecddcc128de09eb"
+  ],
+  "CAMERAS_34.png": [
+    [
+      128,
+      128
+    ],
+    "267f5db5238676ff1d9db277e6763baabe3261d6ce919c090dc67295b65979bf"
+  ],
+  "carbon_cockpit_14.png": [
+    [
+      16,
+      16
+    ],
+    "51820ba213c7ec8bb305d6b5445171924624df3c88caabf375d3c274a783c3c5"
+  ],
+  "chrome_12.png": [
+    [
+      8,
+      8
+    ],
+    "001206e028147ff15ad686629d51cec302e8a26a8fb5696319efc503fb3a694a"
+  ],
+  "cockpit_legs_support_07.png": [
+    [
+      512,
+      512
+    ],
+    "a572a08a2a2943f49f301427a453caf00c0596c435c5d90060798ee7072ca05e"
+  ],
+  "cpit_in_carbon_19.png": [
+    [
+      128,
+      128
+    ],
+    "239c6ded7e24650c4d262124c2a41c47d19b3aed6f05c3241327e2d773c60427"
+  ],
+  "Details_40.png": [
+    [
+      256,
+      256
+    ],
+    "8e1ccc8deba708235138a979a4572df55ab516e342da114999c68defd7bb9185"
+  ],
+  "DRSON_35.png": [
+    [
+      128,
+      128
+    ],
+    "b78a3125a4a01406884abfdfd6f7cddaf93d9323b5e4817d32e9788efc37484a"
+  ],
+  "EXHAUST_32.png": [
+    [
+      512,
+      512
+    ],
+    "0382c8c6687f5af83c88436e318cb553552eb05632d4a6c8ad239b27ac0e2282"
+  ],
+  "FLASKS_26.png": [
+    [
+      1024,
+      1024
+    ],
+    "530fb192a9acaa478589025107a5f342b2f2ec868afbce13edf9c585bbce86e2"
+  ],
+  "FRONT_RIMS_25.png": [
+    [
+      1024,
+      1024
+    ],
+    "e5f4c21fae9bc843067921d68c1df63ea6cec17c40750ec6f33ceb018b255e84"
+  ],
+  "GEARBOX_00.png": [
+    [
+      256,
+      256
+    ],
+    "5a3565eef7a78bf6e9bcf65e8ba231287e7f82a30f4457d0bd5e1acc8479bf9c"
+  ],
+  "GLASS_33.png": [
+    [
+      32,
+      32
+    ],
+    "1addd8702619c93e5a567fe46e89717820b2410dc4c7d06465ae7aa9031e143c"
+  ],
+  "gp21_cockpit_details_08.png": [
+    [
+      1024,
+      1024
+    ],
+    "5728ed9ef06ae79f6d61b8f33429d684cc3612044de0d2259db806b04fcd4f44"
+  ],
+  "gp21_cockpit_metal_09.png": [
+    [
+      1024,
+      1024
+    ],
+    "5728ed9ef06ae79f6d61b8f33429d684cc3612044de0d2259db806b04fcd4f44"
+  ],
+  "INT_Decals_17.png": [
+    [
+      1024,
+      1024
+    ],
+    "87ada26d322d7bd73bb2bea70f120c7f8d5ce1edc1a4668cb7e47cc8eb859078"
+  ],
+  "INT_Details_Alu_49.png": [
+    [
+      512,
+      512
+    ],
+    "6f89040882dfe3f7f1768866f311cb1a1bb9393aa74fec0823e73c3f0c7bc56c"
+  ],
+  "INT_Details_Carbon_21.png": [
+    [
+      512,
+      512
+    ],
+    "6f89040882dfe3f7f1768866f311cb1a1bb9393aa74fec0823e73c3f0c7bc56c"
+  ],
+  "INT_Details_Metal_20.png": [
+    [
+      512,
+      512
+    ],
+    "6f89040882dfe3f7f1768866f311cb1a1bb9393aa74fec0823e73c3f0c7bc56c"
+  ],
+  "INT_Steer_Decals_Alpha_39.png": [
+    [
+      1024,
+      1024
+    ],
+    "027e9c88e2f4279ceb27943e28a5df84ed0d18c108a78dc94c60b8e36bd3d6a9"
+  ],
+  "INT_Steer_Details_Metal_38.png": [
+    [
+      512,
+      256
+    ],
+    "7e2c6a33491eff5e645b838543b26171fc2aadeed9e96293be0f51701bae55cb"
+  ],
+  "ledv_06.png": [
+    [
+      256,
+      256
+    ],
+    "ec399aa5c42a9bfeea5c41ba37f58f7d5192178a98c09bf9cb20e54f3c478f78"
+  ],
+  "marker_sw_44.png": [
+    [
+      1024,
+      1024
+    ],
+    "3a025bfc275dd6310091c575f97e947a844e81f12c45e34ae7fa9b96fa061435"
+  ],
+  "Material_102_31.png": [
+    [
+      512,
+      512
+    ],
+    "086ca5c6fbb524d3873afa91d9a04053e80b22bed86e7c6a335ccda54e4453bc"
+  ],
+  "Material_105_28.png": [
+    [
+      1024,
+      1024
+    ],
+    "b289ba324aff7b90bf264569732ff7f9cf2757c5ba113035645223de826b30c7"
+  ],
+  "Material_97_29.png": [
+    [
+      1024,
+      1024
+    ],
+    "7acee71715066a21c34d77e804f3207525a24baa46595811ce9724e052e6f601"
+  ],
+  "mercedes_carbon4_41.png": [
+    [
+      512,
+      512
+    ],
+    "64b30f0090f85577465b63fbfb099911739915d1e953b2265f041babb7cfa384"
+  ],
+  "mercedes_steeringwheel_42.png": [
+    [
+      1024,
+      1024
+    ],
+    "11eb43a8b24cd5017953d7ff99b2a73f5a5e12a74bbf8c4931422fc2d9233a03"
+  ],
+  "mirror_placement_47.png": [
+    [
+      512,
+      256
+    ],
+    "a65a324c7bfe204fda1da37a2a1d27a5d7b869a70b148ff008d31b545ff727b2"
+  ],
+  "normal00.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal01.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal02.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal05.png": [
+    [
+      512,
+      512
+    ],
+    "3f814387bfdccaf7d974b4681edd46fa56aa9812ea6e5bac8be880b2de06f87f"
+  ],
+  "normal07.png": [
+    [
+      1024,
+      1024
+    ],
+    "18d84599577c0e9adc0674fcaeec36d62fc6dd99c00be7b973891150f9f27bc8"
+  ],
+  "normal08.png": [
+    [
+      1024,
+      1024
+    ],
+    "92aaec0b0b2753ed4fe064b46112186e85e46ad653621b9facc5eb9688ecdc57"
+  ],
+  "normal09.png": [
+    [
+      1024,
+      1024
+    ],
+    "92aaec0b0b2753ed4fe064b46112186e85e46ad653621b9facc5eb9688ecdc57"
+  ],
+  "normal15.png": [
+    [
+      512,
+      256
+    ],
+    "be03e8746ad32ab6c9db22909912b32162da48cadd898e8e14309dfda0ac98bd"
+  ],
+  "normal17.png": [
+    [
+      1024,
+      1024
+    ],
+    "1843c753cda316271f88374ed546dee4a3aaf98a2bd73185b8bdeaee30e36b0b"
+  ],
+  "normal19.png": [
+    [
+      128,
+      128
+    ],
+    "5c9b5cc846cd6da83043790c5952384c36057dee19423e39962367ad5a70ab9f"
+  ],
+  "normal22.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal23.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal24.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal25.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal26.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal27.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal28.png": [
+    [
+      1024,
+      1024
+    ],
+    "b3871ded1e1cc11b9f661cb5d5c1bf3dc266177e0a3f6353c0d99997c4b4f207"
+  ],
+  "normal29.png": [
+    [
+      1024,
+      1024
+    ],
+    "3d1e77378bec63f5593f29c360a8b0ddc26eaf46c297fadddea7011bd1e2f5c2"
+  ],
+  "normal30.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal31.png": [
+    [
+      256,
+      256
+    ],
+    "c55800e662f2edf830a45bd4423cea0468c790057d99a6fb7516a24c40474c76"
+  ],
+  "normal34.png": [
+    [
+      32,
+      32
+    ],
+    "2a4b92cd490e937864a2df864a8c59efd56c176c0986e1d76e81e08893b04ca8"
+  ],
+  "normal41.png": [
+    [
+      512,
+      512
+    ],
+    "027289b5a89875db4e012170b9638823a61d33fbef33458e75c2a491c2e4c05e"
+  ],
+  "normal42.png": [
+    [
+      1024,
+      1024
+    ],
+    "788f7edbfcc3dcab8261002265f273e040d002dfb67042db0d2d46093bc225ee"
+  ],
+  "NUMBERS_24.png": [
+    [
+      1024,
+      1024
+    ],
+    "c089e5cbdf032d9d7ab8fe2a80bfc5ddbea4253d194b89c837fff58d117053bb"
+  ],
+  "pack_leds_04.png": [
+    [
+      512,
+      512
+    ],
+    "a011e37a7787282192df31cc1fd899ef8f458c70a71aba96e0c34162dffd51f8"
+  ],
+  "plastic_interior_11.png": [
+    [
+      16,
+      16
+    ],
+    "51820ba213c7ec8bb305d6b5445171924624df3c88caabf375d3c274a783c3c5"
+  ],
+  "REAR_RIMS_30.png": [
+    [
+      1024,
+      1024
+    ],
+    "8967b9b88490b8df8e7fabc1a10c3e5f0811202e2e893b2a48604226b9bf4920"
+  ],
+  "Seatbelt_16.png": [
+    [
+      128,
+      256
+    ],
+    "816c16b8abaab4cf3ca2c914001a2aa4ffb8ba3a6e9f5e4ab25fa5d5270d281f"
+  ],
+  "Seatbelt_Details_15.png": [
+    [
+      512,
+      256
+    ],
+    "83fb78bb1c931861f4f2c86a7fcf072e003925a6b5b72e64b874a52b6572f710"
+  ],
+  "STICKERS_02.png": [
+    [
+      1024,
+      1024
+    ],
+    "0551e38d54578ab9627685e85349105d5cc21ef36d44525060d6b51e3ee6e7a1"
+  ],
+  "SUSPENSIONS_23.png": [
+    [
+      1024,
+      1024
+    ],
+    "37e0985522e29fc1639ba7dd0c6daad96e0a5ddfd6e8d1ec6c0c1242722dc4b7"
+  ],
+  "SW_ALPHA_45.png": [
+    [
+      1024,
+      1024
+    ],
+    "7ab4c660f5a7efbf205a3a3c2e76de80aabc171c4bfb485a1ab52489e7f3614f"
+  ],
+  "tube_46.png": [
+    [
+      128,
+      128
+    ],
+    "267f5db5238676ff1d9db277e6763baabe3261d6ce919c090dc67295b65979bf"
+  ],
+  "vehicle_revs_type2_43.png": [
+    [
+      64,
+      64
+    ],
+    "2773d870b2f5f3e6e53020b7c92efd1cfd802feebeff78c7d5c010fbf5ec7d9f"
+  ]
+}

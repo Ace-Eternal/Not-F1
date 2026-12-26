@@ -1,0 +1,2771 @@
+{
+  "fixed": 987,
+  "turning": [
+    {
+      "tag": "FL",
+      "angle": -18,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -18,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -17,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -17,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -16,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -16,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -15,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -15,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -14,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -14,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -13,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -13,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -12,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -12,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -11,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -11,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -10,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -10,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -9,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -9,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -8,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -8,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -7,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -7,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -6,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -6,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -5,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -5,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -4,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -4,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -3,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -3,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -2,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -2,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": -1,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": -1,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 0,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 0,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "angle": 0,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "angle": 0,
+      "road_mm": 2.9802322387695312e-05,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 1,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 1,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 2,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 2,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 3,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 3,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 4,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 4,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 5,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 5,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 6,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 6,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 7,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 7,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 8,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 8,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 9,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 9,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 10,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 10,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 11,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 11,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 12,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 12,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 13,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 13,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 14,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 14,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 15,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 15,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 16,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 16,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 17,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 17,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "angle": 18,
+      "road_mm": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "angle": 18,
+      "road_mm": 0.0,
+      "collisions": {}
+    }
+  ],
+  "knuckles": {
+    "FL": {},
+    "FR": {},
+    "RL": {},
+    "RR": {}
+  },
+  "wing_steps": 306,
+  "contacts": [],
+  "head": {
+    "shell": {},
+    "visor": {}
+  },
+  "wrist": [
+    {
+      "tag": "L",
+      "angle": -18,
+      "wrist": 464,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -18,
+      "wrist": 99,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -17,
+      "wrist": 497,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -17,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -16,
+      "wrist": 453,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -16,
+      "wrist": 103,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -15,
+      "wrist": 461,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -15,
+      "wrist": 103,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -14,
+      "wrist": 451,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -14,
+      "wrist": 103,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -13,
+      "wrist": 444,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -13,
+      "wrist": 103,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -12,
+      "wrist": 377,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -12,
+      "wrist": 99,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -11,
+      "wrist": 399,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -11,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -10,
+      "wrist": 357,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -10,
+      "wrist": 103,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -9,
+      "wrist": 293,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -9,
+      "wrist": 100,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -8,
+      "wrist": 239,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -8,
+      "wrist": 100,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -7,
+      "wrist": 144,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -7,
+      "wrist": 100,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -6,
+      "wrist": 140,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -6,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -5,
+      "wrist": 139,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -5,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -4,
+      "wrist": 110,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -4,
+      "wrist": 100,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -3,
+      "wrist": 135,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -3,
+      "wrist": 103,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -2,
+      "wrist": 140,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -2,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": -1,
+      "wrist": 112,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": -1,
+      "wrist": 102,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 0,
+      "wrist": 101,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 0,
+      "wrist": 99,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 1,
+      "wrist": 112,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 1,
+      "wrist": 102,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 2,
+      "wrist": 139,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 2,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 3,
+      "wrist": 126,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 3,
+      "wrist": 103,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 4,
+      "wrist": 110,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 4,
+      "wrist": 99,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 5,
+      "wrist": 128,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 5,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 6,
+      "wrist": 131,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 6,
+      "wrist": 106,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 7,
+      "wrist": 112,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 7,
+      "wrist": 100,
+      "cuff": 173,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 8,
+      "wrist": 108,
+      "cuff": 213,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 8,
+      "wrist": 193,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 9,
+      "wrist": 112,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 9,
+      "wrist": 248,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 10,
+      "wrist": 127,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 10,
+      "wrist": 283,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 11,
+      "wrist": 143,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 11,
+      "wrist": 314,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 12,
+      "wrist": 110,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 12,
+      "wrist": 330,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 13,
+      "wrist": 127,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 13,
+      "wrist": 377,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 14,
+      "wrist": 118,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 14,
+      "wrist": 393,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 15,
+      "wrist": 117,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 15,
+      "wrist": 401,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 16,
+      "wrist": 114,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 16,
+      "wrist": 415,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 17,
+      "wrist": 142,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 17,
+      "wrist": 432,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "L",
+      "angle": 18,
+      "wrist": 107,
+      "cuff": 211,
+      "surround": {},
+      "visor": 0
+    },
+    {
+      "tag": "R",
+      "angle": 18,
+      "wrist": 433,
+      "cuff": 177,
+      "surround": {},
+      "visor": 0
+    }
+  ],
+  "look": [
+    {
+      "steer": -18,
+      "yaw": 0.11938052083641214,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -18,
+      "yaw": 0.11938052083641214,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -18,
+      "yaw": 0.11938052083641214,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -18,
+      "yaw": 0.11938052083641214,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -18,
+      "yaw": 0.11938052083641214,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -17,
+      "yaw": 0.1127482696788337,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -17,
+      "yaw": 0.1127482696788337,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -17,
+      "yaw": 0.1127482696788337,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -17,
+      "yaw": 0.1127482696788337,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -17,
+      "yaw": 0.1127482696788337,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -16,
+      "yaw": 0.10611601852125524,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -16,
+      "yaw": 0.10611601852125524,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -16,
+      "yaw": 0.10611601852125524,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -16,
+      "yaw": 0.10611601852125524,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -16,
+      "yaw": 0.10611601852125524,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -15,
+      "yaw": 0.09948376736367677,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -15,
+      "yaw": 0.09948376736367677,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -15,
+      "yaw": 0.09948376736367677,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -15,
+      "yaw": 0.09948376736367677,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -15,
+      "yaw": 0.09948376736367677,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -14,
+      "yaw": 0.09285151620609834,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -14,
+      "yaw": 0.09285151620609834,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -14,
+      "yaw": 0.09285151620609834,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -14,
+      "yaw": 0.09285151620609834,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -14,
+      "yaw": 0.09285151620609834,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -13,
+      "yaw": 0.08621926504851989,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -13,
+      "yaw": 0.08621926504851989,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -13,
+      "yaw": 0.08621926504851989,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -13,
+      "yaw": 0.08621926504851989,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -13,
+      "yaw": 0.08621926504851989,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -12,
+      "yaw": 0.07958701389094143,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -12,
+      "yaw": 0.07958701389094143,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -12,
+      "yaw": 0.07958701389094143,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -12,
+      "yaw": 0.07958701389094143,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -12,
+      "yaw": 0.07958701389094143,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -11,
+      "yaw": 0.07295476273336297,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -11,
+      "yaw": 0.07295476273336297,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -11,
+      "yaw": 0.07295476273336297,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -11,
+      "yaw": 0.07295476273336297,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -11,
+      "yaw": 0.07295476273336297,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -10,
+      "yaw": 0.06632251157578452,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -10,
+      "yaw": 0.06632251157578452,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -10,
+      "yaw": 0.06632251157578452,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -10,
+      "yaw": 0.06632251157578452,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -10,
+      "yaw": 0.06632251157578452,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -9,
+      "yaw": 0.05969026041820607,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -9,
+      "yaw": 0.05969026041820607,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -9,
+      "yaw": 0.05969026041820607,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -9,
+      "yaw": 0.05969026041820607,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -9,
+      "yaw": 0.05969026041820607,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -8,
+      "yaw": 0.05305800926062762,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -8,
+      "yaw": 0.05305800926062762,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -8,
+      "yaw": 0.05305800926062762,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -8,
+      "yaw": 0.05305800926062762,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -8,
+      "yaw": 0.05305800926062762,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -7,
+      "yaw": 0.04642575810304917,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -7,
+      "yaw": 0.04642575810304917,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -7,
+      "yaw": 0.04642575810304917,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -7,
+      "yaw": 0.04642575810304917,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -7,
+      "yaw": 0.04642575810304917,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -6,
+      "yaw": 0.039793506945470715,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -6,
+      "yaw": 0.039793506945470715,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -6,
+      "yaw": 0.039793506945470715,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -6,
+      "yaw": 0.039793506945470715,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -6,
+      "yaw": 0.039793506945470715,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -5,
+      "yaw": 0.03316125578789226,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -5,
+      "yaw": 0.03316125578789226,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -5,
+      "yaw": 0.03316125578789226,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -5,
+      "yaw": 0.03316125578789226,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -5,
+      "yaw": 0.03316125578789226,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -4,
+      "yaw": 0.02652900463031381,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -4,
+      "yaw": 0.02652900463031381,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -4,
+      "yaw": 0.02652900463031381,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -4,
+      "yaw": 0.02652900463031381,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -4,
+      "yaw": 0.02652900463031381,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -3,
+      "yaw": 0.019896753472735357,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -3,
+      "yaw": 0.019896753472735357,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -3,
+      "yaw": 0.019896753472735357,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -3,
+      "yaw": 0.019896753472735357,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -3,
+      "yaw": 0.019896753472735357,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -2,
+      "yaw": 0.013264502315156905,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -2,
+      "yaw": 0.013264502315156905,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -2,
+      "yaw": 0.013264502315156905,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -2,
+      "yaw": 0.013264502315156905,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -2,
+      "yaw": 0.013264502315156905,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -1,
+      "yaw": 0.0066322511575784525,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -1,
+      "yaw": 0.0066322511575784525,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -1,
+      "yaw": 0.0066322511575784525,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -1,
+      "yaw": 0.0066322511575784525,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": -1,
+      "yaw": 0.0066322511575784525,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 0,
+      "yaw": -0.0,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 0,
+      "yaw": -0.0,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 0,
+      "yaw": -0.0,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 0,
+      "yaw": -0.0,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 0,
+      "yaw": -0.0,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 1,
+      "yaw": -0.0066322511575784525,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 1,
+      "yaw": -0.0066322511575784525,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 1,
+      "yaw": -0.0066322511575784525,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 1,
+      "yaw": -0.0066322511575784525,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 1,
+      "yaw": -0.0066322511575784525,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 2,
+      "yaw": -0.013264502315156905,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 2,
+      "yaw": -0.013264502315156905,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 2,
+      "yaw": -0.013264502315156905,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 2,
+      "yaw": -0.013264502315156905,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 2,
+      "yaw": -0.013264502315156905,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 3,
+      "yaw": -0.019896753472735357,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 3,
+      "yaw": -0.019896753472735357,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 3,
+      "yaw": -0.019896753472735357,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 3,
+      "yaw": -0.019896753472735357,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 3,
+      "yaw": -0.019896753472735357,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 4,
+      "yaw": -0.02652900463031381,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 4,
+      "yaw": -0.02652900463031381,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 4,
+      "yaw": -0.02652900463031381,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 4,
+      "yaw": -0.02652900463031381,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 4,
+      "yaw": -0.02652900463031381,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 5,
+      "yaw": -0.03316125578789226,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 5,
+      "yaw": -0.03316125578789226,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 5,
+      "yaw": -0.03316125578789226,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 5,
+      "yaw": -0.03316125578789226,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 5,
+      "yaw": -0.03316125578789226,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 6,
+      "yaw": -0.039793506945470715,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 6,
+      "yaw": -0.039793506945470715,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 6,
+      "yaw": -0.039793506945470715,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 6,
+      "yaw": -0.039793506945470715,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 6,
+      "yaw": -0.039793506945470715,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 7,
+      "yaw": -0.04642575810304917,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 7,
+      "yaw": -0.04642575810304917,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 7,
+      "yaw": -0.04642575810304917,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 7,
+      "yaw": -0.04642575810304917,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 7,
+      "yaw": -0.04642575810304917,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 8,
+      "yaw": -0.05305800926062762,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 8,
+      "yaw": -0.05305800926062762,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 8,
+      "yaw": -0.05305800926062762,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 8,
+      "yaw": -0.05305800926062762,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 8,
+      "yaw": -0.05305800926062762,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 9,
+      "yaw": -0.05969026041820607,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 9,
+      "yaw": -0.05969026041820607,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 9,
+      "yaw": -0.05969026041820607,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 9,
+      "yaw": -0.05969026041820607,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 9,
+      "yaw": -0.05969026041820607,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 10,
+      "yaw": -0.06632251157578452,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 10,
+      "yaw": -0.06632251157578452,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 10,
+      "yaw": -0.06632251157578452,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 10,
+      "yaw": -0.06632251157578452,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 10,
+      "yaw": -0.06632251157578452,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 11,
+      "yaw": -0.07295476273336297,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 11,
+      "yaw": -0.07295476273336297,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 11,
+      "yaw": -0.07295476273336297,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 11,
+      "yaw": -0.07295476273336297,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 11,
+      "yaw": -0.07295476273336297,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 12,
+      "yaw": -0.07958701389094143,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 12,
+      "yaw": -0.07958701389094143,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 12,
+      "yaw": -0.07958701389094143,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 12,
+      "yaw": -0.07958701389094143,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 12,
+      "yaw": -0.07958701389094143,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 13,
+      "yaw": -0.08621926504851989,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 13,
+      "yaw": -0.08621926504851989,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 13,
+      "yaw": -0.08621926504851989,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 13,
+      "yaw": -0.08621926504851989,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 13,
+      "yaw": -0.08621926504851989,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 14,
+      "yaw": -0.09285151620609834,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 14,
+      "yaw": -0.09285151620609834,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 14,
+      "yaw": -0.09285151620609834,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 14,
+      "yaw": -0.09285151620609834,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 14,
+      "yaw": -0.09285151620609834,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 15,
+      "yaw": -0.09948376736367677,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 15,
+      "yaw": -0.09948376736367677,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 15,
+      "yaw": -0.09948376736367677,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 15,
+      "yaw": -0.09948376736367677,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 15,
+      "yaw": -0.09948376736367677,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 16,
+      "yaw": -0.10611601852125524,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 16,
+      "yaw": -0.10611601852125524,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 16,
+      "yaw": -0.10611601852125524,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 16,
+      "yaw": -0.10611601852125524,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 16,
+      "yaw": -0.10611601852125524,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 17,
+      "yaw": -0.1127482696788337,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 17,
+      "yaw": -0.1127482696788337,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 17,
+      "yaw": -0.1127482696788337,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 17,
+      "yaw": -0.1127482696788337,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 17,
+      "yaw": -0.1127482696788337,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 18,
+      "yaw": -0.11938052083641214,
+      "roll": -0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 18,
+      "yaw": -0.11938052083641214,
+      "roll": -0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 18,
+      "yaw": -0.11938052083641214,
+      "roll": 0.0,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 18,
+      "yaw": -0.11938052083641214,
+      "roll": 0.0375,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    },
+    {
+      "steer": 18,
+      "yaw": -0.11938052083641214,
+      "roll": 0.075,
+      "collisions": {},
+      "hands": 0,
+      "visor": 0
+    }
+  ],
+  "service": [
+    {
+      "tag": "FL",
+      "travel": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.0,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.07099997675267872,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.07099997872538615,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.07099999680159647,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.07099999680159647,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.1420000125328516,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.14200001450555824,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.14199999282179604,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.14199999360319293,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.21299999583133453,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.21300006100750954,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.21299999399526537,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.21299999478093218,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.28400002701279026,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.2839999765422395,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.28399998642498897,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.28399998720638586,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.3549999565562915,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.35500002345411213,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.35499998585483306,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.35499998741250294,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.4259999936439158,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.4260000520565301,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.42599998799053074,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.42599999033045144,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.49699990482574213,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.49699997064608326,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.49699999291314956,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.49699999525551014,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.5679999471407385,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.5680000075004457,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.5679999728499779,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.5679999751941686,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.6389999836453749,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.6390000401222905,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.6389999711202518,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.6389999734430928,
+      "collisions": {}
+    },
+    {
+      "tag": "FL",
+      "travel": 0.7100000370703103,
+      "collisions": {}
+    },
+    {
+      "tag": "FR",
+      "travel": 0.7099999629580209,
+      "collisions": {}
+    },
+    {
+      "tag": "RL",
+      "travel": 0.7099999709308312,
+      "collisions": {}
+    },
+    {
+      "tag": "RR",
+      "travel": 0.7099999740461709,
+      "collisions": {}
+    }
+  ]
+}

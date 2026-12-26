@@ -1,0 +1,1000 @@
+﻿网格,区域,材质,源面数,归属,零件,中立轴心X米,Y米,Z米,局部运动轴,状态
+0,0,generics.007,1009,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,1,generics.007,851,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,2,generics.007,502,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,3,generics.007,489,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,4,generics.007,311,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,5,generics.007,304,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,6,generics.007,240,Column,Column extension,0.0,-0.042,-0.145,,保留
+0,7,generics.007,215,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,8,generics.007,215,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,9,generics.007,210,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,10,generics.007,210,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,11,generics.007,202,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,12,generics.007,178,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,13,generics.007,160,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,14,generics.007,160,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,15,generics.007,140,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,16,generics.007,138,Chassis,Plank,0.0,0.0,0.0,,保留
+0,17,generics.007,134,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,18,generics.007,128,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,19,generics.007,128,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,20,generics.007,108,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,21,generics.007,96,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,22,generics.007,96,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,23,generics.007,96,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,24,generics.007,96,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,25,generics.007,66,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,26,generics.007,66,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,27,generics.007,64,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,28,generics.007,64,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,29,generics.007,64,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,30,generics.007,60,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,31,generics.007,60,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,32,generics.007,58,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,33,generics.007,56,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,34,generics.007,56,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,35,generics.007,54,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,36,generics.007,54,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,37,generics.007,53,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,38,generics.007,53,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,39,generics.007,52,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,40,generics.007,52,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,41,generics.007,50,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,42,generics.007,50,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,43,generics.007,48,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,44,generics.007,48,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,45,generics.007,46,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,46,generics.007,44,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,47,generics.007,44,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,48,generics.007,44,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,49,generics.007,44,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,50,generics.007,43,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,51,generics.007,40,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,52,generics.007,40,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,53,generics.007,38,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,54,generics.007,38,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,55,generics.007,38,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,56,generics.007,38,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,57,generics.007,38,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,58,generics.007,38,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,59,generics.007,38,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,60,generics.007,38,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,61,generics.007,37,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,62,generics.007,36,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,63,generics.007,36,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,64,generics.007,33,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,65,generics.007,33,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,66,generics.007,32,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,67,generics.007,32,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,68,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,69,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,70,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,71,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,72,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,73,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,74,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,75,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,76,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,77,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,78,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,79,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,80,generics.007,30,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,81,generics.007,28,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,82,generics.007,28,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,83,generics.007,28,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,84,generics.007,28,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,85,generics.007,28,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,86,generics.007,26,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,87,generics.007,26,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,88,generics.007,26,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,89,generics.007,26,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,90,generics.007,24,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,91,generics.007,24,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,92,generics.007,24,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,93,generics.007,24,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,94,generics.007,24,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,95,generics.007,24,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,96,generics.007,23,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,97,generics.007,23,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,98,generics.007,23,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,99,generics.007,23,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,100,generics.007,22,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,101,generics.007,22,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,102,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,103,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,104,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,105,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,106,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,107,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,108,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,109,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,110,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,111,generics.007,22,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,112,generics.007,22,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,113,generics.007,22,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,114,generics.007,20,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,115,generics.007,20,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,116,generics.007,19,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,117,generics.007,19,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,118,generics.007,19,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,119,generics.007,19,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,120,generics.007,18,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,121,generics.007,18,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,122,generics.007,18,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,123,generics.007,18,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,124,generics.007,17,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,125,generics.007,17,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,126,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,127,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,128,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,129,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,130,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,131,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,132,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,133,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,134,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,135,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,136,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,137,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,138,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,139,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,140,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,141,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,142,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,143,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,144,generics.007,16,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,145,generics.007,16,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,146,generics.007,15,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,147,generics.007,15,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,148,generics.007,15,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,149,generics.007,14,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,150,generics.007,14,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,151,generics.007,14,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,152,generics.007,14,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,153,generics.007,14,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,154,generics.007,14,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,155,generics.007,13,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,156,generics.007,13,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,157,generics.007,12,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,158,generics.007,12,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,159,generics.007,12,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,160,generics.007,12,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,161,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,162,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,163,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,164,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,165,generics.007,11,Column,Column extension,0.0,-0.042,-0.145,,保留
+0,166,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,167,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,168,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,169,generics.007,11,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,170,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,171,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,172,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,173,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,174,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,175,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,176,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,177,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,178,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,179,generics.007,10,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,180,generics.007,9,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,181,generics.007,9,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,182,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,183,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,184,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,185,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,186,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,187,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,188,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,189,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,190,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,191,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,192,generics.007,8,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,193,generics.007,8,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,194,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,195,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,196,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,197,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,198,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,199,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,200,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,201,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,202,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,203,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,204,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,205,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,206,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,207,generics.007,6,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,208,generics.007,5,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,209,generics.007,5,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,210,generics.007,5,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,211,generics.007,5,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,212,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,213,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,214,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,215,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,216,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,217,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,218,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,219,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,220,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,221,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,222,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,223,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,224,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,225,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,226,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,227,generics.007,4,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,228,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,229,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,230,generics.007,2,Chassis,Tub hardware,0.0,0.0,0.0,,保留
+0,231,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,232,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,233,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,234,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,235,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+0,236,generics.007,2,Chassis,Powertrain and inserts,0.0,0.0,0.0,,保留
+1,0,mercedes_decals.005,683,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,1,mercedes_decals.005,683,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,2,mercedes_decals.005,352,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,3,mercedes_decals.005,264,RearFlap,Rear flap print,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+1,4,mercedes_decals.005,228,RearFlap,Rear flap print,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+1,5,mercedes_decals.005,228,RearFlap,Rear flap print,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+1,6,mercedes_decals.005,208,RearFlap,Rear flap print,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+1,7,mercedes_decals.005,176,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,8,mercedes_decals.005,176,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,9,mercedes_decals.005,176,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,10,mercedes_decals.005,164,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,11,mercedes_decals.005,158,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,12,mercedes_decals.005,158,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,13,mercedes_decals.005,120,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,14,mercedes_decals.005,120,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,15,mercedes_decals.005,118,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,16,mercedes_decals.005,118,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,17,mercedes_decals.005,115,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,18,mercedes_decals.005,115,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,19,mercedes_decals.005,107,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,20,mercedes_decals.005,107,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,21,mercedes_decals.005,105,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,22,mercedes_decals.005,105,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,23,mercedes_decals.005,95,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,24,mercedes_decals.005,91,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,25,mercedes_decals.005,91,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,26,mercedes_decals.005,85,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,27,mercedes_decals.005,85,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,28,mercedes_decals.005,85,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,29,mercedes_decals.005,85,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,30,mercedes_decals.005,84,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,31,mercedes_decals.005,84,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,32,mercedes_decals.005,80,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,33,mercedes_decals.005,78,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,34,mercedes_decals.005,78,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,35,mercedes_decals.005,74,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,36,mercedes_decals.005,74,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,37,mercedes_decals.005,73,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,38,mercedes_decals.005,72,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,39,mercedes_decals.005,69,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,40,mercedes_decals.005,63,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,41,mercedes_decals.005,63,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,42,mercedes_decals.005,60,FrontFlapL,Front flap print,-0.31280971,0.2618075,-2.45271349,"[0.9222949825238086, -0.1319871789914687, -0.36325108367805536]",保留
+1,43,mercedes_decals.005,60,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,44,mercedes_decals.005,60,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,45,mercedes_decals.005,60,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,46,mercedes_decals.005,60,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,47,mercedes_decals.005,60,FrontFlapR,Front flap print,0.31280962,0.2618075,-2.45271349,"[0.9222950007432928, 0.13198716414344652, 0.3632510428137822]",保留
+1,48,mercedes_decals.005,56,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,49,mercedes_decals.005,56,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,50,mercedes_decals.005,50,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,51,mercedes_decals.005,48,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,52,mercedes_decals.005,30,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,53,mercedes_decals.005,30,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,54,mercedes_decals.005,29,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,55,mercedes_decals.005,29,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,56,mercedes_decals.005,28,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,57,mercedes_decals.005,28,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,58,mercedes_decals.005,19,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,59,mercedes_decals.005,19,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,60,mercedes_decals.005,17,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,61,mercedes_decals.005,17,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,62,mercedes_decals.005,17,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,63,mercedes_decals.005,17,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,64,mercedes_decals.005,17,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,65,mercedes_decals.005,17,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,66,mercedes_decals.005,16,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,67,mercedes_decals.005,16,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,68,mercedes_decals.005,12,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,69,mercedes_decals.005,12,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,70,mercedes_decals.005,10,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,71,mercedes_decals.005,8,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,72,mercedes_decals.005,8,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,73,mercedes_decals.005,4,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+1,74,mercedes_decals.005,2,Chassis,Sponsor film,0.0,0.0,0.0,,保留
+2,0,mercedes_carbon3.007,29979,Chassis,Underfloor and diffuser,0.0,0.0,0.0,,保留
+2,1,mercedes_carbon3.007,2177,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,2,mercedes_carbon3.007,2177,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,3,mercedes_carbon3.007,1767,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+2,4,mercedes_carbon3.007,1767,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+2,5,mercedes_carbon3.007,978,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,6,mercedes_carbon3.007,978,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,7,mercedes_carbon3.007,804,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,8,mercedes_carbon3.007,804,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,9,mercedes_carbon3.007,729,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,10,mercedes_carbon3.007,729,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,11,mercedes_carbon3.007,700,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,12,mercedes_carbon3.007,700,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,13,mercedes_carbon3.007,678,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,14,mercedes_carbon3.007,678,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,15,mercedes_carbon3.007,646,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,16,mercedes_carbon3.007,646,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,17,mercedes_carbon3.007,464,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,18,mercedes_carbon3.007,457,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,19,mercedes_carbon3.007,457,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,20,mercedes_carbon3.007,457,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,21,mercedes_carbon3.007,457,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,22,mercedes_carbon3.007,455,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,23,mercedes_carbon3.007,455,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,24,mercedes_carbon3.007,453,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,25,mercedes_carbon3.007,453,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,26,mercedes_carbon3.007,453,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,27,mercedes_carbon3.007,453,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,28,mercedes_carbon3.007,392,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,29,mercedes_carbon3.007,392,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,30,mercedes_carbon3.007,351,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,31,mercedes_carbon3.007,351,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,32,mercedes_carbon3.007,334,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,33,mercedes_carbon3.007,334,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,34,mercedes_carbon3.007,325,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,35,mercedes_carbon3.007,325,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,36,mercedes_carbon3.007,323,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,37,mercedes_carbon3.007,323,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,38,mercedes_carbon3.007,318,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,39,mercedes_carbon3.007,318,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,40,mercedes_carbon3.007,221,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,41,mercedes_carbon3.007,221,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,42,mercedes_carbon3.007,218,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,43,mercedes_carbon3.007,218,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,44,mercedes_carbon3.007,199,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,45,mercedes_carbon3.007,199,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,46,mercedes_carbon3.007,180,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+2,47,mercedes_carbon3.007,180,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+2,48,mercedes_carbon3.007,162,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,49,mercedes_carbon3.007,162,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,50,mercedes_carbon3.007,126,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,51,mercedes_carbon3.007,126,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,52,mercedes_carbon3.007,117,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+2,53,mercedes_carbon3.007,117,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+2,54,mercedes_carbon3.007,115,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+2,55,mercedes_carbon3.007,115,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+2,56,mercedes_carbon3.007,109,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+2,57,mercedes_carbon3.007,109,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+2,58,mercedes_carbon3.007,100,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+2,59,mercedes_carbon3.007,100,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+2,60,mercedes_carbon3.007,96,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+2,61,mercedes_carbon3.007,96,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+2,62,mercedes_carbon3.007,94,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,63,mercedes_carbon3.007,94,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,64,mercedes_carbon3.007,90,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,65,mercedes_carbon3.007,90,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,66,mercedes_carbon3.007,90,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,67,mercedes_carbon3.007,90,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,68,mercedes_carbon3.007,84,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+2,69,mercedes_carbon3.007,84,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+2,70,mercedes_carbon3.007,48,Chassis,Composite trim,0.0,0.0,0.0,,保留
+2,71,mercedes_carbon3.007,40,Chassis,Composite trim,0.0,0.0,0.0,,保留
+3,0,mercedes_detail.007,804,Chassis,Exhaust,0.0,0.0,0.0,,保留
+3,1,mercedes_detail.007,438,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,2,mercedes_detail.007,328,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,3,mercedes_detail.007,324,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,4,mercedes_detail.007,276,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,5,mercedes_detail.007,276,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,6,mercedes_detail.007,238,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,7,mercedes_detail.007,238,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,8,mercedes_detail.007,235,FrontFlapL,Front flap L,-0.31280971,0.2618075,-2.45271349,"[0.9222949825238086, -0.1319871789914687, -0.36325108367805536]",保留
+3,9,mercedes_detail.007,235,FrontFlapR,Front flap R,0.31280962,0.2618075,-2.45271349,"[0.9222950007432928, 0.13198716414344652, 0.3632510428137822]",保留
+3,10,mercedes_detail.007,218,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,11,mercedes_detail.007,218,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,12,mercedes_detail.007,201,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,13,mercedes_detail.007,201,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,14,mercedes_detail.007,196,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,15,mercedes_detail.007,196,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,16,mercedes_detail.007,176,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,17,mercedes_detail.007,170,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,18,mercedes_detail.007,170,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,19,mercedes_detail.007,168,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,20,mercedes_detail.007,156,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,21,mercedes_detail.007,156,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,22,mercedes_detail.007,152,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,23,mercedes_detail.007,152,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,24,mercedes_detail.007,152,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,25,mercedes_detail.007,120,AeroLink,Rear actuator fork,0.0,0.97399998,2.15199995,X,保留
+3,26,mercedes_detail.007,120,AeroLink,Rear actuator fork,0.0,0.97399998,2.15199995,X,保留
+3,27,mercedes_detail.007,106,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,28,mercedes_detail.007,104,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,29,mercedes_detail.007,104,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,30,mercedes_detail.007,104,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,31,mercedes_detail.007,104,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,32,mercedes_detail.007,104,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,33,mercedes_detail.007,104,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,34,mercedes_detail.007,94,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,35,mercedes_detail.007,94,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,36,mercedes_detail.007,92,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,37,mercedes_detail.007,88,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,38,mercedes_detail.007,86,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,39,mercedes_detail.007,86,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,40,mercedes_detail.007,86,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,41,mercedes_detail.007,86,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,42,mercedes_detail.007,74,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,43,mercedes_detail.007,74,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,44,mercedes_detail.007,64,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,45,mercedes_detail.007,64,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,46,mercedes_detail.007,64,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,47,mercedes_detail.007,64,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,48,mercedes_detail.007,56,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,49,mercedes_detail.007,53,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,50,mercedes_detail.007,53,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,51,mercedes_detail.007,48,CarrierFL,Valve witness,-0.77884942,0.35687202,-1.61531591,X,保留
+3,52,mercedes_detail.007,48,CarrierRL,Valve witness,-0.73657596,0.354,1.78491366,X,保留
+3,53,mercedes_detail.007,48,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,54,mercedes_detail.007,48,CarrierRR,Valve witness,0.73657596,0.354,1.78491366,X,保留
+3,55,mercedes_detail.007,48,CarrierFR,Valve witness,0.77884942,0.35687202,-1.61531591,X,保留
+3,56,mercedes_detail.007,47,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,57,mercedes_detail.007,47,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,58,mercedes_detail.007,47,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,59,mercedes_detail.007,47,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,60,mercedes_detail.007,46,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,61,mercedes_detail.007,46,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,62,mercedes_detail.007,44,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,63,mercedes_detail.007,44,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,64,mercedes_detail.007,44,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,65,mercedes_detail.007,44,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,66,mercedes_detail.007,41,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,67,mercedes_detail.007,41,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,68,mercedes_detail.007,41,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,69,mercedes_detail.007,41,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,70,mercedes_detail.007,39,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,71,mercedes_detail.007,39,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,72,mercedes_detail.007,39,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,73,mercedes_detail.007,39,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,74,mercedes_detail.007,39,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,75,mercedes_detail.007,39,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,76,mercedes_detail.007,36,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,77,mercedes_detail.007,36,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,78,mercedes_detail.007,32,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,79,mercedes_detail.007,31,FrontFlapL,Front flap L,-0.31280971,0.2618075,-2.45271349,"[0.9222949825238086, -0.1319871789914687, -0.36325108367805536]",保留
+3,80,mercedes_detail.007,31,FrontFlapR,Front flap R,0.31280962,0.2618075,-2.45271349,"[0.9222950007432928, 0.13198716414344652, 0.3632510428137822]",保留
+3,81,mercedes_detail.007,29,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,82,mercedes_detail.007,26,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,83,mercedes_detail.007,26,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,84,mercedes_detail.007,26,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,85,mercedes_detail.007,26,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,86,mercedes_detail.007,26,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,87,mercedes_detail.007,24,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+3,88,mercedes_detail.007,21,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,89,mercedes_detail.007,21,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,90,mercedes_detail.007,20,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,91,mercedes_detail.007,20,FrontFlapL,Front flap L,-0.31280971,0.2618075,-2.45271349,"[0.9222949825238086, -0.1319871789914687, -0.36325108367805536]",保留
+3,92,mercedes_detail.007,20,FrontFlapR,Front flap R,0.31280962,0.2618075,-2.45271349,"[0.9222950007432928, 0.13198716414344652, 0.3632510428137822]",保留
+3,93,mercedes_detail.007,20,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,94,mercedes_detail.007,18,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,95,mercedes_detail.007,18,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,96,mercedes_detail.007,18,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,97,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,98,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,99,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,100,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,101,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,102,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,103,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,104,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,105,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,106,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,107,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,108,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,109,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,110,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,111,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,112,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,113,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,114,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,115,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,116,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,117,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,118,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,119,mercedes_detail.007,16,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,120,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,121,mercedes_detail.007,16,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,122,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,123,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,124,mercedes_detail.007,16,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,125,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,126,mercedes_detail.007,16,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,127,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,128,mercedes_detail.007,16,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,129,mercedes_detail.007,16,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,130,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,131,mercedes_detail.007,16,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+3,132,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,133,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,134,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,135,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,136,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,137,mercedes_detail.007,16,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,138,mercedes_detail.007,16,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,139,mercedes_detail.007,16,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,140,mercedes_detail.007,16,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,141,mercedes_detail.007,16,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,142,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,143,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,144,mercedes_detail.007,16,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,145,mercedes_detail.007,16,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+3,146,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,147,mercedes_detail.007,16,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,148,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,149,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,150,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,151,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,152,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,153,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,154,mercedes_detail.007,16,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,155,mercedes_detail.007,16,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,156,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,157,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,158,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,159,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,160,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,161,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,162,mercedes_detail.007,16,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,163,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,164,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,165,mercedes_detail.007,16,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,166,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,167,mercedes_detail.007,16,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+3,168,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,169,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,170,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,171,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,172,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,173,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,174,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,175,mercedes_detail.007,16,Chassis,Mounts and inserts,0.0,0.0,0.0,,保留
+3,176,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,177,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,178,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,179,mercedes_detail.007,16,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,180,mercedes_detail.007,16,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,181,mercedes_detail.007,16,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,182,mercedes_detail.007,16,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,183,mercedes_detail.007,16,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,184,mercedes_detail.007,16,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,185,mercedes_detail.007,16,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+3,186,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,187,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,188,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,189,mercedes_detail.007,16,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,190,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,191,mercedes_detail.007,16,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,192,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,193,mercedes_detail.007,16,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,194,mercedes_detail.007,16,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,195,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,196,mercedes_detail.007,16,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,197,mercedes_detail.007,16,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,198,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,199,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,200,mercedes_detail.007,16,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,201,mercedes_detail.007,16,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+3,202,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,203,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,204,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,205,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,206,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,207,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,208,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,209,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,210,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,211,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,212,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,213,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,214,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,215,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,216,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,217,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,218,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,219,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,220,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,221,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,222,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,223,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,224,mercedes_detail.007,16,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,225,mercedes_detail.007,12,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+3,226,mercedes_detail.007,12,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,227,mercedes_detail.007,2,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+3,228,mercedes_detail.007,2,Chassis,Panel fixing,0.0,0.0,0.0,,保留
+4,0,mercedes_carbon1.007,10812,Chassis,Front wing and fairing,0.0,0.0,0.0,,保留
+4,1,mercedes_carbon1.007,3476,KingRL,Brake shroud RL,-0.73657596,0.354,1.78491366,Y,保留
+4,2,mercedes_carbon1.007,3474,KingRR,Brake shroud RR,0.73657596,0.354,1.78491366,Y,保留
+4,3,mercedes_carbon1.007,3302,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+4,4,mercedes_carbon1.007,3302,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+4,5,mercedes_carbon1.007,2098,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,6,mercedes_carbon1.007,1978,Chassis,Mirror housing L,0.0,0.0,0.0,,保留
+4,7,mercedes_carbon1.007,1978,Chassis,Mirror housing R,0.0,0.0,0.0,,保留
+4,8,mercedes_carbon1.007,816,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,9,mercedes_carbon1.007,794,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+4,10,mercedes_carbon1.007,794,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,11,mercedes_carbon1.007,790,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+4,12,mercedes_carbon1.007,790,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+4,13,mercedes_carbon1.007,524,FrontFlapL,Front flap L,-0.31280971,0.2618075,-2.45271349,"[0.9222949825238086, -0.1319871789914687, -0.36325108367805536]",保留
+4,14,mercedes_carbon1.007,524,FrontFlapR,Front flap R,0.31280962,0.2618075,-2.45271349,"[0.9222950007432928, 0.13198716414344652, 0.3632510428137822]",保留
+4,15,mercedes_carbon1.007,476,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+4,16,mercedes_carbon1.007,474,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,17,mercedes_carbon1.007,474,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,18,mercedes_carbon1.007,430,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,19,mercedes_carbon1.007,430,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,20,mercedes_carbon1.007,424,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,21,mercedes_carbon1.007,400,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,22,mercedes_carbon1.007,400,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,23,mercedes_carbon1.007,382,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,24,mercedes_carbon1.007,370,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,25,mercedes_carbon1.007,340,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,26,mercedes_carbon1.007,321,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,27,mercedes_carbon1.007,303,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+4,28,mercedes_carbon1.007,303,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+4,29,mercedes_carbon1.007,284,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,30,mercedes_carbon1.007,284,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,31,mercedes_carbon1.007,252,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+4,32,mercedes_carbon1.007,252,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,33,mercedes_carbon1.007,247,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,34,mercedes_carbon1.007,247,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,35,mercedes_carbon1.007,238,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+4,36,mercedes_carbon1.007,224,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,37,mercedes_carbon1.007,213,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,38,mercedes_carbon1.007,213,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,39,mercedes_carbon1.007,213,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,40,mercedes_carbon1.007,213,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,41,mercedes_carbon1.007,213,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,42,mercedes_carbon1.007,213,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,43,mercedes_carbon1.007,211,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,44,mercedes_carbon1.007,211,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+4,45,mercedes_carbon1.007,211,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,46,mercedes_carbon1.007,211,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,47,mercedes_carbon1.007,208,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,48,mercedes_carbon1.007,208,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,49,mercedes_carbon1.007,197,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,50,mercedes_carbon1.007,197,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,51,mercedes_carbon1.007,196,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,52,mercedes_carbon1.007,196,Chassis,Rear wing and stays,0.0,0.0,0.0,,保留
+4,53,mercedes_carbon1.007,156,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,54,mercedes_carbon1.007,154,Chassis,Front mainplane and stays,0.0,0.0,0.0,,保留
+4,55,mercedes_carbon1.007,142,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,56,mercedes_carbon1.007,142,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,57,mercedes_carbon1.007,140,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,58,mercedes_carbon1.007,111,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+4,59,mercedes_carbon1.007,111,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+4,60,mercedes_carbon1.007,72,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,61,mercedes_carbon1.007,70,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,62,mercedes_carbon1.007,70,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,63,mercedes_carbon1.007,67,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+4,64,mercedes_carbon1.007,67,KingFL,Brake shroud FL,-0.77884942,0.35687202,-1.61531591,Y,保留
+4,65,mercedes_carbon1.007,67,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+4,66,mercedes_carbon1.007,67,KingFR,Brake shroud FR,0.77884942,0.35687202,-1.61531591,Y,保留
+4,67,mercedes_carbon1.007,58,Chassis,Composite trim,0.0,0.0,0.0,,保留
+4,68,mercedes_carbon1.007,57,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+4,69,mercedes_carbon1.007,57,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,70,mercedes_carbon1.007,45,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,71,mercedes_carbon1.007,45,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,72,mercedes_carbon1.007,42,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+4,73,mercedes_carbon1.007,42,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,74,mercedes_carbon1.007,41,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,75,mercedes_carbon1.007,41,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,76,mercedes_carbon1.007,41,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,77,mercedes_carbon1.007,41,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,78,mercedes_carbon1.007,39,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,79,mercedes_carbon1.007,39,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,80,mercedes_carbon1.007,39,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,81,mercedes_carbon1.007,39,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+4,82,mercedes_carbon1.007,39,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,83,mercedes_carbon1.007,39,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,84,mercedes_carbon1.007,39,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,85,mercedes_carbon1.007,39,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+4,86,mercedes_carbon1.007,10,Chassis,Suspension FL,0.0,0.0,0.0,,保留
+4,87,mercedes_carbon1.007,10,Chassis,Suspension RL,0.0,0.0,0.0,,保留
+4,88,mercedes_carbon1.007,10,Chassis,Suspension RR,0.0,0.0,0.0,,保留
+4,89,mercedes_carbon1.007,10,Chassis,Suspension FR,0.0,0.0,0.0,,保留
+5,0,rear_light_2.007,378,Chassis,Centre lamp,0.0,0.0,0.0,,保留
+5,1,rear_light_2.007,156,Chassis,Mirror LED L,0.0,0.0,0.0,,保留
+5,2,rear_light_2.007,156,Chassis,Mirror LED R,0.0,0.0,0.0,,保留
+5,3,rear_light_2.007,82,Chassis,Rear strip L,0.0,0.0,0.0,,保留
+5,4,rear_light_2.007,82,Chassis,Rear strip R,0.0,0.0,0.0,,保留
+5,5,rear_light_2.007,2,Chassis,Mirror LED L,0.0,0.0,0.0,,保留
+5,6,rear_light_2.007,2,Chassis,Mirror LED R,0.0,0.0,0.0,,保留
+6,0,mercedes_number_63.005,128,Chassis,Race number 63,0.0,0.0,0.0,,保留
+6,1,mercedes_number_63.005,70,Chassis,Race number 63,0.0,0.0,0.0,,保留
+6,2,mercedes_number_63.005,40,Chassis,Race number 63,0.0,0.0,0.0,,保留
+6,3,mercedes_number_63.005,4,Chassis,Race number 63,0.0,0.0,0.0,,保留
+6,4,mercedes_number_63.005,4,Chassis,Race number 63,0.0,0.0,0.0,,保留
+7,0,mercedes_mirror_left.005,48,Chassis,Mirror L,0.0,0.0,0.0,,保留
+8,0,mercedes_paint.007,19500,Chassis,Nose and monocoque,0.0,0.0,0.0,,保留
+8,1,mercedes_paint.007,5144,Chassis,Engine cover,0.0,0.0,0.0,,保留
+8,2,mercedes_paint.007,1726,Chassis,T camera,0.0,0.0,0.0,,保留
+8,3,mercedes_paint.007,1392,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+8,4,mercedes_paint.007,1174,Chassis,Rear mainplane,0.0,0.0,0.0,,保留
+8,5,mercedes_paint.007,958,RearFlap,Rear flap,0.0,0.90600002,2.32599998,"[1, 0, 0]",保留
+8,6,mercedes_paint.007,456,Chassis,Endplate L,0.0,0.0,0.0,,保留
+8,7,mercedes_paint.007,456,Chassis,Endplate R,0.0,0.0,0.0,,保留
+8,8,mercedes_paint.007,295,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,9,mercedes_paint.007,295,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,10,mercedes_paint.007,261,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,11,mercedes_paint.007,104,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,12,mercedes_paint.007,104,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,13,mercedes_paint.007,84,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,14,mercedes_paint.007,84,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,15,mercedes_paint.007,32,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,16,mercedes_paint.007,32,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,17,mercedes_paint.007,31,FrontFlapL,Front flap L,-0.31280971,0.2618075,-2.45271349,"[0.9222949825238086, -0.1319871789914687, -0.36325108367805536]",保留
+8,18,mercedes_paint.007,31,FrontFlapR,Front flap R,0.31280962,0.2618075,-2.45271349,"[0.9222950007432928, 0.13198716414344652, 0.3632510428137822]",保留
+8,19,mercedes_paint.007,24,Chassis,Painted trim,0.0,0.0,0.0,,保留
+8,20,mercedes_paint.007,24,Chassis,Painted trim,0.0,0.0,0.0,,保留
+9,0,mercedes_paint2.007,5824,Chassis,Halo fairing,0.0,0.0,0.0,,保留
+9,1,mercedes_paint2.007,650,Chassis,Halo fairing,0.0,0.0,0.0,,保留
+9,2,mercedes_paint2.007,524,Chassis,Halo fairing,0.0,0.0,0.0,,保留
+10,0,mercedes_mirror_right.005,48,Chassis,Mirror R,0.0,0.0,0.0,,保留
+11,0,mercedes_wheel_hub.007,4914,CarrierFL,Forged rim,-0.77884942,0.35687202,-1.61531591,X,保留
+11,1,mercedes_wheel_hub.007,4914,CarrierFR,Forged rim,0.77884942,0.35687202,-1.61531591,X,保留
+11,2,mercedes_wheel_hub.007,3640,CarrierRL,Forged rim,-0.73657596,0.354,1.78491366,X,保留
+11,3,mercedes_wheel_hub.007,3640,CarrierRR,Forged rim,0.73657596,0.354,1.78491366,X,保留
+11,4,mercedes_wheel_hub.007,1334,CarrierFL,Dish and inserts,-0.77884942,0.35687202,-1.61531591,X,保留
+11,5,mercedes_wheel_hub.007,1334,CarrierFR,Dish and inserts,0.77884942,0.35687202,-1.61531591,X,保留
+11,6,mercedes_wheel_hub.007,1321,CarrierRL,Dish and inserts,-0.73657596,0.354,1.78491366,X,保留
+11,7,mercedes_wheel_hub.007,1321,CarrierRR,Dish and inserts,0.73657596,0.354,1.78491366,X,保留
+11,8,mercedes_wheel_hub.007,754,CarrierFL,Rebuilt centre lock and valve,-0.77884942,0.35687202,-1.61531591,X,重建
+11,9,mercedes_wheel_hub.007,754,CarrierRL,Rebuilt centre lock and valve,-0.73657596,0.354,1.78491366,X,重建
+11,10,mercedes_wheel_hub.007,754,CarrierRR,Rebuilt centre lock and valve,0.73657596,0.354,1.78491366,X,重建
+11,11,mercedes_wheel_hub.007,754,CarrierFR,Rebuilt centre lock and valve,0.77884942,0.35687202,-1.61531591,X,重建
+11,12,mercedes_wheel_hub.007,216,CarrierFL,Rebuilt centre lock and valve,-0.77884942,0.35687202,-1.61531591,X,重建
+11,13,mercedes_wheel_hub.007,216,CarrierRL,Rebuilt centre lock and valve,-0.73657596,0.354,1.78491366,X,重建
+11,14,mercedes_wheel_hub.007,216,CarrierRR,Rebuilt centre lock and valve,0.73657596,0.354,1.78491366,X,重建
+11,15,mercedes_wheel_hub.007,216,CarrierFR,Rebuilt centre lock and valve,0.77884942,0.35687202,-1.61531591,X,重建
+11,16,mercedes_wheel_hub.007,50,CarrierFL,Dish and inserts,-0.77884942,0.35687202,-1.61531591,X,保留
+11,17,mercedes_wheel_hub.007,50,CarrierFL,Dish and inserts,-0.77884942,0.35687202,-1.61531591,X,保留
+11,18,mercedes_wheel_hub.007,50,CarrierRL,Dish and inserts,-0.73657596,0.354,1.78491366,X,保留
+11,19,mercedes_wheel_hub.007,50,CarrierRL,Dish and inserts,-0.73657596,0.354,1.78491366,X,保留
+11,20,mercedes_wheel_hub.007,50,CarrierRL,Dish and inserts,-0.73657596,0.354,1.78491366,X,保留
+11,21,mercedes_wheel_hub.007,50,CarrierRL,Dish and inserts,-0.73657596,0.354,1.78491366,X,保留
+11,22,mercedes_wheel_hub.007,50,CarrierFL,Dish and inserts,-0.77884942,0.35687202,-1.61531591,X,保留
+11,23,mercedes_wheel_hub.007,50,CarrierFL,Dish and inserts,-0.77884942,0.35687202,-1.61531591,X,保留
+11,24,mercedes_wheel_hub.007,50,CarrierFR,Dish and inserts,0.77884942,0.35687202,-1.61531591,X,保留
+11,25,mercedes_wheel_hub.007,50,CarrierFR,Dish and inserts,0.77884942,0.35687202,-1.61531591,X,保留
+11,26,mercedes_wheel_hub.007,50,CarrierFR,Dish and inserts,0.77884942,0.35687202,-1.61531591,X,保留
+11,27,mercedes_wheel_hub.007,50,CarrierRR,Dish and inserts,0.73657596,0.354,1.78491366,X,保留
+11,28,mercedes_wheel_hub.007,50,CarrierRR,Dish and inserts,0.73657596,0.354,1.78491366,X,保留
+11,29,mercedes_wheel_hub.007,50,CarrierRR,Dish and inserts,0.73657596,0.354,1.78491366,X,保留
+11,30,mercedes_wheel_hub.007,50,CarrierRR,Dish and inserts,0.73657596,0.354,1.78491366,X,保留
+11,31,mercedes_wheel_hub.007,50,CarrierFR,Dish and inserts,0.77884942,0.35687202,-1.61531591,X,保留
+11,32,mercedes_wheel_hub.007,36,CarrierFL,Rebuilt centre lock and valve,-0.77884942,0.35687202,-1.61531591,X,重建
+11,33,mercedes_wheel_hub.007,36,CarrierRL,Rebuilt centre lock and valve,-0.73657596,0.354,1.78491366,X,重建
+11,34,mercedes_wheel_hub.007,36,CarrierRR,Rebuilt centre lock and valve,0.73657596,0.354,1.78491366,X,重建
+11,35,mercedes_wheel_hub.007,36,CarrierFR,Rebuilt centre lock and valve,0.77884942,0.35687202,-1.61531591,X,重建
+12,0,discs.007,10,SpinFL,Rebuilt rotor,-0.77884942,0.35687202,-1.61531591,X,重建
+12,1,discs.007,10,SpinRL,Rebuilt rotor,-0.73657596,0.354,1.78491366,X,重建
+12,2,discs.007,10,SpinRR,Rebuilt rotor,0.73657596,0.354,1.78491366,X,重建
+12,3,discs.007,10,SpinFR,Rebuilt rotor,0.77884942,0.35687202,-1.61531591,X,重建
+13,0,sidewall.007,665,CarrierFL,Rebuilt sidewall,-0.77884942,0.35687202,-1.61531591,X,重建
+13,1,sidewall.007,665,CarrierRL,Rebuilt sidewall,-0.73657596,0.354,1.78491366,X,重建
+13,2,sidewall.007,665,CarrierFL,Rebuilt sidewall,-0.77884942,0.35687202,-1.61531591,X,重建
+13,3,sidewall.007,665,CarrierRL,Rebuilt sidewall,-0.73657596,0.354,1.78491366,X,重建
+13,4,sidewall.007,665,CarrierFR,Rebuilt sidewall,0.77884942,0.35687202,-1.61531591,X,重建
+13,5,sidewall.007,665,CarrierFR,Rebuilt sidewall,0.77884942,0.35687202,-1.61531591,X,重建
+14,0,tread_medium.007,4760,CarrierRR,Rebuilt slick and sidewalls,0.73657596,0.354,1.78491366,X,重建
+14,1,tread_medium.007,3430,CarrierFL,Rebuilt slick and sidewalls,-0.77884942,0.35687202,-1.61531591,X,重建
+14,2,tread_medium.007,3430,CarrierRL,Rebuilt slick and sidewalls,-0.73657596,0.354,1.78491366,X,重建
+14,3,tread_medium.007,3430,CarrierFR,Rebuilt slick and sidewalls,0.77884942,0.35687202,-1.61531591,X,重建
+15,0,chrome.004,718,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,1,chrome.004,514,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,2,chrome.004,436,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,3,chrome.004,344,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,4,chrome.004,336,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,5,chrome.004,272,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,6,chrome.004,246,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,7,chrome.004,246,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,8,chrome.004,244,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,9,chrome.004,216,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,10,chrome.004,216,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,11,chrome.004,168,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,12,chrome.004,168,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,13,chrome.004,164,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+15,14,chrome.004,164,Chassis,Belt hardware,0.0,0.0,0.0,,保留
+16,0,gp21_cinture.004,2264,Chassis,Harness,0.0,0.0,0.0,,保留
+16,1,gp21_cinture.004,2264,Chassis,Harness,0.0,0.0,0.0,,保留
+16,2,gp21_cinture.004,1172,Chassis,Harness,0.0,0.0,0.0,,保留
+16,3,gp21_cinture.004,1172,Chassis,Harness,0.0,0.0,0.0,,保留
+16,4,gp21_cinture.004,896,Chassis,Harness,0.0,0.0,0.0,,保留
+16,5,gp21_cinture.004,896,Chassis,Harness,0.0,0.0,0.0,,保留
+16,6,gp21_cinture.004,860,Chassis,Harness,0.0,0.0,0.0,,保留
+16,7,gp21_cinture.004,860,Chassis,Harness,0.0,0.0,0.0,,保留
+16,8,gp21_cinture.004,712,Chassis,Harness,0.0,0.0,0.0,,保留
+16,9,gp21_cinture.004,712,Chassis,Harness,0.0,0.0,0.0,,保留
+16,10,gp21_cinture.004,224,Chassis,Harness,0.0,0.0,0.0,,保留
+16,11,gp21_cinture.004,156,Chassis,Harness,0.0,0.0,0.0,,保留
+16,12,gp21_cinture.004,156,Chassis,Harness,0.0,0.0,0.0,,保留
+16,13,gp21_cinture.004,108,Chassis,Harness,0.0,0.0,0.0,,保留
+16,14,gp21_cinture.004,108,Chassis,Harness,0.0,0.0,0.0,,保留
+16,15,gp21_cinture.004,100,Chassis,Harness,0.0,0.0,0.0,,保留
+16,16,gp21_cinture.004,100,Chassis,Harness,0.0,0.0,0.0,,保留
+17,0,mercedes_colordriver.005,264,Chassis,Camera identifier,0.0,0.0,0.0,,保留
+17,1,mercedes_colordriver.005,29,Chassis,Camera identifier,0.0,0.0,0.0,,保留
+17,2,mercedes_colordriver.005,28,Chassis,Camera identifier,0.0,0.0,0.0,,保留
+18,0,mercedes_carbon2.005,909,Chassis,Bulkhead laminate,0.0,0.0,0.0,,保留
+18,1,mercedes_carbon2.005,903,Chassis,Bulkhead laminate,0.0,0.0,0.0,,保留
+18,2,mercedes_carbon2.005,135,Chassis,Tub laminate,0.0,0.0,0.0,,保留
+18,3,mercedes_carbon2.005,134,Chassis,Tub laminate,0.0,0.0,0.0,,保留
+19,0,mercedes_sw.005,2620,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,1,mercedes_sw.005,2225,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,2,mercedes_sw.005,908,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,3,mercedes_sw.005,393,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,4,mercedes_sw.005,387,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,5,mercedes_sw.005,387,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,6,mercedes_sw.005,387,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,7,mercedes_sw.005,364,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,8,mercedes_sw.005,186,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,9,mercedes_sw.005,186,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,10,mercedes_sw.005,179,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,11,mercedes_sw.005,145,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,12,mercedes_sw.005,144,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,13,mercedes_sw.005,144,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,14,mercedes_sw.005,144,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,15,mercedes_sw.005,140,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,16,mercedes_sw.005,124,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,17,mercedes_sw.005,124,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,18,mercedes_sw.005,120,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,19,mercedes_sw.005,120,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,20,mercedes_sw.005,104,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,21,mercedes_sw.005,102,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,22,mercedes_sw.005,92,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,23,mercedes_sw.005,92,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,24,mercedes_sw.005,92,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,25,mercedes_sw.005,88,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,26,mercedes_sw.005,86,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,27,mercedes_sw.005,86,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,28,mercedes_sw.005,72,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,29,mercedes_sw.005,72,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,30,mercedes_sw.005,72,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,31,mercedes_sw.005,72,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,32,mercedes_sw.005,72,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,33,mercedes_sw.005,72,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,34,mercedes_sw.005,58,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,35,mercedes_sw.005,58,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,36,mercedes_sw.005,58,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,37,mercedes_sw.005,58,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,38,mercedes_sw.005,58,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,39,mercedes_sw.005,58,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,40,mercedes_sw.005,48,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,41,mercedes_sw.005,48,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,42,mercedes_sw.005,34,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,43,mercedes_sw.005,34,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,44,mercedes_sw.005,34,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,45,mercedes_sw.005,28,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,46,mercedes_sw.005,25,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,47,mercedes_sw.005,24,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,48,mercedes_sw.005,24,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,49,mercedes_sw.005,24,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,50,mercedes_sw.005,24,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,51,mercedes_sw.005,24,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,52,mercedes_sw.005,18,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,53,mercedes_sw.005,17,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,54,mercedes_sw.005,15,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,55,mercedes_sw.005,12,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,56,mercedes_sw.005,12,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,57,mercedes_sw.005,12,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,58,mercedes_sw.005,12,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,59,mercedes_sw.005,12,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,60,mercedes_sw.005,12,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,61,mercedes_sw.005,12,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,62,mercedes_sw.005,10,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,63,mercedes_sw.005,10,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,64,mercedes_sw.005,10,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,65,mercedes_sw.005,10,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,66,mercedes_sw.005,10,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,67,mercedes_sw.005,8,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,68,mercedes_sw.005,4,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,69,mercedes_sw.005,3,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,70,mercedes_sw.005,3,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,71,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,72,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,73,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,74,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,75,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,76,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,77,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,78,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,79,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+19,80,mercedes_sw.005,1,Rack,Grip and controls,0.0,0.597,-0.58499998,Z,保留
+20,0,sw_decals.003,463,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,1,sw_decals.003,462,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,2,sw_decals.003,442,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,3,sw_decals.003,387,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,4,sw_decals.003,72,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,5,sw_decals.003,56,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,6,sw_decals.003,50,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,7,sw_decals.003,46,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,8,sw_decals.003,45,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,9,sw_decals.003,34,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,10,sw_decals.003,28,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,11,sw_decals.003,28,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,12,sw_decals.003,24,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,13,sw_decals.003,24,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,14,sw_decals.003,24,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,15,sw_decals.003,24,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,16,sw_decals.003,24,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,17,sw_decals.003,24,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,18,sw_decals.003,16,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,19,sw_decals.003,16,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,20,sw_decals.003,15,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,21,sw_decals.003,15,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,22,sw_decals.003,15,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,23,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,24,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,25,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,26,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,27,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,28,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,29,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,30,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,31,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,32,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,33,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,34,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,35,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,36,sw_decals.003,14,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,37,sw_decals.003,12,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,38,sw_decals.003,12,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,39,sw_decals.003,12,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,40,sw_decals.003,12,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,41,sw_decals.003,7,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,42,sw_decals.003,6,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,43,sw_decals.003,6,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,44,sw_decals.003,6,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,45,sw_decals.003,6,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,46,sw_decals.003,5,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,47,sw_decals.003,5,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,48,sw_decals.003,5,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,49,sw_decals.003,4,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,50,sw_decals.003,4,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,51,sw_decals.003,3,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+20,52,sw_decals.003,3,Rack,Control labels,0.0,0.597,-0.58499998,Z,保留
+21,0,sw_carbon.003,6309,Rack,Wheel carbon,0.0,0.597,-0.58499998,Z,保留
+21,1,sw_carbon.003,818,Rack,Wheel carbon,0.0,0.597,-0.58499998,Z,保留
+21,2,sw_carbon.003,344,Rack,Clutch carbon,0.0,0.597,-0.58499998,Z,保留
+21,3,sw_carbon.003,344,Rack,Clutch carbon,0.0,0.597,-0.58499998,Z,保留
+21,4,sw_carbon.003,24,Rack,Wheel carbon,0.0,0.597,-0.58499998,Z,保留
+21,5,sw_carbon.003,10,Rack,Wheel carbon,0.0,0.597,-0.58499998,Z,保留
+21,6,sw_carbon.003,6,Rack,Wheel carbon,0.0,0.597,-0.58499998,Z,保留
+22,0,indicator_lights.004,28,Rack,Marshal lights,0.0,0.597,-0.58499998,Z,保留
+22,1,indicator_lights.004,28,Rack,Marshal lights,0.0,0.597,-0.58499998,Z,保留
+22,2,indicator_lights.004,28,Rack,Marshal lights,0.0,0.597,-0.58499998,Z,保留
+22,3,indicator_lights.004,28,Rack,Marshal lights,0.0,0.597,-0.58499998,Z,保留
+22,4,indicator_lights.004,28,Rack,Marshal lights,0.0,0.597,-0.58499998,Z,保留
+22,5,indicator_lights.004,28,Rack,Marshal lights,0.0,0.597,-0.58499998,Z,保留
+23,0,rev_lights.003,32,Rack,Shift bar,0.0,0.597,-0.58499998,Z,保留
+24,0,generics_lcd.003,4,LCD,Rebuilt telemetry,0.0,0.597,-0.58499998,Z,重建
+25,0,kers_red.003,12,Rack,ERS red,0.0,0.597,-0.58499998,Z,保留
+26,0,kers_green.003,72,Rack,ERS green,0.0,0.597,-0.58499998,Z,保留
+27,0,whitelight.003,76,Rack,Status,0.0,0.597,-0.58499998,Z,保留
+27,1,whitelight.003,4,Rack,Status,0.0,0.597,-0.58499998,Z,保留
+27,2,whitelight.003,4,Rack,Status,0.0,0.597,-0.58499998,Z,保留
+28,0,CLEARLED.003,4,Rev00,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,1,CLEARLED.003,4,Rev01,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,2,CLEARLED.003,4,Rev02,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,3,CLEARLED.003,4,Rev03,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,4,CLEARLED.003,4,Rev04,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,5,CLEARLED.003,4,Rev05,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,6,CLEARLED.003,4,Rev06,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,7,CLEARLED.003,4,Rev07,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,8,CLEARLED.003,4,Rev08,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,9,CLEARLED.003,4,Rev09,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,10,CLEARLED.003,4,Rev10,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,11,CLEARLED.003,4,Rev11,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,12,CLEARLED.003,4,Rev12,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,13,CLEARLED.003,4,Rev13,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建
+28,14,CLEARLED.003,4,Rev14,Rebuilt shift lens,0.0,0.597,-0.58499998,,重建

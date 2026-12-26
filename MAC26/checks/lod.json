@@ -1,0 +1,57 @@
+{
+  "triangles": [
+    334138,
+    543831,
+    1165206
+  ],
+  "draws": 352,
+  "bytes": 25661746,
+  "textures": 32,
+  "locked": [
+    [
+      "Chassis",
+      "gm_cadillac_decals_03",
+      [
+        14922,
+        14922,
+        14922
+      ]
+    ],
+    [
+      "Chassis",
+      "gm_cadillac_number_11_06",
+      [
+        528,
+        528,
+        528
+      ]
+    ],
+    [
+      "RearFlap",
+      "gm_cadillac_decals_03",
+      [
+        816,
+        816,
+        816
+      ]
+    ],
+    [
+      "AeroButton",
+      "gm_cadillac_sw_decals_22",
+      [
+        228,
+        228,
+        228
+      ]
+    ],
+    [
+      "Rack",
+      "gm_cadillac_sw_decals_22",
+      [
+        8100,
+        8100,
+        8100
+      ]
+    ]
+  ]
+}

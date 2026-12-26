@@ -1,0 +1,36 @@
+{
+  "version": "5.3.1",
+  "autoexec": false,
+  "images": 69,
+  "missing": [],
+  "cameras": 30,
+  "collections": 34,
+  "drivers": 702,
+  "invalid": [],
+  "props": [
+    "Steer",
+    "Roll",
+    "Throttle",
+    "Brake",
+    "DRS",
+    "Upshift",
+    "Downshift",
+    "Service"
+  ],
+  "brake_closes": true,
+  "service_m": {
+    "FL": 0.7100000370703103,
+    "FR": 0.7099999629580209,
+    "RL": 0.7099999709308312,
+    "RR": 0.7099999740461709
+  },
+  "max_actuator_error_m": 2.384185791015625e-07,
+  "drs_steps": 31,
+  "front_wing_static": [
+    "175 | 固定前翼及鼻锥",
+    "176 | 固定前翼及鼻锥",
+    "177 | 固定前翼及鼻锥"
+  ],
+  "steering": true,
+  "neutral": true
+}

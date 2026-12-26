@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-26T12:13:58.736195+08:00",
+  "author": "Codex",
+  "hashes": {
+    "W17/W17.blend": "d484aa2e58b03eb8950b5d8f6a9bb81bdf3d8167f7b7883b8c52e659f14fee06",
+    "W17/W17.glb": "72eefaced5ade7ecc0e2417ee16c84795e234602f1895c705cb277ca5bfdf513",
+    "Play/W17.html": "3990edad563ed16308820d9b8ffdf9ea8b158aa58a6709e85f8e433b46cd2f7b",
+    "W17/index.html": "43385daaf49d40a530eb906fe657fe7b6fd70960bdc9b101c2fa1fd4734dfd80",
+    "Play/W17.zip": "2db4ec9985aa39cb1599b9aecccacfd8efbf59562592d6ecb6399f90a64e0cab",
+    "Garage/models/mercedes_w17.glb": "438224636a7894e4c7da03fd07c4ab7e57506ee4a725e90163730b693d81f3cc",
+    "Garage/data/mercedes_w17_detail.js": "8973cc39c8af3389b2a811ee0e6ecec2c45c718f17fe64cc8ad8bb7d56052c5c",
+    "index.html": "8a106415bba080df257f612e38d13ff63668b0b1bc0fd209259d8693259084eb"
+  },
+  "zip": {
+    "time": "2026-12-26T12:11:21.185167+08:00",
+    "author": "Codex",
+    "archive": "W17.zip",
+    "bytes": 691688120,
+    "sha256": "2db4ec9985aa39cb1599b9aecccacfd8efbf59562592d6ecb6399f90a64e0cab",
+    "files": 248,
+    "members_verified": 247,
+    "crc_errors": 0,
+    "unpacked_bytes": 900483091
+  }
+}

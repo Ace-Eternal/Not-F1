@@ -13,8 +13,9 @@ python3 restore_assets.py
 python3 restore_assets.py --verify
 ```
 
-- 完整还原从 [project-assets-v1](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v1) 下载 272 个分卷，约 15.60 GB。还原后资源约 17.64 GB，下载和解压期间建议预留 40 GB 空间。
-- 只玩主游戏可运行 `python3 restore_assets.py --game`，约 0.43 GB。完成后用支持 WebGL 2 的浏览器打开根目录的 `index.html` 或 `Garage/index.html`。
+- [三车独立离线包](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v2) 可直接下载 [W17](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v2/W17.zip)、[MAC-26](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v2/MAC26.zip) 或 [W14](https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v2/W14.zip)。完整解压后打开包内 Play 目录下的对应 HTML。各包保留制作时的游戏快照。
+- 最新三车同场版本可运行 `python3 restore_assets.py --game`，约 0.44 GB。完成后用支持 WebGL 2 的浏览器打开根目录的 `index.html` 或 `Garage/index.html`。旧工作区有改动时请先备份，建议在新目录还原。
+- 完整还原使用 [原始资源](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v1) 和 [三车增量](https://github.com/Ace-Eternal/Not-F1/releases/tag/project-assets-v2) 的 299 个资源文件，下载约 19.63 GB，还原后约 21.59 GB。建议预留 45 GB 空间。
 - 只继续某辆车的建模可运行 `python3 restore_assets.py W17 Garage/previews`，将 W17 换成 MAC26、W14 或 E20。需要参考 RB22 时另运行 `python3 restore_assets.py RB22`。
 - 下载中断后重新运行原命令会复用已校验的分卷。脚本核对分卷和文件的 SHA-256，保留已有的本地修改。默认在还原成功后删除本轮下载的临时分卷。`--list` 列出所选文件，`--verify` 只做校验。
 - `project-assets.json` 记录分卷、分块、解压后路径和文件摘要。分卷经过跨文件去重，请使用脚本还原，勿直接拼接。项目快照排除了虚拟环境、安装的第三方依赖目录、Python 字节码和系统缓存。
@@ -23,9 +24,9 @@ python3 restore_assets.py --verify
 
 | 车款 | 原车基准 | 交接文档 |
 | --- | --- | --- |
-| Mercedes W17 · 2026 · 63 号 | [银黑车身](W17/reference/OriginalHero.jpg) | [W17](W17/HANDOFF.md) |
-| Cadillac MAC-26 · 2026 · 11 号 | [左右分色](MAC26/reference/OriginalRight.jpg) | [MAC-26](MAC26/HANDOFF.md) |
-| Mercedes W14 · 2023 · 44 号 | [黑色碳纤维](W14/reference/OriginalHero.jpg) | [W14](W14/HANDOFF.md) |
+| Mercedes W17 · 2026 · 63 号 | [银黑车身](W17/reference/OriginalHero.jpg) | [交接](W17/HANDOFF.md) · [重制说明](W17/README.md) · [对照图集](W17/index.html) · [驾驶入口](Play/W17.html) |
+| Cadillac MAC-26 · 2026 · 11 号 | [左右分色](MAC26/reference/OriginalRight.jpg) | [交接](MAC26/HANDOFF.md) · [重制说明](MAC26/README.md) · [对照图集](MAC26/index.html) · [驾驶入口](Play/MAC26.html) |
+| Mercedes W14 · 2023 · 44 号 | [黑色碳纤维](W14/reference/OriginalHero.jpg) | [交接](W14/HANDOFF.md) · [重制说明](W14/README.md) · [对照图集](W14/index.html) · [驾驶入口](Play/W14.html) |
 | Lotus E20 · 2012 · 9 号 | [鼻锥车号](E20/reference/OriginalNose.jpg) | [E20](E20/HANDOFF.md) |
 | Ferrari SF-26 · 2026 · 44 号 | 原版及重制资料 | [SF-26](SF26/HANDOFF.md) |
 

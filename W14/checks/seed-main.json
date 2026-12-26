@@ -1,0 +1,939 @@
+{
+ "phases": [
+  "gp"
+ ],
+ "errors": [],
+ "run": {
+  "RaceGrid": {
+   "model": "w14",
+   "w14": true,
+   "paused": false,
+   "ready": true,
+   "started": true,
+   "studio": false,
+   "inspect": false,
+   "lens": 0,
+   "view": 1,
+   "quality": 2,
+   "wheels": [
+    {
+     "t": "FL",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0053,
+     "blur": 0,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "FR",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0053,
+     "blur": 0,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "RL",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0061,
+     "blur": 0,
+     "film": 0.1430955578407586,
+     "visible": true
+    },
+    {
+     "t": "RR",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0061,
+     "blur": 0,
+     "film": 0.1566447740302458,
+     "visible": true
+    }
+   ],
+   "level": 2,
+   "levelCounts": [
+    194961,
+    447637,
+    1167312
+   ],
+   "speed": 0,
+   "gear": 1,
+   "rpm": 3800,
+   "drs": 0,
+   "aero": 0,
+   "hydraulic": 0.9999999999999999,
+   "body": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "shiftLED": 0,
+   "lamp": 0.97,
+   "dash": 2,
+   "boost": 0,
+   "harvest": 0,
+   "energy": 4,
+   "steer": 0,
+   "angles": [
+    0,
+    0
+   ],
+   "rack": 0,
+   "brake": 0,
+   "helmet": false,
+   "torso": false,
+   "mirror": true,
+   "service": 0,
+   "s": -20.5600000000004,
+   "d": 2.57,
+   "lift": 0,
+   "stops": 0,
+   "guide": false,
+   "practice": false,
+   "drum": 7,
+   "gl": 0,
+   "otherRack": 0,
+   "otherLength": 7.568020756420931,
+   "independent": [
+    "RearFlap",
+    "Rack",
+    "HandL",
+    "RotorFL",
+    "SpinFR",
+    "SteerR",
+    "Red diode",
+    "Slick",
+    "Glove1",
+    "LED",
+    "LCD",
+    "SleeveR"
+   ],
+   "phase": "ready",
+   "time": 0,
+   "lights": 0,
+   "places": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "slots": [
+    "w14",
+    "w14"
+   ],
+   "opponents": 1
+  },
+  "Lights": {
+   "model": "w14",
+   "w14": true,
+   "paused": false,
+   "ready": true,
+   "started": true,
+   "studio": false,
+   "inspect": false,
+   "lens": 0,
+   "view": 1,
+   "quality": 2,
+   "wheels": [
+    {
+     "t": "FL",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0053,
+     "blur": 0,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "FR",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0053,
+     "blur": 0,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "RL",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0061,
+     "blur": 0,
+     "film": 0.5172666631838242,
+     "visible": true
+    },
+    {
+     "t": "RR",
+     "shift": 0,
+     "spare": false,
+     "roll": 0,
+     "load": 0.0061,
+     "blur": 0,
+     "film": 0.6253622423786137,
+     "visible": true
+    }
+   ],
+   "level": 2,
+   "levelCounts": [
+    194961,
+    447637,
+    1167312
+   ],
+   "speed": 0,
+   "gear": 1,
+   "rpm": 3753.3453683440466,
+   "drs": 0,
+   "aero": 0,
+   "hydraulic": 0.9999999999999999,
+   "body": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "shiftLED": 0,
+   "lamp": 4.3,
+   "dash": 8,
+   "boost": 0,
+   "harvest": 0,
+   "energy": 4,
+   "steer": 0,
+   "angles": [
+    0,
+    0
+   ],
+   "rack": 0,
+   "brake": 1,
+   "helmet": false,
+   "torso": false,
+   "mirror": true,
+   "service": 0,
+   "s": -20.684208051131463,
+   "d": 2.5211222806180116,
+   "lift": 0,
+   "stops": 0,
+   "guide": false,
+   "practice": false,
+   "drum": 7,
+   "gl": 0,
+   "otherRack": 0,
+   "otherLength": 7.5684200176438,
+   "independent": [
+    "RearFlap",
+    "Rack",
+    "HandL",
+    "RotorFL",
+    "SpinFR",
+    "SteerR",
+    "Red diode",
+    "Slick",
+    "Glove1",
+    "LED",
+    "LCD",
+    "SleeveR"
+   ],
+   "phase": "lights",
+   "time": 0,
+   "lights": 5,
+   "places": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "slots": [
+    "w14",
+    "w14"
+   ],
+   "opponents": 1
+  },
+  "Go": {
+   "model": "w14",
+   "w14": true,
+   "paused": false,
+   "ready": true,
+   "started": true,
+   "studio": false,
+   "inspect": false,
+   "lens": 0,
+   "view": 1,
+   "quality": 2,
+   "wheels": [
+    {
+     "t": "FL",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.13535899296943868,
+     "load": 0.004982055007637494,
+     "blur": 0.051977853300264464,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "FR",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.15449953899203306,
+     "load": 0.005085702049805943,
+     "blur": 0.059327822972940696,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "RL",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.13885976391330887,
+     "load": 0.00632251696709348,
+     "blur": 0.05332214934271061,
+     "film": 0.5064667460785067,
+     "visible": true
+    },
+    {
+     "t": "RR",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.1600307783193689,
+     "load": 0.00642616400926193,
+     "blur": 0.06145181887463767,
+     "film": 0.608634582324466,
+     "visible": true
+    }
+   ],
+   "level": 2,
+   "levelCounts": [
+    194961,
+    447637,
+    1167312
+   ],
+   "speed": 10.75754141335729,
+   "gear": 1,
+   "rpm": 9246.900892065343,
+   "drs": 0,
+   "aero": 0,
+   "hydraulic": 0.9999999999999999,
+   "body": [
+    0.0015821478874784333,
+    3.8029905373004863e-7,
+    -0.0002403685330381958,
+    0.9999987195146232
+   ],
+   "shiftLED": 0,
+   "lamp": 0.7949607594556368,
+   "dash": 9,
+   "boost": 0,
+   "harvest": 0,
+   "energy": 4,
+   "steer": -0.3141592653589793,
+   "angles": [
+    0.3380447620884092,
+    0.2933350433446896
+   ],
+   "rack": 1.5674870160429002,
+   "brake": 0.00000767803460458657,
+   "helmet": false,
+   "torso": false,
+   "mirror": true,
+   "service": 0,
+   "s": -19.87831962483051,
+   "d": 2.3791182872293746,
+   "lift": 0,
+   "stops": 0,
+   "guide": false,
+   "practice": false,
+   "drum": 7,
+   "gl": 0,
+   "otherRack": 0,
+   "otherLength": 7.574413446824348,
+   "independent": [
+    "RearFlap",
+    "Rack",
+    "HandL",
+    "RotorFL",
+    "SpinFR",
+    "SteerR",
+    "Red diode",
+    "Slick",
+    "Glove1",
+    "LED",
+    "LCD",
+    "SleeveR"
+   ],
+   "phase": "race",
+   "time": 0.6333333333333335,
+   "lights": 0,
+   "places": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "slots": [
+    "w14",
+    "w14"
+   ],
+   "opponents": 1
+  },
+  "Race": {
+   "model": "w14",
+   "w14": true,
+   "paused": false,
+   "ready": true,
+   "started": true,
+   "studio": false,
+   "inspect": false,
+   "lens": 0,
+   "view": 2,
+   "quality": 2,
+   "wheels": [
+    {
+     "t": "FL",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.7561259285255054,
+     "load": 0.0053478667102548946,
+     "blur": 0.23837450325352963,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "FR",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.7548805261779525,
+     "load": 0.004801119488080336,
+     "blur": 0.2305462990793931,
+     "film": 0.21994925680844593,
+     "visible": true
+    },
+    {
+     "t": "RL",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.7946685923572989,
+     "load": 0.006758635482229594,
+     "blur": 0.2518305901224922,
+     "film": 0.4870135765061857,
+     "visible": true
+    },
+    {
+     "t": "RR",
+     "shift": 0,
+     "spare": false,
+     "roll": -0.7941312858363365,
+     "load": 0.006211888260055035,
+     "blur": 0.24349459488651565,
+     "film": 0.6413153414158124,
+     "visible": true
+    }
+   ],
+   "level": 1,
+   "levelCounts": [
+    194961,
+    447637,
+    1167312
+   ],
+   "speed": 47.42750509645946,
+   "gear": 1,
+   "rpm": 9126.982556368575,
+   "drs": 0,
+   "aero": 0,
+   "hydraulic": 0.9999999999999999,
+   "body": [
+    0.0017879623992304256,
+    -0.0000022670779198080892,
+    0.0012679642897607136,
+    0.9999975977230541
+   ],
+   "shiftLED": 0,
+   "lamp": 0.0855861560725642,
+   "dash": 9,
+   "boost": 0,
+   "harvest": 0,
+   "energy": 4,
+   "steer": 0.0998678095156959,
+   "angles": [
+    -0.09760358577391366,
+    -0.10223919164100966
+   ],
+   "rack": -0.8129429368914323,
+   "brake": 1.1268033381005379e-18,
+   "helmet": true,
+   "torso": true,
+   "mirror": false,
+   "service": 0,
+   "s": -8.252195263062276,
+   "d": -2.140270480800944,
+   "lift": 0,
+   "stops": 0,
+   "guide": false,
+   "practice": false,
+   "drum": 7,
+   "gl": 0,
+   "otherRack": -0.12278981438570623,
+   "otherLength": 7.650113342640525,
+   "independent": [
+    "RearFlap",
+    "Rack",
+    "HandL",
+    "RotorFL",
+    "SpinFR",
+    "SteerR",
+    "Red diode",
+    "Slick",
+    "Glove1",
+    "LED",
+    "LCD",
+    "SleeveR"
+   ],
+   "phase": "race",
+   "time": 2.2749999999999946,
+   "lights": 0,
+   "places": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "slots": [
+    "w14",
+    "w14"
+   ],
+   "opponents": 1
+  },
+  "Battle": {
+   "model": "w14",
+   "w14": true,
+   "paused": false,
+   "ready": true,
+   "started": true,
+   "studio": false,
+   "inspect": false,
+   "lens": 0,
+   "view": 0,
+   "quality": 2,
+   "wheels": [
+    {
+     "t": "FL",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.1474832068357634,
+     "load": 0.005940869807493165,
+     "blur": 0.9182811948711392,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "FR",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.145866194228538,
+     "load": 0.00591673062534337,
+     "blur": 0.9181384965314247,
+     "film": 0.21150110059062893,
+     "visible": true
+    },
+    {
+     "t": "RL",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.1965986014840904,
+     "load": 0.007958084474529711,
+     "blur": 0.9223411235046881,
+     "film": 0.4683075947982992,
+     "visible": true
+    },
+    {
+     "t": "RR",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.193850952913533,
+     "load": 0.007933945292379917,
+     "blur": 0.9214923521576435,
+     "film": 0.6166826953783588,
+     "visible": true
+    }
+   ],
+   "level": 1,
+   "levelCounts": [
+    194961,
+    447637,
+    1167312
+   ],
+   "speed": 186.6699746671231,
+   "gear": 4,
+   "rpm": 12305.170739075887,
+   "drs": 0,
+   "aero": 0,
+   "hydraulic": 0.9999999999999999,
+   "body": [
+    0.0035632672403879454,
+    -1.9947670930884723e-7,
+    0.000055981050302943687,
+    0.9999936499761666
+   ],
+   "shiftLED": 13,
+   "lamp": 0.21235620079466516,
+   "dash": 9,
+   "boost": 81.76944424287933,
+   "harvest": 33.999999999999986,
+   "energy": 3.9626397759358136,
+   "steer": 0,
+   "angles": [
+    0,
+    0
+   ],
+   "rack": 0,
+   "brake": 4.989211500141061e-52,
+   "helmet": true,
+   "torso": true,
+   "mirror": false,
+   "service": 0,
+   "s": 120.31386049023695,
+   "d": -4.661269330634747,
+   "lift": 0,
+   "stops": 0,
+   "guide": false,
+   "practice": false,
+   "drum": 7,
+   "gl": 0,
+   "otherRack": -0.04426212671819214,
+   "otherLength": 7.773833780152116,
+   "independent": [
+    "RearFlap",
+    "Rack",
+    "HandL",
+    "RotorFL",
+    "SpinFR",
+    "SteerR",
+    "Red diode",
+    "Slick",
+    "Glove1",
+    "LED",
+    "LCD",
+    "SleeveR"
+   ],
+   "phase": "race",
+   "time": 6.5416666666667815,
+   "lights": 0,
+   "places": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "slots": [
+    "w14",
+    "w14"
+   ],
+   "opponents": 1
+  },
+  "Turn": {
+   "model": "w14",
+   "w14": true,
+   "paused": false,
+   "ready": true,
+   "started": true,
+   "studio": false,
+   "inspect": false,
+   "lens": 0,
+   "view": 0,
+   "quality": 2,
+   "wheels": [
+    {
+     "t": "FL",
+     "shift": 0,
+     "spare": false,
+     "roll": -6.203764037348117,
+     "load": 0.009695122442972168,
+     "blur": 1.1736118389167438,
+     "film": 0,
+     "visible": true
+    },
+    {
+     "t": "FR",
+     "shift": 0,
+     "spare": false,
+     "roll": -6.178945860293901,
+     "load": 0.005386463744586227,
+     "blur": 1.1647025917690996,
+     "film": 0.3463407304238244,
+     "visible": true
+    },
+    {
+     "t": "RL",
+     "shift": 0,
+     "spare": false,
+     "roll": -6.267234739951872,
+     "load": 0.010025822870164262,
+     "blur": 1.1791242771716286,
+     "film": 0.4503201017908018,
+     "visible": true
+    },
+    {
+     "t": "RR",
+     "shift": 0,
+     "spare": false,
+     "roll": -6.239492728995453,
+     "load": 0.005717164171778321,
+     "blur": 1.1695264420154574,
+     "film": 0.6648906303010632,
+     "visible": true
+    }
+   ],
+   "level": 1,
+   "levelCounts": [
+    194961,
+    447637,
+    1167312
+   ],
+   "speed": 237.6835166407813,
+   "gear": 7,
+   "rpm": 9697.145923021315,
+   "drs": 0,
+   "aero": 0,
+   "hydraulic": 0.9999999999999999,
+   "body": [
+    -0.0013737587727065792,
+    0.000013727399558541525,
+    0.009992075447574078,
+    0.9999491342196576
+   ],
+   "shiftLED": 1,
+   "lamp": 0.6655608700687125,
+   "dash": 9,
+   "boost": 60.70603659250209,
+   "harvest": 15.102112206796011,
+   "energy": 3.8594031705556677,
+   "steer": 0.005361750708886706,
+   "angles": [
+    -0.005355059472845625,
+    -0.005368458650678215
+   ],
+   "rack": -0.04929699854422799,
+   "brake": 1.326104342188548e-81,
+   "helmet": true,
+   "torso": true,
+   "mirror": false,
+   "service": 0,
+   "s": 367.77940220875644,
+   "d": 6.084832482221712,
+   "lift": 0,
+   "stops": 0,
+   "guide": false,
+   "practice": false,
+   "drum": 7,
+   "gl": 0,
+   "otherRack": -0.3653988205877357,
+   "otherLength": 9.275490522514534,
+   "independent": [
+    "RearFlap",
+    "Rack",
+    "HandL",
+    "RotorFL",
+    "SpinFR",
+    "SteerR",
+    "Red diode",
+    "Slick",
+    "Glove1",
+    "LED",
+    "LCD",
+    "SleeveR"
+   ],
+   "phase": "race",
+   "time": 10.325000000000054,
+   "lights": 0,
+   "places": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "slots": [
+    "w14",
+    "w14"
+   ],
+   "opponents": 1
+  },
+  "Result": {
+   "model": "w14",
+   "w14": true,
+   "paused": true,
+   "ready": true,
+   "started": true,
+   "studio": false,
+   "inspect": false,
+   "lens": 0,
+   "view": 0,
+   "quality": 2,
+   "wheels": [
+    {
+     "t": "FL",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.3636282787697223,
+     "load": 0.007662646583648449,
+     "blur": 1.3221310266628576,
+     "film": 0.02988898816082896,
+     "visible": true
+    },
+    {
+     "t": "FR",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.3382749115671615,
+     "load": 0.007662646477314201,
+     "blur": 1.3219255136458932,
+     "film": 0.333037932143576,
+     "visible": true
+    },
+    {
+     "t": "RL",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.44080978163268,
+     "load": 0.008867625044771822,
+     "blur": 1.3273959739623913,
+     "film": 0.43302350064217787,
+     "visible": true
+    },
+    {
+     "t": "RR",
+     "shift": 0,
+     "spare": false,
+     "roll": -3.4098865899136896,
+     "load": 0.008867624938437573,
+     "blur": 1.3261744005495641,
+     "film": 0.6393524675718383,
+     "visible": true
+    }
+   ],
+   "level": 1,
+   "levelCounts": [
+    194961,
+    447637,
+    1167312
+   ],
+   "speed": 268.7653425345548,
+   "gear": 7,
+   "rpm": 10940.155356752632,
+   "drs": 0,
+   "aero": 0,
+   "hydraulic": 0.9999999999999999,
+   "body": [
+    0.0011855338590684111,
+    -2.923535537130522e-13,
+    2.466005892844213e-10,
+    0.9999992972544876
+   ],
+   "shiftLED": 7,
+   "lamp": 0.24316336826677942,
+   "dash": 9,
+   "boost": 81.99999999999986,
+   "harvest": 29.28219929109462,
+   "energy": 3.8320383636701028,
+   "steer": 0,
+   "angles": [
+    0,
+    0
+   ],
+   "rack": 0,
+   "brake": 4.419541301618098e-54,
+   "helmet": true,
+   "torso": true,
+   "mirror": false,
+   "service": 0,
+   "s": 0.04213777584664058,
+   "d": -4.854533741007526,
+   "lift": 0,
+   "stops": 0,
+   "guide": false,
+   "practice": false,
+   "drum": 7,
+   "gl": 0,
+   "otherRack": 0.004330955793746998,
+   "otherLength": 7.589245617545391,
+   "independent": [
+    "RearFlap",
+    "Rack",
+    "HandL",
+    "RotorFL",
+    "SpinFR",
+    "SteerR",
+    "Red diode",
+    "Slick",
+    "Glove1",
+    "LED",
+    "LCD",
+    "SleeveR"
+   ],
+   "phase": "results",
+   "time": 71.84166666666991,
+   "lights": 0,
+   "places": [
+    [
+     0,
+     65.98276887306463,
+     1
+    ],
+    [
+     1,
+     71.83406145693412,
+     1
+    ]
+   ],
+   "slots": [
+    "w14",
+    "w14"
+   ],
+   "opponents": 1
+  }
+ }
+}

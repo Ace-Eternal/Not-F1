@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-26",
+  "author": "Codex",
+  "inputs": [
+    "Garage/models/mercedes_w17.glb",
+    "W17/textures",
+    "W17/source",
+    "W17/CREDITS.md"
+  ],
+  "hashes": [
+    "72eefaced5ade7ecc0e2417ee16c84795e234602f1895c705cb277ca5bfdf513",
+    "27dc33a8f7684073183693c125ae4a2cd2bfc28d5a1d306a42e2d6060ec25302"
+  ],
+  "json_equal": true,
+  "views": 5987,
+  "changed_views": [
+    {
+      "mesh": "Racing glove L",
+      "attribute": "TANGENT",
+      "components": 4,
+      "delta": 0.00010001659393310547
+    },
+    {
+      "mesh": "Racing glove R",
+      "attribute": "TANGENT",
+      "components": 2,
+      "delta": 0.00010001659393310547
+    },
+    {
+      "mesh": "Grip and controls",
+      "attribute": "TANGENT",
+      "components": 2,
+      "delta": 0.00010001659393310547
+    },
+    {
+      "mesh": "Underfloor and diffuser",
+      "attribute": "TANGENT",
+      "components": 1,
+      "delta": 0.00010001659393310547
+    },
+    {
+      "mesh": "P Zero • tread FR",
+      "attribute": "TANGENT",
+      "components": 2,
+      "delta": 0.00010001659393310547
+    },
+    {
+      "mesh": "P Zero • tread RL",
+      "attribute": "TANGENT",
+      "components": 1,
+      "delta": 0.00010001659393310547
+    }
+  ],
+  "geometry_report_equal": true
+}

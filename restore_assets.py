@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 MANIFEST = ROOT / 'project-assets.json'
 BASE = 'https://github.com/Ace-Eternal/Not-F1/releases/download/project-assets-v1/'
+UPDATE = BASE.replace('project-assets-v1/', 'project-assets-v2/')
 BLOCK = 1024 * 1024
 
 def digest(path):
@@ -70,7 +71,8 @@ def main():
             try:
                 with tempfile.NamedTemporaryFile(dir=cache,delete=False) as f:
                     tmp=Path(f.name)
-                    with urllib.request.urlopen(BASE+name,timeout=180) as response:
+                    base = UPDATE if name.startswith('v2-') or name.endswith('.zip') else BASE
+                    with urllib.request.urlopen(base+name,timeout=180) as response:
                         shutil.copyfileobj(response,f,BLOCK)
                 if tmp.stat().st_size!=size or digest(tmp)!=sha:raise ValueError('Digest mismatch: '+name)
                 tmp.replace(dest)
@@ -91,6 +93,11 @@ def main():
             try:
                 for h in r['chunks']:
                     part,off,size=pieces[h]
+                    # 独立离线包直接按流复制，避免将整个压缩包读入内存。
+                    if part.endswith('.zip'):
+                        with safe(cache,part).open('rb') as src:
+                            shutil.copyfileobj(src,f,BLOCK)
+                        continue
                     with safe(cache,part).open('rb') as src:
                         src.seek(off);block=src.read(size)
                     raw=zlib.decompress(block[1:]) if block[:1]==b'1' else block[1:]

@@ -1,0 +1,13 @@
+{
+  "id": "mercedes_w14_detail",
+  "triangles": [
+    194961,
+    447637,
+    1167312
+  ],
+  "vertices": 828225,
+  "bytes": 22182479,
+  "batches": 397,
+  "maps": 69,
+  "groups": 59
+}

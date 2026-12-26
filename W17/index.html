@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d11">
+<meta name="author" content="Codex · 2026-12-26">
+<title>Mercedes-AMG W17 · 63 号 | 1996uno</title>
+<link rel="stylesheet" href="gallery.css">
+<link rel="preload" as="image" href="previews/Hero.png">
+<script defer src="gallery.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m8 8-8-8 8-8"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-8 8 8-8-8-8"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<header>
+ <div class="shell top">
+  <a class="brand" href="../Garage/index.html" aria-label="1996uno 车库"><i></i>1996<span>uno</span></a>
+  <nav aria-label="车型图集"><a href="#compare">前后对照</a><a href="#detail">机械细节</a><a href="#game">实机画面</a><a href="#files">模型文件</a></nav>
+  <a class="drive" href="../Play/W17.html#grid">进入赛道 <svg><use href="#go"/></svg></a>
+ </div>
+</header>
+<main>
+ <section class="stage" id="car">
+  <div class="shell heroHeading">
+   <div><p class="eyebrow">2026　/　MERCEDES-AMG PETRONAS</p><h1>Mercedes-AMG <em>W17</em></h1></div>
+   <div class="number" aria-label="车号 63">63</div>
+  </div>
+  <div class="shell">
+   <div class="photo">
+    <button id="heroOpen" aria-label="查看整车大图"><img id="hero" src="previews/Hero.png" width="4096" height="1988" alt="W17 银黑车身左前视角" fetchpriority="high"></button>
+    <button class="icon enlarge" id="heroZoom" aria-label="放大整车"><svg><use href="#expand"/></svg></button>
+   </div>
+   <div class="heroFoot">
+    <span class="mono" id="count">01 / 07</span><strong id="shotLabel" aria-live="polite">左前视角</strong>
+    <div id="rail"></div>
+    <div class="buttons">
+     <button class="icon" id="heroPrev" aria-label="上一张整车图"><svg><use href="#prev"/></svg></button>
+     <button class="icon" id="heroNext" aria-label="下一张整车图"><svg><use href="#next"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <div class="shell">
+  <section id="compare" class="chapter">
+   <div class="sectionHead">
+    <div><p class="eyebrow">01　/　COMPARISON</p><h2>同机位对照</h2></div>
+    <div class="tabset" id="types" aria-label="对照类别"></div>
+   </div>
+   <div class="compare" id="compareFrame">
+    <img id="new" alt="重制后的赛车" src="previews/AfterHero.jpg" loading="lazy">
+    <img id="old" alt="原始赛车" src="reference/OriginalHero.jpg" loading="lazy">
+    <div class="tag left" id="before">原版</div><div class="tag right" id="after">重制</div>
+    <div class="split" aria-hidden="true"><span><svg viewBox="0 0 30 20"><path d="m9 5-5 5 5 5m12-10 5 5-5 5"/></svg></span></div>
+    <input type="range" min="0" max="100" value="49" id="ratio" aria-label="左右拖动比较两张图片">
+   </div>
+   <div class="compareFoot"><p id="description" aria-live="polite"></p><button id="reset">居中</button></div>
+   <div class="switches" id="angles" aria-label="对照机位"></div>
+  </section>
+  <section id="detail" class="chapter">
+   <div class="sectionHead"><div><p class="eyebrow">02　/　DETAILS</p><h2>机械细节</h2></div>
+    <div class="tabset" id="categories" aria-label="部件类别"></div></div>
+   <div class="grid" id="details"></div>
+  </section>
+  <section id="game" class="chapter">
+   <div class="sectionHead"><div><p class="eyebrow">03　/　VALE DOURADO</p><h2>实机画面</h2></div>
+    <a class="textlink" href="../Play/W17.html">进入游戏摄影棚 <svg><use href="#go"/></svg></a></div>
+   <div class="featured"><button id="liveOpen" aria-label="查看实机大图"><img id="live" src="previews/GameStraight.jpg" alt="直道加速第一人称" width="1440" height="810" loading="lazy"></button>
+    <div><p id="liveTitle"></p><p id="liveNote"></p><div id="gameTabs"></div></div>
+   </div>
+   <div class="controls"><span><kbd>V</kbd> 换车</span><span><kbd>P</kbd> 看车</span><span><kbd>L</kbd> 摄影棚</span><span><kbd>G</kbd> 前后翼</span><span><kbd>C</kbd> 切镜</span><span><kbd>W</kbd> 加速</span><span><kbd>S</kbd> 制动</span><span><kbd>Shift</kbd> 直道模式</span><span><kbd>X</kbd> 电力加速</span><span><kbd>B</kbd> 进站</span><span><kbd>J</kbd> 正赛</span></div>
+  </section>
+  <section class="chapter" id="files">
+   <div class="sectionHead"><div><p class="eyebrow">04　/　MODEL FILES</p><h2>模型文件</h2></div></div>
+   <div class="files"><a href="W17.blend" download>Blender 工程<small>36 张内嵌贴图　/　28 个机位</small><svg><use href="#go"/></svg></a>
+   <a href="W17.glb" download>中立姿态 GLB<small>988,336 个三角面　/　独立运动节点</small><svg><use href="#go"/></svg></a>
+   <a href="README.md">制作与验收说明<small>控制方式、重建步骤与近似结构</small><svg><use href="#go"/></svg></a></div>
+  </section>
+ </div>
+</main>
+<footer class="shell"><p>原车与涂装　Dave Love SketchFab · CC BY 4.0<br>Not-F1　/　Codex · 2026-12-26</p><a href="CREDITS.md">来源与授权</a><a href="#car">回到顶部 ↑</a></footer>
+<dialog id="viewer" aria-labelledby="zoomTitle">
+ <div class="viewerHead"><span id="zoomTitle"></span><a id="original" target="_blank" rel="noopener">原图 <svg><use href="#go"/></svg></a><button class="icon" id="close" aria-label="关闭大图"><svg><use href="#cross"/></svg></button></div>
+ <div class="light"><img id="full" alt=""></div>
+ <button class="icon move" id="back" aria-label="上一张"><svg><use href="#prev"/></svg></button>
+ <button class="icon move" id="forward" aria-label="下一张"><svg><use href="#next"/></svg></button>
+</dialog>
+</body></html>

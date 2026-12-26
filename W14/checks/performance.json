@@ -1,0 +1,144 @@
+{
+  "browser": "159.0.8154.113",
+  "stats": [
+    {
+      "mode": "AUTO",
+      "view": "cockpit",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "from": "0:01.085",
+      "to": "0:07.093",
+      "count": 574,
+      "ms": 6000.100000000002,
+      "averageFPS": 95.66507224879582,
+      "p95ms": 16.700000000000728,
+      "over50ms": 0,
+      "lost": false,
+      "error": 0,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "mode": "AUTO",
+      "view": "chase",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "dpr": 1,
+      "from": "0:08.135",
+      "to": "0:14.143",
+      "count": 714,
+      "ms": 6000.199999999997,
+      "averageFPS": 118.9960334655512,
+      "p95ms": 11.200000000004366,
+      "over50ms": 0,
+      "lost": false,
+      "error": 0,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "mode": "FAST",
+      "view": "chase",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "from": "0:15.185",
+      "to": "0:21.193",
+      "count": 779,
+      "ms": 6000.0999999999985,
+      "averageFPS": 129.8311694805087,
+      "p95ms": 11.19999999999709,
+      "over50ms": 0,
+      "lost": false,
+      "error": 0,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "mode": "FINE",
+      "view": "chase",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "dpr": 1,
+      "from": "0:22.293",
+      "to": "0:28.301",
+      "count": 441,
+      "ms": 6000.199999999997,
+      "averageFPS": 73.49755008166397,
+      "p95ms": 22.19999999999709,
+      "over50ms": 0,
+      "lost": false,
+      "error": 0,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "mode": "FINE",
+      "view": "cockpit",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "dpr": 1,
+      "from": "0:29.385",
+      "to": "0:35.401",
+      "count": 444,
+      "ms": 6000,
+      "averageFPS": 74,
+      "p95ms": 16.80000000000291,
+      "over50ms": 0,
+      "lost": false,
+      "error": 0,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "mode": "AUTO",
+      "view": "cockpit",
+      "viewport": [
+        1600,
+        900
+      ],
+      "buffer": [
+        1600,
+        900
+      ],
+      "dpr": 1,
+      "from": "0:36.485",
+      "to": "0:42.518",
+      "count": 436,
+      "ms": 6011.299999999996,
+      "averageFPS": 72.53006837123422,
+      "p95ms": 16.80000000000291,
+      "over50ms": 0,
+      "lost": false,
+      "error": 0,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  ],
+  "errors": []
+}

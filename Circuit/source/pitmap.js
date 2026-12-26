@@ -25,7 +25,7 @@ function pitMap(host){
    g.scale(k,k);
    const tyre=(d,t,w,h,c)=>{g.fillStyle=c;g.fillRect(d-w/2,-t-h/2,w,h)};
    if(s.formula){
-     const f=s.r26?1.70:s.x01?1.55:s.mp421?1.68:s.rb20?1.9:s.w11?2:1.6,r=s.r26?1.70:s.x01?1.49:s.mp421?1.48:s.rb20?1.7:s.w11?1.726:1.36;
+     const f=s.w14?1.9956338:s.r26?1.70:s.x01?1.55:s.mp421?1.68:s.rb20?1.9:s.w11?2:1.6,r=s.w14?1.5947785:s.r26?1.70:s.x01?1.49:s.mp421?1.48:s.rb20?1.7:s.w11?1.726:1.36;
      for(let side of [-1,1]){
        tyre(.78*side,f,.54,.91,dark);tyre(.78*side,-r,.63,.94,dark);
        tyre(.78*side,f,.32,.72,white);tyre(.78*side,-r,.42,.76,white)
