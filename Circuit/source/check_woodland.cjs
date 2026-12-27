@@ -72,8 +72,15 @@ function tests(){
    return {counts,checked,nearest,minStation,portrait,wide,overhead,invalid,peak:Math.max(...peaks),wood:woods.length,under:understory.length,
      grasses:grasses.length,rocks:rocks.length,debris:debris.length,assets:plants.map(a=>a.name)}
  }
- function testCar(carId){
-   mountCar(carId);dynamics=carPhysics();state=dynamics.state;
+ async function select(key){
+   if(key==='sf26')await prepareSF26();
+   if(key==='rb22')await prepareRB22();
+   if(key.startsWith('r26'))await prepareAudi(key);
+   if(!carKeys.includes(key))throw Error('Missing car '+key);
+   mountCar(carKeys.indexOf(key))
+ }
+ async function testCar(carId){
+   await select(carId);dynamics=carPhysics();state=dynamics.state;
    options.inspect=false;options.watch=false;options.view=1;
    const points=[];
    for(const v of [0,11,38,73]){
@@ -84,17 +91,19 @@ function tests(){
      const data=[];
      for(const suffix of ['FL','FR','RL','RR']){
        const spin=car.root.getObjectByName('Spin'+suffix);
-       const body=spin.children.find(o=>o.material?.name.includes('Slick')||o.material?.name.includes('Vento •'));
-       let hub=spin.parent;if(carId===0)hub=hub.parent;
+       const body=spin.children.find(o=>o.isMesh&&o.customDepthMaterial);
+       const hub=car.root.getObjectByName('King'+suffix);
+       // Two rigs spin the rotor and its child rim together.
+       const axle=car.rig?.['Spin'+suffix]||spin;
        const width=contactFor(state).r-hub.position.y;
-       data.push([suffix,+width.toFixed(5),+spin.rotation.x.toFixed(4),!!body?.customDepthMaterial]);
+       data.push([suffix,+width.toFixed(5),+axle.rotation.x.toFixed(4),!!body?.customDepthMaterial]);
      }
      points.push(data)
    }
    return points
  }
- function drive(i,s,q,view){
-   mountCar(i);startProLap();options.watch=true;options.view=view;quality=q;film.resize(q);
+ async function drive(i,s,q,view){
+   await select(i);startProLap();options.watch=true;options.view=view;quality=q;film.resize(q);
    let steps=0;
    while((!state.timing||state.s<s)&&steps++<14000)dynamics.step(1/120,held);
    clock=steps/120;snap=true;
@@ -111,7 +120,7 @@ async function run(){
    console.log('Survey',JSON.stringify(result));
    assert.equal(result.invalid.length,0);
    assert.equal(result.counts.length,21);assert(result.counts.every(n=>n>0));assert(result.wood>14000&&result.under>3000&&result.peak<=1);
-   for(const id of [4,3,0,5]){
+   for(const id of ['rb20','mp421','w11','sf26','rb22']){
      const points=await page.evaluate(id=>vdTool.testCar(id),id);
      console.log('Axles',id,JSON.stringify(points[2]));
      for(let i=0;i<points.length;i++){
@@ -122,7 +131,9 @@ async function run(){
      }
      assert(points.at(-1)[0][1]>points.at(-1)[1][1])
    }
-   for(const task of [[4,680,2,0],[3,1207,2,1],[5,2701,1,0],[0,630,2,1],[1,732,0,1],[2,2654,1,0],[4,1225,0,1],[3,423,1,1],[4,2245,2,2],[4,1991,2,1]]){
+   for(const task of [['rb20',680,2,0],['mp421',1207,2,1],['w11',2701,1,0],['x01',630,2,1],
+     ['r26',732,0,1],['r26-27',2654,1,0],['sf26',1225,0,1],['rb22',423,1,1],
+     ['rb20',2245,2,2],['rb20',1991,2,1]]){
      const sample=await page.evaluate(a=>vdTool.drive(...a),task);
      console.log('Stream',...task,'at',...sample);
      assert(Math.abs(sample[0]-task[1])<11&&sample[1]===0&&sample[2]===0)

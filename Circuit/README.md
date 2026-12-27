@@ -30,7 +30,7 @@ X-01 独立版从林间整车查看开始。按 `W` 起步，按 `C` 切换驾�
 
 打开游戏，在自由驾驶的发车位按 `J` 或点击「正赛」。选择 2 至 5 辆车（含玩家）、比赛圈数和发车位。每一行都能单独选择车手与赛车，点击「我来开」即可把自己的车手和赛车移动到该位置。每位车手只能参加一次，同款赛车可以重复使用。浏览器会保存最近一次开始比赛的阵容。
 
-正赛可以选择 Aurora F97、McLaren MP4-21、Mercedes W11、Red Bull RB20 和 UNO X-01。精简离线页面 `ValeDourado-Offline.html` 提供 MP4-21、W11、RB20 和 X-01。车手姓名用于名单和排名，驾驶水平与进攻倾向由玩家设置。模型沿用原涂装、号码和头盔。
+主游戏的正赛支持 McLaren MP4-21、Mercedes W11、Red Bull RB20、UNO X-01、Ferrari SF-26、Red Bull RB22 和两款 Audi R26。精简离线页面 `ValeDourado-Offline.html` 提供 MP4-21、W11、RB20 和 X-01。车手姓名用于名单和排名，驾驶水平与进攻倾向由玩家设置。模型沿用原涂装、号码和头盔。
 
 | 阶段 | 操作 |
 | --- | --- |
@@ -81,6 +81,36 @@ python3 MP421/source/check_release.py
 FINE 会错开车身反射、后视镜和路面倒影的刷新时间。连续出现慢帧时，游戏会调整远处植被的细节和反射更新频率，必要时把三维场景的绘制上限调整到约 242 万或 173 万像素。画布与仪表保持原尺寸，负载下降后逐步恢复。实际帧率受设备、屏幕刷新率和其他图形任务影响。
 
 轮胎、整车查看和林地环视会自动恢复高画质。退出时恢复驾驶设置。车辆运动继续使用每秒 120 次的固定计算步长。
+
+### FINE 多车实测
+
+从项目根目录运行。需要 Node.js、Playwright 和支持 WebGL 2 的 Chromium。同一台电脑上依次运行，避免测试页面争用显卡。
+
+```sh
+python3 Circuit/source/pack.py --js
+python3 Circuit/source/pack.py --check
+node Circuit/source/check_fine_controls.cjs
+VD_MIN_FPS=60 VD_SOUND=1 VD_LOG=/tmp/vale-five.json node Circuit/source/check_fine_gp.cjs
+VD_MIN_FPS=60 VD_COPIES=2 VD_DENSE=1 VD_LOG=/tmp/vale-ten.json node Circuit/source/check_fine_gp.cjs
+VD_MIN_FPS=60 VD_COPIES=4 VD_DENSE=1 VD_SEAT=20 VD_VIEW=1 VD_LOG=/tmp/vale-twenty.json node Circuit/source/check_fine_gp.cjs
+```
+
+- 脚本默认让 SF-26、RB22、RB20、R26 和 W11 跑完暖胎圈、等灯和一圈正赛。随机种子默认为 42。保留仪表、自动导播、浏览器刷新和比赛物理。默认关闭声音，可通过 `VD_SOUND=1` 开启。
+- `VD_MIN_FPS=60` 检查每一帧结束时最近达到一秒的连续完整帧间隔。任意一个窗口低于 60 FPS，脚本就会以失败状态退出。统计包含开场、停车、切换镜头和冲线，赛前加载耗时单独记录在 `prepareMs`。单帧耗时另见 `p95ms`、`p99ms`、`maxMs` 和 `over24ms`。
+- `low1s` 取完整帧间隔的最低帧率，保留超过一秒的部分。`minPaints` 同时统计每次刷新前恰好 1000 毫秒内的最少帧数，包含起点，排除终点。两个指标均以整数微秒累计时间。即使每秒达到 60 帧，也可能有个别帧超过 16.67 毫秒。
+- `VD_FIELD` 接受逗号分隔的车型代号。`VD_COPIES` 重复整组阵容，最多测试 20 辆独立计算的赛车。`VD_DENSE=1` 将赛道旁圆柱体的径向分段数从 7 和 20 分别增加到 14 和 40，球体的分段数从 9 × 6 增加到 18 × 10。额外赛车和几何细分只存在于临时测试页面，正常比赛仍为 2 至 5 辆。
+- `VD_SEAT` 从 1 开始。`VD_VIEW` 的 0、1、2、4 分别对应跟随、驾驶舱、赛道旁和空中视角。指定座位的车手冲线 1.5 秒后，镜头可能继续跟随尚未完赛的车辆。每帧的 `seat` 和 `model` 记录实际跟随对象。`VD_STAGE=lights` 会在采样前加速计算暖胎圈。`VD_SECONDS` 可以限定测试时长。`VD_GAME` 可选择旧页面复测。
+- `VD_LOG` 保存设备、阵容、帧间隔、赛道位置、视角、实际绘制尺寸、绘制调用和三角形数量。输出画布与实际绘制尺寸相同的帧占比记录在 `fullPercent`。脚本在检查帧率门槛前写入记录，未达标的结果也能复查。
+
+### 赛车与赛道的绘制
+
+- 袖子变形仍使用原来的转向、关节权重和法线计算。仅将动态法线展开为三个浮点数，避免每帧上传三分量整数法线时产生额外开销。压缩资源保持原样。
+- 赛前准备赛车材质、顶点数据和投影，等待显卡完成后开始比赛。近距离使用完整对手模型。远车和倒影按投影尺寸选择几何细节，同款赛车共用静态几何数据，轮组与关节独立运动。简化索引由内嵌的 [meshoptimizer 1.3.0](source/vendor/meshoptimizer/LICENSE.md) 生成。浏览器禁止 WebAssembly 时使用原有模型。
+- 树木和赛车用于投影的模型仅在绘制阴影时启用。同一辆对手赛车的投影可以合并绘制，车轮、悬架、头盔和尾翼仍按各自的位置和角度运动。远处赛车的小型金属零件也可以合并绘制。
+- 进入赛道时提前准备林地阴影和头盔水滴。单人驾驶在车辆静止时准备轮胎印、换挡灯和后视镜中可见的街道材质，避免行驶中首次编译这些程序。
+- 湖岸和街道按位置分区。每个镜头根据物件在画面上的宽度选择需要绘制的零件。主镜头保留近处看台的人物细节，后视镜和倒影使用简化的人物模型。
+- 各个看台共用相同姿势和外形的观众模型，保留独立的服饰、肤色和动作。赛道建筑和移动船只的零件直接使用所属物体的世界矩阵。湖面倒影和主镜头共用同一帧的场景变换。
+- 同步已安装的单文件游戏页面时，使用 `python3 Circuit/source/sync_race_compact.py --renderers`，再运行 `python3 Circuit/source/sync_race_compact.py --renderers --check`。该命令保留各入口的默认车型、物理参数和原有资源。
 
 ## 引擎声
 
