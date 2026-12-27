@@ -2,6 +2,17 @@
 // including trees that are normally streamed out of the driving camera.
 // The small, moving map retains the car, flexing flags and individual posts.
 function circuitSunlight(){
+ // r180 builds the colour list before calling shadowMap.render. The
+ // depth pass tests the same camera layers. Select the sun-only geometry
+ // just for this traversal so it never submits empty colour draws.
+ const shadows=renderer.shadowMap,renderDepth=shadows.render;
+ shadows.render=function(lights,world,eye){
+   if(world!==scene||!this.needsUpdate)return renderDepth.call(this,lights,world,eye);
+   const mask=eye.layers.mask;
+   eye.layers.enable(6);
+   try{return renderDepth.call(this,lights,world,eye)}
+   finally{eye.layers.mask=mask}
+ };
  const T=THREE,shaders=T.ShaderChunk;
  const lighting=shaders.lights_fragment_begin;
  const call=lighting.split('\n').find(a=>a.includes('getShadow( directionalShadowMap[ i ]'));

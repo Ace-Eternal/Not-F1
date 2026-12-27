@@ -223,7 +223,7 @@ function makeNature() {
   // The mirror feeds are only 256 pixels wide. Their trees use the baked
   // multiview atlas even at close range. Road reflections use real branches.
   // The sun still sees all surrounding casters, including those behind the car.
-  camera.layers.enable(4);camera.layers.enable(5);camera.layers.enable(6);mirrorCamera.layers.enable(5);
+  camera.layers.enable(4);camera.layers.enable(5);mirrorCamera.layers.enable(5);
   const grass=treeMaterial('blade','',1);
   const onPass=(renderer,scene,eye)=>{
     mainEye.value=eye===camera?1:0
@@ -264,10 +264,6 @@ function makeNature() {
     tree.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
     model.castShadow=false;
     tree.layers.set(6);tree.frustumCulled=false;tree.castShadow=true;
-    // The main lens also selects the light's layers. Only the shadow pass
-    // can draw these instances. The colour pass uses the visible tree list.
-    tree.onBeforeRender=function(){this.count=0};
-    tree.onAfterRender=restore;
     tree.customDepthMaterial=model.customDepthMaterial;
     tree.count=0;tree.visible=false;scene.add(tree);
     return tree
@@ -951,7 +947,9 @@ function makeNature() {
   // vertex layout in the real HDR pass, including its multisample variant.
   // An instance below the valley issues a draw but never covers a pixel.
   function warm(){
-    const missing=buffers.filter(b=>!b.visible);
+    // Colour and sun use distinct programs. Prepare the fern and stump
+    // depth variants before the moving light reaches the first forest.
+    const missing=allBuffers.filter(b=>!b.visible);
     const below=new THREE.Matrix4().makeTranslation(0,-20000,0);
     for(const b of missing){
       b.setMatrixAt(0,below);b.instanceMatrix.needsUpdate=true;

@@ -38,7 +38,21 @@ function makeVisorSpray(){
  const drops=new T.Mesh(inst,mat);drops.frustumCulled=false;
  let owner=null;
  function resize(w,h){aspect.value=h/w;mask.setSize(Math.ceil(.75*w),Math.ceil(.75*h))}
+ // Prime the spray program with one invisible instance. No rain state,
+ // clock or random sequence changes during this pass.
+ let ready=false;
+ function draw(n){
+   inst.instanceCount=n;point.needsUpdate=stretch.needsUpdate=true;
+   const old=renderer.getClearAlpha();
+   renderer.setRenderTarget(mask);renderer.setClearAlpha(0);
+   try{renderer.render(drops,lens)}
+   finally{renderer.setClearAlpha(old);renderer.setRenderTarget(null)}
+ }
  function sweep(s,inside,dt){
+   if(!ready&&quality){
+     point.setXYZW(0,-2,-2,.001,0);stretch.setXY(0,0);
+     draw(1);ready=true
+   }
    if(owner!==s||!inside||!s.started||!s.formula||!quality){
      acc.fill(0);cloud.length=0;owner=s;return 0
    }
@@ -70,10 +84,7 @@ function makeVisorSpray(){
      point.setXYZW(n,d.x,d.y,d.radius,alpha);stretch.setXY(n++,d.vx,d.vy)
    }
    if(!n)return 0;
-   inst.instanceCount=n;point.needsUpdate=stretch.needsUpdate=true;
-   renderer.setRenderTarget(mask);
-   const old=renderer.getClearAlpha();renderer.setClearAlpha(0);
-   renderer.render(drops,lens);renderer.setClearAlpha(old);renderer.setRenderTarget(null);
+   draw(n);
    return 1
  }
  return {sweep,resize,texture:mask.texture}

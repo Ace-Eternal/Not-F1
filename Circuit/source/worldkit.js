@@ -17,14 +17,22 @@ function circuitWorkshop(paddock){
  const poster=circuitArt();
  const branding=mat('Screen printed lettering',{map:poster.map,roughness:.622,side:T.DoubleSide});
  const ctemp=new T.Color(),dummy=new T.Object3D(),pt=vec(),norm=vec(),nm=new T.Matrix3(),delta=vec(),rot=new T.Quaternion();
- function site(name,x,y,z,ry=0,distance=350) {
+ function site(name,x,y,z,ry=0,distance=350,tile=0) {
    const parent=new T.Group(),sets=new Map();
    parent.name=name;parent.position.set(x,y,z);parent.rotation.y=ry;whole.add(parent);
    const item={parent,distance,details:[]};sites.push(item);
    function place(geo,m,c,x,y,z,w,h,d,turn=0,rx=0,rz=0,uvRect=null,shade=1){
      if(!m?.isMaterial)throw new Error('Missing construction material at '+name);
-     if(!sets.has(m))sets.set(m,{p:[],n:[],t:[],c:[],i:[]});
-     const dst=sets.get(m),first=dst.p.length/3,attr=geo.attributes;
+     // Long rows along the reservoir exceed the width of the camera by
+     // hundreds of metres. Give only those sites separate spatial batches.
+     const key=tile?m.id+'/'+Math.floor(x/tile)+'/'+Math.floor(z/tile):m;
+     if(!sets.has(key))sets.set(key,{material:m,p:[],n:[],t:[],c:[],i:[],spans:[]});
+     const dst=sets.get(key),first=dst.p.length/3,attr=geo.attributes;
+     // The second largest dimension measures the visible width of a rail,
+     // or the short side of a panel. Textured signage always stays intact.
+     const a=Math.abs(w),b=Math.abs(h),e=Math.abs(d);
+     const width=Math.max(Math.min(a,b),Math.min(Math.max(a,b),e));
+     dst.spans.push({start:dst.i.length,width:m===branding?Infinity:width});
      dummy.position.set(x,y,z);dummy.scale.set(w,h,d);
      if(turn?.isQuaternion)dummy.quaternion.copy(turn);else dummy.rotation.set(rx,turn,rz,'YXZ');
      dummy.updateMatrix();nm.getNormalMatrix(dummy.matrix);
@@ -74,12 +82,54 @@ function circuitWorkshop(paddock){
      parent.updateWorldMatrix(true,false);flags.push(new T.Matrix4().multiplyMatrices(parent.matrixWorld,dummy.matrix));
    }
    function finish(){
-     for(const [material,a] of sets){
+     for(const a of sets.values()){
+       const {material}=a;
        const g=new T.BufferGeometry();
        for(const [attr,data,n] of [['position',a.p,3],['normal',a.n,3],['color',a.c,3],['uv',a.t,2]])
          if(data.length)g.setAttribute(attr,new T.Float32BufferAttribute(data,n));
-       g.setIndex(a.i);g.computeBoundingSphere();
+       // One immutable index buffer per material. A lens can issue a
+       // prefix without rebuilding meshes or re-uploading any vertices.
+       const sizes=[Infinity,1.6,.8,.4,.2,.1,.05,.025,0],ends=[];
+       if(a.spans.length>8&&a.i.length>960){
+         const order=[];
+         for(const size of sizes){
+           for(let j=0;j<a.spans.length;j++){
+             const part=a.spans[j];
+             if(part.width<size||part.width<0)continue;
+             const end=a.spans[j+1]?.start??a.i.length;
+             for(let k=part.start;k<end;k++)order.push(a.i[k]);
+             part.width=-1
+           }
+           ends.push(order.length)
+         }
+         g.setIndex(order)
+       }else g.setIndex(a.i);
+       g.computeBoundingSphere();
        const obj=new T.Mesh(g,material);obj.name=name+' / '+material.name;
+       // Vertices are already in site space. A material batch has no
+       // local transform and follows the site's live matrix, even on a
+       // moving boat or truck. Avoid multiplying by identity each frame.
+       obj.matrixAutoUpdate=obj.matrixWorldAutoUpdate=false;
+       obj.matrixWorld=parent.matrixWorld;
+       if(ends.length){
+         g.computeBoundingBox();
+         const eye=vec();
+         obj.onBeforeRender=(renderer,scene,lens)=>{
+           if(!state.started||options.inspect||!lens.isPerspectiveCamera)return;
+           // Site transforms are rigid. Test the closest point of the local
+           // box, including moving service vehicles and television zooms.
+           const m=obj.matrixWorld.elements,p=lens.position;
+           const dx=p.x-m[12],dy=p.y-m[13],dz=p.z-m[14];
+           eye.set(m[0]*dx+m[1]*dy+m[2]*dz,m[4]*dx+m[5]*dy+m[6]*dz,m[8]*dx+m[9]*dy+m[10]*dz);
+           const height=lens===camera?canvas.height:renderer.getRenderTarget()?.height||canvas.height;
+           const cutoff=g.boundingBox.distanceToPoint(eye)*(lens===camera?1.22:1.95)/
+             (height*Math.abs(lens.projectionMatrix.elements[5]));
+           let j=ends.length-1;
+           while(j>0&&sizes[j-1]<cutoff)j--;
+           g.setDrawRange(0,ends[j])
+         };
+         obj.onAfterRender=()=>g.setDrawRange(0,Infinity)
+       }
        obj.castShadow=material!==lamp&&material!==branding&&distance<640;obj.receiveShadow=material!==lamp;
        const {center,radius}=g.boundingSphere;
        // Never remove a whole skyline. Only small batches whose entire

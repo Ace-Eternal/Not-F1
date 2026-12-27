@@ -71,9 +71,16 @@ function makeReservoir(kit){
    e[2]=clip.x;e[6]=clip.y;e[10]=clip.z+1-.002;e[14]=clip.w;
    vp.multiplyMatrices(mirror.projectionMatrix,mirror.matrixWorldInverse);
    const shadows=renderer.shadowMap.needsUpdate;
+   const previous=renderer.getRenderTarget(),road=pavementGroup.visible;
    renderer.shadowMap.needsUpdate=false;lake.visible=pavementGroup.visible=false;
-   renderer.setRenderTarget(rt);renderer.render(scene,mirror);
-   renderer.setRenderTarget(null);lake.visible=pavementGroup.visible=true;renderer.shadowMap.needsUpdate=shadows;
+   try{
+     renderer.setRenderTarget(rt);renderer.render(scene,mirror);
+     // A successful capture already refreshed the scene's world matrices.
+     return scene.matrixWorldAutoUpdate
+   }finally{
+     renderer.setRenderTarget(previous);lake.visible=true;
+     pavementGroup.visible=road;renderer.shadowMap.needsUpdate=shadows
+   }
  }
 }
 

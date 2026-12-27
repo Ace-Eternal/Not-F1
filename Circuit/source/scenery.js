@@ -89,7 +89,7 @@ function buildHillTown(kit) {
 const orchards=[];
 function villageLanes(kit){
  const {site,track,whole,pi,tau,R,range,pick,iron,al,linen,black,sand,red,green,ochre,blue,metal,enamel,cement,pane,lamp,damper}=kit;
- const g=site('Vila / iluminação e calçadas',0,0,0,0,1400),{box,hoop,wire,beam,oval}=g;
+ const g=site('Vila / iluminação e calçadas',0,0,0,0,1400,234),{box,hoop,wire,beam,oval}=g;
  const pathMaterial=new THREE.MeshStandardMaterial({map:scans.ballast,color:0xc2b396,roughness:.976,side:THREE.DoubleSide});
  const lanes=[];
  function lane(points,width,wires=true){
