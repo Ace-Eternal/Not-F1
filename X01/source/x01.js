@@ -640,7 +640,7 @@ function makeX01(remote=false){
  skin(shell,ink,24,4,(u,v)=>scoop(u,0).add(V(0,-.079*v,.014)));
  // Tail fascia, paired turbines and underfloor expansion channels.
  const fans=[],flap=group(body,'Servo flap',0,.974,1.914);
- const hubs=[];
+ const hubs=[],actuatorTip=V();
  for(const s of sides){
    const x=.247*s,y=.359;
    box(shell,carbon,s*.263,.377,1.885,.535,.458,.16,.073);
@@ -689,6 +689,9 @@ function makeX01(remote=false){
    const pivot=V(cx,.644,1.744),tip=V(cx,.014,.123);
    rod(shell,gun,pivot,V(cx,.857,1.93),.031,.028,16);
    const piston=rod(body,chrome,pivot,pivot.clone().add(V(0,.5,0)),.014,.014,16);
+   // The mesh itself changes length and orientation. Keep its live matrix
+   // and full cylinder silhouette even in the distant and reflection rigs.
+   piston.userData.independentTransform=true;
    hubs.push({pivot,tip,piston});
    for(const z of [1.809,1.914]){
      rod(shell,gun,V(cx-.04,.961,z),V(cx+.04,.961,z),.031,.031,16);
@@ -888,7 +891,7 @@ function makeX01(remote=false){
    body.position.y=clamp(p.heave,-.023,.029);
    flap.rotation.x=p.wing*.338;
    for(const {pivot,tip,piston} of hubs){
-     const a=tip.clone().applyQuaternion(flap.quaternion).add(flap.position);
+     const a=actuatorTip.copy(tip).applyQuaternion(flap.quaternion).add(flap.position);
      piston.position.lerpVectors(pivot,a,.5);
      const d=a.sub(pivot);piston.scale.y=d.length()/.5;
      piston.quaternion.setFromUnitVectors(up,d.normalize())

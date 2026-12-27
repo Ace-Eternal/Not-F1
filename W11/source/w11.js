@@ -399,8 +399,13 @@ function hybridModel({data,images},model,contact){
      mesh.userData.rest=xyz.slice();geom.attributes.position.setUsage(T.DynamicDrawUsage);
      if(name.startsWith('Sleeve')){
        mesh.userData.binding=bindSleeve(xyz);
-       mesh.userData.normal=geom.attributes.normal.array.slice();
-       geom.attributes.normal.setUsage(T.DynamicDrawUsage)
+       // A packed three-component signed normal can require a format
+       // conversion on every stream update. Expand only deforming sleeves.
+       const packed=geom.attributes.normal.array;
+       mesh.userData.normal=packed;
+       const unit=packed.BYTES_PER_ELEMENT===1?127:32767;
+       const normal=Float32Array.from(packed,value=>Math.max(-1,value/unit));
+       geom.setAttribute('normal',new T.BufferAttribute(normal,3).setUsage(T.DynamicDrawUsage))
      }
      geom.boundingSphere.radius+=.25
    }

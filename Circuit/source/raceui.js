@@ -31,7 +31,7 @@ const raceUI=(()=>{
  #vd97 .gpLights .on{background:radial-gradient(circle at 45% 40%,#ff7461,#ff1813 57%,#a00);box-shadow:0 0 0 3px #080708,0 0 19px #ff210b99}
  #vd97 .gpDock{position:relative;height:14px;margin:0 auto 8px;border-radius:2px;overflow:hidden;background:linear-gradient(90deg,#394d50 40%,#30bb9977 40%,#30bb9977 60%,#394d50 60%)}
  #vd97 .gpDock i{position:absolute;width:5px;height:100%;top:0;left:50%;background:white}
- #vd97 .gpTag{position:absolute;font:bold 11px Arial;background:#0d161cdf;border-left:3px solid var(--trim);padding:4px 6px;border-radius:2px;transform:translate(-50%,-100%);white-space:nowrap}
+ #vd97 .gpTag{position:absolute;left:0;top:0;will-change:transform;font:bold 11px Arial;background:#0d161cdf;border-left:3px solid var(--trim);padding:4px 6px;border-radius:2px;transform:translate(-50%,-100%);white-space:nowrap}
  #vd97.narrow .gpGuide{bottom:calc(var(--edge) + 205px);font-size:11px;padding:9px 12px}
  #vd97.portrait .gpGuide{bottom:calc(var(--edge) + 212px)}
  #vd97.portrait .gpDesk{transform:scale(.86);transform-origin:top left}
@@ -246,6 +246,7 @@ const raceUI=(()=>{
        gp.cutAt=0;gp.shotPhase='ready';
        gp.auto=first===0
      }
+     await raceCars.prepare(gp);
      old??={selection,dynamics,view:options.view,hud:options.hud};
      mountCar(carKeys.indexOf(gp.me.model));raceCars.attach(gp);
      grandPrix=gp;dynamics=gp;state=gp.state;state.steeringMode=steeringMode;
@@ -353,11 +354,13 @@ const raceUI=(()=>{
    panel.querySelector('.gpStart').focus({preventScroll:true})
  }
  function write(el,str){if(el.textContent!==str)el.textContent=str}
+ function hide(el,value){if(el.hidden!==value)el.hidden=value}
+ const guideTitle=guide.querySelector('strong'),guideHint=guide.querySelector('span'),pitBoard=find('.pitBoard');
  function guidance(gp){
    const a=gp.me,p=a.p,remaining=trackLength+a.slot.s-a.s;
    let title='',hint='',warn=false;
    const lights=gp.phase==='lights',warm=gp.phase==='formation';
-   lamps.hidden=!lights;dock.hidden=true;
+   hide(lamps,!lights);hide(dock,gp.spectating||!warm||a.parked||remaining>=170);
    if(gp.phase==='ready'){
      title='暖胎圈  ·  P'+(a.index+1)+' 起步';
      hint='W 出发　 A / D 转向　 S 制动　 C 切换视角'
@@ -370,7 +373,7 @@ const raceUI=(()=>{
      const dx=a.slot.d-p.d;
      const over=remaining< -1.08,near=Math.abs(remaining)<=1.08;
      const exact=Math.abs(dx)<.62;
-     dock.hidden=false;dock.firstElementChild.style.left=clamp(49-dx*16,0,98)+'%';
+     if(!gp.spectating)dock.firstElementChild.style.left=clamp(49-dx*16,0,98)+'%';
      warn=over||p.speed>Math.sqrt(7*Math.max(0,remaining))+1;
      title='P'+(a.index+1)+' '+(a.slot.d<0?'左侧':'右侧')+'　'+(near?'停车':(over?'驶过 ':'还剩 ')+Math.abs(remaining).toFixed(1)+' m');
      const lateral=exact?'位置正确':(dx>0?'向右 ':'向左 ')+Math.abs(dx).toFixed(1)+' m';
@@ -394,13 +397,13 @@ const raceUI=(()=>{
    if(!a.parked&&p.wrongWay&&(!warm||Math.abs(remaining)>35)){title='逆向行驶';hint='按 R 恢复车辆';warn=true}
    if(gp.notice>0&&!lights){title=gp.message;hint=''}
    if(gp.spectating){
-     dock.hidden=true;warn=false;
+     warn=false;
      title=lights?'等待红灯熄灭':(gp.auto?'自动导播':'手动镜头')+'　'+gpDrivers[a.driver][1]+'　·　'+names[options.view];
      hint=gp.notice>0?gp.message:'1–'+gp.field.length+' 选车手　 C 机位　 O 导播　 H 隐藏';
      if(gp.phase==='race'&&gp.time<1.6)title='正赛发车';
    }
-   guide.hidden=!title||!!(!find('.pitBoard').hidden&&gp.phase==='race');
-   guide.classList.toggle('caution',warn);write(guide.querySelector('strong'),title);write(guide.querySelector('span'),hint)
+   hide(guide,!title||!pitBoard.hidden&&gp.phase==='race');
+   guide.classList.toggle('caution',warn);write(guideTitle,title);write(guideHint,hint)
  }
  // Only the lens and the detailed car rig change on a cut. Physics, input
  // ownership, starting numbers and the race clock stay with the field.
@@ -481,20 +484,26 @@ const raceUI=(()=>{
      }
      return
    }
-   hud.classList.add('gpActive');
+   if(!hud.classList.contains('gpActive'))hud.classList.add('gpActive');
    if(gp.phase==='results'&&!mode){results();return}
-   controls.hidden=options.paused||!options.hud;
+   hide(controls,options.paused||!options.hud);
    if(controls.hidden)return;
    const {order,me,phase}=gp,racing=phase==='race',place=order.indexOf(me);
    write(top.firstElementChild,'P'+(place+1)+' / '+order.length);
    write(top.lastElementChild,racing?'L'+state.lap+'/'+gp.laps+'  '+timer(state.lapTime):phase==='ready'?'准备出发':phase==='lights'?'正赛发车':'暖胎圈');
-   const labels=[];
+   // Move labels on their own layers. Reading the HUD's inline CSS size
+   // preserves its scale on Retina screens without forcing layout.
+   const width=parseFloat(hud.style.width)*.01,height=parseFloat(hud.style.height)*.01;
+   const labels=[];let activeTags=0;
    for(let i=0;i<5;i++){
      const row=rows[i],pin=pins[i],tag=tags[i],a=order[i];
-     row.hidden=!a;tag.hidden=true;pin.style.display='none';
+     hide(row,!a);pin.style.display=!a||a===me||a.finish?'none':'';
      if(!a)continue;
      const p=a.p,trim=gpModels[a.model][2],code=gpDrivers[a.driver][0];
-     row.style.setProperty('--trim',trim);row.classList.toggle('mine',a===me);
+     if(row.trim!==trim){
+       row.trim=trim;row.style.setProperty('--trim',trim);tag.style.setProperty('--trim',trim);pin.setAttribute('fill',trim)
+     }
+     row.classList.toggle('mine',a===me);
      const diff=Math.round(a.s-me.s);
      const text=a.finish?'完赛':a.parked?'就位':a===me?(gp.spectating?'跟拍':'你'):!racing?'P'+(a.index+1):
          (diff>0?'+':'')+diff+' m';
@@ -502,15 +511,19 @@ const raceUI=(()=>{
      for(let j=0;j<4;j++)write(row.children[j],data[j]);
      if(a===me||a.finish)continue;
      const [x,z]=hud.racePoint(p.x,p.z);
-     pin.setAttribute('cx',x);pin.setAttribute('cy',z);pin.setAttribute('fill',trim);pin.style.display='';
+     const px=Math.round(x*32)/32,pz=Math.round(z*32)/32;
+     if(px!==pin.px){pin.px=px;pin.setAttribute('cx',px)}
+     if(pz!==pin.pz){pin.pz=pz;pin.setAttribute('cy',pz)}
      if(options.view===2||Math.abs(relative(p.s-state.s))>82||phase==='lights')continue;
      marker.set(p.x,p.y+1.43,p.z).project(camera);
      const u=(marker.x+1)*50,v=(1-marker.y)*50;
      if(marker.z>1||marker.z< -1||u<5||u>95||v<12||v>78||u<22&&v<31||u>77&&v<18)continue;
      if(labels.some(([x,y])=>Math.abs(x-u)<6&&Math.abs(y-v)<4))continue;
-     labels.push([u,v]);tag.hidden=false;tag.style.left=u+'%';tag.style.top=v+'%';tag.style.setProperty('--trim',trim);
+     labels.push([u,v]);activeTags|=1<<i;
+     tag.style.transform='translate3d('+(u*width).toFixed(2)+'px,'+(v*height).toFixed(2)+'px,0) translate(-50%,-100%)';
      write(tag,'P'+(i+1)+'  '+code+(p.drs>.5?' · DRS':''))
    }
+   for(let i=0;i<tags.length;i++)hide(tags[i],!(activeTags&(1<<i)));
    guidance(gp)
  }
  return {open,draw,direct}

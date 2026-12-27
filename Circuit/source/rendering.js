@@ -10,8 +10,9 @@ function paint(dt,vehicle=state){
  streamGround(state,onTrack);
  trimStrips(wrap(state.s),onTrack);
  alignCar(dt,state);
- if(grandPrix)raceCars.update(dt);
+ raceCars.driverShadow(onTrack);
  if(options.inspect)inspection.orbit(state,dt);else placeCamera(state,options.view,dt,snap);
+ if(grandPrix)raceCars.update(dt);
  if(state.w17&&options.inspect&&options.studio){
    (w17Studio??=makeW17Studio())();
    lastReflection=false;lastShadow=-1;
@@ -37,7 +38,8 @@ function paint(dt,vehicle=state){
  followLight(state);
  nature(clock,camera,quality,load);
  paddock(clock,state.started,camera);effects(dt,state,clock,camera);
- districts.update(clock,camera,quality,load);
+ const grid=!grandPrix&&!state.started&&!options.inspect&&!woodlandTrip&&raceCars.prepareGrid();
+ const matricesReady=districts.update(clock,camera,quality,load);
  const dist=Math.abs(relative(state.s));
  lightAt(state.s);
  const planar=dist<178||quality>0;
@@ -49,20 +51,20 @@ function paint(dt,vehicle=state){
  const cut=options.view===2&&roadEye.distanceToSquared(camera.position)>16;
  // The chrome car has a third secondary view. During a cockpit run put
  // the cube face, road and rear-view feed on three consecutive frames.
- const cycle=fineDrive&&state.mp421&&options.view===1?3:2;
+ const cycle=fineDrive&&car.reflect&&options.view===1?3:2;
  const due=fineDrive
    ?frame%cycle===1&&clock-lastRoadTime>=[.023,.042,.057,.074][load]
    :frame%(state.started?[6,4,2][quality]:6)===(state.started?1:0);
  // No object moves between the reflection and beauty passes. Reuse the
  // world matrices, including the driver's joints and all static buildings.
- scene.updateMatrixWorld();
+ if(!matricesReady)scene.updateMatrixWorld();
  const auto=scene.matrixWorldAutoUpdate;
  scene.matrixWorldAutoUpdate=false;
  try{
    if(car.reflect)car.reflect(state,snap,quality===2?cycle:undefined);
    if(car.mirrors){
      const cockpit=!options.inspect&&options.view===1;
-     const defer=cockpit&&!snap&&fineDrive&&due;
+     const defer=cockpit&&!snap&&fineDrive&&(due||state.x01&&frame%cycle!==2);
      if(!defer||carKeys[selection]!=='f97')car.mirrors(cockpit,snap,cycle,defer)
    }
    if(planar&&(snap||!lastReflection||cut||(options.inspect&&frame%(quality?2:4)===0)||due)){
@@ -70,8 +72,11 @@ function paint(dt,vehicle=state){
      capturePlane();roadEye.copy(camera.position);lastRoadTime=clock
    }
    lastReflection=planar;
+   paddock.primary();
+   if(grandPrix)raceCars.primary();
    film.render(dt,load)
  }finally{
+   if(grid)scene.remove(grid);
    scene.matrixWorldAutoUpdate=auto
  }
  }
