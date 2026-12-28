@@ -79,6 +79,9 @@ function controls(){
    if(operation==='drive'){
      if(n==='sf26')await prepareSF26();
      if(n==='rb22')await prepareRB22();
+     if(n==='w17')await prepareW17();
+     if(n==='w14')await prepareW14();
+     if(n==='mac26')await prepareMAC26();
      if(n==='r26'||n==='r26-27')await prepareAudi(n);
      if(!carKeys.includes(n))throw Error('Missing car '+n);
      mountCar(carKeys.indexOf(n));options.view=1;options.watch=true;clearInput();startProLap();
@@ -147,7 +150,7 @@ withGame({hash:'#rb20',width:1512,height:945,deviceScaleFactor:2,
   full(await test('sample',420,1/120));
   high(await test('sample',16,1/30));
   full(await test('grid'));
-  for(const id of ['mp421','rb20','w11','x01','sf26','rb22','r26','r26-27']){
+  for(const id of ['mp421','rb20','w11','x01','sf26','rb22','w17','w14','mac26','r26','r26-27']){
     await test('drive',id);
     if(id!=='x01')await test('arms');
     const straight=await test('look','');
@@ -162,5 +165,5 @@ withGame({hash:'#rb20',width:1512,height:945,deviceScaleFactor:2,
     await page.keyboard.press('k');
     const selected=await test('paint');assert.equal(selected.mode,mode);full(selected)
   }
-  console.log('FINE recovery, MSAA, shadows, shared crowd geometry, world transforms, eight mirror rigs, X01 actuators, sleeves, probes, resize and mode changes OK')
+  console.log('FINE recovery, MSAA, shadows, shared crowd geometry, world transforms, eleven mirror rigs, X01 actuators, sleeves, probes, resize and mode changes OK')
 }).catch(error=>{console.error(error);process.exitCode=1})

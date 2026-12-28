@@ -19,6 +19,16 @@ function observe(test){
  const label=document.querySelector('#vd97 .graphics span'),rows=[];
  options.sound=test.sound;options.music=false;
  let previous,previousFrame,begin,started,resolve,reject;
+ // Only this test page wraps tick, before its first RAF is scheduled.
+ // Measure synchronous work through draw submission, without a GPU fence.
+ const runTick=tick;
+ let tickStamp,callbackLagMs,tickMs;
+ tick=function(t){
+   const entered=performance.now();
+   runTick(t);
+   tickMs=performance.now()-entered;
+   callbackLagMs=entered-t;tickStamp=t
+ };
  const done=new Promise((ok,bad)=>{resolve=ok;reject=bad});
  window.vdTool={done,device:{renderer:ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER),
    browser:navigator.userAgent,css:[innerWidth,innerHeight],dpr:devicePixelRatio},
@@ -42,6 +52,7 @@ function observe(test){
  };
  function sample(t){
    const gp=grandPrix;
+   if(tickStamp!==t)return reject(Error('Sampler and game tick used different RAF timestamps'));
    if(!gp||quality!==2||label.textContent!=='FINE'||document.hidden||gl.isContextLost())
      return reject(Error('Interrupted FINE run'));
    if(previous===undefined)begin=t;
@@ -51,7 +62,8 @@ function observe(test){
      rows.push([+(t-previous).toFixed(3),+state.s.toFixed(2),gp.phase,film.viewport.z,film.viewport.w,
        fineLoad,options.view,gp.me.model,+(performance.now()-started).toFixed(2),gp.me.index+1,
        renderer.info.render.calls,renderer.info.render.triangles,
-       renderer.info.programs.length,renderer.info.memory.geometries,renderer.info.memory.textures]);
+       renderer.info.programs.length,renderer.info.memory.geometries,renderer.info.memory.textures,
+       +callbackLagMs.toFixed(3),+tickMs.toFixed(3)]);
    }
    renderer.info.reset();previous=t;previousFrame=frame;
    if(gp.phase==='results'||test.seconds&&t-begin>=1000*test.seconds)
@@ -125,7 +137,8 @@ async function main(){
       phases:Object.fromEntries(Object.entries(phases).filter(([,v])=>v.length>1).map(([k,v])=>[k,stats(v)]))};
     console.log(JSON.stringify(report));
     if(env.VD_LOG)fs.writeFileSync(env.VD_LOG,JSON.stringify({device,test,report,
-      columns:['ms','station','phase','sceneWidth','sceneHeight','load','view','model','wallMs','seat','calls','triangles','programs','geometries','textures'],rows}));
+      columns:['ms','station','phase','sceneWidth','sceneHeight','load','view','model','wallMs','seat','calls','triangles',
+        'programs','geometries','textures','callbackLagMs','tickMs'],rows}));
     if(env.VD_MIN_FPS){
       const minimum=Number(env.VD_MIN_FPS);
       assert(report.measured.low1s>=minimum&&(minimum!==60||!report.measured.below60),
