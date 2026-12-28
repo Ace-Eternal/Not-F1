@@ -42,3 +42,14 @@ Hall/assets/*.js
 /RB20/compare.html
 /Pursuit/logs/hd-change
 /Pursuit/logs/pause
+
+# Nordschleife resources restored through project-assets.json
+/Nordschleife/Karussell/game/assets/engine.js
+/Nordschleife/Karussell/game/assets/mp421-data.js
+/Nordschleife/Karussell/game/assets/rb20-data.js
+/Nordschleife/Karussell/game/assets/vd-engines.js
+/Nordschleife/Karussell/game/assets/vd-gloves.js
+/Nordschleife/Karussell/game/assets/vd-materials.js
+/Nordschleife/Karussell/game/assets/vd-woodland.js
+/Nordschleife/Karussell/game/assets/w11-data.js
+/Nordschleife/research/Karussell/lpolpg_32_356_5581_1_rp.laz
