@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Karussell · Nürburgring Nordschleife</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--ink:#f1f1ea;--muted:#acb6b5;--gold:#dcff73;background:#101412;color:var(--ink);font:14px/1.55 system-ui,"PingFang SC",sans-serif}
+body{margin:0 auto;max-width:1720px;padding:0 clamp(15px,4vw,78px) 44px}button,a,input{font:inherit;-webkit-tap-highlight-color:transparent}button,a{color:inherit;cursor:pointer}button{appearance:none;background:none;border:none;padding:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+header,nav,.row,.tools,.facts,.heading,.tag{display:flex;align-items:center}header,.row{justify-content:space-between;gap:18px}header{min-height:96px;padding:18px 0}h1,h2,p{margin:0}h1{font-size:clamp(29px,3vw,48px);line-height:1;letter-spacing:-.045em;font-weight:690}h1 span{font-weight:400;color:var(--muted)}.heading{gap:18px}.circuit{width:67px;height:61px;color:#c4d3bd;flex:none}.tag{font:600 11px/1.6 ui-monospace,monospace;letter-spacing:.12em;color:var(--muted);margin-top:7px}nav{padding:4px;gap:4px;background:#1c221f;border-radius:10px;border:1px solid #343a36}nav button{color:#c7d0c8;white-space:nowrap;padding:9px 16px;border-radius:6px;font-weight:540}nav button:hover{background:#344038}nav [aria-selected=true],nav [aria-selected=true]:hover{background:var(--gold);color:#151b12}
+main{max-width:min(100%,max(930px,calc((100svh - 277px)*16/9)));margin:auto}
+#scene{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;isolation:isolate;border-radius:10px;background:#171f1a;user-select:none;--pct:50%}
+#scene img,#pano{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:cover}
+#pano{pointer-events:auto;cursor:grab;touch-action:none}#pano:active{cursor:grabbing}
+[hidden]{display:none!important}#scene:fullscreen,#scene.expanded{border-radius:0;background:#000}#scene.expanded{position:fixed;inset:0;height:100%;z-index:99}#scene:is(.expanded,:fullscreen) img{object-fit:contain}
+#prior,#next,#full,#recenter{position:absolute;background:#0a100fb0;border:1px solid #ffffff2b;backdrop-filter:blur(6px);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;z-index:5}#prior:hover,#next:hover,#full:hover,#recenter:hover{background:#0b100f}
+#prior,#next{top:50%;transform:translateY(-50%)}#prior{left:14px}#next{right:14px}#full,#recenter{right:16px;bottom:16px}#recenter{right:68px}
+#scene svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#stamp,.label{position:absolute;z-index:3;top:16px;left:16px;border-radius:5px;background:#0b120ed1;backdrop-filter:blur(6px);padding:6px 11px;color:#fff;font:600 12px/1.4 system-ui;letter-spacing:.025em;pointer-events:none}
+.label.right{left:auto;right:16px}#stamp span{color:var(--gold);font-family:monospace;margin-right:7px}
+#compare img{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
+#compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:4;touch-action:none}
+#bar{position:absolute;left:var(--pct);width:2px;background:white;top:0;bottom:0;z-index:3;box-shadow:0 0 6px #0007;pointer-events:none}
+#bar b{display:grid;place-items:center;width:44px;height:44px;background:#f4f6ee;border-radius:50%;color:#101412;position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);box-shadow:0 4px 22px #0005}
+#compare:focus-within #bar b{outline:3px solid var(--gold)}
+.row{padding:14px 0 16px}.row h2{font-size:20px;font-weight:590;letter-spacing:-.04em}#desc{color:var(--muted);font-size:13px}.tools{gap:16px;font-size:13px;white-space:nowrap}.tools a{text-decoration:none;border-bottom:1px solid #647164;padding-bottom:2px}
+#views{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+#views button{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:5px;background:#131915}
+#views button:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 13%,#0a0e0bd7);border-radius:inherit}
+#views img{width:100%;height:100%;object-fit:cover;opacity:.8}
+#views button[aria-current=true]:after{box-shadow:inset 0 0 0 2px var(--gold)}#views button:hover img,#views button[aria-current=true] img{opacity:1}
+#views span{position:absolute;bottom:6px;left:9px;z-index:1;font-size:12px;font-weight:550}#views button[aria-current=true] span{color:var(--gold)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #313834;margin-top:24px;padding:20px 0;gap:8px}
+.facts small{display:block;font-size:12px;color:var(--muted)}.facts strong{font-size:24px;font-weight:550;font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+footer{line-height:1.7;color:var(--muted);font-size:12px;border-top:1px solid #313834;padding-top:16px}footer a{color:#d2dace;text-underline-offset:3px}
+@media(max-width:810px){header{flex-wrap:wrap;gap:16px;padding:17px 0}nav{width:100%}nav button{flex:1;padding:8px 4px;font-size:13px}#views{grid-template-columns:repeat(4,1fr);gap:6px}.heading{gap:12px}.circuit{width:54px;height:46px}.tag{font-size:10px}.row{align-items:start;gap:9px}.row h2{font-size:17px}.tools{font-size:12px;padding-top:4px}.facts strong{font-size:20px}.facts{grid-template-columns:repeat(2,1fr);gap:12px}#prior,#next,#full,#recenter{width:32px;height:32px}#full,#recenter{right:8px;bottom:8px}#recenter{right:47px}#prior{left:8px}#next{right:8px}#stamp,.label{font-size:10px;left:9px;top:9px;padding:4px 8px}.label.right{right:9px}#views span{font-size:10px;bottom:4px;left:5px}#desc{font-size:12px}}
+</style>
+<header><div class="heading"><svg class="circuit" viewBox="-5 -5 110 110" aria-label="北环赛道与弯道位置">__ROUTE__</svg><div><h1>Karussell</h1><div class="tag">NÜRBURGRING &nbsp; / &nbsp; NORDSCHLEIFE</div></div></div>
+<nav aria-label="观察方式" role="tablist"><button role="tab" data-mode="gallery">八个机位</button><button role="tab" data-mode="panorama">360° 环视</button><button role="tab" data-mode="compare">航片对比</button></nav></header>
+<main><section id="scene" aria-label="弯道画面">
+<img id="photo" alt="弯道渲染"><canvas id="pano" hidden tabindex="0" aria-label="拖动或用方向键环视，滚轮缩放"></canvas>
+<div id="stamp"></div>
+<div id="compare" hidden><img id="air" alt="2023 年官方正射影像"><div id="bar"><b><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5m8-10 5 5-5 5"/></svg></b></div>
+<div class="label">2023 · 官方航片</div><div class="label right">Blender · 正交渲染</div>
+<input type="range" min="0" max="100" value="50" step=".1" aria-label="调整航片与渲染图的分隔位置"></div>
+<button id="prior" aria-label="上一个机位"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button id="next" aria-label="下一个机位"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<button id="recenter" hidden title="恢复视角" aria-label="恢复视角"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 1.6 7"/></svg></button>
+<button id="full" title="切换全屏" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+</section>
+<div class="row"><div aria-live="polite"><h2 id="title"></h2><p id="desc"></p></div><div class="tools"><a id="save" download>保存图片 ↓</a></div></div>
+<div id="views" aria-label="机位选择"></div>
+<div class="facts"><div><strong>1 ∶ 1</strong><small>米制场景</small></div><div><strong>140.3 m</strong><small>混凝土槽中线长度</small></div><div><strong>18.59°</strong><small>混凝土槽横坡角中位数</small></div><div><strong>7.25°</strong><small>外侧沥青横坡角中位数</small></div></div>
+<footer>两组倾角取自 19 个截面。模型以 2025 年激光点云和 2023 年航片为基础，树种、接缝、护栏构件与涂鸦为近似重建。<br>
+© GeoBasis-DE / LVermGeoRP 2026, <a href="https://geoshop.rlp.de/dl-de_by-2-0.html">dl-de/by-2-0</a>, <a href="https://www.lvermgeo.rlp.de">www.lvermgeo.rlp.de</a> [Daten bearbeitet]　·　© <a href="https://openstreetmap.org/copyright">OpenStreetMap contributors</a>　·　<a href="https://polyhaven.com/license">Poly Haven CC0</a></footer>
+</main>
+<script>
+const pics=__IMAGES__, $=x=>document.getElementById(x), el=$('scene'), photo=$('photo'), pan=$('pano'), range=document.querySelector('input'),tab=[...document.querySelectorAll('nav button')];
+const names=['弯道俯瞰','混凝土入口','槽内视角','内场上方','弯道出口','正北俯视','排水边缘','弯前路肩'];
+const notes=['从南面观察内场、整段混凝土槽和两侧森林。','可以看到混凝土板从沥青中开始，逐渐形成倾角。','相机位于槽内，保持水平，观察外侧抬升的坡面。','从围栏上方查看开口、三层钢制护栏和混凝土板分界。','混凝土槽在前方结束，车道逐渐回到沥青路面。','正北朝上。选择航片对比可检查道路及护栏的位置。','靠近弯道内缘查看石块接缝、路面标线和排水带。','红白路肩位于驶向大回旋弯的路段。'];
+let active=0,mode='gallery',draw=null,dir=0,tilt=-.105,fov=65;
+const buttons=names.map((text,i)=>{let b=document.createElement('button');b.innerHTML='<img alt=""><span>'+String(i+1).padStart(2,'0')+'　'+text+'</span>';b.firstChild.src=pics.thumb[i];b.onclick=()=>show(i);$('views').append(b);return b});
+$('air').src=pics.air;
+function show(n=active,m='gallery'){
+ mode=m;active=(n+8)%8;const g=m==='gallery',c=m==='compare',p=m==='panorama',i=c?5:active;
+ tab.forEach(b=>b.setAttribute('aria-selected',b.dataset.mode===m));buttons.forEach((b,j)=>b.setAttribute('aria-current',j===i));
+ $('prior').hidden=$('next').hidden=$('views').hidden=!g;$('compare').hidden=!c;pan.hidden=$('recenter').hidden=!p;photo.hidden=p;$('stamp').hidden=c;
+ photo.src=pics.frames[i];photo.alt=names[i];
+ $('stamp').innerHTML=p?'<span>360°</span>混凝土槽':'<span>'+String(i+1).padStart(2,'0')+' / 08</span>'+names[i];
+ $('title').textContent=p?'槽内环视':c?'同一范围的航片与模型':names[i];
+ $('desc').textContent=p?'拖动画面环视，滚轮缩放，双击恢复视角。':c?'拖动分隔线比较。两侧均为正北朝上，覆盖 204.8 × 115.2 米。':notes[i];
+ $('save').href=p?pics.pan:pics.frames[i];$('save').textContent=p?'保存全景图 ↓':c?'保存俯视图 ↓':'保存图片 ↓';$('save').download='Karussell-'+(p?'360':i+1)+'.jpg';
+ if(p){if(!draw)panorama();else draw()}
+}
+tab.forEach(b=>b.onclick=()=>show(active,b.dataset.mode));$('prior').onclick=()=>show(active-1);$('next').onclick=()=>show(active+1);
+range.oninput=()=>el.style.setProperty('--pct',range.value+'%');
+$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(el.requestFullscreen)await el.requestFullscreen();else el.classList.toggle('expanded')}catch{el.classList.toggle('expanded')}};
+let reset=()=>{dir=0;tilt=-.105;fov=65;draw?.()};$('recenter').onclick=pan.ondblclick=reset;
+</script>
+<script>
+function panorama(){
+ const img=new Image();
+ img.onload=()=>{
+  const gl=pan.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:true});
+  if(!gl){pan.hidden=true;photo.hidden=false;photo.src=pics.pan;photo.style.objectFit='contain';$('desc').textContent='当前浏览器未启用 WebGL 2，显示完整等距柱状投影。';$('recenter').hidden=true;return}
+  const shader=(type,src)=>{const o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o};
+  const program=gl.createProgram();
+  gl.attachShader(program,shader(gl.VERTEX_SHADER,`#version 300 es
+  out vec2 uv;
+  void main(){vec2 a=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=2.*a-1.;gl_Position=vec4(uv,0.,1.);}`));
+  gl.attachShader(program,shader(gl.FRAGMENT_SHADER,`#version 300 es
+  precision highp float;
+  in vec2 uv;uniform sampler2D tex;uniform vec4 aim;out vec4 color;
+  void main(){
+    vec3 d=normalize(vec3(uv.x*aim.x*aim.y,uv.y*aim.y,1.));
+    float y=d.y*cos(aim.w)+d.z*sin(aim.w),z=d.z*cos(aim.w)-d.y*sin(aim.w);
+    vec2 p=vec2(.5+(atan(d.x,z)+aim.z)/6.2831853,.5-asin(clamp(y,-1.,1.))/3.14159265);
+    color=textureLod(tex,p,0.);
+  }`));
+  gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+  const target=gl.TEXTURE_2D,texture=gl.createTexture();gl.bindTexture(target,texture);
+  let src=img,max=gl.getParameter(gl.MAX_TEXTURE_SIZE);
+  if(img.width>max){src=document.createElement('canvas');src.width=max;src.height=max/2;src.getContext('2d').drawImage(img,0,0,max,max/2)}
+  gl.texImage2D(target,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);
+  gl.texParameteri(target,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(target,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(target,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(target,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  const aim=gl.getUniformLocation(program,'aim');
+  draw=()=>{
+   if(pan.hidden)return;
+   const scale=Math.min(2,devicePixelRatio);
+   const w=Math.round(pan.clientWidth*scale),h=Math.round(pan.clientHeight*scale);
+   if(!w||!h)return;
+   if(pan.width!==w||pan.height!==h){pan.width=w;pan.height=h;gl.viewport(0,0,w,h)}
+   tilt=Math.min(1.5,Math.max(-1.5,tilt));
+   gl.uniform4f(aim,w/h,Math.tan(fov*Math.PI/360),dir,tilt);
+   gl.drawArrays(gl.TRIANGLES,0,3)
+  };draw()
+ };
+ img.src=pics.pan
+}
+let drag;
+pan.onpointerdown=e=>{drag=[e.clientX,e.clientY,dir,tilt];pan.setPointerCapture(e.pointerId);pan.style.cursor='grabbing'};
+pan.onpointermove=e=>{if(!drag)return;let s=fov/57.3/pan.clientHeight;dir=drag[2]-(e.clientX-drag[0])*s;tilt=drag[3]+(e.clientY-drag[1])*s;draw?.()};
+pan.onlostpointercapture=pan.onpointercancel=pan.onpointerup=()=>{drag=null;pan.style.cursor=''};
+pan.onwheel=e=>{e.preventDefault();fov=Math.max(28,Math.min(102,fov+e.deltaY*.052));draw?.()};
+new ResizeObserver(()=>draw?.()).observe(el);
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')el.classList.remove('expanded');
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key.match(/^[1-8]$/)){show(Number(e.key)-1);return}
+ if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;
+ if(mode==='compare'&&e.target===range)return;
+ e.preventDefault();
+ let dx=(e.key==='ArrowRight')-(e.key==='ArrowLeft'),dy=(e.key==='ArrowUp')-(e.key==='ArrowDown');
+ if(mode==='panorama'){dir+=dx*.08;tilt+=dy*.08;draw?.()}
+ if(mode==='gallery')show(active+dx-dy);
+ if(mode==='compare'){range.value=Number(range.value)+2*(dx+dy);range.oninput()}
+});
+show(0,['compare','panorama'].includes(location.hash.slice(1))?location.hash.slice(1):'gallery');
+</script></html>
