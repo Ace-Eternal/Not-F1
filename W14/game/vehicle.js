@@ -19,7 +19,7 @@ function makeW14(remote=false){
     return {t,pivot,spin,carrier,x:spec.center[0],z:spec.center[2],front:t[0]==='F',
             restY:pivot.position.y,radius:spec.belt_radius,steering:rig['Steer'+t[1]]}
  });
- let mode=2,prev=-1,prior=0,gear=1,up=1,down=1;
+ let mode=2,prev=-1,prior=remote?Infinity:0,gear=1,up=1,down=1;
  const result={root,body,helmet,rig,opponent:()=>makeW14(true),eyeY:.757,eyeZ:-.486,ready:false,update,
    servicing:false,hideHead:false,patches,wheels,display,lamps:lamp,rain,
    reflectionDetail(on){select(on?0:mode)}};
@@ -29,20 +29,23 @@ function makeW14(remote=false){
    prev=result.level=n
  }
  function movingSleeve(lods){
-   // 原始网格和索引只读。每辆车的三档精度共用自己的一套可写袖口顶点。
-   const position=lods[2].attributes.position.clone(),normal=lods[2].attributes.normal.clone();
-   position.setUsage(T.DynamicDrawUsage);normal.setUsage(T.DynamicDrawUsage);
-   return lods.map(base=>{
+   // 静态顶点保持只读。每辆车的三个精度级别共用本车的动态位置和浮点法线。
+   const attrs=lods[2].attributes,rest=attrs.position.array;
+   const normal=Float32Array.from(attrs.normal.array,v=>Math.max(-1,v/32767));
+   const position=attrs.position.clone().setUsage(T.DynamicDrawUsage);
+   const live=new T.BufferAttribute(normal.slice(),3).setUsage(T.DynamicDrawUsage);
+   const lod=lods.map(base=>{
      const geo=new T.BufferGeometry();
-     geo.attributes={...base.attributes,position,normal};
+     geo.attributes={...base.attributes,position,normal:live};
      geo.setIndex(base.index);geo.boundingSphere=base.boundingSphere.clone();geo.boundingSphere.radius+=.32;
      return geo
-   })
+   });
+   return {lod,binding:{rest,normal,binding:bindSleeve(rest)}}
  }
  function setup(asset){
    for(const {node,tag,mat,lod:variants} of asset.parts){
      const light=tag==='LED',sleeve=node.startsWith('Sleeve'),diode=mat.name==='Red diode';
-     const lod=sleeve?movingSleeve(variants):variants;
+     const {lod,binding}=sleeve?movingSleeve(variants):{lod:variants};
      const material=tag==='LCD'?display.mat:diode||light?mat.clone():mat;
      const m=new T.Mesh(lod[2],material);m.name=tag||node+' · '+mat.name;
      m.receiveShadow=true;m.castShadow=!mat.alphaTest&&!mat.transparent&&!light&&tag!=='LCD';
@@ -58,18 +61,14 @@ function makeW14(remote=false){
      }
      if(diode)rain.push(material);
      if(tag.startsWith('Mirror ')){m.name='W14Mirror'+(tag.endsWith('L')?-1:1);m.castShadow=false}
-     if(sleeve){
-       const attrs=m.geometry.attributes,rest=attrs.position.array.slice();
-       const normal=Float32Array.from(attrs.normal.array,v=>v/32767);
-       m.userData={rest,normal,binding:bindSleeve(rest)}
-     }
+     if(sleeve)m.userData=binding;
      rig[node].add(m);items.push({m,lod})
    }
    if(!remote)result.mirrors=w14Mirrors(body);
    result.ready=true;result.counts=asset.counts;snap=dirty=true
  }
  if(w14Asset)setup(w14Asset);else prepareW14().then(setup).catch(e=>console.error('W14 · Garage/data/mercedes_w14_detail.js',e));
- function update(dt,s,t){
+ function update(dt,s,t,showInterior=true){
     if(!result.ready)return;
     w14Track.value=options.inspect&&options.studio?0:1;
     const viewing=!remote&&options.inspect,fp=!remote&&!viewing&&options.view===1;
@@ -90,7 +89,10 @@ function makeW14(remote=false){
       moveTyre(w,s,x,speed,dt)
     }
     rack.rotation.z=-1.4*Math.atan(6.57*command);
-    if(Math.abs(rack.rotation.z-prior)>(remote?.006:.00025)){suit();prior=rack.rotation.z}
+    const interior=!remote||showInterior;
+    // 镜头重新看到驾驶舱的当帧，按当前转向重新计算袖口。
+    if(!interior)prior=Infinity;
+    else if(Math.abs(rack.rotation.z-prior)>(remote?.006:.00025)){suit();prior=rack.rotation.z}
     // 只有后翼上片运动。铰轴和液压缸的相对位移与原生工程一致。
     const drs=clamp(s.drs,0,1)*Math.max(0,1-s.brake*40),a=drs*Math.PI/6;
     rig.RearFlap.rotation.x=a;rig.RearFlap.scale.x=1-.0005*Math.min(1,80*drs);
@@ -112,7 +114,7 @@ function makeW14(remote=false){
     helmet.visible=rig.SuitTorso.visible=!(fp||result.hideHead);
     for(let i=0;i<15;i++)lamp[i].emissiveIntensity=s.rpm>9475+223*i?2.75:.014;
     for(const m of rain)m.emissiveIntensity=viewing?1.86:s.brake>.1?4.3:.52+.45*Math.cos(t*13);
-    if(fp||viewing||!s.started)display.draw(s,t);
+    if(remote?interior:fp||viewing||!s.started)display.draw(s,remote?Math.floor(t*4)/4:t);
     ao.visible=!result.servicing&&(remote||!s.pit?.service)
  }
  return result

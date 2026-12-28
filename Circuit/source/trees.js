@@ -833,6 +833,66 @@ function makeNature() {
     if(enter!==undefined)b.geometry.attributes.lodDistance.setXYZ(i,enter,leave,item.model);
     b.setMatrixAt(i,m);b.setColorAt(i,item.colour);b.count++;
   }
+  function upload(b){
+    b.userData.total=b.count;b.visible=b.count>0;
+    if(!b.visible)return;
+    const radius=b.geometry.attributes.lodDistance;
+    if(radius){radius.clearUpdateRanges();radius.addUpdateRange(0,b.count*3);radius.needsUpdate=true}
+    b.instanceMatrix.clearUpdateRanges();b.instanceMatrix.addUpdateRange(0,b.count*16);
+    b.instanceMatrix.needsUpdate=true;
+    b.instanceColor.clearUpdateRanges();b.instanceColor.addUpdateRange(0,b.count*3);
+    b.instanceColor.needsUpdate=true
+  }
+  // Only the primary lens sees layer 4. Retain the original broad-phase
+  // candidates between stream updates, including the full dither bands.
+  const primary=new Map(),shared=[],frustum=new THREE.Frustum(),vp=new THREE.Matrix4();
+  for(const b of buffers){
+    if(!b.layers.isEnabled(4)){shared.push(b);continue}
+    b.geometry.computeBoundingBox();
+    const box=b.geometry.boundingBox.clone(),h=Math.max(0,box.max.y);
+    if(b.geometry.attributes.lodDistance){
+      // Bound both gust harmonics and canopy flutter in local space.
+      // XZ scale is uniform; the steepest fern bed tilts by <27 degrees.
+      const sway=1.2*(1.32*.014*Math.max(0,h-.064)**2+.00157);
+      box.expandByVector(V(sway,.0018,sway))
+    }else if(b!==wayside&&b!==fall){
+      // The blade shader bends in XZ and sinks fading grass to y=-.055.
+      box.expandByVector(V(h*1.33*.186,0,h*1.33*.069));
+      box.min.y=Math.min(box.min.y,-.055)
+    }
+    primary.set(b,{box,rows:[],count:0})
+  }
+  function candidate(b,item,m,leave){
+    const batch=primary.get(b),i=batch.count++;
+    const row=batch.rows[i]??={box:new THREE.Box3()};
+    if(row.m!==m){
+      row.item=item;row.m=m;
+      row.box.copy(batch.box).applyMatrix4(m).expandByScalar(.04)
+    }
+    row.leave=leave
+  }
+  function selectPrimary(eye,refresh){
+    const cull=eye.isPerspectiveCamera&&state.started&&!options.inspect&&!woodlandTrip;
+    if(cull)frustum.setFromProjectionMatrix(vp.multiplyMatrices(eye.projectionMatrix,eye.matrixWorldInverse));
+    const {x,z}=eye.position;
+    for(const [b,batch] of primary){
+      let changed=refresh;
+      for(let i=0;i<batch.count;i++){
+        const row=batch.rows[i],p=row.item;
+        // At leave+3.8 the fragment shader discards the entire instance.
+        const visible=!cull||frustum.intersectsBox(row.box)&&
+          (row.leave===undefined||(x-p.x)**2+(z-p.z)**2<(row.leave+3.9)**2);
+        if(visible!==row.visible){row.visible=visible;changed=true}
+      }
+      if(!changed)continue;
+      b.count=0;
+      for(let i=0;i<batch.count;i++){
+        const row=batch.rows[i];
+        if(row.visible)push(b,row.item,row.m,row.leave===undefined?undefined:-20,row.leave)
+      }
+      upload(b)
+    }
+  }
   // Stream only the neighbourhood surrounding the active camera, including
   // the sun-facing forest behind it so the shadow and mirror passes agree.
   function update(time,camera,quality=2,load=0){
@@ -855,7 +915,7 @@ function makeNature() {
     if(prevQ===quality&&Math.abs(previousBranch-branchRange)<1&&Math.abs(previousUnder-underRange)<1&&
         (x-prevX)**2+(z-prevZ)**2<4&&(fx-lastFX)**2+(fz-lastFZ)**2<.0036&&
         Math.abs(lastFov-camera.fov)<.52&&Math.abs(lastAspect-camera.aspect)<.012&&Math.abs(pitch-lastPitch)<.026&&
-        sun.target.position.distanceToSquared(shadowFocus)<4)return;
+        sun.target.position.distanceToSquared(shadowFocus)<4)return selectPrimary(camera,false);
     shadowFocus.copy(sun.target.position);
     lastFov=camera.fov;lastAspect=camera.aspect;lastPitch=pitch;
     lastFX=fx;lastFZ=fz;
@@ -866,7 +926,8 @@ function makeNature() {
     const axial=Math.sqrt(Math.max(0,1-pitch*pitch))-slope*pitch;
     const cone=useCull&&axial>.02?Math.cos(Math.atan2(slope*camera.aspect,axial)+.154):-1;
     prevX=x;prevZ=z;prevQ=quality;
-    for(const b of buffers)b.count=0;
+    for(const b of shared)b.count=0;
+    for(const batch of primary.values())batch.count=0;
     for(const b of sunTrees)b.count=0;
     const near=previousBranch=branchRange,range=[423,692,979][quality],close=previousUnder=underRange;
     grassReach.value=close;forestReach.value=range;
@@ -886,7 +947,7 @@ function makeNature() {
       else if(d<173)mirrorTail.push(p);
       if(d>span+6)continue;
       if(toward){
-        if(d<full+6&&useCull)push(trunkMeshes[p.model],p,p.m,-20,full);
+        if(d<full+6&&useCull)candidate(trunkMeshes[p.model],p,p.m,full);
         if(d>full-6||!useCull)push(middle[p.model],p,p.m,full,span);
         else reflTail.push(p)
       }
@@ -897,7 +958,7 @@ function makeNature() {
       if(d2>close*close)continue;
       if(dx*fx+dz*fz+3.7<cone*Math.sqrt(d2))continue;
       if(reachesSun(p))cast(p);
-      if(d2<(full+6)**2&&useCull)push(trunkMeshes[p.model],p,p.m,-20,full);
+      if(d2<(full+6)**2&&useCull)candidate(trunkMeshes[p.model],p,p.m,full);
       if(d2>(full-6)**2||!useCull)push(middle[p.model],p,p.m,full,close-6);
       else reflTail.push(p)
     }
@@ -919,29 +980,20 @@ function makeNature() {
       // Patch radius, wind displacement and up to two metres of travel
       // between stream updates all fit inside this guard band.
       if(d2>close*close||(p.x-x)*fx+(p.z-z)*fz+4.5<cone*Math.sqrt(d2))continue;
-      if(p.slot===2){if(d2<34*34)push(wayside,p,p.m)}
+      if(p.slot===2){if(d2<34*34)candidate(wayside,p,p.m)}
       else {
-        push((d2<grassDetail?fineGrass:blades)[p.slot],p,p.m);
-        if(d2<(close-1)**2)push(tufts,p,p.tuftM)
+        candidate((d2<grassDetail?fineGrass:blades)[p.slot],p,p.m);
+        if(d2<(close-1)**2)candidate(tufts,p,p.tuftM)
       }
     }
     for(const cell of litterCells(x,z,38))for(const p of cell.items){
       const dx=p.x-x,dz=p.z-z,d2=dx*dx+dz*dz;
-      if(d2<38*38&&dx*fx+dz*fz+5>=cone*Math.sqrt(d2))push(fall,p,p.m)
+      if(d2<38*38&&dx*fx+dz*fz+5>=cone*Math.sqrt(d2))candidate(fall,p,p.m)
     }
     for(const cell of rockCells(x,z,225))for(const p of cell.items)
       if((x-p.x)**2+(z-p.z)**2<225*225)push(boulders,p,p.m);
-    for(const b of buffers){
-      b.userData.total=b.count;b.visible=b.count>0;
-      if(b.visible){
-        const radius=b.geometry.attributes.lodDistance;
-        if(radius){radius.clearUpdateRanges();radius.addUpdateRange(0,b.count*3);radius.needsUpdate=true}
-        b.instanceMatrix.clearUpdateRanges();b.instanceMatrix.addUpdateRange(0,b.count*16);
-        b.instanceMatrix.needsUpdate=true;
-        b.instanceColor.clearUpdateRanges();b.instanceColor.addUpdateRange(0,b.count*3);
-        b.instanceColor.needsUpdate=true;
-      }
-    }
+    for(const b of shared)upload(b);
+    selectPrimary(camera,true)
   }
   // The grid has almost no close foliage. Prime each dormant material and
   // vertex layout in the real HDR pass, including its multisample variant.

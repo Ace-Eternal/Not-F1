@@ -23,10 +23,12 @@ for src in sorted(here.glob('*.js')):
     if formula_only and src.stem=='cockpits':
         body=body[body.index(b'const glassClip='):]
     slots['// VD:'+src.stem+'\n']=('// /VD:'+src.stem,b'\n'+body)
-for car in ('RB22','SF26'):
+for car in ('RB22','SF26','W17','MAC26','W14'):
     marker=f'// {car} car module begin\n'
     if marker.encode() in game:
-        slots[marker]=(f'// {car} car module end',vehicle_script(here.parents[1]/car/'game').encode())
+        end=f'// {car} car module end'
+        installed=game.split(marker.encode(),1)[1].split(end.encode(),1)[0].decode()
+        slots[marker]=(end,vehicle_script(here.parents[1]/car/'game',installed).encode())
 slots['// W11:renderer\n']=('// /W11:renderer',(here.parents[1]/'W11/source/w11.js').read_bytes().strip())
 # The driving loop schedules the chrome probe with the two other lenses.
 # Keep its implementation in the same atomic publication as the scheduler.
@@ -64,7 +66,7 @@ def compiled():
                     active=None
                 continue
             yield line
-            if len(line)>80 or not line.startswith((b'// VD:',b'// W11:',b'// MP421:',b'// RB22 car module',b'// SF26 car module',b'<!-- VD:')):continue
+            if len(line)>80 or not line.startswith((b'// ',b'<!-- VD:')):continue
             key=line.decode('utf-8')
             if key in seen:raise RuntimeError('Duplicate asset slot '+key.strip())
             if key in slots:
