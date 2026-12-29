@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>驾驶舱与车手装备 · RB14　/　2018</title>
+<link rel="stylesheet" href="../exhibit.css">
+<style>
+main{padding-bottom:12px}
+.intro{gap:16px}h1{font-size:clamp(42px,6vw,88px)}.intro h1 span{font-size:.64em}
+article{margin:14px 0 44px}article+article{padding-top:26px;border-top:1px solid var(--edge)}
+.heading, .choices,.credits{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.heading{margin-bottom:15px}.choices{justify-content:flex-start;gap:8px}
+.choices button{display:inline-flex;align-items:center;font-size:14px;color:var(--muted);padding:6px 11px}
+.choices button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.choices [aria-pressed=true]{color:var(--accent);box-shadow:inset 0 -2px currentColor}
+figcaption{display:flex;align-items:baseline;gap:16px;padding:12px 0}
+figcaption strong{font:italic 700 18px/1.4 Arial;color:var(--accent)}
+figcaption span{font:700 11px/1.35 ui-monospace,monospace;letter-spacing:.6px}
+figure{margin:0;min-width:0}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.individual{display:grid;grid-template-columns:1.65fr 1fr;gap:22px;align-items:center}
+.plate{display:flex;align-items:center;justify-content:center;background:#010715;border:1px solid #2c3546;border-radius:4px;overflow:hidden}
+.plate img{display:block;object-fit:contain;width:100%;max-height:60vh;cursor:zoom-in}
+.individual .plate img{max-height:66vh}
+.copy h3{font-weight:650;margin:.35em 0}.copy p{margin:.55em 0 1.2em;max-width:34em}
+.copy{padding:0 min(2vw,28px)}
+.shade{color:#ffd24a}.metadata{font:500 12px/1.5 ui-monospace,monospace;color:var(--muted);letter-spacing:1.4px}
+#driverChoice{min-width:165px}#alternate{display:inline-block;color:var(--accent);font-size:13px;padding-left:14px}#alternate:hover{text-decoration:underline}.heading{scroll-margin-top:16px}#driverChoice button{padding:7px 14px}
+.highres{font-size:13px;color:var(--muted)}
+#notes a{color:var(--accent)} .credits{padding:20px 0 0}
+@media(max-width:860px){.intro{align-items:flex-start}.individual{grid-template-columns:1fr;gap:0}.copy{padding:0}.copy p{max-width:none}.choices{gap:0}.heading{gap:6px}figcaption strong{font-size:14px}figcaption{flex-wrap:wrap;gap:4px 8px}.strip{gap:8px}.choices button{padding:7px;font-size:13px}article{margin-bottom:26px}h2{font-size:21px}.seg{width:auto}.plate img{max-height:none}.intro h1{letter-spacing:-.07em}}
+@media(max-width:470px){.intro h1{font-size:36px}.intro .meta{font-size:10px}figcaption span{font-size:9px}.heading .choices{width:100%}nav{gap:10px}.wordmark{font-size:16px}}
+#wheelView{position:relative}
+#ghost{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;clip-path:inset(0 calc(100% - var(--travel)) 0 0)}
+#ghost img{object-fit:contain;width:100%;height:100%;position:absolute;inset:0}
+#ghost::after{content:"";position:absolute;left:calc(var(--travel) - 2px);height:100%;border-left:2px solid var(--accent);box-shadow:0 0 12px #010812}
+#motionCompare{border-top:1px solid var(--edge);padding-top:14px;margin-top:16px}
+#motionCompare label{display:block;font-size:13px;color:var(--muted)}
+#motionCompare input{width:100%;padding:0;margin:12px 0 5px;accent-color:var(--accent);cursor:ew-resize}
+#motionCompare div{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}#reticle{pointer-events:none;position:absolute;left:50%;top:50%;width:min(100%,94.35vh);aspect-ratio:1920/1343;transform:translate(-50%,-50%)}
+#reticle i{display:block;position:absolute;left:var(--x);top:var(--y);width:var(--size);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:2px solid var(--accent);box-shadow:0 0 0 1px #010811,0 0 0 5px #0005}
+#reticle i::after{content:"";position:absolute;top:-13px;left:calc(50% - 1px);height:10px;border-left:2px solid var(--accent)}
+#instrumentData{margin-top:1.5em;padding-top:1em;border-top:1px solid var(--edge)}
+#instrumentData label{font-size:13px;display:block;margin-bottom:7px;color:var(--muted)}
+#instrumentData .picker{display:grid;grid-template-columns:32px minmax(0,1fr) 32px;gap:6px}
+.picker button,.picker select{font:inherit;background:#101b2a;border:1px solid var(--edge);border-radius:4px;min-height:38px;color:var(--ink)}
+.picker button{padding:0;font-size:21px}.picker select{padding:0 6px}.picker button:hover,.picker select:focus{border-color:var(--accent)}
+#instrumentData p{min-height:3.1em;margin:.8em 0;font-size:13px}
+#instrumentData small{font-size:12px;color:var(--muted)}#instrumentData a{color:var(--accent)}
+@media(max-width:860px){#reticle{width:100%}.individual .plate img{max-height:none}#instrumentData{margin-top:.75em}}
+</style>
+</head>
+<body>
+<header><a class="wordmark" href="../../Garage/index.html">1996<span>UNO</span></a>
+<nav><a href="../index.html">整车展示</a><a href="../compare.html">实车对照</a><a href="README.md">制作说明</a></nav></header>
+<main>
+<section class="intro">
+<div><div class="meta">ASTON MARTIN RED BULL RACING　 /　 2018</div>
+<h1>RB14 <span>COCKPIT</span></h1>
+<p>选择观察角度，点击图片查看原始渲染。</p></div>
+<div class="seg" id="driverChoice" role="group" aria-label="切换驾驶舱"><button data-id="RB14D">3 号驾驶舱</button><button data-id="RB14">33 号驾驶舱</button></div>
+</section>
+<article>
+<div class="heading"><h2>头盔涂装</h2><div id="headChoices" class="choices" role="group" aria-label="头盔角度"></div></div>
+<div class="strip">
+<figure><a class="plate" id="camo"></a><figcaption><strong>3　DANIEL RICCIARDO</strong><span>SILVERSTONE</span></figcaption></figure>
+<figure><a class="plate" id="race"></a><figcaption><strong class="shade">33　MAX VERSTAPPEN</strong><span>GRAND PRIX</span></figcaption></figure>
+</div>
+<p id="headCaption" aria-live="polite"></p>
+</article>
+<article>
+<div class="heading" id="cockpit"><h2>驾驶员视野</h2><div id="driverChoices" class="choices" role="group" aria-label="选择驾驶姿态"></div></div>
+<div class="individual">
+<figure><a class="plate" id="driverView"></a></figure>
+<div class="copy"><span class="metadata" id="driverName"></span><button id="alternate" type="button"></button><h3 id="driverTitle"></h3><p id="driverCaption" aria-live="polite"></p>
+<div class="links"><a class="cta" id="drive">进入驾驶舱　↗</a><a id="blend">打开 Blender 工程</a></div></div></div>
+</article>
+<article>
+<div class="heading" id="wheel"><h2>方向盘与拨片</h2><div id="wheelChoices" class="choices" role="group" aria-label="观察机械部件"></div></div>
+<div class="individual">
+<figure><a class="plate" id="wheelView"><img alt="方向盘正面"><span id="reticle" hidden aria-hidden="true"></span><span id="ghost" hidden aria-hidden="true"></span></a></figure>
+<div class="copy"><span class="metadata">PCU-8D　 /　 95 × 54 mm</span><h3 id="wheelTitle"></h3><p id="wheelCaption" aria-live="polite"></p>
+<p>上方 15 盏换挡灯随转速依次亮起。驾驶时中央屏幕显示挡位、时速、圈速、能量和 DRS 状态。图集采用游戏静止时的仪表画面。</p>
+<div id="motionCompare" hidden><label for="stroke">拖动滑块，对照右手食指和拨片的位置</label>
+<input id="stroke" type="range" min="0" max="100" value="0">
+<div><span id="poseName">动作完成</span><span>自然握持</span></div></div>
+<div id="instrumentData">
+<label for="choosePart">实车控制器图解</label>
+<div class="picker"><button id="prevPart" type="button" aria-label="上一个控制器">‹</button>
+<select id="choosePart"><option value="">选择按键或旋钮查看位置</option></select>
+<button id="nextPart" type="button" aria-label="下一个控制器">›</button></div>
+<p id="partCaption" aria-live="polite">使用左右箭头或下拉菜单查看 18 组控制器。</p>
+<small>功能取自 <a href="https://f1i.com/magazine/magazine-technical/322525-tech-f1i-mexico-a-look-at-the-work-place-of-max-verstappen.html">F1i 的 2018 年技术图解</a>。<a href="checks/wheel-survey.svg">对照 20 个实车测点</a>。游戏操作见整车说明。</small></div>
+</div></div>
+</article>
+<article>
+<div class="heading" id="equipment"><h2>座椅与佩戴装备</h2><div id="gearChoices" class="choices" role="group" aria-label="查看安全装备"></div></div>
+<div class="individual">
+<figure><a class="plate" id="gearView"></a></figure>
+<div class="copy"><span class="metadata">SAFETY CELL　 /　 2018</span><h3 id="gearTitle"></h3><p id="gearCaption" aria-live="polite"></p><p>拆开各个部件拍摄，可以看到车身与双臂在正常视角下遮挡的细节。</p></div></div>
+</article>
+<div id="notes"><p>照片无法确认的头盔微型文字、衣料背面、开关行程与隐藏连接件按参考图补绘或估算。<a href="README.md">查看实车资料及验证范围</a></p></div>
+<footer><span>Dave Love SketchFab　 /　 CC BY 4.0　 ·　 1996uno adaptation</span>
+<nav><button type="button" id="backTop">返回顶部 ↑</button><a href="../index.html#rb14d">银石首跑</a><a href="../index.html#rb14">赛季赛车</a><a href="../CREDITS.md">来源</a></nav></footer>
+</main>
+<script src="gallery.js"></script>
+</body></html>

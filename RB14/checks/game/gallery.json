@@ -1,0 +1,512 @@
+[
+  {
+    "name": "hero",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 24,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "left",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 52,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "right",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 75,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "quarter",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 106,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "front",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 130,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "rear",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 154,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "top",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 184,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "driver",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 210,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "helmet",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 236,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "dashboard",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 257,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "wing",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 279,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "tail",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 300,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "tyre",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 382,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "brake",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 404,
+    "service": true,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "inlet",
+    "key": "rb14",
+    "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "levels": [
+      110647,
+      309637,
+      761223
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 425,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "hero",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 462,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "left",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 486,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "right",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 508,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "quarter",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 530,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "front",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 553,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "rear",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 578,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "top",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 602,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "driver",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 625,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "helmet",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 648,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "dashboard",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 674,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "wing",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 734,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "tail",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 759,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "tyre",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 841,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "brake",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 869,
+    "service": true,
+    "mirror": true,
+    "frontFlap": false
+  },
+  {
+    "name": "inlet",
+    "key": "rb14d",
+    "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "levels": [
+      110907,
+      308590,
+      761290
+    ],
+    "gl": 0,
+    "flap": 0,
+    "steer": 0,
+    "frame": 892,
+    "service": false,
+    "mirror": true,
+    "frontFlap": false
+  }
+]

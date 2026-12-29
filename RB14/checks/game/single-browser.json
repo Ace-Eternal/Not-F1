@@ -1,0 +1,79 @@
+[
+  {
+    "model": "RB14D",
+    "alias": "",
+    "variant": "single",
+    "errors": [],
+    "loadMs": 2043,
+    "readyMs": 10243,
+    "url": "#rb14d-studio",
+    "car": "RED BULL RB14 DISRUPTOBULL · 3",
+    "memoryAtGridMiB": 750,
+    "startupPeakMiB": 1553,
+    "drs": true,
+    "offlineCredits": true,
+    "peakMiB": 1553,
+    "localFiles": 1
+  },
+  {
+    "model": "RB14",
+    "alias": "",
+    "variant": "single",
+    "errors": [],
+    "loadMs": 3973,
+    "readyMs": 13533,
+    "url": "#rb14-studio",
+    "car": "RED BULL RB14 · 33",
+    "memoryAtGridMiB": 1321,
+    "startupPeakMiB": 1521,
+    "drs": true,
+    "offlineCredits": true,
+    "peakMiB": 1521,
+    "localFiles": 1
+  },
+  {
+    "model": "RB14",
+    "alias": "race",
+    "variant": "single",
+    "errors": [],
+    "loadMs": 2041,
+    "readyMs": 11680,
+    "url": "#rb14-race",
+    "car": "RED BULL RB14 · 33",
+    "memoryAtGridMiB": 790,
+    "startupPeakMiB": 1523,
+    "models": [
+      "rb14",
+      "rb14d"
+    ],
+    "drivers": [
+      "1",
+      "14"
+    ],
+    "peakMiB": 1523,
+    "localFiles": 1
+  },
+  {
+    "model": "RB14D",
+    "alias": "spectate",
+    "variant": "single",
+    "errors": [],
+    "loadMs": 4560,
+    "readyMs": 28345,
+    "url": "#rb14d-spectate",
+    "car": "RED BULL RB14 DISRUPTOBULL · 3",
+    "memoryAtGridMiB": 779,
+    "startupPeakMiB": 779,
+    "models": [
+      "rb14d",
+      "rb14"
+    ],
+    "drivers": [
+      "14",
+      "1"
+    ],
+    "cut": true,
+    "peakMiB": 1204,
+    "localFiles": 1
+  }
+]

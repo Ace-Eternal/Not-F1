@@ -1,0 +1,217 @@
+{
+  "RB14": {
+    "glb": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+    "blend": "2361b99df1af2cc758303d368652c0c87092995f355605ce3de465b57ec4415e",
+    "triangles": [
+      110647,
+      309637,
+      761223
+    ],
+    "packedMaps": 33,
+    "sidewall": "soft",
+    "images": {
+      "Hero": [
+        3840,
+        1864
+      ],
+      "Driver": [
+        2560,
+        1438
+      ],
+      "Headgear": [
+        2050,
+        1323
+      ],
+      "DRS": [
+        2140,
+        1034
+      ],
+      "Closed": [
+        2140,
+        1034
+      ],
+      "Left": [
+        2880,
+        1241
+      ],
+      "Right": [
+        2880,
+        1241
+      ],
+      "HeadOn": [
+        2400,
+        1154
+      ],
+      "Back": [
+        2400,
+        1263
+      ],
+      "Overhead": [
+        3000,
+        1402
+      ],
+      "Tail": [
+        2560,
+        1243
+      ],
+      "Halo": [
+        2160,
+        1187
+      ],
+      "Front": [
+        2280,
+        1140
+      ],
+      "Inlet": [
+        2200,
+        1209
+      ],
+      "Rim": [
+        2320,
+        1450
+      ],
+      "Brake": [
+        2160,
+        1278
+      ],
+      "Service": [
+        1850,
+        1164
+      ],
+      "Suspension": [
+        2160,
+        1168
+      ],
+      "Rear": [
+        2180,
+        1147
+      ],
+      "Cabin": [
+        2160,
+        1213
+      ],
+      "Airbox": [
+        1760,
+        994
+      ]
+    }
+  },
+  "RB14D": {
+    "glb": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+    "blend": "968ff61d35fa008ac9e455646b4bdccaf13b7e45ef9a3828d30d9ca1fa277bc9",
+    "triangles": [
+      110907,
+      308590,
+      761290
+    ],
+    "packedMaps": 30,
+    "sidewall": "white",
+    "images": {
+      "Hero": [
+        3840,
+        1864
+      ],
+      "Driver": [
+        2560,
+        1438
+      ],
+      "Headgear": [
+        2050,
+        1323
+      ],
+      "DRS": [
+        2140,
+        1034
+      ],
+      "Closed": [
+        2140,
+        1034
+      ],
+      "Left": [
+        2880,
+        1241
+      ],
+      "Right": [
+        2880,
+        1241
+      ],
+      "HeadOn": [
+        2400,
+        1154
+      ],
+      "Back": [
+        2400,
+        1263
+      ],
+      "Overhead": [
+        3000,
+        1402
+      ],
+      "Tail": [
+        2560,
+        1243
+      ],
+      "Halo": [
+        2160,
+        1187
+      ],
+      "Front": [
+        2280,
+        1140
+      ],
+      "Inlet": [
+        2200,
+        1209
+      ],
+      "Rim": [
+        2320,
+        1450
+      ],
+      "Brake": [
+        2160,
+        1278
+      ],
+      "Service": [
+        1850,
+        1164
+      ],
+      "Suspension": [
+        2160,
+        1168
+      ],
+      "Rear": [
+        2180,
+        1147
+      ],
+      "Cabin": [
+        2160,
+        1213
+      ],
+      "Airbox": [
+        1760,
+        994
+      ]
+    }
+  },
+  "shared": {
+    "key": "rb14_shared",
+    "signature": "1597460d487577760bf9378c",
+    "streams": 824,
+    "payloadBytes": 11709254,
+    "packedBytes": 8781832,
+    "rawBytes": 12476220,
+    "sha256": "3319aa1b91c260cb24b24d119dc48bff817dc479d66a277b5c7ce343cda66040"
+  },
+  "gameFilesBytes": 31356270,
+  "mipBytes": 625715872,
+  "matched": [
+    "Spielberg",
+    "Silverstone",
+    "Wake",
+    "Port",
+    "Starboard",
+    "Launch",
+    "Garage",
+    "Crown"
+  ]
+}

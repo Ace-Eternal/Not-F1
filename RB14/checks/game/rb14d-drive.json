@@ -1,0 +1,1061 @@
+{
+  "key": "rb14d",
+  "readings": {
+    "start": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 7,
+      "clock": 0.3218000000000011,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": true,
+      "lcd": 348582806,
+      "lcdVersion": 4,
+      "speed": 0,
+      "rpm": 3834.0504072308395,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3862.5473005353933,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "inspection": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 70,
+      "clock": 2.097,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": true,
+      "lcd": 181482864,
+      "lcdVersion": 33,
+      "speed": 0,
+      "rpm": 3752.336306426061,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": true,
+      "inspect": true,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3871.303558851106,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "open": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 80,
+      "clock": 2.4106000000000005,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0.625,
+      "paddle": -0.18,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": true,
+      "lcd": 793581534,
+      "lcdVersion": 37,
+      "speed": 0,
+      "rpm": 3841.9044975123143,
+      "gear": 1,
+      "drs": 1,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": true,
+      "inspect": true,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3871.303558851106,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "cockpit": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 105,
+      "clock": 3.3658000000000006,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": true,
+      "lcd": 133880187,
+      "lcdVersion": 49,
+      "speed": 0,
+      "rpm": 3783.7468753358003,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3871.303558851106,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "turnLeft": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 133,
+      "clock": 4.415200000000002,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0.32439063255828565,
+        0.2820252251332746
+      ],
+      "sleeve": 0.2325600490991199,
+      "rack": 1.5451163765075566,
+      "hand": [
+        0.000616251074902043,
+        0.6139920608992204,
+        21.86599999666214
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.556181433338904e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": true,
+      "lcd": 98997966,
+      "lcdVersion": 67,
+      "speed": 0,
+      "rpm": 3759.5633563724896,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3875.037347140267,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "turnRight": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 159,
+      "clock": 5.240200000000003,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        -0.2796309613460571,
+        -0.3212535722767057
+      ],
+      "sleeve": 0.23023387961704156,
+      "rack": -1.53998817134815,
+      "hand": [
+        0.0007392787773871112,
+        0.5660113623739005,
+        21.86599999666214
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554447978966673e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": true,
+      "lcd": 4880989,
+      "lcdVersion": 83,
+      "speed": 0,
+      "rpm": 3821.1473917758367,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3875.037347140267,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "driving": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 631,
+      "clock": 12.494499999999961,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -71.31966367427239
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5907197096323454,
+        -71.95043124388731
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0.625,
+      "paddle": -0.18,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 1.4212589332811784e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": false,
+      "lcd": 68149328,
+      "lcdVersion": 238,
+      "speed": 155.1097765796835,
+      "rpm": 11914.422011315304,
+      "gear": 3,
+      "drs": 1,
+      "boost": 76.88735408082218,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 14,
+      "max": {
+        "rpm": 12423.7612923147,
+        "led": 14,
+        "shiftUp": 0.23,
+        "shiftDown": 0,
+        "boost": 76.88735408082218,
+        "brake": 0,
+        "gas": 0.07899999999999997,
+        "speed": 155.1097765796835,
+        "service": 0,
+        "heave": 0.002777446105225703,
+        "roll": 0
+      },
+      "rot": 6.246725156046386,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "braking": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 650,
+      "clock": 12.73619999999996,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -81.8832895470109
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5877095633679034,
+        -82.51640792671998
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 1.4212589332811784e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": false,
+      "lcd": 941547169,
+      "lcdVersion": 244,
+      "speed": 152.73099138078175,
+      "rpm": 12053.609845516516,
+      "gear": 3,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 14,
+      "max": {
+        "rpm": 12423.7612923147,
+        "led": 14,
+        "shiftUp": 0.23,
+        "shiftDown": 0,
+        "boost": 78.31338078623469,
+        "brake": 0.08163330104361649,
+        "gas": 0.07899999999999997,
+        "speed": 160.3393114976186,
+        "service": 0,
+        "heave": 0.0032363652585985824,
+        "roll": 0
+      },
+      "rot": 6.246725156046386,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "stopped": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 809,
+      "clock": 14.827799999999927,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -128.53670708618836
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5846728487599098,
+        -129.17529500456513
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.842170943040401e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": false,
+      "lcd": 635554020,
+      "lcdVersion": 293,
+      "speed": 17.6615039360512,
+      "rpm": 3729.586151192882,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 14,
+      "max": {
+        "rpm": 12423.7612923147,
+        "led": 14,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31338078623469,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3393114976186,
+        "service": 0,
+        "heave": 0.003300176651945808,
+        "roll": 0
+      },
+      "rot": 6.272267486788885,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "trackside": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 819,
+      "clock": 14.936199999999928,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -128.98898894016156
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5854733267751785,
+        -129.62726024649135
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.842198047965467e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 635554020,
+      "lcdVersion": 293,
+      "speed": 13.558833172932808,
+      "rpm": 3722.1588422646523,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 2,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 14,
+      "max": {
+        "rpm": 12423.7612923147,
+        "led": 14,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31338078623469,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3393114976186,
+        "service": 0,
+        "heave": 0.003300176651945808,
+        "roll": 0
+      },
+      "rot": 6.272267486788885,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "chase": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 1044,
+      "clock": 17.252899999999897,
+      "started": true,
+      "position": [
+        -1.8951537925828304e-8,
+        -0.0023824159708076354,
+        -161.57655644381123
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.023999302415852058,
+        0.5881878919183794,
+        -162.20915779605744
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.8422793611897766e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 635554020,
+      "lcdVersion": 293,
+      "speed": 87.0091178232581,
+      "rpm": 10346.093640984947,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 14,
+      "max": {
+        "rpm": 12423.7612923147,
+        "led": 14,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31338078623469,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3393114976186,
+        "service": 0,
+        "heave": 0.003300176651945808,
+        "roll": 4.4530884281597425e-7
+      },
+      "rot": 6.272267486788885,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "pause": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 1046,
+      "clock": 17.260299999999894,
+      "started": true,
+      "position": [
+        -2.2532390613489895e-8,
+        -0.0025679863268555053,
+        -161.77781305416548
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.023999173769468293,
+        0.5878499575536961,
+        -162.41055413219453
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.8422793611897766e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 635554020,
+      "lcdVersion": 293,
+      "speed": 86.94288793260667,
+      "rpm": 10340.501746655627,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": true,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 14,
+      "max": {
+        "rpm": 12423.7612923147,
+        "led": 14,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31338078623469,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3393114976186,
+        "service": 0,
+        "heave": 0.003300176651945808,
+        "roll": 5.269725592913132e-7
+      },
+      "rot": 6.272267486788885,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    },
+    "stillPaused": {
+      "key": "rb14d",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "driver": "RB14 · RIC 3 · LCD",
+      "quality": 2,
+      "frame": 1046,
+      "clock": 17.260299999999894,
+      "started": true,
+      "position": [
+        -2.2532390613489895e-8,
+        -0.0025679863268555053,
+        -161.77781305416548
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.023999173769468293,
+        0.5878499575536961,
+        -162.41055413219453
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.8422793611897766e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 635554020,
+      "lcdVersion": 293,
+      "speed": 86.94288793260667,
+      "rpm": 10340.501746655627,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": true,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 14,
+      "max": {
+        "rpm": 12423.7612923147,
+        "led": 14,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31338078623469,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3393114976186,
+        "service": 0,
+        "heave": 0.003300176651945808,
+        "roll": 5.269725592913132e-7
+      },
+      "rot": 6.272267486788885,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110907,
+        308590,
+        761290
+      ],
+      "model": "RED BULL RB14 DISRUPTOBULL · 3"
+    }
+  },
+  "startupWithHarnessMs": 16200
+}

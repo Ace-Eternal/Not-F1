@@ -1,0 +1,47 @@
+{
+  "key": "RB14D",
+  "triangles": 761290,
+  "nodes": 3681,
+  "materials": 70,
+  "textures": 30,
+  "errors": 0,
+  "warnings": 0,
+  "byCode": {
+    "UNUSED_MESH_TANGENT": {
+      "count": 374,
+      "first": {
+        "code": "UNUSED_MESH_TANGENT",
+        "message": "Tangents are not used because the material has no normal texture.",
+        "severity": 2,
+        "pointer": "/meshes/0/primitives/0/attributes/TANGENT"
+      }
+    },
+    "UNUSED_OBJECT": {
+      "count": 6,
+      "first": {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+      }
+    },
+    "NODE_EMPTY": {
+      "count": 4,
+      "first": {
+        "code": "NODE_EMPTY",
+        "message": "Empty node encountered.",
+        "severity": 2,
+        "pointer": "/nodes/1330"
+      }
+    },
+    "IMAGE_NPOT_DIMENSIONS": {
+      "count": 4,
+      "first": {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 1024x580.",
+        "severity": 2,
+        "pointer": "/images/22"
+      }
+    }
+  }
+}

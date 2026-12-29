@@ -1,0 +1,47 @@
+{
+  "edited_svg": {
+    "exact_files": {
+      "livery/Disruptobull.png": "6752fb984dbd2b2f8486c8bedb4eab4a8f62ee0ea90fb01d1aa70dfc28489235",
+      "livery/Disruptobull_Film.png": "41a35ef09b8b8f49c435ffa2a7cfdb810f1853c11adad50e48b2e4858179fc18",
+      "livery/artwork/Disruptobull.svg": "3c240a0843abfe2a8729f49952f5fcb29f7a3c1c1fe8036790a08faae9d675b0",
+      "livery/artwork/Wing_Print.svg": "e7374de1284505445dedab80c90ba33172458aea849908552f8c6bc15cbe79e1",
+      "livery/artwork/nose-outline.path": "29d00a917b5776c1845af4cb67079de2f283b41666141e3e5b893224d4e5945b",
+      "livery/artwork/stencils.json": "2ec1a8029a12f37935161cf920b12d3130967352932eb8e34b6838adcdd9f5cb"
+    },
+    "equal_arrays": [
+      "page",
+      "uv",
+      "paths"
+    ]
+  },
+  "regenerated_svg": {
+    "exact_files": {
+      "livery/Disruptobull.png": "6752fb984dbd2b2f8486c8bedb4eab4a8f62ee0ea90fb01d1aa70dfc28489235",
+      "livery/Disruptobull_Film.png": "41a35ef09b8b8f49c435ffa2a7cfdb810f1853c11adad50e48b2e4858179fc18",
+      "livery/artwork/Disruptobull.svg": "3c240a0843abfe2a8729f49952f5fcb29f7a3c1c1fe8036790a08faae9d675b0",
+      "livery/artwork/Wing_Print.svg": "e7374de1284505445dedab80c90ba33172458aea849908552f8c6bc15cbe79e1",
+      "livery/artwork/nose-outline.path": "29d00a917b5776c1845af4cb67079de2f283b41666141e3e5b893224d4e5945b",
+      "livery/artwork/stencils.json": "2ec1a8029a12f37935161cf920b12d3130967352932eb8e34b6838adcdd9f5cb"
+    },
+    "equal_arrays": [
+      "page",
+      "uv",
+      "paths"
+    ]
+  },
+  "photograph_traces": {
+    "exact_files": {
+      "livery/Disruptobull.png": "6752fb984dbd2b2f8486c8bedb4eab4a8f62ee0ea90fb01d1aa70dfc28489235",
+      "livery/Disruptobull_Film.png": "41a35ef09b8b8f49c435ffa2a7cfdb810f1853c11adad50e48b2e4858179fc18",
+      "livery/artwork/Disruptobull.svg": "3c240a0843abfe2a8729f49952f5fcb29f7a3c1c1fe8036790a08faae9d675b0",
+      "livery/artwork/Wing_Print.svg": "e7374de1284505445dedab80c90ba33172458aea849908552f8c6bc15cbe79e1",
+      "livery/artwork/nose-outline.path": "29d00a917b5776c1845af4cb67079de2f283b41666141e3e5b893224d4e5945b",
+      "livery/artwork/stencils.json": "2ec1a8029a12f37935161cf920b12d3130967352932eb8e34b6838adcdd9f5cb"
+    },
+    "equal_arrays": [
+      "page",
+      "uv",
+      "paths"
+    ]
+  }
+}

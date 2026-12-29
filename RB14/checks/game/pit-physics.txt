@@ -1,0 +1,9 @@
+rb14 assist 59.90 km/h, manual 55.51 km/h, pass 55.51 km/h — stop, timing, reverse, recovery, takeover and walls OK
+rb14d assist 59.90 km/h, manual 55.51 km/h, pass 55.51 km/h — stop, timing, reverse, recovery, takeover and walls OK
+x01 assist 59.98 km/h, manual 56.14 km/h, pass 56.01 km/h — stop, timing, reverse, recovery, takeover and walls OK
+mp421 assist 59.44 km/h, manual 55.27 km/h, pass 54.10 km/h — stop, timing, reverse, recovery, takeover and walls OK
+rb20 assist 59.92 km/h, manual 55.60 km/h, pass 55.59 km/h — stop, timing, reverse, recovery, takeover and walls OK
+w11 assist 59.92 km/h, manual 55.56 km/h, pass 55.59 km/h — stop, timing, reverse, recovery, takeover and walls OK
+f97 assist 59.65 km/h, manual 55.30 km/h, pass 55.24 km/h — stop, timing, reverse, recovery, takeover and walls OK
+veloce assist 59.46 km/h, manual 54.75 km/h, pass 53.74 km/h — stop, timing, reverse, recovery, takeover and walls OK
+serra assist 59.32 km/h, manual 53.95 km/h, pass 53.53 km/h — stop, timing, reverse, recovery, takeover and walls OK

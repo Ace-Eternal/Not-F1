@@ -1,0 +1,1061 @@
+{
+  "key": "rb14",
+  "readings": {
+    "start": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 6,
+      "clock": 0.3717000000000007,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": true,
+      "lcd": 943007350,
+      "lcdVersion": 4,
+      "speed": 0,
+      "rpm": 3827.8594408504714,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3862.5473005353933,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "inspection": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 117,
+      "clock": 1.585,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": true,
+      "lcd": 87587183,
+      "lcdVersion": 29,
+      "speed": 0,
+      "rpm": 3859.7587650876753,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": true,
+      "inspect": true,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3877.124619539318,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "open": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 141,
+      "clock": 1.7933999999999972,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0.6249999999999998,
+      "paddle": -0.1799999999999999,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": true,
+      "lcd": 228512446,
+      "lcdVersion": 34,
+      "speed": 0,
+      "rpm": 3764.4850397512114,
+      "gear": 1,
+      "drs": 0.9999999999999996,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": true,
+      "inspect": true,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3877.124619539318,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "cockpit": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 176,
+      "clock": 2.150799999999998,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5899999737739563,
+        21.86599999666214
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554881421804571e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": true,
+      "lcd": 812232717,
+      "lcdVersion": 42,
+      "speed": 0,
+      "rpm": 3741.9922042769945,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3877.124619539318,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "turnLeft": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 231,
+      "clock": 2.959999999999997,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        0.3212024492672583,
+        0.27959190052721916
+      ],
+      "sleeve": 0.23197926050590326,
+      "rack": 1.5399039349883727,
+      "hand": [
+        0.0007412994880623045,
+        0.6139885228147504,
+        21.86599999666214
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.554447978966673e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": true,
+      "lcd": 243506809,
+      "lcdVersion": 60,
+      "speed": 0,
+      "rpm": 3807.583596046535,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3877.124619539318,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "turnRight": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 289,
+      "clock": 3.734599999999994,
+      "started": false,
+      "position": [
+        0,
+        0,
+        22.5
+      ],
+      "angle": [
+        -0.27973890807504026,
+        -0.3213948628931904
+      ],
+      "sleeve": 0.23025979078624073,
+      "rack": -1.5402208669465849,
+      "hand": [
+        0.0007336967131371755,
+        0.5660111909964431,
+        21.86599999666214
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 3.5566146649215975e-15,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": true,
+      "lcd": 574351457,
+      "lcdVersion": 78,
+      "speed": 0,
+      "rpm": 3848.4355116481092,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 0,
+      "max": {
+        "rpm": 3877.124619539318,
+        "led": 0,
+        "shiftUp": 0,
+        "shiftDown": 0,
+        "boost": 0,
+        "brake": 0,
+        "gas": 0,
+        "speed": 0,
+        "service": 0,
+        "heave": 0,
+        "roll": 0
+      },
+      "rot": 0,
+      "gears": [],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "driving": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 836,
+      "clock": 10.69329999999999,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -70.9596601436554
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5906895399477705,
+        -71.59043965202805
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0.625,
+      "paddle": -0.18,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 1.4211722050471828e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": false,
+      "lcd": 165897934,
+      "lcdVersion": 237,
+      "speed": 154.77198615431087,
+      "rpm": 11888.328946372203,
+      "gear": 3,
+      "drs": 1,
+      "boost": 76.57622963176001,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 15,
+      "max": {
+        "rpm": 12451.112078012362,
+        "led": 15,
+        "shiftUp": 0.23,
+        "shiftDown": 0,
+        "boost": 76.57622963176001,
+        "brake": 0,
+        "gas": 0.07899999999999997,
+        "speed": 154.77198615431087,
+        "service": 0,
+        "heave": 0.002777513307408957,
+        "roll": 0
+      },
+      "rot": 6.258200021637584,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "braking": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 856,
+      "clock": 10.951699999999992,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -82.23918074090578
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5873699368540011,
+        -82.8725870033629
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 1.421269773938313e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": false,
+      "lcd": 491433659,
+      "lcdVersion": 243,
+      "speed": 152.23292223172055,
+      "rpm": 12018.335272251708,
+      "gear": 3,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 15,
+      "max": {
+        "rpm": 12451.112078012362,
+        "led": 15,
+        "shiftUp": 0.23,
+        "shiftDown": 0,
+        "boost": 78.31347030659376,
+        "brake": 0.08291818581963376,
+        "gas": 0.07899999999999997,
+        "speed": 160.3367204531786,
+        "service": 0,
+        "heave": 0.0032674137815501183,
+        "roll": 0
+      },
+      "rot": 6.258200021637584,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "stopped": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 1015,
+      "clock": 13.03499999999996,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -128.61600159574135
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5847156032832149,
+        -129.2545762042916
+      ],
+      "helmetVisible": false,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.842170943040401e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        true,
+        true
+      ],
+      "neutral": false,
+      "lcd": 300962557,
+      "lcdVersion": 290,
+      "speed": 17.803496334153376,
+      "rpm": 3828.5603140209123,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 1,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 15,
+      "max": {
+        "rpm": 12451.112078012362,
+        "led": 15,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31347030659376,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3367204531786,
+        "service": 0,
+        "heave": 0.0032802486295309885,
+        "roll": 0
+      },
+      "rot": 6.258200021637584,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "trackside": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 1022,
+      "clock": 13.109999999999959,
+      "started": true,
+      "position": [
+        0,
+        0,
+        -128.9454299904684
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.024000000208616257,
+        0.5852686206668836,
+        -129.58385221800881
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.842176364046093e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 300962557,
+      "lcdVersion": 290,
+      "speed": 14.613516524736498,
+      "rpm": 3846.334108307892,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 2,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 15,
+      "max": {
+        "rpm": 12451.112078012362,
+        "led": 15,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31347030659376,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3367204531786,
+        "service": 0,
+        "heave": 0.0032802486295309885,
+        "roll": 0
+      },
+      "rot": 6.258200021637584,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "chase": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 1237,
+      "clock": 15.350199999999928,
+      "started": true,
+      "position": [
+        -5.0756208261926875e-9,
+        -0.0012374081345116125,
+        -160.0280938951165
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.023999820768339803,
+        0.590307302855,
+        -160.65974492194965
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.8422630987310156e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 300962557,
+      "lcdVersion": 290,
+      "speed": 87.31853831881746,
+      "rpm": 10350.202332197514,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": false,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 15,
+      "max": {
+        "rpm": 12451.112078012362,
+        "led": 15,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31347030659376,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3367204531786,
+        "service": 0,
+        "heave": 0.0032802486295309885,
+        "roll": 1.0346965560197605e-7
+      },
+      "rot": 6.276183206351689,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "pause": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 1239,
+      "clock": 15.358999999999927,
+      "started": true,
+      "position": [
+        -6.047130694858151e-9,
+        -0.0013737958333870453,
+        -160.23011731959159
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.02399978023807579,
+        0.589977741469582,
+        -160.86188875479607
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.8423674478910894e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 300962557,
+      "lcdVersion": 290,
+      "speed": 87.27413614235721,
+      "rpm": 10352.031449078957,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": true,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 15,
+      "max": {
+        "rpm": 12451.112078012362,
+        "led": 15,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31347030659376,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3367204531786,
+        "service": 0,
+        "heave": 0.0032802486295309885,
+        "roll": 1.3219312491608987e-7
+      },
+      "rot": 6.276183206351689,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    },
+    "stillPaused": {
+      "key": "rb14",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "driver": "RB14 · VER 33 · LCD",
+      "quality": 2,
+      "frame": 1239,
+      "clock": 15.358999999999927,
+      "started": true,
+      "position": [
+        -6.047130694858151e-9,
+        -0.0013737958333870453,
+        -160.23011731959159
+      ],
+      "angle": [
+        0,
+        0
+      ],
+      "sleeve": 0,
+      "rack": 0,
+      "hand": [
+        0.02399978023807579,
+        0.589977741469582,
+        -160.86188875479607
+      ],
+      "helmetVisible": true,
+      "arm": [
+        0,
+        0
+      ],
+      "rear": 0,
+      "paddle": 0,
+      "flapLabel": "SHIFT · DRS",
+      "linkError": 2.8423674478910894e-14,
+      "links": 27,
+      "error": 0,
+      "mirrors": [
+        false,
+        false
+      ],
+      "neutral": false,
+      "lcd": 300962557,
+      "lcdVersion": 290,
+      "speed": 87.27413614235721,
+      "rpm": 10352.031449078957,
+      "gear": 1,
+      "drs": 0,
+      "boost": 0,
+      "das": 0,
+      "activeFront": false,
+      "cam": 0,
+      "paused": true,
+      "studio": false,
+      "inspect": false,
+      "pit": 0,
+      "practice": false,
+      "remote": false,
+      "lights": 15,
+      "max": {
+        "rpm": 12451.112078012362,
+        "led": 15,
+        "shiftUp": 0.23,
+        "shiftDown": 0.23,
+        "boost": 78.31347030659376,
+        "brake": 0.08899999999999998,
+        "gas": 0.07899999999999997,
+        "speed": 160.3367204531786,
+        "service": 0,
+        "heave": 0.0032802486295309885,
+        "roll": 1.3219312491608987e-7
+      },
+      "rot": 6.276183206351689,
+      "gears": [
+        1,
+        2,
+        3
+      ],
+      "levels": [
+        110647,
+        309637,
+        761223
+      ],
+      "model": "RED BULL RB14 · 33"
+    }
+  },
+  "startupWithHarnessMs": 17810
+}

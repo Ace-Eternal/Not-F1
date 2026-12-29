@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RB14 与 RB22 · 制作细节对照</title><link rel="stylesheet" href="exhibit.css">
+<style>#pictures{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:18px}#pictures figure{margin:0}#pictures figure:first-child{grid-column:1/-1}#pictures img{width:100%;display:block;background:#060913;aspect-ratio:2.1;object-fit:contain}#pictures figcaption{margin:10px 0;font-size:14px}#pictures b{color:var(--accent);padding-right:10px}.seg{flex-wrap:wrap;margin:24px 0}h1{font-size:clamp(36px,6vw,67px)}#note{max-width:900px}#pictures figure:first-child img{max-height:65vh}@media(max-width:800px){#pictures{grid-template-columns:1fr;gap:8px}.seg button{font-size:12px;padding:7px 9px;flex:none}nav{gap:8px}}</style></head><body>
+<header><a class="wordmark" href="../Garage/index.html">1996<span>UNO</span></a><nav><a href="index.html">RB14 图集</a><a href="../RB22/index.html">RB22 图集</a><a href="compare.html">实车对照</a></nav></header>
+<section class="intro"><div><div class="meta">RED BULL RACING　 /　 2018　 +　 2026</div><h1>RB14<span>RB22</span></h1><p id="note"></p></div></section>
+<div id="menu" class="seg"></div><div id="pictures"></div>
+<footer>各车使用自己的 Blender 工程与摄影棚。点击图片查看原始尺寸，机位和灯光存在差异。</footer>
+<script>
+const views={
+ Hero:['全车','比较鼻锥、底板边缘与发动机罩的衔接位置。'],
+ HeadOn:['正面','2018 年赛车保留多层前翼和较高的轮胎侧壁。'],
+ Front:['前翼','观察 RB14 的开孔鼻锥、支架与端板。前翼在游戏中保持固定。'],
+ Rim:['轮组','从轮毂边缘向外观察胎壁高度。RB14 使用 13 英寸轮毂，RB22 使用 18 英寸轮毂。'],
+ Service:['制动器','移开车轮后，观察轮轴、盘面、轮毂驱动销、卡钳和导风罩。'],
+ Inlet:['侧箱','RB14 的进气口前方保留多层导流结构。'],
+ Halo:['驾驶舱','比较头部保护结构、镜架和头盔的位置。'],
+ Driver:['方向盘','RB14 的方向盘保留五组旋钮、四个滚轮及后方独立拨片。'],
+ Tail:['尾部','查看尾翼支架和扩散器的相对位置。'],
+ Rear:['排气口','RB14 中央排气管旁有两根较细的旁通管。']
+}
+const cars=[['RB14D','2018　/　Daniel Ricciardo　·　3'],['RB14','2018　/　Max Verstappen　·　33'],['RB22','2026　/　3']]
+const menu=document.querySelector('#menu')
+menu.innerHTML=Object.entries(views).map(([id,[label]])=>'<button data-id="'+id+'">'+label+'</button>').join('')
+menu.onclick=e=>{if(e.target.dataset.id)location.hash=e.target.dataset.id}
+function paint(){
+ const id=Object.hasOwn(views,location.hash.slice(1))?location.hash.slice(1):'Hero'
+ for(const b of menu.children)b.setAttribute('aria-pressed',b.dataset.id===id)
+ document.querySelector('#note').textContent=views[id][1]
+ document.querySelector('#pictures').innerHTML=cars.map(([car,txt])=>{
+ const url=(car==='RB22'?'../RB22/previews/':'previews/'+car+'/')+id+'.png'
+ return '<figure><figcaption><b>'+car+'</b>'+txt+'</figcaption><a href="'+url+'"><img alt="'+car+' '+views[id][0]+'" src="'+url+'"></a></figure>'
+ }).join('')
+}
+window.onhashchange=paint;paint()
+</script></body></html>

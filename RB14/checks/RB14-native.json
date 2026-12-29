@@ -1,0 +1,213 @@
+{
+  "name": "RB14",
+  "blender": "5.2.3 LTS",
+  "objects": 3721,
+  "meshes": 3595,
+  "cameras": [
+    "Hero",
+    "Flank",
+    "Ground",
+    "Tail",
+    "Inlet",
+    "Front",
+    "Rim",
+    "Halo",
+    "Rear",
+    "Driver",
+    "Deck",
+    "Brake",
+    "Spine",
+    "HeadOn",
+    "Top",
+    "Sculpt",
+    "Suspension",
+    "Trackside",
+    "Service",
+    "DRS",
+    "Closed",
+    "Headgear",
+    "Airbox",
+    "Cabin",
+    "Back",
+    "Left",
+    "Right",
+    "Overhead",
+    "Spielberg",
+    "Silverstone",
+    "Wake",
+    "Port",
+    "Starboard",
+    "Launch",
+    "Garage",
+    "Crown"
+  ],
+  "images": {
+    "01.png": [
+      128,
+      128
+    ],
+    "02.png": [
+      128,
+      128
+    ],
+    "05.png": [
+      256,
+      256
+    ],
+    "06.png": [
+      1024,
+      1024
+    ],
+    "12.png": [
+      512,
+      512
+    ],
+    "13.png": [
+      64,
+      64
+    ],
+    "14.png": [
+      2048,
+      2048
+    ],
+    "Arai-33.png": [
+      4096,
+      2048
+    ],
+    "Carbon.png": [
+      512,
+      512
+    ],
+    "Carbon_N.png": [
+      512,
+      512
+    ],
+    "Carbon_R.png": [
+      512,
+      512
+    ],
+    "Fin.png": [
+      384,
+      1792
+    ],
+    "Glove.png": [
+      2048,
+      2048
+    ],
+    "Glove_N.png": [
+      2048,
+      2048
+    ],
+    "Glove_R.png": [
+      512,
+      512
+    ],
+    "lcd-33.png": [
+      1024,
+      580
+    ],
+    "Microfibre.png": [
+      512,
+      512
+    ],
+    "Microfibre_N.png": [
+      512,
+      512
+    ],
+    "Microfibre_R.png": [
+      512,
+      512
+    ],
+    "Mobil.png": [
+      2048,
+      1024
+    ],
+    "Race25.png": [
+      4096,
+      4096
+    ],
+    "Race26.png": [
+      512,
+      512
+    ],
+    "Race4.png": [
+      4096,
+      4096
+    ],
+    "RB14-controls.png": [
+      2048,
+      2048
+    ],
+    "Sidewall.png.001": [
+      2048,
+      2048
+    ],
+    "Sidewall_N.png.001": [
+      2048,
+      2048
+    ],
+    "Sidewall_R.png.001": [
+      1024,
+      1024
+    ],
+    "Slick.png.001": [
+      4096,
+      768
+    ],
+    "Slick_N.png.001": [
+      4096,
+      768
+    ],
+    "Slick_R.png.001": [
+      4096,
+      768
+    ],
+    "Suit-33.png": [
+      2048,
+      2048
+    ],
+    "Suit-33_N.png": [
+      1024,
+      1024
+    ],
+    "Suit-33_R.png": [
+      512,
+      512
+    ]
+  },
+  "controls": [
+    {
+      "input": -18,
+      "front": [
+        0.33867141604423523,
+        0.29286015033721924
+      ],
+      "wheel": -1.5674870014190674,
+      "flap": 0.0,
+      "helmet": 0.11938051879405975,
+      "errors": []
+    },
+    {
+      "input": 0,
+      "front": [
+        0.0,
+        0.0
+      ],
+      "wheel": 0.0,
+      "flap": 0.625,
+      "helmet": 0.0,
+      "errors": []
+    },
+    {
+      "input": 18,
+      "front": [
+        -0.2928601801395416,
+        -0.33867141604423523
+      ],
+      "wheel": 1.5674870014190674,
+      "flap": 0.625,
+      "helmet": -0.11938051879405975,
+      "errors": []
+    }
+  ]
+}

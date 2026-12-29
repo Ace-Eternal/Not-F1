@@ -1,0 +1,399 @@
+{
+  "car": "RB14D",
+  "source": "RB14D.blend",
+  "blender": "5.2.3 LTS",
+  "sampled_controls": [
+    {
+      "command_deg": -18,
+      "rack_deg": -89.8104
+    },
+    {
+      "command_deg": -17,
+      "rack_deg": -87.9797
+    },
+    {
+      "command_deg": -16,
+      "rack_deg": -85.9703
+    },
+    {
+      "command_deg": -15,
+      "rack_deg": -83.7575
+    },
+    {
+      "command_deg": -14,
+      "rack_deg": -81.3128
+    },
+    {
+      "command_deg": -13,
+      "rack_deg": -78.603
+    },
+    {
+      "command_deg": -12,
+      "rack_deg": -75.5899
+    },
+    {
+      "command_deg": -11,
+      "rack_deg": -72.2296
+    },
+    {
+      "command_deg": -10,
+      "rack_deg": -68.4725
+    },
+    {
+      "command_deg": -9,
+      "rack_deg": -64.2636
+    },
+    {
+      "command_deg": -8,
+      "rack_deg": -59.5442
+    },
+    {
+      "command_deg": -7,
+      "rack_deg": -54.2545
+    },
+    {
+      "command_deg": -6,
+      "rack_deg": -48.3396
+    },
+    {
+      "command_deg": -5,
+      "rack_deg": -41.7584
+    },
+    {
+      "command_deg": -4,
+      "rack_deg": -34.4955
+    },
+    {
+      "command_deg": -3,
+      "rack_deg": -26.5768
+    },
+    {
+      "command_deg": -2,
+      "rack_deg": -18.0833
+    },
+    {
+      "command_deg": -1,
+      "rack_deg": -9.158
+    },
+    {
+      "command_deg": 0,
+      "rack_deg": 0.0
+    },
+    {
+      "command_deg": 1,
+      "rack_deg": 9.158
+    },
+    {
+      "command_deg": 2,
+      "rack_deg": 18.0833
+    },
+    {
+      "command_deg": 3,
+      "rack_deg": 26.5768
+    },
+    {
+      "command_deg": 4,
+      "rack_deg": 34.4955
+    },
+    {
+      "command_deg": 5,
+      "rack_deg": 41.7584
+    },
+    {
+      "command_deg": 6,
+      "rack_deg": 48.3396
+    },
+    {
+      "command_deg": 7,
+      "rack_deg": 54.2545
+    },
+    {
+      "command_deg": 8,
+      "rack_deg": 59.5442
+    },
+    {
+      "command_deg": 9,
+      "rack_deg": 64.2636
+    },
+    {
+      "command_deg": 10,
+      "rack_deg": 68.4725
+    },
+    {
+      "command_deg": 11,
+      "rack_deg": 72.2296
+    },
+    {
+      "command_deg": 12,
+      "rack_deg": 75.5899
+    },
+    {
+      "command_deg": 13,
+      "rack_deg": 78.603
+    },
+    {
+      "command_deg": 14,
+      "rack_deg": 81.3128
+    },
+    {
+      "command_deg": 15,
+      "rack_deg": 83.7575
+    },
+    {
+      "command_deg": 16,
+      "rack_deg": 85.9703
+    },
+    {
+      "command_deg": 17,
+      "rack_deg": 87.9797
+    },
+    {
+      "command_deg": 18,
+      "rack_deg": 89.8104
+    }
+  ],
+  "actuation": [
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0,
+      "shift_gap_L_mm": 0.2122,
+      "shift_gap_R_mm": 0.2122
+    },
+    {
+      "shift": 0.1,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.1,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.1
+    },
+    {
+      "shift": 0.1,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.2,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.2,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.2
+    },
+    {
+      "shift": 0.2,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.3,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.3,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.3
+    },
+    {
+      "shift": 0.3,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.4,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.4,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.4
+    },
+    {
+      "shift": 0.4,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.5,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.5,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.5
+    },
+    {
+      "shift": 0.5,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.6,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.6,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.6
+    },
+    {
+      "shift": 0.6,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.7,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.7,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.7
+    },
+    {
+      "shift": 0.7,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.8,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.8,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.8
+    },
+    {
+      "shift": 0.8,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 0.9,
+      "drs": 0,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0.9,
+      "clutch": 0
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 0.9
+    },
+    {
+      "shift": 0.9,
+      "drs": 1,
+      "clutch": 0
+    },
+    {
+      "shift": 1.0,
+      "drs": 0,
+      "clutch": 0,
+      "shift_gap_L_mm": 0.2123,
+      "shift_gap_R_mm": 0.2123
+    },
+    {
+      "shift": 0,
+      "drs": 1.0,
+      "clutch": 0,
+      "drs_gap_R_mm": 0.0659
+    },
+    {
+      "shift": 0,
+      "drs": 0,
+      "clutch": 1.0,
+      "clutch_gap_L_mm": 0.5431,
+      "clutch_gap_R_mm": 0.5431
+    },
+    {
+      "shift": 1.0,
+      "drs": 1,
+      "clutch": 0,
+      "shift_gap_L_mm": 0.2123,
+      "shift_gap_R_mm": 0.2123
+    }
+  ],
+  "intersections": {},
+  "rig_errors": [],
+  "shift_lamps": [
+    [
+      3800,
+      0
+    ],
+    [
+      9400,
+      0
+    ],
+    [
+      9800,
+      2
+    ],
+    [
+      11000,
+      8
+    ],
+    [
+      11800,
+      12
+    ],
+    [
+      13000,
+      15
+    ]
+  ]
+}

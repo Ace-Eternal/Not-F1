@@ -1,0 +1,7 @@
+{
+ "name": "vale-rb14",
+ "version":"1.0.0",
+ "private":true,
+ "description":"Offline RB14 game data, tests and release",
+ "dependencies":{"gltf-validator":"2.0.0-dev.3.10","meshoptimizer":"1.3.0","playwright":"1.66.1"}
+}

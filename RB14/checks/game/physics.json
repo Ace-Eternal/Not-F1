@@ -1,0 +1,264 @@
+{
+  "chassis": {
+    "mass": 733,
+    "wheelbase": 3.55,
+    "front": 1.775,
+    "halfTrack": 0.8225,
+    "frontTrack": 1.695,
+    "rearTrack": 1.595,
+    "cgAft": 0.142,
+    "inertia": 1205,
+    "wheelRadius": 0.335,
+    "halfLength": 2.58546,
+    "halfWidth": 0.8924,
+    "radius": 0.108,
+    "centreOffset": 0.255346,
+    "finalDrive": 4.15,
+    "limitRPM": 15000,
+    "ratios": [
+      4.47,
+      3.61,
+      2.92,
+      2.36,
+      1.98,
+      1.684,
+      1.47,
+      1.306,
+      1.112
+    ],
+    "torque": [
+      44,
+      59,
+      81,
+      110,
+      145,
+      181,
+      216,
+      259,
+      305,
+      337,
+      361,
+      378,
+      396,
+      413,
+      429,
+      441,
+      454,
+      466,
+      476,
+      485,
+      492,
+      477,
+      457.5,
+      437,
+      417,
+      396,
+      372,
+      344,
+      312,
+      280
+    ],
+    "gripF": 149000,
+    "gripR": 182500,
+    "airDrag": 0.819,
+    "brakeAccel": 47.85
+  },
+  "frontShare": 0.46,
+  "peakIceKW": 550.9568,
+  "combinedHP": 899.7679,
+  "road": {
+    "rb14": {
+      "auto": 83.81756723288612,
+      "push": 119.99936072007625,
+      "drsKph": 120.5459,
+      "regen": 136.51451467604832,
+      "shifts": [
+        {
+          "time": 2.9583,
+          "gear": 2,
+          "kph": 106.0506
+        },
+        {
+          "time": 3.6833,
+          "gear": 3,
+          "kph": 130.9765
+        },
+        {
+          "time": 4.5583,
+          "gear": 4,
+          "kph": 161.7892
+        },
+        {
+          "time": 5.4333,
+          "gear": 5,
+          "kph": 193.0965
+        }
+      ],
+      "to100": 2.8,
+      "to200": 5.6417,
+      "stopSec": 2.8667,
+      "stopFrom200M": 71.5837,
+      "stops": 1,
+      "maxService": 3.4,
+      "proLapSec": 63.0026,
+      "proPeakKph": 269.5101,
+      "proGears": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "benchShift8Kph": 292.7943,
+      "benchTowGainKph": 1.4501
+    },
+    "rb14d": {
+      "auto": 83.81756723288612,
+      "push": 119.99936072007625,
+      "drsKph": 120.5459,
+      "regen": 136.51451467604832,
+      "shifts": [
+        {
+          "time": 2.9583,
+          "gear": 2,
+          "kph": 106.0506
+        },
+        {
+          "time": 3.6833,
+          "gear": 3,
+          "kph": 130.9765
+        },
+        {
+          "time": 4.5583,
+          "gear": 4,
+          "kph": 161.7892
+        },
+        {
+          "time": 5.4333,
+          "gear": 5,
+          "kph": 193.0965
+        }
+      ],
+      "to100": 2.8,
+      "to200": 5.6417,
+      "stopSec": 2.8667,
+      "stopFrom200M": 71.5837,
+      "stops": 1,
+      "maxService": 3.4,
+      "proLapSec": 63.0026,
+      "proPeakKph": 269.5101,
+      "proGears": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "benchShift8Kph": 292.7943,
+      "benchTowGainKph": 1.4501
+    }
+  },
+  "races": [
+    {
+      "field": [
+        "rb14",
+        "rb14d"
+      ],
+      "laps": 1,
+      "seat": 0,
+      "seed": 44,
+      "finishByIndex": [
+        66.0471,
+        78.2078
+      ],
+      "rb14DrsSec": 2.8417,
+      "launchHoldSec": 7.3
+    },
+    {
+      "field": [
+        "rb14",
+        "rb14d"
+      ],
+      "laps": 1,
+      "seat": 1,
+      "seed": 44,
+      "finishByIndex": [
+        77.9655,
+        66.6096
+      ],
+      "rb14DrsSec": 0.2083,
+      "launchHoldSec": 8.0417
+    },
+    {
+      "field": [
+        "w14",
+        "rb22",
+        "rb14d",
+        "rb14",
+        "rb20"
+      ],
+      "laps": 1,
+      "seat": 2,
+      "seed": 42,
+      "finishByIndex": [
+        77.1493,
+        79.0095,
+        66.9866,
+        79.9612,
+        80.5327
+      ],
+      "rb14DrsSec": 6.65,
+      "launchHoldSec": 8.3917
+    },
+    {
+      "field": [
+        "rb14d",
+        "w11",
+        "sf26",
+        "r26",
+        "rb14"
+      ],
+      "laps": 1,
+      "seat": 4,
+      "seed": 28,
+      "finishByIndex": [
+        77.9506,
+        78.758,
+        81.952,
+        80.0435,
+        66.2715
+      ],
+      "rb14DrsSec": 3.0833,
+      "launchHoldSec": 7.1667
+    },
+    {
+      "field": [
+        "rb14d",
+        "rb14",
+        "rb22",
+        "rb14d",
+        "rb14"
+      ],
+      "laps": 2,
+      "seat": -1,
+      "seed": 42,
+      "finishByIndex": [
+        151.3245,
+        152.3535,
+        153.5434,
+        154.1829,
+        155.0864
+      ],
+      "rb14DrsSec": 55.125,
+      "launchHoldSec": 13.025
+    }
+  ],
+  "records": [
+    "vale-dourado.1997.3134.v2.rb14",
+    "vale-dourado.1997.3134.v2.rb14d"
+  ]
+}
