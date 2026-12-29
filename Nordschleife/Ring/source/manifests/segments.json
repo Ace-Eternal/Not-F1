@@ -1,0 +1,377 @@
+{
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "date": "2026-12-27",
+  "ways": [
+    {
+      "way": 41395647,
+      "name": "",
+      "begin": 0.0,
+      "end": 17.800823144373652,
+      "bridge": true
+    },
+    {
+      "way": 683006908,
+      "name": "Breidscheid",
+      "begin": 17.800823144373652,
+      "end": 125.85429466455368,
+      "bridge": false
+    },
+    {
+      "way": 245166664,
+      "name": "Exmühle",
+      "begin": 125.85429466455368,
+      "end": 525.0834755596512,
+      "bridge": false
+    },
+    {
+      "way": 799394508,
+      "name": "Lauda-Links",
+      "begin": 525.0834755596512,
+      "end": 883.7088972138129,
+      "bridge": false
+    },
+    {
+      "way": 799394509,
+      "name": "Bergwerk",
+      "begin": 883.7088972138129,
+      "end": 1287.906149282011,
+      "bridge": false
+    },
+    {
+      "way": 683061804,
+      "name": "Senkenlinks",
+      "begin": 1287.906149282011,
+      "end": 1955.451761040423,
+      "bridge": false
+    },
+    {
+      "way": 799394510,
+      "name": "Kesselchen",
+      "begin": 1955.451761040423,
+      "end": 2740.8284375534436,
+      "bridge": false
+    },
+    {
+      "way": 799394511,
+      "name": "Mutkurve",
+      "begin": 2740.8284375534436,
+      "end": 3119.6768320507995,
+      "bridge": false
+    },
+    {
+      "way": 799394512,
+      "name": "Klostertal",
+      "begin": 3119.6768320507995,
+      "end": 3468.8177238939556,
+      "bridge": false
+    },
+    {
+      "way": 799394513,
+      "name": "Steilstrecke",
+      "begin": 3468.8177238939556,
+      "end": 4002.029231054306,
+      "bridge": false
+    },
+    {
+      "way": 414785755,
+      "name": "Karussell",
+      "begin": 4002.029231054306,
+      "end": 4154.944083139952,
+      "bridge": false
+    },
+    {
+      "way": 414785756,
+      "name": "Hohe Acht",
+      "begin": 4154.944083139952,
+      "end": 5273.395524408265,
+      "bridge": false
+    },
+    {
+      "way": 799394515,
+      "name": "Hedwigshöhe",
+      "begin": 5273.395524408265,
+      "end": 5429.498177306122,
+      "bridge": false
+    },
+    {
+      "way": 799394514,
+      "name": "Wippermann",
+      "begin": 5429.498177306122,
+      "end": 5744.842691189403,
+      "bridge": false
+    },
+    {
+      "way": 799394516,
+      "name": "Eschbach",
+      "begin": 5744.842691189403,
+      "end": 6167.759370098198,
+      "bridge": false
+    },
+    {
+      "way": 799394517,
+      "name": "Brünnchen",
+      "begin": 6167.759370098198,
+      "end": 6655.220335686254,
+      "bridge": false
+    },
+    {
+      "way": 799394518,
+      "name": "Eiskurve",
+      "begin": 6655.220335686254,
+      "end": 6840.586676786758,
+      "bridge": false
+    },
+    {
+      "way": 799394519,
+      "name": "Pflanzgarten",
+      "begin": 6840.586676786758,
+      "end": 7603.987147619221,
+      "bridge": false
+    },
+    {
+      "way": 799394520,
+      "name": "Sprunghügel",
+      "begin": 7603.987147619221,
+      "end": 7867.675892003331,
+      "bridge": false
+    },
+    {
+      "way": 799394521,
+      "name": "Stefan-Bellof-S",
+      "begin": 7867.675892003331,
+      "end": 8302.558335013804,
+      "bridge": false
+    },
+    {
+      "way": 799394522,
+      "name": "Schwalbenschwanz",
+      "begin": 8302.558335013804,
+      "end": 8793.767560016147,
+      "bridge": false
+    },
+    {
+      "way": 799394523,
+      "name": "Mini-Karussell",
+      "begin": 8793.767560016147,
+      "end": 9174.777612700349,
+      "bridge": false
+    },
+    {
+      "way": 799394524,
+      "name": "Galgenkopf",
+      "begin": 9174.777612700349,
+      "end": 9864.285655661755,
+      "bridge": false
+    },
+    {
+      "way": 41395652,
+      "name": "Nürburgring Nordschleife",
+      "begin": 9864.285655661755,
+      "end": 9891.855819862627,
+      "bridge": true
+    },
+    {
+      "way": 683303211,
+      "name": "Döttinger Höhe",
+      "begin": 9891.855819862627,
+      "end": 10638.263413307284,
+      "bridge": false
+    },
+    {
+      "way": 683303210,
+      "name": "",
+      "begin": 10638.263413307284,
+      "end": 10890.766783279601,
+      "bridge": false
+    },
+    {
+      "way": 683303209,
+      "name": "",
+      "begin": 10890.766783279601,
+      "end": 11011.313680224073,
+      "bridge": false
+    },
+    {
+      "way": 683303208,
+      "name": "",
+      "begin": 11011.313680224073,
+      "end": 11129.651297714658,
+      "bridge": false
+    },
+    {
+      "way": 41792406,
+      "name": "Antoniusbuche",
+      "begin": 11129.651297714658,
+      "end": 11990.747248983009,
+      "bridge": false
+    },
+    {
+      "way": 1571450724,
+      "name": "Antoniusbuche",
+      "begin": 11990.747248983009,
+      "end": 12033.31862092813,
+      "bridge": false
+    },
+    {
+      "way": 799394494,
+      "name": "Tiergarten",
+      "begin": 12033.31862092813,
+      "end": 12323.17864976678,
+      "bridge": false
+    },
+    {
+      "way": 799394495,
+      "name": "Hohenrain",
+      "begin": 12323.17864976678,
+      "end": 12711.065156977198,
+      "bridge": false
+    },
+    {
+      "way": 41395668,
+      "name": "",
+      "begin": 12711.065156977198,
+      "end": 12731.363700747164,
+      "bridge": true
+    },
+    {
+      "way": 41395670,
+      "name": "T13",
+      "begin": 12731.363700747164,
+      "end": 12930.519336731299,
+      "bridge": false
+    },
+    {
+      "way": 41395673,
+      "name": "",
+      "begin": 12930.519336731299,
+      "end": 12959.59148148193,
+      "bridge": true
+    },
+    {
+      "way": 1009142894,
+      "name": "Sabine-Schmitz-Kurve",
+      "begin": 12959.59148148193,
+      "end": 13074.40721838743,
+      "bridge": false
+    },
+    {
+      "way": 1009142895,
+      "name": "Hatzenbogen",
+      "begin": 13074.40721838743,
+      "end": 13542.400877470975,
+      "bridge": false
+    },
+    {
+      "way": 799394496,
+      "name": "Hatzenbach",
+      "begin": 13542.400877470975,
+      "end": 14136.843293422835,
+      "bridge": false
+    },
+    {
+      "way": 799394497,
+      "name": "Hocheichen",
+      "begin": 14136.843293422835,
+      "end": 14666.896141937059,
+      "bridge": false
+    },
+    {
+      "way": 41395681,
+      "name": "",
+      "begin": 14666.896141937059,
+      "end": 14731.201982329705,
+      "bridge": true
+    },
+    {
+      "way": 41395684,
+      "name": "Quiddelbacher Höhe",
+      "begin": 14731.201982329705,
+      "end": 15067.42604079788,
+      "bridge": false
+    },
+    {
+      "way": 799394498,
+      "name": "Flugplatz",
+      "begin": 15067.42604079788,
+      "end": 15763.20946594404,
+      "bridge": false
+    },
+    {
+      "way": 799394499,
+      "name": "Schwedenkreuz",
+      "begin": 15763.20946594404,
+      "end": 16519.575242939693,
+      "bridge": false
+    },
+    {
+      "way": 799394500,
+      "name": "Aremberg",
+      "begin": 16519.575242939693,
+      "end": 16902.478555009275,
+      "bridge": false
+    },
+    {
+      "way": 799394501,
+      "name": "Fuchsröhre",
+      "begin": 16902.478555009275,
+      "end": 17764.989351081556,
+      "bridge": false
+    },
+    {
+      "way": 799394502,
+      "name": "Adenauer Forst",
+      "begin": 17764.989351081556,
+      "end": 18266.91567211591,
+      "bridge": false
+    },
+    {
+      "way": 799394503,
+      "name": "Metzgesfeld",
+      "begin": 18266.91567211591,
+      "end": 18976.00876119151,
+      "bridge": false
+    },
+    {
+      "way": 799394504,
+      "name": "Kallenhard",
+      "begin": 18976.00876119151,
+      "end": 19492.5461469392,
+      "bridge": false
+    },
+    {
+      "way": 799394505,
+      "name": "Spiegelkurve",
+      "begin": 19492.5461469392,
+      "end": 19678.462188286936,
+      "bridge": false
+    },
+    {
+      "way": 799394506,
+      "name": "Dreifach-Rechts",
+      "begin": 19678.462188286936,
+      "end": 20017.96279961671,
+      "bridge": false
+    },
+    {
+      "way": 799394507,
+      "name": "Wehrseifen",
+      "begin": 20017.96279961671,
+      "end": 20415.601264278328,
+      "bridge": false
+    },
+    {
+      "way": 683061813,
+      "name": "Breidscheid",
+      "begin": 20415.601264278328,
+      "end": 20608.583865371078,
+      "bridge": false
+    },
+    {
+      "way": 683061814,
+      "name": "Breidscheid",
+      "begin": 20608.583865371078,
+      "end": 20782.7770519813,
+      "bridge": false
+    }
+  ]
+}
