@@ -1,6 +1,6 @@
 # 展厅工程制作与验证
 
-可直接打开 `Hall/Vale-Dourado.blend` 编辑场景，或双击 `Hall/index.html` 离线参观。网页文件不需要 Node、Python 或 Blender。展厅使用本项目中的 12 份模型，入口设在主游戏暂停界面、车库和 `Play/Hall.html`。
+可直接打开 `Hall/Vale-Dourado.blend` 编辑场景，或双击 `Hall/index.html` 离线参观。网页文件不需要 Node、Python 或 Blender。展厅使用本项目中的 14 份模型，入口设在主游戏暂停界面、车库和 `Play/Hall.html`。
 
 ## 编辑
 
@@ -57,3 +57,10 @@ node src/traversal.mjs
 ```
 
 可通过 `CHROMIUM` 指定已安装的 Chromium 测试程序，`TEST_OUT` 指定截图目录。浏览器测试使用离线环境。结果保存在 ../checks 中。traversal.json 记录两段快走路线的浏览器帧间隔，具体数值会随设备和后台负载而变化。
+
+
+## 重建两座 RB14 展台
+
+在项目根目录运行 `RB14/source/hall.sh`。脚本从已经打包的展厅工程里提取其余 12 辆车的展厅版本，在没有 W14、W17 和 MAC26 独立作者文件时也能完整保留旧展车。两款 RB14 的新模型由各自的 GLB 导入，车身、轮组和驾驶舱布置采用中立姿态。展台在地面层左右 33°，距展厅原点 11.75 米。网页的 `walk.mjs` 根据展台高度区分所在楼层。
+
+按照 `RB14/source/requirements.txt` 准备 Python 环境，使用 `npm ci --prefix Hall/src` 安装浏览器构建依赖。运行 `RB14/source/museum-photos.sh` 生成新增机位和受影响的全景照片。需要替换已有摄影原图时设置 `REDO=1`。浏览器交付共 14 辆赛车、92 个摄影机位和 14 张目录缩略图。

@@ -103,7 +103,7 @@ export class Gallery{
     this.uniforms={polishHeight:{value:-3},polish:{value:this.polish.texture},display:{value:new T.Vector2(1,1)},reflectionY:{value:-100},reflection:{value:target.texture}}
     this.resize()
     this.room=await buildRoom(this.scene,await payload('room'),this.uniforms,this.polished)
-    this.callbacks.progress(1,14)
+    this.callbacks.progress(1,cars.length+2)
     this.env=studio(r,this.scene)
     let next=0,done=0
     const fetchOne=async()=>{
@@ -111,7 +111,7 @@ export class Gallery{
           const i=next++
           const scene=await carModel(i,false)
           this.scene.add(scene);this.low[i]=scene
-          this.callbacks.progress(++done+1,14)
+          this.callbacks.progress(++done+1,cars.length+2)
           await yieldFrame()
        }
     }
@@ -119,7 +119,7 @@ export class Gallery{
     this.pose()
     await r.compileAsync(this.scene,this.camera)
     this.draw(true)
-    this.callbacks.progress(14,14);this.loaded=true;this.canvas.dataset.exhibits=this.low.length
+    this.callbacks.progress(cars.length+2,cars.length+2);this.loaded=true;this.canvas.dataset.exhibits=this.low.length
     return this
  }
  resize(){

@@ -1,5 +1,5 @@
 {
-  "packed": 379,
+  "packed": 428,
   "unpacked": [],
   "external_libraries": [],
   "cameras": [
@@ -82,7 +82,19 @@
     "mac26_front",
     "mac26_plan",
     "mac26_cockpit",
-    "mac26_wing"
+    "mac26_wing",
+    "rb14_portrait",
+    "rb14_tail",
+    "rb14_front",
+    "rb14_plan",
+    "rb14_cockpit",
+    "rb14_wing",
+    "rb14d_portrait",
+    "rb14d_tail",
+    "rb14d_front",
+    "rb14d_plan",
+    "rb14d_cockpit",
+    "rb14d_wing"
   ],
   "models": [
     {
@@ -124,25 +136,25 @@
     {
       "key": "w17",
       "parts": 29,
-      "floor_clearance_mm": -0.0015,
+      "floor_clearance_mm": -0.0017,
       "height": 1.20141
     },
     {
       "key": "sf26",
       "parts": 33,
-      "floor_clearance_mm": -0.0034,
+      "floor_clearance_mm": -0.0032,
       "height": 1.22406
     },
     {
       "key": "r26",
       "parts": 1300,
-      "floor_clearance_mm": -0.0001,
+      "floor_clearance_mm": -0.0003,
       "height": 1.13238
     },
     {
       "key": "r26-27",
       "parts": 670,
-      "floor_clearance_mm": -0.0001,
+      "floor_clearance_mm": -0.0003,
       "height": 1.19505
     },
     {
@@ -156,6 +168,18 @@
       "parts": 29,
       "floor_clearance_mm": -0.0001,
       "height": 1.20459
+    },
+    {
+      "key": "rb14",
+      "parts": 3339,
+      "floor_clearance_mm": -0.0,
+      "height": 1.18118
+    },
+    {
+      "key": "rb14d",
+      "parts": 3344,
+      "floor_clearance_mm": -0.0,
+      "height": 1.18118
     }
   ]
 }

@@ -5,7 +5,7 @@ export const clamp=(v,l,h)=>Math.max(l,Math.min(h,v))
 export const positions=cars.map((c,i)=>{
  const yaw=rad*(c.turn-c.angle),a=c.angle*rad
  const [w,h,l]=dimensions[c.key].span
- return {key:c.key,x:c.r*Math.sin(a),z:-c.r*Math.cos(a),y:c.z,yaw,s:Math.sin(yaw),c:Math.cos(yaw),w,h,l,disc:i===0?3.52:i<=5?3.014:3.307,base:i===0?0:i<=5?1.36:3.16}
+ return {key:c.key,x:c.r*Math.sin(a),z:-c.r*Math.cos(a),y:c.z,yaw,s:Math.sin(yaw),c:Math.cos(yaw),w,h,l,disc:i===0?3.52:c.z<1?2.90:i<=5?3.014:3.307,base:c.z<1?0:i<=5?1.36:3.16}
 })
 export const localPoint=(p,x,y,z)=>[p.x+p.c*x+p.s*z,p.y+y,p.z-p.s*x+p.c*z]
 const stairs=[{start:15.715,end:18.2,lift:1.36},{start:24.15,end:27.7,lift:1.80}]
@@ -70,7 +70,7 @@ export class Walk {
         return
       }
     }
-    this.floor(i===0?0:i<=5?1:2)
+    this.floor(p.base===0?0:i<=5?1:2)
  }
  rotate(dx,dy,sensitivity=.0022){
     this.yaw+=dx*sensitivity/this.zoom

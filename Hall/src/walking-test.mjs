@@ -2,6 +2,9 @@ import {Walk,ground,boundary,safe,positions,rad,localPoint} from './walk.mjs'
 import {strict as assert} from 'node:assert'
 import fs from 'node:fs'
 const report={stairs:[],landings:[],rings:[],safety:[],paths:[]}
+for(const [i,p] of positions.entries())for(const q of positions.slice(i+1)){
+ if(p.base===q.base && p.base===0)assert(Math.hypot(p.x-q.x,p.z-q.z)>p.disc+q.disc+.05,'central stand overlap')
+}
 const normalize=(x,z)=>[x/Math.hypot(x,z),z/Math.hypot(x,z)]
 for(const fps of [12,24,30,60,120,144]){
   for(const side of [-1,1]){

@@ -9,7 +9,7 @@ missing=[i.name for i in b.data.images if i.source=='FILE' and not i.packed_file
 report=dict(packed=len([i for i in b.data.images if i.packed_file]),unpacked=missing,external_libraries=[v.name for v in b.data.libraries],cameras=[o.data.name for o in s.objects if o.type=='CAMERA'],models=[])
 assert not missing,missing
 assert not b.data.libraries
-assert len(report['cameras'])==80
+assert len(report['cameras'])==8+6*len(cars)
 b.context.view_layer.update()
 for c in cars:
     root=b.data.collections['CAR · '+c['key']]
@@ -26,6 +26,6 @@ for c in cars:
     print('Contact',c['key'],round(1000*error,5),'mm',flush=True)
     assert abs(error)<.00045
     assert abs(maxH-minH-bounds[c['key']]['span'][1])<.001
-assert len(report['models'])==12
+assert len(report['models'])==len(cars)
 print('PASS',report['packed'],'images',len(report['cameras']),'cameras')
 (H/'checks/blender.json').write_text(json.dumps(report,indent=2))

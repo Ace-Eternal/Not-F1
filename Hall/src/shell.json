@@ -191,6 +191,18 @@
    "rough": 0.26,
    "metal": 0.23,
    "glow": 0.18
+  },
+  "Lacquer rb14": {
+   "hex": "ffc333",
+   "rough": 0.26,
+   "metal": 0.23,
+   "glow": 0.18
+  },
+  "Lacquer rb14d": {
+   "hex": "74bfff",
+   "rough": 0.26,
+   "metal": 0.23,
+   "glow": 0.18
   }
  },
  "meshes": [
@@ -606,594 +618,702 @@
    "03  \u2022  W14 / Inlay",
    "Inlay",
    4302144,
-   748
+   1492
   ],
   [
    "03  \u2022  W14 / Brass type",
    "Brass type",
-   4329072,
+   4355856,
    8076
   ],
   [
    "03  \u2022  RB20 / Shadow",
    "Shadow",
-   4619808,
+   4646592,
    788
   ],
   [
    "03  \u2022  RB20 / Graphite",
    "Graphite",
-   4648176,
+   4674960,
    2312
   ],
   [
    "03  \u2022  RB20 / Indirect",
    "Indirect",
-   4731408,
+   4758192,
    1536
   ],
   [
    "03  \u2022  RB20 / Bronze",
    "Bronze",
-   4786704,
+   4813488,
    3072
   ],
   [
    "03  \u2022  RB20 / Champagne",
    "Champagne",
-   4897296,
+   4924080,
    1536
   ],
   [
    "03  \u2022  RB20 / Turntable",
    "Turntable",
-   4952592,
+   4979376,
    764
   ],
   [
    "03  \u2022  RB20 / Lacquer rb20",
    "Lacquer rb20",
-   4980096,
+   5006880,
    24
   ],
   [
    "03  \u2022  RB20 / Inlay",
    "Inlay",
-   4980960,
+   5007744,
    6280
   ],
   [
    "03  \u2022  RB20 / Brass type",
    "Brass type",
-   5207040,
+   5233824,
    6578
   ],
   [
    "03  \u2022  W17 / Shadow",
    "Shadow",
-   5443848,
+   5470632,
    788
   ],
   [
    "03  \u2022  W17 / Graphite",
    "Graphite",
-   5472216,
+   5499000,
    2312
   ],
   [
    "03  \u2022  W17 / Indirect",
    "Indirect",
-   5555448,
+   5582232,
    1536
   ],
   [
    "03  \u2022  W17 / Bronze",
    "Bronze",
-   5610744,
+   5637528,
    3084
   ],
   [
    "03  \u2022  W17 / Champagne",
    "Champagne",
-   5721768,
+   5748552,
    1536
   ],
   [
    "03  \u2022  W17 / Turntable",
    "Turntable",
-   5777064,
+   5803848,
    764
   ],
   [
    "03  \u2022  W17 / Lacquer w17",
    "Lacquer w17",
-   5804568,
+   5831352,
    24
   ],
   [
    "03  \u2022  W17 / Inlay",
    "Inlay",
-   5805432,
-   628
+   5832216,
+   11316
   ],
   [
    "03  \u2022  W17 / Brass type",
    "Brass type",
-   5828040,
+   6239592,
    7968
   ],
   [
    "03  \u2022  W17 / Carbon",
    "Carbon",
-   6114888,
+   6526440,
    12
   ],
   [
    "03  \u2022  SF26 / Shadow",
    "Shadow",
-   6115320,
+   6526872,
    788
   ],
   [
    "03  \u2022  SF26 / Graphite",
    "Graphite",
-   6143688,
+   6555240,
    2312
   ],
   [
    "03  \u2022  SF26 / Indirect",
    "Indirect",
-   6226920,
+   6638472,
    1536
   ],
   [
    "03  \u2022  SF26 / Bronze",
    "Bronze",
-   6282216,
+   6693768,
    3084
   ],
   [
    "03  \u2022  SF26 / Champagne",
    "Champagne",
-   6393240,
+   6804792,
    1536
   ],
   [
    "03  \u2022  SF26 / Turntable",
    "Turntable",
-   6448536,
+   6860088,
    764
   ],
   [
    "03  \u2022  SF26 / Lacquer sf26",
    "Lacquer sf26",
-   6476040,
+   6887592,
    24
   ],
   [
    "03  \u2022  SF26 / Inlay",
    "Inlay",
-   6476904,
+   6888456,
    11584
   ],
   [
    "03  \u2022  SF26 / Brass type",
    "Brass type",
-   6893928,
+   7305480,
    6628
   ],
   [
    "03  \u2022  SF26 / Carbon",
    "Carbon",
-   7132536,
+   7544088,
    12
   ],
   [
    "03  \u2022  R26 / Shadow",
    "Shadow",
-   7132968,
+   7544520,
    788
   ],
   [
    "03  \u2022  R26 / Graphite",
    "Graphite",
-   7161336,
+   7572888,
    2312
   ],
   [
    "03  \u2022  R26 / Indirect",
    "Indirect",
-   7244568,
+   7656120,
    1536
   ],
   [
    "03  \u2022  R26 / Bronze",
    "Bronze",
-   7299864,
+   7711416,
    3084
   ],
   [
    "03  \u2022  R26 / Champagne",
    "Champagne",
-   7410888,
+   7822440,
    1536
   ],
   [
    "03  \u2022  R26 / Turntable",
    "Turntable",
-   7466184,
+   7877736,
    764
   ],
   [
    "03  \u2022  R26 / Lacquer r26",
    "Lacquer r26",
-   7493688,
+   7905240,
    24
   ],
   [
    "03  \u2022  R26 / Inlay",
    "Inlay",
-   7494552,
+   7906104,
    14096
   ],
   [
    "03  \u2022  R26 / Brass type",
    "Brass type",
-   8002008,
+   8413560,
    5436
   ],
   [
    "03  \u2022  R26 / Carbon",
    "Carbon",
-   8197704,
+   8609256,
    12
   ],
   [
    "03  \u2022  R26-27 / Shadow",
    "Shadow",
-   8198136,
+   8609688,
    788
   ],
   [
    "03  \u2022  R26-27 / Graphite",
    "Graphite",
-   8226504,
+   8638056,
    2312
   ],
   [
    "03  \u2022  R26-27 / Indirect",
    "Indirect",
-   8309736,
+   8721288,
    1536
   ],
   [
    "03  \u2022  R26-27 / Bronze",
    "Bronze",
-   8365032,
+   8776584,
    3084
   ],
   [
    "03  \u2022  R26-27 / Champagne",
    "Champagne",
-   8476056,
+   8887608,
    1536
   ],
   [
    "03  \u2022  R26-27 / Turntable",
    "Turntable",
-   8531352,
+   8942904,
    764
   ],
   [
    "03  \u2022  R26-27 / Lacquer r26-27",
    "Lacquer r26-27",
-   8558856,
+   8970408,
    24
   ],
   [
    "03  \u2022  R26-27 / Inlay",
    "Inlay",
-   8559720,
+   8971272,
    13916
   ],
   [
    "03  \u2022  R26-27 / Brass type",
    "Brass type",
-   9060696,
+   9472248,
    5436
   ],
   [
    "03  \u2022  R26-27 / Carbon",
    "Carbon",
-   9256392,
+   9667944,
    12
   ],
   [
    "03  \u2022  RB22 / Shadow",
    "Shadow",
-   9256824,
+   9668376,
    788
   ],
   [
    "03  \u2022  RB22 / Graphite",
    "Graphite",
-   9285192,
+   9696744,
    2312
   ],
   [
    "03  \u2022  RB22 / Indirect",
    "Indirect",
-   9368424,
+   9779976,
    1536
   ],
   [
    "03  \u2022  RB22 / Bronze",
    "Bronze",
-   9423720,
+   9835272,
    3084
   ],
   [
    "03  \u2022  RB22 / Champagne",
    "Champagne",
-   9534744,
+   9946296,
    1536
   ],
   [
    "03  \u2022  RB22 / Turntable",
    "Turntable",
-   9590040,
+   10001592,
    764
   ],
   [
    "03  \u2022  RB22 / Lacquer rb22",
    "Lacquer rb22",
-   9617544,
+   10029096,
    24
   ],
   [
    "03  \u2022  RB22 / Inlay",
    "Inlay",
-   9618408,
+   10029960,
    6212
   ],
   [
    "03  \u2022  RB22 / Brass type",
    "Brass type",
-   9842040,
+   10253592,
    7578
   ],
   [
    "03  \u2022  RB22 / Carbon",
    "Carbon",
-   10114848,
+   10526400,
    12
   ],
   [
    "03  \u2022  MAC26 / Shadow",
    "Shadow",
-   10115280,
+   10526832,
    788
   ],
   [
    "03  \u2022  MAC26 / Graphite",
    "Graphite",
-   10143648,
+   10555200,
    2312
   ],
   [
    "03  \u2022  MAC26 / Indirect",
    "Indirect",
-   10226880,
+   10638432,
    1536
   ],
   [
    "03  \u2022  MAC26 / Bronze",
    "Bronze",
-   10282176,
+   10693728,
    3084
   ],
   [
    "03  \u2022  MAC26 / Champagne",
    "Champagne",
-   10393200,
+   10804752,
    1536
   ],
   [
    "03  \u2022  MAC26 / Turntable",
    "Turntable",
-   10448496,
+   10860048,
    764
   ],
   [
    "03  \u2022  MAC26 / Lacquer mac26",
    "Lacquer mac26",
-   10476000,
+   10887552,
    24
   ],
   [
    "03  \u2022  MAC26 / Inlay",
    "Inlay",
-   10476864,
-   12524
+   10888416,
+   12972
   ],
   [
    "03  \u2022  MAC26 / Brass type",
    "Brass type",
-   10927728,
+   11355408,
    6456
   ],
   [
    "03  \u2022  MAC26 / Carbon",
    "Carbon",
-   11160144,
+   11587824,
    12
+  ],
+  [
+   "03  \u2022  RB14 / Shadow",
+   "Shadow",
+   11588256,
+   776
+  ],
+  [
+   "03  \u2022  RB14 / Graphite",
+   "Graphite",
+   11616192,
+   2312
+  ],
+  [
+   "03  \u2022  RB14 / Indirect",
+   "Indirect",
+   11699424,
+   1536
+  ],
+  [
+   "03  \u2022  RB14 / Bronze",
+   "Bronze",
+   11754720,
+   3072
+  ],
+  [
+   "03  \u2022  RB14 / Champagne",
+   "Champagne",
+   11865312,
+   1536
+  ],
+  [
+   "03  \u2022  RB14 / Turntable",
+   "Turntable",
+   11920608,
+   764
+  ],
+  [
+   "03  \u2022  RB14 / Lacquer rb14",
+   "Lacquer rb14",
+   11948112,
+   12
+  ],
+  [
+   "03  \u2022  RB14 / Inlay",
+   "Inlay",
+   11948544,
+   3936
+  ],
+  [
+   "03  \u2022  RB14 / Brass type",
+   "Brass type",
+   12090240,
+   7340
+  ],
+  [
+   "03  \u2022  RB14D / Shadow",
+   "Shadow",
+   12354480,
+   776
+  ],
+  [
+   "03  \u2022  RB14D / Graphite",
+   "Graphite",
+   12382416,
+   2312
+  ],
+  [
+   "03  \u2022  RB14D / Indirect",
+   "Indirect",
+   12465648,
+   1536
+  ],
+  [
+   "03  \u2022  RB14D / Bronze",
+   "Bronze",
+   12520944,
+   3072
+  ],
+  [
+   "03  \u2022  RB14D / Champagne",
+   "Champagne",
+   12631536,
+   1536
+  ],
+  [
+   "03  \u2022  RB14D / Turntable",
+   "Turntable",
+   12686832,
+   764
+  ],
+  [
+   "03  \u2022  RB14D / Lacquer rb14d",
+   "Lacquer rb14d",
+   12714336,
+   12
+  ],
+  [
+   "03  \u2022  RB14D / Inlay",
+   "Inlay",
+   12714768,
+   2748
+  ],
+  [
+   "03  \u2022  RB14D / Brass type",
+   "Brass type",
+   12813696,
+   7340
   ],
   [
    "04  \u2022  Colonnade / Carbon",
    "Carbon",
-   11160576,
+   13077936,
    2732
   ],
   [
    "04  \u2022  Colonnade / Baffle",
    "Baffle",
-   11258928,
+   13176288,
    3084
   ],
   [
    "04  \u2022  Colonnade / Graphite",
    "Graphite",
-   11369952,
+   13287312,
    4148
   ],
   [
    "04  \u2022  Colonnade / Shadow",
    "Shadow",
-   11519280,
+   13436640,
    1468
   ],
   [
    "04  \u2022  Colonnade / Bronze",
    "Bronze",
-   11572128,
+   13489488,
    14444
   ],
   [
    "04  \u2022  Colonnade / Indirect",
    "Indirect",
-   12092112,
+   14009472,
    1456
   ],
   [
    "04  \u2022  Colonnade / Amber",
    "Amber",
-   12144528,
+   14061888,
    1324
   ],
   [
    "04  \u2022  Colonnade / Champagne",
    "Champagne",
-   12192192,
+   14109552,
    10104
   ],
   [
    "04  \u2022  Colonnade / Brass type",
    "Brass type",
-   12555936,
+   14473296,
    10832
   ],
   [
    "04  \u2022  Colonnade / Fibre",
    "Fibre",
-   12945888,
+   14863248,
    1348
   ],
   [
    "04  \u2022  Colonnade / Inlay",
    "Inlay",
-   12994416,
+   14911776,
    8360
   ],
   [
    "05  \u2022  Radial roof / Carbon",
    "Carbon",
-   13295376,
+   15212736,
    764
   ],
   [
    "05  \u2022  Radial roof / Graphite",
    "Graphite",
-   13322880,
+   15240240,
    5772
   ],
   [
    "05  \u2022  Radial roof / Bronze",
    "Bronze",
-   13530672,
+   15448032,
    10716
   ],
   [
    "05  \u2022  Radial roof / Diffuser",
    "Diffuser",
-   13916448,
+   15833808,
    8548
   ],
   [
    "05  \u2022  Radial roof / Shadow",
    "Shadow",
-   14224176,
+   16141536,
    5288
   ],
   [
    "05  \u2022  Radial roof / Fibre",
    "Fibre",
-   14414544,
+   16331904,
    1536
   ],
   [
    "06  \u2022  Entry / Baffle",
    "Baffle",
-   14469840,
+   16387200,
    924
   ],
   [
    "06  \u2022  Entry / Bronze",
    "Bronze",
-   14503104,
+   16420464,
    468
   ],
   [
    "06  \u2022  Entry / Graphite",
    "Graphite",
-   14519952,
+   16437312,
    2016
   ],
   [
    "06  \u2022  Entry / Diffuser",
    "Diffuser",
-   14592528,
+   16509888,
    192
   ],
   [
    "06  \u2022  Entry / Shadow",
    "Shadow",
-   14599440,
+   16516800,
    60
   ],
   [
    "06  \u2022  Entry / Indirect",
    "Indirect",
-   14601600,
+   16518960,
    144
   ],
   [
    "06  \u2022  Entry / Carbon",
    "Carbon",
-   14606784,
+   16524144,
    24
   ],
   [
    "06  \u2022  Entry / Window",
    "Window",
-   14607648,
+   16525008,
    24
   ],
   [
    "06  \u2022  Entry / Fibre",
    "Fibre",
-   14608512,
+   16525872,
    12
   ],
   [
    "06  \u2022  Entry / Brass type",
    "Brass type",
-   14608944,
-   228
+   16526304,
+   276
   ],
   [
    "06  \u2022  Entry / Inlay",
    "Inlay",
-   14617152,
+   16536240,
    7952
   ]
  ]

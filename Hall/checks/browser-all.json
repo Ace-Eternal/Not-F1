@@ -15,9 +15,11 @@
     "r26",
     "r26-27",
     "rb22",
-    "mac26"
+    "mac26",
+    "rb14",
+    "rb14d"
   ],
-  "photographs": 80,
+  "photographs": 92,
   "checks": [
     "WASD w",
     "WASD a",

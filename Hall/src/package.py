@@ -9,7 +9,7 @@ models=json.loads((H/'checks/payloads.json').read_text())
 prefix='Vale-Dourado/'
 def validate():
     collection={'plates':{},'model_files':{},'sizes':{}}
-    assert len(cars)==12 and len(cameras)==80
+    assert len(cars)==14 and len(cameras)==8+6*len(cars)
     for k in cameras:
         f=H/'plates'/(k+'.webp')
         width=4096 if k in ('Hall','Arrival','Balcony') else (3200 if '_' not in k or k.endswith('_portrait') else 2560)
@@ -42,7 +42,7 @@ def package():
     report=validate()
     files=[H/n for n in ['index.html','gallery.js','exhibit.css','credits.html','README.md','Gallery.jpg','THREE-LICENSE.txt','MESHOPTIMIZER-LICENSE.txt']]
     files+=sorted((H/'assets').glob('*.js'))+sorted((H/'plates').glob('*.webp'))
-    assert len(files)==125,len(files)
+    assert len(files)==17+9*len(cars),len(files)
     dest=H.parent/'Play'/'Vale-Dourado-Hall.zip'
     tmp=dest.with_suffix('.partial')
     with zipfile.ZipFile(tmp,'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:

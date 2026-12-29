@@ -20,7 +20,7 @@ try{
     if(process.env.TEST_OUT)await p.screenshot({path:process.env.TEST_OUT+'/Garage.jpg'})
     await p.locator('.hallDoor').click()
   }
-  await hall.waitForSelector('body.walk canvas[data-exhibits="12"]',{timeout:45000})
+  await hall.waitForSelector('body.walk canvas[data-exhibits="14"]',{timeout:45000})
   assert(hall.url().includes('/Hall/index.html'))
   result.push({route,action,walk:true});console.log('OK',route)
   if(hall!==p)await hall.close()

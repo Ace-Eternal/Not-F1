@@ -6,7 +6,7 @@
 
 ## 步行参观
 
-入口正前方是酒红色的 UNO X-01。两侧设有楼梯，沿着白色灯带可以连续走上二层和三层。按 **G** 打开导览图，金色箭头标记当前位置和朝向。点击车型名称可以直接到达对应展台。
+入口正前方是酒红色的 UNO X-01，左侧陈列 33 号 RB14，右侧陈列 3 号 Disruptobull。两侧设有楼梯，沿着白色灯带可以连续走上二层和三层。按 **G** 打开导览图，金色箭头标记当前位置和朝向。点击车型名称可以直接到达对应展台。
 
 | 操作 | 效果 |
 | --- | --- |
@@ -38,7 +38,7 @@
 
 | 展区 | 从入口向前看，由左至右 |
 | --- | --- |
-| 01 中央 | UNO X-01 Unlimited |
+| 01 中央 | [RB14 · 33](index.html#rb14)、UNO X-01 Unlimited、[RB14 · 3 Disruptobull](index.html#rb14d) |
 | 02 历代赛车 | McLaren MP4-21、Lotus E20、Mercedes W11、Mercedes W14、Red Bull RB20 |
 | 03 2026 赛季 | Mercedes W17、Ferrari SF-26、Audi R26 柏林发布版、Audi R26 27 号车、Red Bull RB22、Cadillac MAC-26 |
 

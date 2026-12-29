@@ -49,8 +49,9 @@ export async function read(car){
  return {parts,shift,span:box.getSize(new T.Vector3()),meta,img}
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){
- const report={}
+ const report=process.argv[2]?JSON.parse(fs.readFileSync(root+'Hall/checks/geometry.json')):{}
  for(const car of list){
+    if(process.argv[2]&&!process.argv.slice(2).includes(car.key))continue
     let {parts,shift,span}=await read(car)
     const format=v=>v.toArray().map(n=>+n.toFixed(5))
     report[car.key]={shift:format(shift),span:format(span),triangles:parts.reduce((a,p)=>a+(p.geom.index?.count||p.geom.attributes.position.count)/3,0)}

@@ -142,5 +142,29 @@
       "pixels": 13969472,
       "bytes": 6957472
     }
+  },
+  "rb14": {
+    "hall": {
+      "triangles": 88914,
+      "pixels": 2345408,
+      "bytes": 1652857
+    },
+    "detail": {
+      "triangles": 527451,
+      "pixels": 41361408,
+      "bytes": 10831054
+    }
+  },
+  "rb14d": {
+    "hall": {
+      "triangles": 88946,
+      "pixels": 1805184,
+      "bytes": 1594515
+    },
+    "detail": {
+      "triangles": 527518,
+      "pixels": 33595392,
+      "bytes": 10465814
+    }
   }
 }

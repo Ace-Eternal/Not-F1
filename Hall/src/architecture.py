@@ -165,7 +165,7 @@ def pads():
     for i,c in enumerate(cars):
         section('03  •  '+c['key'].upper())
         x,y,z=centre(c);a=c['angle'];r=c['r']
-        radius=3.52 if not i else (3.014 if i<=5 else 3.307)
+        radius=3.52 if not i else (2.90 if c["z"]<1 else 3.014 if i<=5 else 3.307)
         h=.25 if not i else .17
         disc('Shadow',(x,y,z-.067),radius-.132,h-.064)
         def ring(m,d,w,lo,hi,st=0,en=360):
@@ -194,7 +194,7 @@ def pads():
         name=c['name']+('   /   '+c['variant'] if c['team']=='Audi' else '')
         text('Inlay',name,radial(a,v+.061,z-h+.018),.205,-a,True,'DIN Alternate Bold',1.15,limit=3.08)
         text('Brass type',c['year']+'   /   '+c['team'].upper(),radial(a,v-.177,z-h+.018),.071,-a,True,'Arial Bold',1.36)
-        if i:
+        if i and z>1:
             # Metallic lettering on the vertical face of the tier.
             if i>5:
                 rib('Shadow',a,38.32,6.52,4.16,.18,1.17)
@@ -302,7 +302,7 @@ def pavilion():
         box('Indirect',(2.12*a,-4.64,2.31),(.043,.08,4.57))
     box('Bronze',(0,-5.0,4.62),(4.65,.9,.22))
     box('Fibre',(0,-4.65,4.50),(4.28,.085,.06))
-    text('Brass type','XII',(0,-5.16,7.39),2.18,180,style='DIN Alternate Bold',spacing=1.1,thick=.08)
+    text('Brass type','XIV',(0,-5.16,7.39),2.18,180,style='DIN Alternate Bold',spacing=1.1,thick=.08)
     text('Inlay','VALE DOURADO',(0,-5.16,5.63),.256,180,style='Arial Bold',spacing=1.47,thick=.04)
 def build():
     global shell
