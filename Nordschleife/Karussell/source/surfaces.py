@@ -13,45 +13,11 @@ def make_site(roadcol, landcol):
     u = (s[:-1] + s[1:]) * 0.5
     panels = np.searchsorted(j, u) - 1
     iscon = (panels >= 0) & (panels < len(j) - 1)
-    ir = [
-        1.46,
-        1.22,
-        1.31,
-        1.16,
-        1.38,
-        0.95,
-        0.91,
-        1.2,
-        0.87,
-        0.92,
-        1.27,
-        0.89,
-        0.84,
-        1.15,
-        1.1,
-        0.85,
-        1.16,
-        1.21,
-        0.86,
-        1.26,
-        0.81,
-        1.0,
-        0.89,
-        0.9,
-        0.79,
-        1.29,
-        0.87,
-        0.77,
-        0.94,
-        0.99,
-        1.03,
-        1.14,
-        0.97,
-        1.09,
-        1.23,
-        0.86,
-        1.29,
-    ]
+    field = np.load(work / "finish.npz")
+    # Use the strip-corrected interior signature of each concrete panel.
+    # Near IR constrains relative material classes, it is not a visible-colour photograph.
+    ir = np.clip(1.0 + (field["slabs"] - 1630.0) * 0.00167, 0.77, 1.20)
+    assert len(ir) == len(j) - 1
     joint = np.min(abs(s[:, None] - j), axis=1)
     groove = np.min(abs(u[:, None] - j), axis=1) < 0.011
     # Recess the mortar, sharing vertices with the adjacent surveyed concrete.
@@ -66,12 +32,13 @@ def make_site(roadcol, landcol):
     # The black ribbon at the inside toe and the resurfaced outside edge.
     color[iscon, 14:22] = (0.61, 0.60, 0.59)
     color[iscon, 107:109] = (0.67, 0.68, 0.68)
-    for a, b, mark in [(0, 12, (u < 188)), (111, 122, (((u > 84) & (u < 188)) | ((u > 373) & (u < 496))))]:
+    for a, b, edge_key in [(0, 12, "left"), (111, 122, "right")]:
+        mark = field[edge_key + "_paint"]
         ids[:, a:b] = 3
         ids[mark, a:b] = 2
-        red = ((u / 2.04).astype("i") % 2 == 0) & mark
-        color[red, a:b] = (1.32, 0.067, 0.048)
-        color[mark & ~red, a:b] = (1.82, 1.86, 1.90)
+        red = field[edge_key + "_red"] & mark
+        color[red, a:b] = (1.42, 0.112, 0.078)
+        color[mark & ~red, a:b] = (1.67, 1.72, 1.77)
         color[~mark, a:b] = (0.85, 0.855, 0.87)
     # The narrow outside apron is predominantly blacktop around the bowl.
     ids[iscon, 111:] = 0
@@ -81,6 +48,9 @@ def make_site(roadcol, landcol):
     ids[iscon, :8] = 3
     color[iscon, 5:10] *= 1.18
     color[iscon, 10:12] *= 0.45
+    # The shoulder immediately below the chamfered blocks is the dark joint bed.
+    under = (u > 207.15) & (u < 339.89)
+    color[under, 5:11] *= 0.33
     land = earth()
     M.append(land)
     ids[(u > 207) & (u < 340), :5] = 6
@@ -89,6 +59,7 @@ def make_site(roadcol, landcol):
     uv = {
         "Ground": (v[:, :, :2] + 140) / 320,
         "Metres": np.stack([S, -d], axis=2),
+        "Exposure": np.stack([(S - 10) / 506, (d + 8) / 20], axis=2),
         "Scuffs": np.stack([(S - 154) / 242, (d + 8) / 20], axis=2),
     }
     ob = geo(
@@ -102,7 +73,11 @@ def make_site(roadcol, landcol):
         uv,
         color.reshape(-1, 3),
     )
-    for label, arr in [("Station m", S), ("Offset m", d)]:
+    for label, arr in [
+        ("Station m", S),
+        ("Offset m", d),
+        ("Joint distance", np.broadcast_to(joint[:, None], d.shape)),
+    ]:
         attr = ob.data.attributes.new(label, "FLOAT", "POINT")
         put(attr.data, "value", arr)
     attr = ob.data.attributes.new("Slab index", "INT", "FACE")
@@ -122,6 +97,7 @@ def make_site(roadcol, landcol):
         "Measured using local planes on LAS ground returns. Joint grooves up to 5.5 mm are illustrative."
     )
     ob["shape"] = [n, m]
+    ob["Slab return medians"] = field["slabs"].tolist()
     ob["segment"] = "Caracciola-Karussell, Nürburgring Nordschleife"
     a = np.load(work / "terrain.npz")
     gv = a["v"]

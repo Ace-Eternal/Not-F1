@@ -24,19 +24,19 @@
       "max_mm": 53.64084243774414
     },
     "2": {
-      "n": 1225,
-      "mae_mm": 22.402247099243866,
-      "p50_mm": 22.122859954833984,
-      "p95_mm": 40.26591777801513,
-      "p99_mm": 48.41509312391281,
+      "n": 1259,
+      "mae_mm": 22.472950729753784,
+      "p50_mm": 22.24111557006836,
+      "p95_mm": 40.29244184494018,
+      "p99_mm": 48.3932949602604,
       "max_mm": 60.64802408218384
     },
     "3": {
-      "n": 1234,
-      "mae_mm": 21.661398479506687,
-      "p50_mm": 21.56144380569458,
-      "p95_mm": 37.924915552139275,
-      "p99_mm": 45.38070967420936,
+      "n": 1200,
+      "mae_mm": 21.566227876270812,
+      "p50_mm": 21.500587463378906,
+      "p95_mm": 37.80048489570618,
+      "p99_mm": 45.41717410087585,
       "max_mm": 62.39652633666992
     },
     "4": {
@@ -84,14 +84,15 @@
     "median_absolute_difference": 0.017163424615691092,
     "max_absolute_difference": 0.04571729315373663
   },
-  "images_packed": 77,
+  "images_packed": 79,
   "clearance_test": {
-    "instances": 175131,
-    "candidates": 46,
+    "instances": 186561,
+    "candidates": 48,
+    "triangle_candidates": 5875399,
     "hits": 0,
     "examples": [],
-    "scope": "plant mesh vertices over paved interior, from surface to 4 m height. Not a continuous triangle contact test."
+    "scope": "Transformed plant triangles over pavement including both white lines. Conservative local 0\u20134 m elevation envelope, static Blender geometry."
   },
-  "instance_count": 175131,
+  "instance_count": 186561,
   "max_terrain_seam_mm": 0.0
 }

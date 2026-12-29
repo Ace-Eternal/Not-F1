@@ -224,6 +224,7 @@ def tidy(t):
 
 def sun():
     from math import radians
+    from daylight import EAST, NORTH, UP, ROTATION, VERTICAL_SCALE
 
     scene.world = bpy.data.worlds.new("Eifel • late summer")
     scene.world.use_nodes = True
@@ -232,8 +233,8 @@ def sun():
     hdr = make(t, "ShaderNodeTexEnvironment", -440, 0)
     hdr.image = bpy.data.images.load(str(work / "sky.hdr"))
     mapping = make(t, "ShaderNodeMapping", -720, 0)
-    mapping.inputs["Rotation"].default_value[2] = radians(115)
-    mapping.inputs["Scale"].default_value[2] = 2.1
+    mapping.inputs["Rotation"].default_value[2] = radians(ROTATION)
+    mapping.inputs["Scale"].default_value[2] = VERTICAL_SCALE
     coords = make(t, "ShaderNodeTexCoord", -1000, 0)
     plug(t, coords.outputs["Generated"], mapping.inputs["Vector"])
     plug(t, mapping.outputs[0], hdr.inputs["Vector"])
@@ -242,17 +243,17 @@ def sun():
     cap.inputs[1].default_value = (4, 4, 4)
     plug(t, hdr.outputs[0], cap.inputs[0])
     b = make(t, "ShaderNodeBackground", 450, 100)
-    b.inputs[1].default_value = 1.16
-    plug(t, mult(t, cap.outputs[0], (0.865, 0.965, 1.135)), b.inputs[0])
+    b.inputs[1].default_value = 1.53
+    plug(t, mult(t, cap.outputs[0], (0.907, 0.969, 1.10)), b.inputs[0])
     out = make(t, "ShaderNodeOutputWorld", 750, 100)
     plug(t, b.outputs[0], out.inputs[0])
-    light = bpy.data.lights.new("Afternoon", "SUN")
-    light.energy = 4.75
-    light.angle = radians(1.25)
-    light.color = (1.0, 0.899, 0.778)
-    ob = obj("Sun • southwest", light, scene.collection)
-    ob.location = (-50, -35, 65)
-    ob.rotation_euler = Vector((0.83, 0.46, -0.62)).to_track_quat("-Z", "Y").to_euler()
+    light = bpy.data.lights.new("Late afternoon", "SUN")
+    light.energy = 4.61
+    light.angle = radians(1.14)
+    light.color = (1.0, 0.878, 0.705)
+    ob = obj("Sun • south southwest", light, scene.collection)
+    ob.location = (100 * EAST, 100 * NORTH, 100 * UP)
+    ob.rotation_euler = Vector((-EAST, -NORTH, -UP)).to_track_quat("-Z", "Y").to_euler()
 
 
 def devices():
@@ -281,16 +282,17 @@ def settings():
     scene.unit_settings.system = "METRIC"
     scene.unit_settings.scale_length = 1.0
     devices()
-    scene.cycles.samples = 64
+    scene.cycles.samples = 128
+    scene.cycles.filter_width = 1.14
     scene.cycles.preview_samples = 10
     scene.cycles.use_denoising = True
     scene.cycles.use_preview_denoising = True
     scene.cycles.max_bounces = 6
-    scene.cycles.diffuse_bounces = 2
+    scene.cycles.diffuse_bounces = 3
     scene.cycles.glossy_bounces = 3
     scene.cycles.transparent_max_bounces = 18
     scene.cycles.sample_clamp_indirect = 3.0
-    scene.cycles.adaptive_threshold = 0.022
+    scene.cycles.adaptive_threshold = 0.014
     scene.render.resolution_x = 1920
     scene.render.resolution_y = 1080
     scene.render.resolution_percentage = 100
@@ -299,9 +301,33 @@ def settings():
     scene.render.film_transparent = False
     scene.view_settings.view_transform = "AgX"
     scene.view_settings.look = "AgX - Medium High Contrast"
-    scene.view_settings.exposure = -0.42
+    scene.view_settings.exposure = -0.32
     scene.render.filepath = "//previews/Render.png"
     scene.render.use_file_extension = True
     bpy.context.preferences.filepaths.save_version = 0
     scene["Origin / ETRS89 UTM 32N"] = "356783.2 E • 5581925.4 N • 555.00 m"
     scene["Survey"] = "© GeoBasis-DE / LVermGeoRP 2026, dl-de/by-2-0, www.lvermgeo.rlp.de [Daten bearbeitet]"
+
+
+def daylight_air():
+    """Small distance-dependent light contribution from the hazy sky above the valley."""
+    scene.view_layers[0].use_pass_mist = True
+    mist = scene.world.mist_settings
+    mist.start = 5.0
+    mist.depth = 525.0
+    mist.falloff = "LINEAR"
+    nodes = bpy.data.node_groups.new("Aerial perspective   /   Eifel", "CompositorNodeTree")
+    scene.compositing_node_group = nodes
+    nodes.interface.new_socket(name="Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+    view = make(nodes, "CompositorNodeRLayers", -620, 130)
+    air = make(nodes, "ShaderNodeMath", -360, -65, "Path length in air")
+    air.operation = "MULTIPLY"
+    plug(nodes, view.outputs["Mist"], air.inputs[0])
+    air.inputs[1].default_value = 0.172
+    mixair = make(nodes, "ShaderNodeMix", -140, 125, "Veiling light")
+    mixair.data_type = "RGBA"
+    plug(nodes, air.outputs[0], mixair.inputs[0])
+    plug(nodes, view.outputs["Image"], mixair.inputs[6])
+    mixair.inputs[7].default_value = (0.398, 0.505, 0.629, 1.0)
+    out = make(nodes, "NodeGroupOutput", 115, 125)
+    plug(nodes, mixair.outputs[2], out.inputs[0])

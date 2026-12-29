@@ -21,11 +21,12 @@ land = collection("02   /   Terrain • laser surface")
 steelwork = collection("03   /   Crash barriers & fencing")
 trees = collection("04   /   Forest • laser canopy")
 ground = collection("05   /   Grasses & undergrowth")
-cams = collection("06   /   Views • frames 1–8")
+cams = collection("06   /   Views • frames 1–12")
 make_site(road, land)
-from edge import seams
+from edge import seams, sealant
 
 seams(road)
+sealant(road)
 parts = os.getenv("K_PARTS", "steel forest grass")
 if "steel" in parts:
     import hardware
@@ -35,7 +36,12 @@ if "forest" in parts:
     import woodland
 
     woodland.build(trees, ground, "grass" in parts)
+    if "grass" in parts:
+        import understory
+
+        understory.build(trees, ground)
 make_cameras(cams)
+daylight_air()
 # Colour keys keep the native solid viewport navigable even before shader compilation.
 for m in bpy.data.materials:
     k = m.name.lower()
@@ -59,6 +65,6 @@ if (base / "README.md").exists():
     note.write((base / "README.md").read_text())
 log("Packing", len(bpy.data.objects))
 bpy.ops.file.pack_all()
-dst = base / os.environ.get("K_FILE", "Karussell.blend")
+dst = base / os.environ.get("K_FILE", "Karussell-HD.blend")
 bpy.ops.wm.save_as_mainfile(filepath=str(dst), compress=True)
 log("saved", dst)

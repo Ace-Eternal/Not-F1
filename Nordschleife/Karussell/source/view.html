@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Karussell · Nürburgring Nordschleife</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Karussell · 1∶1 / Nordschleife</title>
 <style>
 *{box-sizing:border-box}html{color-scheme:dark;--ink:#f1f1ea;--muted:#acb6b5;--gold:#dcff73;background:#101412;color:var(--ink);font:14px/1.55 system-ui,"PingFang SC",sans-serif}
 body{margin:0 auto;max-width:1720px;padding:0 clamp(15px,4vw,78px) 44px}button,a,input{font:inherit;-webkit-tap-highlight-color:transparent}button,a{color:inherit;cursor:pointer}button{appearance:none;background:none;border:none;padding:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
@@ -15,6 +15,7 @@ main{max-width:min(100%,max(930px,calc((100svh - 277px)*16/9)));margin:auto}
 #scene svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 #stamp,.label{position:absolute;z-index:3;top:16px;left:16px;border-radius:5px;background:#0b120ed1;backdrop-filter:blur(6px);padding:6px 11px;color:#fff;font:600 12px/1.4 system-ui;letter-spacing:.025em;pointer-events:none}
 .label.right{left:auto;right:16px}#stamp span{color:var(--gold);font-family:monospace;margin-right:7px}
+#compare{position:absolute;inset:0}
 #compare img{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
 #compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:4;touch-action:none}
 #bar{position:absolute;left:var(--pct);width:2px;background:white;top:0;bottom:0;z-index:3;box-shadow:0 0 6px #0007;pointer-events:none}
@@ -31,45 +32,154 @@ main{max-width:min(100%,max(930px,calc((100svh - 277px)*16/9)));margin:auto}
 .facts small{display:block;font-size:12px;color:var(--muted)}.facts strong{font-size:24px;font-weight:550;font-variant-numeric:tabular-nums;letter-spacing:-.035em}
 footer{line-height:1.7;color:var(--muted);font-size:12px;border-top:1px solid #313834;padding-top:16px}footer a{color:#d2dace;text-underline-offset:3px}
 @media(max-width:810px){header{flex-wrap:wrap;gap:16px;padding:17px 0}nav{width:100%}nav button{flex:1;padding:8px 4px;font-size:13px}#views{grid-template-columns:repeat(4,1fr);gap:6px}.heading{gap:12px}.circuit{width:54px;height:46px}.tag{font-size:10px}.row{align-items:start;gap:9px}.row h2{font-size:17px}.tools{font-size:12px;padding-top:4px}.facts strong{font-size:20px}.facts{grid-template-columns:repeat(2,1fr);gap:12px}#prior,#next,#full,#recenter{width:32px;height:32px}#full,#recenter{right:8px;bottom:8px}#recenter{right:47px}#prior{left:8px}#next{right:8px}#stamp,.label{font-size:10px;left:9px;top:9px;padding:4px 8px}.label.right{right:9px}#views span{font-size:10px;bottom:4px;left:5px}#desc{font-size:12px}}
-</style>
-<header><div class="heading"><svg class="circuit" viewBox="-5 -5 110 110" aria-label="北环赛道与弯道位置">__ROUTE__</svg><div><h1>Karussell</h1><div class="tag">NÜRBURGRING &nbsp; / &nbsp; NORDSCHLEIFE</div></div></div>
-<nav aria-label="观察方式" role="tablist"><button role="tab" data-mode="gallery">八个机位</button><button role="tab" data-mode="panorama">360° 环视</button><button role="tab" data-mode="compare">航片对比</button></nav></header>
+#scene.inGame #stamp,#scene.inGame .label{top:12%}#scene.inGame #full{bottom:22%}
+.heading h1{display:flex;align-items:center;gap:12px}
+.heading h1 small{font:700 10px/1.2 ui-monospace,monospace;letter-spacing:.1em;color:var(--gold);border:1px solid #dcff7359;border-radius:4px;padding:3px 5px}
+.tools #toggle,.tools #driveNow{border:1px solid #485447;padding:8px 13px;display:inline-flex;align-items:center;gap:7px;border-radius:7px;color:var(--ink);font-weight:600}
+.tools #toggle[aria-pressed=true],.tools #toggle:hover{border-color:var(--gold);color:var(--gold);background:#20291d}
+#toggle svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.65}
+.tools #driveNow{background:var(--gold);color:#17200b;border-color:var(--gold)}
+.tools #driveNow:hover{background:#efffbf}
+#views{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+#views span em{font:500 10px ui-monospace,monospace;margin-right:6px;opacity:.85}
+#views button{aspect-ratio:2.57/1}
+#views button:after{background:linear-gradient(transparent 17%,#050b09d9 93%)}
+#views button[aria-current=true]:after{box-shadow:inset 0 0 0 2px var(--gold)}
+main{max-width:min(100%,max(930px,calc((100svh - 323px)*16/9)))}
+#compare .label.right{left:auto;right:16px;color:var(--gold)}
+#compare input:focus{outline:none}
+#views button:focus-visible{outline-offset:1px}
+@media(max-width:1000px){nav button{padding:8px 12px}.row{align-items:flex-start}.tools{gap:10px}.tools #toggle,.tools #driveNow{padding:7px 10px}}
+@media(max-width:810px){.row{display:grid;gap:12px;padding:11px 0 14px}.row>div:first-child{min-height:53px}.tools{gap:10px;justify-content:flex-start}.tools #save{margin-left:auto}#views{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#views button{aspect-ratio:1.84/1}#views span em{display:none}#compare .label.right{right:9px}#bar b{width:31px;height:31px}.facts{margin-top:17px;padding-top:15px}nav button{font-size:13px;padding:8px 3px}.tag{font-size:10px}.circuit{height:44px}.heading h1 small{font-size:9px}#views span{font-size:11px}#stamp{font:600 10px/1.3 system-ui}}
+@media(max-width:350px){nav button{font-size:11px}.tools{gap:6px}.tools #driveNow,.tools #toggle{padding:6px 7px}}
+#scene.paper:not(:fullscreen):not(.expanded){aspect-ratio:3/2}
+main:has(#scene.paper){max-width:min(100%,max(805px,calc((100svh - 321px)*1.5)))}
+#views.roll{grid-template-columns:repeat(5,minmax(0,1fr))}
+#views.finish{grid-template-columns:repeat(4,minmax(0,1fr))}
+#photoDrive{white-space:nowrap;color:var(--gold);font-weight:550}
+#photoDrive:hover{color:white}
+#views.roll button{aspect-ratio:2.53/1}
+@media(max-width:1130px){
+ nav button{padding:8px 9px;font-size:13px}
+ header{gap:12px}
+}
+@media(max-width:990px){
+ header{flex-wrap:wrap;gap:15px;padding:16px 0}
+ nav{width:100%} nav button{flex:1}
+}
+@media(max-width:810px){
+ #views.roll,#views.finish{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #views.roll button{aspect-ratio:3.3}
+ .tools{flex-wrap:wrap}
+}
+@media(max-width:590px){
+ nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+ nav button{padding:7px 2px;font-size:12px}
+ .tools{font-size:12px;gap:10px}
+ #views.roll button{aspect-ratio:3}
+}
+</style></head><body>
+<header><div class="heading"><svg class="circuit" viewBox="-5 -5 110 110" aria-label="北环赛道与弯道位置">__ROUTE__</svg><div><h1>Karussell <small>1 ∶ 1</small></h1><div class="tag">NÜRBURGRING &nbsp; / &nbsp; NORDSCHLEIFE</div></div></div>
+<nav aria-label="观察方式" role="tablist"><button role="tab" data-mode="photo">赛道摄影</button><button role="tab" data-mode="surface">路面对比</button><button role="tab" data-mode="gallery">模型机位</button><button role="tab" data-mode="drive">游戏驾驶</button><button role="tab" data-mode="panorama">360° 环视</button><button role="tab" data-mode="compare">航片对比</button></nav></header>
 <main><section id="scene" aria-label="弯道画面">
 <img id="photo" alt="弯道渲染"><canvas id="pano" hidden tabindex="0" aria-label="拖动或用方向键环视，滚轮缩放"></canvas>
 <div id="stamp"></div>
 <div id="compare" hidden><img id="air" alt="2023 年官方正射影像"><div id="bar"><b><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5m8-10 5 5-5 5"/></svg></b></div>
-<div class="label">2023 · 官方航片</div><div class="label right">Blender · 正交渲染</div>
+<div id="oldlabel" class="label">2023 · 官方航片</div><div id="newlabel" class="label right">Blender · 正交渲染</div>
 <input type="range" min="0" max="100" value="50" step=".1" aria-label="调整航片与渲染图的分隔位置"></div>
 <button id="prior" aria-label="上一个机位"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
 <button id="next" aria-label="下一个机位"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
 <button id="recenter" hidden title="恢复视角" aria-label="恢复视角"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 1.6 7"/></svg></button>
 <button id="full" title="切换全屏" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
 </section>
-<div class="row"><div aria-live="polite"><h2 id="title"></h2><p id="desc"></p></div><div class="tools"><a id="save" download>保存图片 ↓</a></div></div>
+<div class="row"><div aria-live="polite"><h2 id="title"></h2><p id="desc"></p></div><div class="tools"><button type="button" id="toggle" aria-pressed="false" title="对比同一视角的精修前后画面"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 1V19 M7 4H2V16H7 M13 4H18V16H13 M5 8L3 10L5 12 M15 8L17 10L15 12"/></svg><span>精修前后</span></button><a id="driveNow" href="../../Play/Karussell.html">上赛道 ↗</a><a id="photoDrive" href="../../Play/Karussell-Photo.html">游戏拍照 ↗</a><a id="save" download>保存图片 ↓</a></div></div>
 <div id="views" aria-label="机位选择"></div>
-<div class="facts"><div><strong>1 ∶ 1</strong><small>米制场景</small></div><div><strong>140.3 m</strong><small>混凝土槽中线长度</small></div><div><strong>18.59°</strong><small>混凝土槽横坡角中位数</small></div><div><strong>7.25°</strong><small>外侧沥青横坡角中位数</small></div></div>
-<footer>两组倾角取自 19 个截面。模型以 2025 年激光点云和 2023 年航片为基础，树种、接缝、护栏构件与涂鸦为近似重建。<br>
+<div class="facts"><div><strong>37 块</strong><small>混凝土板</small></div><div><strong>140.3 m</strong><small>混凝土槽中线长度</small></div><div><strong>18.59°</strong><small>混凝土槽横坡角中位数</small></div><div><strong>7.25°</strong><small>外侧沥青横坡角中位数</small></div></div>
+<footer>两组横坡角取自 19 个截面。赛道摄影包含 9 张 Cycles 渲染和 1 张游戏导出图。路面对比的每一对画面使用相同机位和光照。模型以 2025 年激光点云和 2023 年航片为基础，树种、接缝、护栏构件与涂鸦为近似重建。<br>
 © GeoBasis-DE / LVermGeoRP 2026, <a href="https://geoshop.rlp.de/dl-de_by-2-0.html">dl-de/by-2-0</a>, <a href="https://www.lvermgeo.rlp.de">www.lvermgeo.rlp.de</a> [Daten bearbeitet]　·　© <a href="https://openstreetmap.org/copyright">OpenStreetMap contributors</a>　·　<a href="https://polyhaven.com/license">Poly Haven CC0</a></footer>
 </main>
 <script>
 const pics=__IMAGES__, $=x=>document.getElementById(x), el=$('scene'), photo=$('photo'), pan=$('pano'), range=document.querySelector('input'),tab=[...document.querySelectorAll('nav button')];
-const names=['弯道俯瞰','混凝土入口','槽内视角','内场上方','弯道出口','正北俯视','排水边缘','弯前路肩'];
-const notes=['从南面观察内场、整段混凝土槽和两侧森林。','可以看到混凝土板从沥青中开始，逐渐形成倾角。','相机位于槽内，保持水平，观察外侧抬升的坡面。','从围栏上方查看开口、三层钢制护栏和混凝土板分界。','混凝土槽在前方结束，车道逐渐回到沥青路面。','正北朝上。选择航片对比可检查道路及护栏的位置。','靠近弯道内缘查看石块接缝、路面标线和排水带。','红白路肩位于驶向大回旋弯的路段。'];
+const names=['弯道俯瞰','混凝土入口','槽内视角','内场上方','弯道出口','正北俯视','排水边缘','弯前路肩','骨料与嵌缝','护栏接头','入口轮廓','弯心高侧'];
+const notes=['从南面观察内场、整段混凝土槽和两侧林冠。','从上坡直线驶入第一块倾斜的混凝土板。','从水平机位观察外侧抬升的路面，阳光穿过林缘。','从围网正上方检查内场开口、分段护栏和养护通道。','混凝土槽在前方结束，远处是埃菲尔山地的林冠。','正北朝上。切换到航片对比，检查路缘与护栏位置。','内侧排水石沿实测坡面铺设，可见接缝、封边和散落颗粒。','红白路肩的分段位置参考了 2023 年航片。','第 17、18 块混凝土的交界。可见旧板露出的骨料和不规则填缝。','外侧波形钢板的搭接处，可见镀锌表面、螺栓与垫圈。','入口处用白漆画出的赛道轮廓。','从弯心外侧观察槽内阴影和沥青上的手绘题字。'];
+const drives=['起步直道','入弯车载','倾斜弯心','俯瞰过弯','出槽车载','出口直道'];
+const moments=['2.00','10.25','13.25','15.75','17.75','23.50'];
+const exposures=['压入弯槽','磨光的混凝土','从高侧望向入口','内场追焦','树影与车辙','弯心低机位','驶离弯槽','路面近景','贴近内侧路缘','游戏摄影模式'];
+const record=['138 mm　·　ƒ/4','23 mm　·　ƒ/10','54 mm　·　ƒ/6.3','157 mm　·　ƒ/5.2','47 mm　·　ƒ/6.3','102 mm　·　ƒ/3.5','61 mm　·　ƒ/4.5','39 mm　·　ƒ/4','52 mm　·　ƒ/5.6'];
+const detail=['弯心树荫','迎光入弯','槽内视角','贴地近景'];
+let albumIndex=0,surfaceIndex=0;
 let active=0,mode='gallery',draw=null,dir=0,tilt=-.105,fov=65;
-const buttons=names.map((text,i)=>{let b=document.createElement('button');b.innerHTML='<img alt=""><span>'+String(i+1).padStart(2,'0')+'　'+text+'</span>';b.firstChild.src=pics.thumb[i];b.onclick=()=>show(i);$('views').append(b);return b});
-$('air').src=pics.air;
-function show(n=active,m='gallery'){
- mode=m;active=(n+8)%8;const g=m==='gallery',c=m==='compare',p=m==='panorama',i=c?5:active;
- tab.forEach(b=>b.setAttribute('aria-selected',b.dataset.mode===m));buttons.forEach((b,j)=>b.setAttribute('aria-current',j===i));
- $('prior').hidden=$('next').hidden=$('views').hidden=!g;$('compare').hidden=!c;pan.hidden=$('recenter').hidden=!p;photo.hidden=p;$('stamp').hidden=c;
- photo.src=pics.frames[i];photo.alt=names[i];
- $('stamp').innerHTML=p?'<span>360°</span>混凝土槽':'<span>'+String(i+1).padStart(2,'0')+' / 08</span>'+names[i];
- $('title').textContent=p?'槽内环视':c?'同一范围的航片与模型':names[i];
- $('desc').textContent=p?'拖动画面环视，滚轮缩放，双击恢复视角。':c?'拖动分隔线比较。两侧均为正北朝上，覆盖 204.8 × 115.2 米。':notes[i];
- $('save').href=p?pics.pan:pics.frames[i];$('save').textContent=p?'保存全景图 ↓':c?'保存俯视图 ↓':'保存图片 ↓';$('save').download='Karussell-'+(p?'360':i+1)+'.jpg';
+let split=false,previousMode='',modelPose=0,drivePose=2;
+const compare=$('compare'), air=$('air'), toggle=$('toggle');
+let buttons=[];
+function rebuild(m,shots){
+ const driving=m==='drive';
+ const thumbs=m==='photo'?pics.contactSheet:m==='surface'?pics.detailThumb:driving?pics.roadthumb:pics.thumb;
+ $('views').classList.toggle('roll',m==='photo');
+ $('views').classList.toggle('finish',m==='surface');
+ $('views').replaceChildren(); $('views').classList.toggle('drive',driving);
+ buttons=shots.map((text,i)=>{
+   const b=document.createElement('button');
+   b.innerHTML='<img alt=""><span><em>'+String(i+1).padStart(2,'0')+'</em>'+text+'</span>';
+   b.setAttribute('aria-label',text);
+   b.firstChild.src=thumbs[i];
+   b.onclick=()=>show(i);
+   $('views').append(b);
+   return b;
+ });
+}
+function show(n=active,m=mode){
+ const d=m==='drive',c=m==='compare',p=m==='panorama',gallery=!c&&!p,album=m==='photo',detailMode=m==='surface';
+ const labels=album?exposures:detailMode?detail:d?drives:names;
+ if(gallery&&previousMode!==m){rebuild(m,labels);previousMode=m}
+ el.classList.toggle('inGame',d);
+ mode=m;
+ if(gallery){
+   active=(n%labels.length+labels.length)%labels.length;
+   if(d)drivePose=active;else if(album)albumIndex=active;else if(detailMode)surfaceIndex=active;else modelPose=active;
+ }
+ const i=c?5:active,blending=c||(gallery&&!album&&split);
+ const frame=album?pics.prints[i]:detailMode?pics.finished[i]:d?pics.drive[i]:pics.frames[i];
+ el.classList.toggle('paper',(album&&i<9)||(detailMode&&i>1));
+ tab.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.mode===m)));
+ buttons.forEach((b,j)=>b.setAttribute('aria-current',String(j===i)));
+ $('prior').hidden=$('next').hidden=$('views').hidden=!gallery;
+ toggle.hidden=!gallery||album;
+ $('photoDrive').hidden=!album;
+ compare.hidden=!blending;
+ toggle.setAttribute('aria-pressed',String(split));
+ toggle.lastElementChild.textContent=split?'关闭对比':detailMode?'路面对比':'精修前后';
+ pan.hidden=$('recenter').hidden=!p;
+ photo.hidden=p;$('stamp').hidden=blending;
+ if(!p){ photo.src=frame;photo.alt=labels[i];photo.style.objectFit='' }
+ if(blending){
+   air.src=c?pics.air:detailMode?pics.raw[i]:d?pics.earlier[i]:pics.previous[i];
+   air.alt=c?'2023 年官方正射影像':labels[i]+' · 调整前';
+   $('oldlabel').textContent=c?'2023  ·  航片':detailMode?'调整前':'精修前';
+   $('newlabel').textContent=c?'模型  ·  正北俯视':detailMode?'磨平行车带':'精修后';
+   range.setAttribute('aria-label',c?'航片与模型分界':'精修前后分界');
+ }
+ $('stamp').innerHTML=p?'<span>360°</span>混凝土槽':'<span>'+String(i+1).padStart(2,'0')+' / '+String(labels.length).padStart(2,'0')+'</span>'+labels[i];
+ $('title').textContent=p?'槽内环视':c?'同一范围的航片与模型':labels[i];
+ const printNote=i===9?'游戏内导出　·　3840 × 2160　·　按 J 进入摄影模式':'Blender Cycles　·　'+record[i]+'　·　第 '+10*(i+1)+' 帧';
+ $('desc').textContent=album?printNote:p?'拖动环视，滚轮缩放，双击恢复视角。':c?'拖动分隔线比较。两侧均为正北朝上，覆盖 204.8 × 115.2 米。':
+      (detailMode?(i>1?'Blender Cycles':'游戏实时渲染')+'　·　同机位路面材质':d?'SF-26 驾驶画面　·　'+moments[i]+' 秒　·　1080p':notes[i])+(blending?'　拖动分隔线查看变化。':'');
+ $('save').href=p?pics.pan:frame;
+ $('save').textContent=p?'保存全景图 ↓':album?'保存 4K ↓':'保存图片 ↓';
+ $('save').download='Karussell-'+(p?'360.jpg':(album?'Photo-':detailMode?'Pavement-':d?'Drive-':'HD-')+(i+1)+'.webp');
  if(p){if(!draw)panorama();else draw()}
 }
-tab.forEach(b=>b.onclick=()=>show(active,b.dataset.mode));$('prior').onclick=()=>show(active-1);$('next').onclick=()=>show(active+1);
+function sliderReset(){
+ range.value='50';el.style.setProperty('--pct','50%');
+}
+tab.forEach(b=>b.onclick=()=>{
+  const m=b.dataset.mode;
+  if(m==='surface')split=true;
+  else if(mode==='surface'||mode==='photo')split=false;
+  sliderReset();show(m==='photo'?albumIndex:m==='surface'?surfaceIndex:m==='drive'?drivePose:modelPose,m)
+});
+toggle.onclick=()=>{split=!split;sliderReset();show()};
+$('prior').onclick=()=>show(active-1);$('next').onclick=()=>show(active+1);
 range.oninput=()=>el.style.setProperty('--pct',range.value+'%');
 $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(el.requestFullscreen)await el.requestFullscreen();else el.classList.toggle('expanded')}catch{el.classList.toggle('expanded')}};
 let reset=()=>{dir=0;tilt=-.105;fov=65;draw?.()};$('recenter').onclick=pan.ondblclick=reset;
@@ -124,14 +234,20 @@ new ResizeObserver(()=>draw?.()).observe(el);
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape')el.classList.remove('expanded');
  if(e.altKey||e.ctrlKey||e.metaKey)return;
- if(e.key.match(/^[1-8]$/)){show(Number(e.key)-1);return}
+ if(e.code==='KeyB'&&!toggle.hidden){toggle.click();return}
+ if(e.key.match(/^[0-9]$/)){const i=(Number(e.key)||10)-1;if(i>=buttons.length)return;show(i,['drive','photo','surface'].includes(mode)?mode:'gallery');return}
  if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;
- if(mode==='compare'&&e.target===range)return;
+ if(!compare.hidden&&e.target===range)return;
  e.preventDefault();
  let dx=(e.key==='ArrowRight')-(e.key==='ArrowLeft'),dy=(e.key==='ArrowUp')-(e.key==='ArrowDown');
  if(mode==='panorama'){dir+=dx*.08;tilt+=dy*.08;draw?.()}
- if(mode==='gallery')show(active+dx-dy);
+ if(['gallery','drive','photo','surface'].includes(mode))show(active+dx-dy);
  if(mode==='compare'){range.value=Number(range.value)+2*(dx+dy);range.oninput()}
 });
-show(0,['compare','panorama'].includes(location.hash.slice(1))?location.hash.slice(1):'gallery');
-</script></html>
+const startMode=location.hash.slice(1);
+split=['changes','drive-compare','surface'].includes(startMode);
+if(startMode==='surface')show(0,'surface');
+else if(startMode.startsWith('drive'))show(drivePose,'drive');
+else if(startMode==='changes')show(2,'gallery');
+else show(0,['gallery','compare','panorama'].includes(startMode)?startMode:'photo');
+</script></body></html>

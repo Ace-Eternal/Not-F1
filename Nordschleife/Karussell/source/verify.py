@@ -10,7 +10,7 @@ ob = next(o for o in bpy.data.objects if o.name.startswith("Karussell  /"))
 mesh = ob.data
 assert np.allclose(np.eye(4), np.asarray(ob.matrix_world))
 assert scene.unit_settings.scale_length == 1 and scene.unit_settings.system == "METRIC"
-assert len(scene.timeline_markers) == 8
+assert len(scene.timeline_markers) == 12
 missing = [i.name for i in bpy.data.images if i.source == "FILE" and not i.packed_file]
 assert not missing, missing
 assert not bpy.data.libraries
@@ -126,7 +126,7 @@ ground.data.vertices.foreach_get("co", gv.ravel())
 report["max_terrain_seam_mm"] = float(np.max(abs(gv[: len(ring)] - ring)) * 1000)
 # Geometry nodes keep all placement, rotation and scale attributes on their input points.
 # Export exact low-level scene transforms for the independent clearance test.
-export = {}
+export = {"road_surface": edges[:, 12:112].copy()}
 for holder in scene.objects:
     if not holder.get("Population"):
         continue
@@ -148,6 +148,11 @@ for holder in scene.objects:
     src = np.empty((len(proto.data.vertices), 3), "f")
     proto.data.vertices.foreach_get("co", src.ravel())
     export[kk + " / mesh"] = src
+    proto.data.calc_loop_triangles()
+    faces = np.empty((len(proto.data.loop_triangles), 3), "i")
+    proto.data.loop_triangles.foreach_get("vertices", faces.ravel())
+    export[kk + " / triangles"] = faces
+
 np.savez("work/exported.npz", **export)
 Path("checks/verification.json").write_text(json.dumps(report, indent=2))
 print(json.dumps(report, indent=2))

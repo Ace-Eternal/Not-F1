@@ -22,12 +22,60 @@ with sync_playwright() as pw:
         p.wait_for_function('document.getElementById("photo").naturalWidth>0')
         p.screenshot(path=f"work/gallery-{width}.png", full_page=True)
         assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
-        for i in range(8):
+        assert p.locator("#views button").count() == 10
+        assert p.locator('#photoDrive').evaluate("a=>a.href.endsWith('/Play/Karussell-Photo.html')")
+        for i in range(10):
+            p.locator("#views button").nth(i).click()
+            p.locator("#photo").evaluate("o=>o.decode()")
+            assert p.locator("#toggle").is_hidden()
+            assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            if "draft" not in pagepath:
+                assert p.locator("#photo").evaluate("o=>o.naturalWidth") == 3840
+        p.locator('[data-mode="surface"]').click()
+        assert p.locator("#views button").count() == 4
+        assert p.locator("#oldlabel").inner_text()=="调整前"
+        for i in range(4):
+            p.locator("#views button").nth(i).click()
+            p.locator("#photo").evaluate("o=>o.decode()")
+            p.locator("#air").evaluate("o=>o.decode()")
+            assert p.evaluate("air.src!==photo.src")
+            assert p.locator("#compare").is_visible()
+            if "draft" not in pagepath:
+                assert p.evaluate("air.naturalWidth===photo.naturalWidth")
+        p.screenshot(path=f"work/surface-{width}.png", full_page=True)
+        p.locator('[data-mode="gallery"]').click()
+        for i in range(12):
             p.locator("#views button").nth(i).click()
             assert p.locator("#stamp span").inner_text().startswith(str(i + 1).zfill(2))
             p.locator("#photo").evaluate("(o)=>o.decode()")
         p.locator("#next").click()
         assert p.locator("#title").inner_text() == "弯道俯瞰"
+        assert p.locator("#views button").count() == 12
+        assert p.locator("#driveNow").evaluate("a=>a.href.endsWith('/Play/Karussell.html')")
+        p.locator("#views button").nth(2).click()
+        p.locator("#toggle").click()
+        p.locator("#air").evaluate("o=>o.decode()")
+        p.locator("#photo").evaluate("o=>o.decode()")
+        assert p.locator("#compare").is_visible()
+        assert p.locator("#oldlabel").inner_text() == "精修前"
+        p.screenshot(path=f"work/oldnew-{width}.png", full_page=True)
+        p.locator("#views button").nth(8).click()
+        assert p.locator("#compare").is_visible()
+        p.locator('[data-mode="drive"]').click()
+        assert p.locator("#views button").count() == 6
+        for i in range(6):
+            p.locator("#views button").nth(i).click()
+            p.locator("#photo").evaluate("o=>o.decode()")
+            p.locator("#air").evaluate("o=>o.decode()")
+            assert p.evaluate("air.src!==photo.src")
+        p.locator("#views button").nth(2).click()
+        p.locator("#photo").evaluate("o=>o.decode()")
+        p.locator("#air").evaluate("o=>o.decode()")
+        p.screenshot(path=f"work/game-compare-{width}.png", full_page=True)
+        p.keyboard.press("b")
+        assert not p.locator("#compare").is_visible()
+        p.locator('[data-mode="gallery"]').click()
+        assert p.locator("#title").inner_text() == "骨料与嵌缝"
         p.locator('[data-mode="compare"]').click()
         p.locator("#air").evaluate("o=>o.decode()")
         r = p.locator("input")
@@ -54,7 +102,20 @@ with sync_playwright() as pw:
         assert p.evaluate("dir===0")
         p.locator('[data-mode="gallery"]').click()
         assert not errs, errs
-        checks.append(dict(width=width, height=height, views=8, comparison=True, pano=True, errors=errs))
+        checks.append(
+            dict(
+                width=width,
+                height=height,
+                views=12,
+                photography=10,
+                surface_pairs=4,
+                driving_views=6,
+                previous=True,
+                comparison=True,
+                pano=True,
+                errors=errs,
+            )
+        )
         p.close()
     print(checks)
     if not "draft" in pagepath:
