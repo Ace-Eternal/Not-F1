@@ -1,0 +1,34 @@
+{
+  "gridMetres": {
+    "vertices": 330378,
+    "sMax": 0.00003916452600805087,
+    "dMax": 0.00002000767815202309,
+    "yMax": 0.0000055404216099397274,
+    "directYMax": 0,
+    "yP95": 6.485321604188243e-7
+  },
+  "impact": {
+    "models": [
+      "w11",
+      "rb20",
+      "mp421",
+      "x01",
+      "w17",
+      "mac26",
+      "w14",
+      "e20",
+      "sf26",
+      "rb22",
+      "r26",
+      "r26-27"
+    ],
+    "tests": 4416,
+    "contacts": 4416,
+    "issues": 0,
+    "penetrations": 0,
+    "maxResidual": 0,
+    "maxHeave": 0.048
+  },
+  "boundaries": 12,
+  "resetAndShortcut": true
+}
