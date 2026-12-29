@@ -1,9 +1,10 @@
 """Sync world sources and compressed materials into the offline entry page."""
 from pathlib import Path
-from game_script import game_script,vehicle_script
+from game_script import game_script,vehicle_script,with_karussell
 import json,base64,sys,tempfile,mmap
 here=Path(__file__).resolve().parent
-html=here.parents[1]/'index.html'
+# A vehicle installer can validate a private preview without rewriting the live game.
+html=Path(sys.argv[sys.argv.index('--entry')+1]) if '--entry' in sys.argv else here.parents[1]/'index.html'
 stamp=html.stat().st_mtime_ns
 # Garage builds kept only the mirror test from the road-car cockpits.
 # The first such export also removed the boundary before that test.
@@ -23,7 +24,7 @@ for src in sorted(here.glob('*.js')):
     if formula_only and src.stem=='cockpits':
         body=body[body.index(b'const glassClip='):]
     slots['// VD:'+src.stem+'\n']=('// /VD:'+src.stem,b'\n'+body)
-for car in ('RB22','SF26','W17','MAC26','W14'):
+for car in ('RB22','SF26','W17','MAC26','W14','RB14'):
     marker=f'// {car} car module begin\n'
     if marker.encode() in game:
         end=f'// {car} car module end'
@@ -76,7 +77,7 @@ def compiled():
                 yield body+b'\n'
     if active is not None or slots:
         raise RuntimeError('Missing asset slot '+repr((active,list(slots))))
-contents=b''.join(compiled())
+contents=with_karussell(b''.join(compiled()))
 if '--check' in sys.argv:
     assert contents==html.read_bytes(),'Source files differ from embedded assets'
 else:

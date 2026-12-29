@@ -1,5 +1,8 @@
 // Race entry, timing and parking guidance. UI has no vehicle controls beyond
 // the regular keyboard: x/z are read for the pit board, never written by it.
+// A dedicated entry starts the two 2018 liveries together. Keep the
+// user's ordinary race setup and their driver choices in a separate slot.
+const rb14Duel=carKeys.includes('rb14d')&&/^#(rb14d?)-(race|spectate)$/.exec(location.hash);
 const raceUI=(()=>{
  const hud=document.getElementById('vd97'),find=s=>hud.querySelector(s);
  const style=document.createElement('style');
@@ -65,7 +68,7 @@ const raceUI=(()=>{
  #vd97.gpTv .gpHelp{display:block;line-height:2;color:#bde9df;margin-bottom:16px}
  #gpPanel .gpSettings{gap:16px;flex-wrap:wrap}
  #gpPanel .gpSettings button{margin-left:auto;font-size:13px;color:#a6eee2}
- #gpPanel .gpLine{display:grid;grid-template-columns:49px minmax(138px,1.22fr) minmax(162px,1.37fr) minmax(80px,.57fr) minmax(80px,.57fr) 74px;gap:10px;padding:8px 12px;align-items:center;border-bottom:1px solid #ffffff18}
+ #gpPanel .gpLine{display:grid;grid-template-columns:49px minmax(140px,1.06fr) minmax(232px,1.59fr) minmax(80px,.54fr) minmax(80px,.54fr) 74px;gap:10px;padding:8px 12px;align-items:center;border-bottom:1px solid #ffffff18}
  #gpPanel .gpHead{border-bottom:1px solid #53656a;color:#9ab4ba;font-size:12px;font-weight:600;letter-spacing:.7px;padding-top:20px}
  #gpPanel .gpLine.mine{background:linear-gradient(90deg,#ffb54221,#ffb5420b);box-shadow:inset 3px 0 #ffbe5d}
  #gpPanel .gpLine select{width:100%;background-color:#0815197a;border-color:#ffffff24}
@@ -88,10 +91,10 @@ const raceUI=(()=>{
  @media(max-width:850px){
  #gpPanel{padding:10px}
  #gpPanel .gpBody,#gpPanel header{padding:16px}
- #gpPanel .gpLine{gap:6px;grid-template-columns:34px 1.06fr 1.25fr .61fr .61fr 60px;padding:7px}
+ #gpPanel .gpLine{gap:6px;grid-template-columns:34px 1fr 1.55fr .56fr .56fr 60px;padding:7px}
  #gpPanel select,#gpPanel button{font-size:12px;padding:5px}
  }
- @media(max-width:665px){
+ @media(max-width:735px){
  #gpPanel .gpLine{grid-template-columns:30px 1fr 1fr 52px}
  #gpPanel .gpLine select{font-size:11px;padding:4px;min-height:34px}
  #gpPanel .gpLine b{font-size:15px}
@@ -111,6 +114,7 @@ const raceUI=(()=>{
  #gpPanel .gpSettings button{margin-left:0}
  #gpPanel .gpBody{padding:12px 8px}
  #gpPanel .gpStart{min-width:122px}
+ #gpPanel .gpResult>*{min-width:0;overflow-wrap:anywhere}
  #gpPanel .gpResult{font-size:11px;grid-template-columns:21px 1fr 1fr 1fr 1fr;gap:4px;padding:12px 2px}
  #gpPanel footer button{padding:8px}
  }
@@ -147,7 +151,7 @@ const raceUI=(()=>{
  addPause('J  ·  调整阵容并重新比赛',open);
  addPause('退出正赛，返回自由驾驶',exit);
  const models=Object.keys(gpModels).filter(k=>carKeys.includes(k));
- const settingKey='vale-dourado.race.v1';
+ const settingKey='vale-dourado.race.v1'+(rb14Duel?'.rb14-pair':'');
  const help=document.createElement('div');help.className='gpHelp';
  help.textContent='1–5 选择车手　 C 切换机位　 O 自动导播　 H 隐藏界面';
  find('.gpExit').before(help);
@@ -161,6 +165,14 @@ const raceUI=(()=>{
  const distances=[1,2,3,5,10,15,20,30,50];
  function load(){
    slots=defaults();
+   if(rb14Duel){
+     const special=rb14Duel[1]==='rb14d';
+     player=first=0;count=2;laps=1;
+     slots[0]={driver:special?14:1,model:rb14Duel[1],pace:1,attackLevel:1};
+     slots[1]={driver:special?1:14,model:special?'rb14':'rb14d',pace:1,attackLevel:1};
+     Object.assign(slots[2],{driver:3,model:'mp421'});
+     return
+   }
    try{
      const o=JSON.parse(localStorage.getItem(settingKey));
      const valid=n=>Number.isInteger(n)&&n>=0&&n<=2;
@@ -240,6 +252,8 @@ const raceUI=(()=>{
      if(entries.some(e=>e.model==='w14'))await prepareW14();
      if(entries.some(e=>e.model==='sf26'))await prepareSF26();
      if(entries.some(e=>e.model==='rb22'))await prepareRB22();
+     if(typeof prepareRB14==='function')
+       await Promise.all(['rb14','rb14d'].filter(key=>entries.some(e=>e.model===key)).map(prepareRB14));
      const gp=makeGrandPrix(entries,laps,Math.floor(Math.random()*0x7fffffff));
      if(spectator){
        gp.me=gp.field[first];gp.state=gp.me.p;
@@ -528,7 +542,8 @@ const raceUI=(()=>{
  }
  return {open,draw,direct}
 })();
-if(location.hash==='#spectate'){
+if(rb14Duel?.[2]==='race')raceUI.open();
+if(location.hash==='#spectate'||rb14Duel?.[2]==='spectate'){
  raceUI.open();
  document.querySelector('#gpPanel [data-do="spectate"]')?.click()
 }

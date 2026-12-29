@@ -2,11 +2,12 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
   const w17=custom==='w17';
   const mac26=custom==='mac26';
   const w14=custom==='w14'&&!rb20;
+  const rb14=custom==='rb14'||custom==='rb14d';
   const rb22=custom==='rb22';
   const sf26=custom==='sf26';
   // r26 is the shared 2026 power unit switch. sf26 identifies the Ferrari.
   const r26=sf26||w17||rb22||mac26||custom==='r26'||custom==='r26-27';
-  const hybrid=w11||rb20||w14||r26;
+  const hybrid=w11||rb20||w14||rb14||r26;
   sport=sport||formula;
   const baseRPM=x01?3950:mp421?4350:formula?3800:940;
   const L=trackLength, N=Math.ceil(L/24), spacing=L/N, gates=new Float64Array(N+1);
@@ -18,7 +19,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
       value.every((t,i)=>Number.isFinite(t)&&(!i||t>value[i-1]))) reference=value;
   } catch(e){}
   const p={
-    sport,formula,w11,rb20,mp421,hybrid,w14,x01,r26,mac26,rb22,w17,sf26,steeringMode:1,x:0,y:0,z:22.5,yaw:0,speed:0,lateral:0,yawRate:0,
+    sport,formula,w11,rb20,mp421,hybrid,w14,x01,rb14,r26,mac26,rb22,w17,sf26,steeringMode:1,x:0,y:0,z:22.5,yaw:0,speed:0,lateral:0,yawRate:0,
     rpm:baseRPM,gear:1,steer:0,brake:0,throttle:0,handbrake:0,shifting:0,
     pitch:0,roll:0,heave:0,slope:0,bank:0,
     slip:0,wheelspin:0,impact:0,s:L-22.5,d:0,wet:0,surface:'road',
@@ -42,8 +43,18 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
   if(x01)Object.assign(p,{energy:6,heat:32,boost:0,harvest:0,fan:.38,wing:0,mode:0,thermalCut:false});
   // Both Audi trims share one simulation calibration; axle positions come
   // from the two Studio rigs. Torque, drag and hybrid control are game values.
-  /* W14 · 44 · 2023 */
-  const chassis=w14?{
+  // RB14 · TAG Heuer 2018. The model origin is the axle midpoint.
+  // Static load and yaw moments use the estimated mass centre 142 mm aft.
+  // Both entries use one calibration. See RB14/game/README.md for sources.
+  const chassis=rb14?{
+    mass:733,wheelbase:3.55,front:1.775,halfTrack:.8225,frontTrack:1.695,rearTrack:1.595,cgAft:.142,
+    inertia:1205,wheelRadius:.335,halfLength:2.58546,halfWidth:.8924,radius:.108,centreOffset:.255346,
+    finalDrive:4.15,limitRPM:15000,
+    ratios:[4.47,3.61,2.92,2.36,1.98,1.684,1.47,1.306,1.112],
+    torque:[44,59,81,110,145,181,216,259,305,337,361,378,396,413,429,
+      441,454,466,476,485,492,477,457.5,437,417,396,372,344,312,280],
+    gripF:149000,gripR:182500,airDrag:.819,brakeAccel:47.85
+  }:w14?{
     mass:798,wheelbase:3.5904123,halfTrack:.8248169,front:1.9956338,inertia:1330,wheelRadius:.3601224,
     halfLength:2.644926,halfWidth:.938006,radius:.111,finalDrive:4.42,limitRPM:15000,
     ratios:[4.52,3.89,3.045,2.448,2.044,1.735,1.481,1.253,1.068],
@@ -155,13 +166,13 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
         return
       }
       const f=formula?front:wheelbase*.5,r=formula?rear:f;
-      const ft=w17?.778849403:halfTrack,rt=w17?.736575983:halfTrack;
+      const ft=rb14?chassis.frontTrack*.5:w17?.778849403:halfTrack,rt=rb14?chassis.rearTrack*.5:w17?.736575983:halfTrack;
       const a=f*along,b=ft*along,c=f*across,e=ft*across;
       const fl=shoulder(p.s+a+e,p.d+c-b),fr=shoulder(p.s+a-e,p.d+c+b);
       const rl=shoulder(p.s-r*along+rt*across,p.d-r*across-rt*along),rr=shoulder(p.s-r*along-rt*across,p.d-r*across+rt*along);
       p.y+=(fl+fr+rl+rr)*.25;
       p.slope+=(fl+fr-rl-rr)/(2*wheelbase);
-      p.bank+=(fr+rr-fl-rl)/(4*halfTrack);
+      p.bank+=rb14?.25*((fr-fl)/ft+(rr-rl)/rt):(fr+rr-fl-rl)/(4*halfTrack);
     }
   }
   attitude(sample(p.s));
@@ -230,7 +241,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
   function hit(q,ns,nd,gap,dt){
     const nx=q.tx*ns+q.rx*nd,nz=q.tz*ns+q.rz*nd;
     const sn=Math.sin(p.yaw),cs=Math.cos(p.yaw),f=sn*nx-cs*nz,r=cs*nx+sn*nz;
-    const overlap=halfLength*Math.abs(f)+halfWidth*Math.abs(r)+radius-gap-(w14?.5155455*f:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256)*f:x01?.247*f:mp421?.323*f:rb20?.358*f:hybrid?.356*f:formula?.25*f:0);
+    const overlap=halfLength*Math.abs(f)+halfWidth*Math.abs(r)+radius-gap-(rb14?chassis.centreOffset*f:w14?.5155455*f:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256)*f:x01?.247*f:mp421?.323*f:rb20?.358*f:hybrid?.356*f:formula?.25*f:0);
     if(overlap<=0)return false;
     p.x+=nx*(overlap+.001);p.z+=nz*(overlap+.001);
     const approach=Math.max(0,-vx*nx-vz*nz);
@@ -254,7 +265,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     const fs=Math.cos(p.yaw),fd=Math.sin(p.yaw);
     const mid=(lo+hi)*.5,extent=(hi-lo)*.5,across=6;
     const a=t-mid,b=d-PIT.facade-across;
-    const offset=w14?.5155455:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256):x01?.247:mp421?.323:rb20?.358:hybrid?.356:formula?.25:0;
+    const offset=rb14?chassis.centreOffset:w14?.5155455:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256):x01?.247:mp421?.323:rb20?.358:hybrid?.356:formula?.25:0;
     let depth=Infinity,ns=0,nd=0,best=0;
     for(const [u,v] of [[1,0],[0,1],[fs,fd],[-fd,fs]]){
       const ax=fs*u+fd*v,side=fs*v-fd*u;
@@ -324,7 +335,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
         // and let live drivers check the rack travel before setting off.
         if(!driver){
           const input=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
-          const target=input*(sf26?Math.PI/10:w14?Math.PI/10:w17?Math.PI/10:formula?.474:.526);
+          const target=input*(rb14||sf26?Math.PI/10:w14?Math.PI/10:w17?Math.PI/10:formula?.474:.526);
           p.steer+=((mac26?input*Math.PI/10:target)-p.steer)*ease(input?4.85:8.55,h);
           if(!input&&Math.abs(p.steer)<.00002)p.steer=0
         }
@@ -334,7 +345,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
           p.mode=lift?1:0;
         }
         if(hybrid){
-          p.drs=clamp(p.drs+((!(w14&&back)&&(keys.has('ShiftLeft')||keys.has('ShiftRight')||keys.has('DemoDRS')))?5:-8)*h,0,1);
+          p.drs=clamp(p.drs+((!((w14||rb14)&&back)&&(keys.has('ShiftLeft')||keys.has('ShiftRight')||keys.has('DemoDRS')))?5:-8)*h,0,1);
           if(w11)p.das=clamp(p.das+((keys.has('KeyX')||keys.has('DemoDAS'))?3.7:-5.1)*h,0,1)
         }
         return
@@ -373,7 +384,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     const formulaGain=1+sensitivity*(sensitivity<0?.045:.135);
     const rackRange=formula?(.019+.455/(1+.0072*U*U))*(1+.25*high)*formulaGain*(hybrid?1+.225*smooth(8,24,U):1):
       Math.min(.61,lock*gain*(1+high*(.45+.14*sensitivity)));
-    const range=sf26?Math.min(Math.PI/10,rackRange):rackRange;
+    const range=sf26||rb14?Math.min(Math.PI/10,rackRange):rackRange;
     const opposite=cmd*p.steer<0;
     const attack=(19.6-6.4*fast)*(1+.32*sensitivity);
     const response=cmd===0?23-3*fast+9*high:opposite?34-4*fast+17*high:attack*(1+.88*high);
@@ -390,11 +401,11 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     if(!rev&&lockout<=0&&!p.shifting){
       let change=0;
       const shaft=wheelRPM*ratio;
-      const up=x01?13700+2450*p.throttle:mp421?15400+3510*p.throttle:hybrid?10800+2050*p.throttle:formula?13400+3100*p.throttle:sport?5450+1930*p.throttle:5000+1530*p.throttle;
+      const up=rb14?10750+1800*p.throttle:x01?13700+2450*p.throttle:mp421?15400+3510*p.throttle:hybrid?10800+2050*p.throttle:formula?13400+3100*p.throttle:sport?5450+1930*p.throttle:5000+1530*p.throttle;
       // Downshift earlier under braking. Compare angular speeds in RPM,
       // independently from the aerodynamic load applied to the tyres.
-      const downshiftRPM=x01?9500+1450*p.throttle+1240*p.brake:mp421?10300+1870*p.throttle+1900*p.brake:w14?7480+1450*p.throttle+1910*p.brake:rb20?7620+1340*p.throttle+1950*p.brake:hybrid?7050+1680*p.throttle:formula?8200+2400*p.throttle:sport?2130+1680*p.throttle:1650+1510*p.throttle;
-      if(shaft>up && p.gear<ratios.length-1 && p.throttle>.24 && (!w14||!braking&&p.brake<.02&&gas))change=1;
+      const downshiftRPM=rb14?7390+1380*p.throttle+1950*p.brake:x01?9500+1450*p.throttle+1240*p.brake:mp421?10300+1870*p.throttle+1900*p.brake:w14?7480+1450*p.throttle+1910*p.brake:rb20?7620+1340*p.throttle+1950*p.brake:hybrid?7050+1680*p.throttle:formula?8200+2400*p.throttle:sport?2130+1680*p.throttle:1650+1510*p.throttle;
+      if(shaft>up && p.gear<ratios.length-1 && p.throttle>.24 && (!(w14||rb14)||!braking&&p.brake<.02&&gas))change=1;
       else if(shaft<downshiftRPM && p.gear>1 && wheelRPM*ratios[p.gear-1]*finalDrive<(x01?15100:mp421?18000:hybrid?12150:formula?15600:sport?6840:5900))change=-1;
       if(change){
         p.gear+=change;ratio=ratios[p.gear]*finalDrive;
@@ -422,9 +433,12 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
       const open=request&&p.drsReady;
       p.drs=clamp(p.drs+(open?6.4:-10.8)*h,0,1);
       const omega=p.rpm*Math.PI/30;
-      const available=!rev&&!braking&&!p.shifting&&!hand&&paved;
-      const pass=(r26||w14)&&(demo||control?request:keys.has('KeyX'));
-      const electric=w14?(pass?120:82):r26?(pass?350:204)*(1-.89*smooth(pass?87:78,pass?97:93,u)):120;
+      // At a 2018 standing start the MGU-K may supply power only after
+      // crossing 100 km/h. Slow corners later in the lap keep it available.
+      if(rb14&&p.launchHold&&u>=100/3.6)p.launchHold=false;
+      const available=!rev&&!braking&&!p.shifting&&!hand&&paved&&!p.launchHold;
+      const pass=(r26||w14||rb14)&&(demo||control?request:keys.has('KeyX'));
+      const electric=rb14?(pass?120:84):w14?(pass?120:82):r26?(pass?350:204)*(1-.89*smooth(pass?87:78,pass?97:93,u)):120;
       const target=available?electric*smooth(.5,.99,p.throttle)*smooth(14,34,u)*(1-.75*p.wheelspin):0;
       p.boost=Math.max(0,Math.min(target,1000*p.energy/h,1000*((r26?8.5:4)-p.deployed)/h));
       engine+=1000*p.boost/omega;
@@ -456,13 +470,14 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
       const kw=Math.min(demand*(1-.32*smooth(82,92,p.heat)),.93*p.energy*1000/h);
       motorForce=Math.min(6200*p.throttle,kw*1000/Math.max(4,u));
     }
-    const down=x01?.49*p.fan+.000344*U*U*(1-.39*p.wing):mp421?.000302*U*U:r26?.000297*U*U*(1-.24*p.drs):w14?.000314*U*U*(1-.134*p.drs):rb20?.000321*U*U*(1-.126*p.drs):hybrid?.000316*U*U*(1-.151*p.drs):formula?.000285*U*U:0;
-    const grip=formula?((x01?1.782:mp421?1.716:1.76)-p.wet*(.17+.16*smooth(22,64,U)))*(1+.82*down):sport?1.21-p.wet*(.145+.105*smooth(17,42,U)):1.015-p.wet*(.134+.083*smooth(17,42,U));
+    const down=rb14?.000319*U*U*(1-.132*p.drs)*(1-(race?.145*p.tow:0)):x01?.49*p.fan+.000344*U*U*(1-.39*p.wing):mp421?.000302*U*U:r26?.000297*U*U*(1-.24*p.drs):w14?.000314*U*U*(1-.134*p.drs):rb20?.000321*U*U*(1-.126*p.drs):hybrid?.000316*U*U*(1-.151*p.drs):formula?.000285*U*U:0;
+    const grip=formula?((rb14?1.735:x01?1.782:mp421?1.716:1.76)-p.wet*(.17+.16*smooth(22,64,U)))*(1+.82*down):sport?1.21-p.wet*(.145+.105*smooth(17,42,U)):1.015-p.wet*(.134+.083*smooth(17,42,U));
     const mu=paved?grip*(race&&p.lockup ? .63 : 1):(grass?.485:.55);
-    const frontLoad=formula?clamp((rear/wheelbase+(hybrid?.443+.061*p.drs:.435)*down-.272*ax/(g*wheelbase))/(1+down),.30,.69):sport?clamp(rear/wheelbase-.44*ax/(g*wheelbase),.30,.71):
+    const frontLoad=formula?clamp(((rb14?rear-chassis.cgAft:rear)/wheelbase+(rb14?.451+.071*p.drs:hybrid?.443+.061*p.drs:.435)*down-.272*ax/(g*wheelbase))/(1+down),.30,.69):sport?clamp(rear/wheelbase-.44*ax/(g*wheelbase),.30,.71):
       clamp(rear/wheelbase-.49*ax/(g*wheelbase),.455,.745);
+    if(rb14)p.brakeBias=frontLoad+.05;
     const capF=mass*g*frontLoad*mu,capR=mass*g*(1-frontLoad)*mu;
-    const drag=(airDrag*(race?1-.19*p.tow:1)*(x01?1-.372*p.wing:r26?1-.272*p.drs:w14?1-.184*p.drs:rb20?1-.195*p.drs:hybrid?1-.177*p.drs:1)*u*U+(paved?0:grass?19:40)*u);
+    const drag=(airDrag*(race?1-(rb14?.178:.19)*p.tow:1)*(rb14?1-.162*p.drs:x01?1-.372*p.wing:r26?1-.272*p.drs:w14?1-.184*p.drs:rb20?1-.195*p.drs:hybrid?1-.177*p.drs:1)*u*U+(paved?0:grass?19:40)*u);
     const roll=(paved?(hybrid?.0145-.00065*p.das:.0145):grass?.075:.136)*mass*g;
     const brake=p.brake*mass*brakeAccel, hb=p.handbrake;
     const brakeSign=clamp(u/.23,-1,1);
@@ -524,7 +539,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     const sideF=fyF*c+fxF*s;
     let longAcc=(fxF*c-fyF*s+fxR-drag)/mass;
     const latAcc=(sideF+fyR)/mass;
-    let yawAcc=(front*sideF-rear*fyR)/inertia;
+    let yawAcc=(front*sideF-rear*fyR+(rb14?chassis.cgAft*(sideF+fyR):0))/inertia;
     // Mild passive yaw damping and a low-speed transition to rolling contact.
     const damper=formula?2.04+1.3*smooth(30,75,U):sport?1.70+.62*smooth(25,53,U):1.45;
     // Arrest sustained lift-off oversteer at speed without dulling the
@@ -537,6 +552,8 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     let r=clamp(w+h*yawAcc,-2.45,2.45);
     let uu=u+(longAcc-g*Math.sin(p.slope))*h;
     let vv=v+(latAcc-g*Math.sin(p.bank))*h;
+    // State velocity is at the visual origin; resolve CG acceleration there.
+    if(rb14)vv+=chassis.cgAft*(r-w);
     const resistance=(roll/mass)*h;
     uu=Math.sign(uu)*Math.max(0,Math.abs(uu)-resistance);
     if(U<.23 && (braking||hand) && !pedal)uu=0;
@@ -564,7 +581,11 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     ax+=(longAcc-ax)*ease(8,h);ay+=(latAcc-ay)*ease(8,h);
     const rough=paved?.0014:grass?.012:.017;
     const bump=rough*smooth(1,15,U)*(Math.sin(p.s*3.13)+.45*Math.sin(p.s*5.47+p.d));
-    if(formula){
+    if(rb14){
+      pitchV+=(410*(clamp(.00051*ax,-.013,.010)-p.pitch)-31*pitchV)*h;
+      rollV+=(372*(clamp(.00057*ay,-.019,.019)-p.roll)-28*rollV)*h;
+      heaveV+=(492*(bump-.0056*down-p.heave)-33*heaveV)*h;
+    }else if(formula){
       // Short-travel pushrods and aerodynamic compression on the straights.
       pitchV+=(435*(clamp(.00056*ax,-.017,.011)-p.pitch)-30*pitchV)*h;
       rollV+=(398*(clamp(.00052*ay,-.018,.018)-p.roll)-29*rollV)*h;

@@ -1,5 +1,11 @@
 # Vale Dourado · 正赛、林间赛道与 12 号工位
 
+## 纽北 Karussell 计时练习
+
+在自由驾驶发车位或暂停菜单点击「纽北 · Karussell」，也可以按 `U` 使用当前车型进入 452 米练习路段。按 `Esc` 可以从练习路段返回 Vale Dourado。正赛和观赛期间不会切换赛道。
+
+[直接驾驶](../Play/Karussell.html)　[操作和测绘说明](../Nordschleife/Karussell/game/README.md)
+
 ## UNO X-01 Unlimited
 
 [直接驾驶](../Play/X01.html)　[离线包](../Play/X01.zip)　[原图与实机对照](../X01/compare.html)　[模型、操作和实测数据](../X01/README.md)

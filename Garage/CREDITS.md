@@ -15,3 +15,5 @@
 - [RB22 · 03 改编说明](../RB22/CREDITS.md) · 重新制作轮组、刹车、驾驶舱与灯具，采用同源高清贴图，原始 GLB 另存。
 
 - [SF-26 · 44 号车](../SF26/CREDITS.md) · 保留原始车身与涂装，制作轮组、制动、主动翼机构、驾驶设备、车手和灯光。游戏数据为 `ferrari_sf26_44.js`。
+
+- [2018 Redbull RB14](https://sketchfab.com/3d-models/2018-redbull-rb14-65e1f548c47247cd932d2c751c413601) · [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。1996uno 重制 33 号与 Disruptobull 3 号的轮组、悬挂、驾驶舱与驾驶员，按发布照片重绘迷彩。游戏使用 `rb14_shared.js`、`rb14_03.js`、`rb14_33.js`。详见 [RB14 授权说明](../RB14/CREDITS.md)。

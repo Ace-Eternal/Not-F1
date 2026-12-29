@@ -13,7 +13,10 @@ function paint(dt,vehicle=state){
  raceCars.driverShadow(onTrack);
  if(options.inspect)inspection.orbit(state,dt);else placeCamera(state,options.view,dt,snap);
  if(grandPrix)raceCars.update(dt);
- if(state.w17&&options.inspect&&options.studio){
+ if(state.rb14&&options.inspect&&options.studio){
+   (rb14Studio??=makeRB14Studio())();
+   lastReflection=false;lastShadow=-1;
+ }else if(state.w17&&options.inspect&&options.studio){
    (w17Studio??=makeW17Studio())();
    lastReflection=false;lastShadow=-1;
  }else if(state.mac26&&options.inspect&&options.studio){

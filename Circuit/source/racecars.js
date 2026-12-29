@@ -214,8 +214,14 @@ const raceCars=(()=>{
          normal.fromBufferAttribute(a.normal,j).applyNormalMatrix(basis);
          const light=a.accessLight?a.accessLight.getX(j):1;
          p.push(point.x,point.y,point.z);n.push(normal.x,normal.y,normal.z);
-         c.push(m.color.r*light,m.color.g*light,m.color.b*light);
-         f.push(m.roughness,m.metalness);remap[j]=p.length/3
+         if(m.userData.rb14Palette){
+           c.push(a.color.getX(j)*light,a.color.getY(j)*light,a.color.getZ(j)*light);
+           f.push(a.rb14Surface.getX(j),a.rb14Surface.getY(j))
+         }else{
+           c.push(m.color.r*light,m.color.g*light,m.color.b*light);
+           f.push(m.roughness,m.metalness)
+         }
+         remap[j]=p.length/3
        }
        indices.push(remap[j]-1)
      }
@@ -268,7 +274,7 @@ const raceCars=(()=>{
  const identity=new T.Matrix4();
  // These rigs put motion on named joints. The geometry underneath each
  // joint is already in its local space. Leave procedural cars independent.
- const jointRigs=new Set(['w11','rb20','mp421','r26','r26-27','w17','mac26','w14','sf26','rb22']);
+ const jointRigs=new Set(['w11','rb20','mp421','r26','r26-27','w17','mac26','w14','sf26','rb22','rb14','rb14d']);
  function exterior(model,key){
    // The imported Ferrari and Red Bull start on the inspection indices.
    model.reflectionDetail?.(true);
@@ -286,7 +292,7 @@ const raceCars=(()=>{
      const r=g.boundingSphere.radius*part.scale.length()/Math.sqrt(3);
      if(!joints.has(parent))joints.set(parent,{metal:[],shadow:[]});
      const joint=joints.get(parent);
-     const internal=/^(Rack|Steering|Pedal|Footwell|Ankle|Gloves|Hand|Sleeve|Paddle|Thumb|Index|LCD|DRSButton|Rev|UNOwheel)/.test(parent.name);
+     const internal=/^(Rack|Steering|Pedal|Footwell|Ankle|Gloves|Hand|Sleeve|Paddle|Thumb|Index|LCD|DRSButton|DRSPaddle|Rev|Clutch|UNOwheel)/.test(parent.name);
      if(!internal&&!m.alphaTest&&r>.045)joint.shadow.push(part);
      // Opaque parts used to sort by material ID around one shared trim
      // material. Keep that order for coplanar paint and brake lights even
@@ -296,7 +302,7 @@ const raceCars=(()=>{
      if(internal||r<.035){close.push(part);return}
      // Painted panels, tyre sidewalls, transparent decals and brake lights
      // retain the actual maps, UVs, animation uniforms and material shaders.
-     if(m.isMeshStandardMaterial&&!m.map&&!m.alphaMap&&!m.vertexColors&&
+     if(m.isMeshStandardMaterial&&!m.map&&!m.alphaMap&&(!m.vertexColors||m.userData.rb14Palette)&&
         !m.emissive.getHex()&&g.attributes.normal){
        joint.metal.push(part);close.push(part)
      }else{

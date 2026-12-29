@@ -3,6 +3,8 @@
 let grandPrix=null;
 const gpModels={
  mp421:['McLaren MP4-21',2006,'#ff7955'],
+ rb14:['Red Bull RB14 · 33',2018,'#ffcb3c'],
+ rb14d:['Red Bull RB14 Disruptobull · 3',2018,'#80d7ff'],
  w11:['Mercedes W11',2020,'#36dbcc'],rb20:['Red Bull RB20',2024,'#739eff'],
  x01:['UNO X-01 Unlimited',2026,'#f6b761'],
  w17:['Mercedes-AMG W17 · 63',2026,'#03d3b4'],
@@ -26,7 +28,7 @@ const gpDrivers=[
 // two boxes clear so even pole can see the gantry from under the halo.
 function gpSlot(i){return {s:-(12.5+4.5*i+3.56),d:i%2?2.57:-2.57}}
 function gpVehicle(model){
- return makePhysics(true,true,false,model==='w11',model==='rb20',model==='mp421',true,model==='x01',model==='w17'||model==='mac26'||model==='w14'||model==='sf26'||model==='rb22'||model==='r26'||model==='r26-27'?model:'')
+ return makePhysics(true,true,false,model==='w11',model==='rb20',model==='mp421',true,model==='x01',model==='rb14'||model==='rb14d'||model==='w17'||model==='mac26'||model==='w14'||model==='sf26'||model==='rb22'||model==='r26'||model==='r26-27'?model:'')
 }
 
 // Smooth reference and braking envelopes. The driver steers and operates
@@ -41,7 +43,7 @@ function gpRoute(){
  function speeds(model,pace){
    const key=model+pace;
    if(profiles.has(key))return profiles.get(key);
-   const v=new Float64Array(n),hybrid=model==='w11'||model==='rb20'||model==='w17'||model==='mac26'||model==='w14'||model==='sf26'||model==='rb22'||model==='r26'||model==='r26-27';
+   const v=new Float64Array(n),hybrid=model==='w11'||model==='rb20'||model==='rb14'||model==='rb14d'||model==='w17'||model==='mac26'||model==='w14'||model==='sf26'||model==='rb22'||model==='r26'||model==='r26-27';
    const factor=[.81,.98,1.125][pace]*(model==='x01'?1.09:hybrid?1:.955);
    for(let i=0;i<n;i++){
      const p=points[i],k=Math.abs(p.k)*.85+Math.abs(at(i).road.k)*.15;
@@ -68,7 +70,7 @@ function makeGrandPrix(entries,laps,seed){
    motor.place(slot.s,slot.d);
    const spec=motor.chassis;
    return {...entry,motor,p,slot,index:i,s:slot.s,settled:0,parked:false,
-     offset:p.sf26?.025:p.w17?.169:p.mac26?.273429:p.w14?.5155455:p.rb22?.2395:p.r26?(entry.model==='r26'?.24:.256):p.x01?.247:spec.front-spec.wheelbase*.5+(p.hybrid?.22:.13),
+     offset:p.rb14?spec.centreOffset:p.sf26?.025:p.w17?.169:p.mac26?.273429:p.w14?.5155455:p.rb22?.2395:p.r26?(entry.model==='r26'?.24:.256):p.x01?.247:spec.front-spec.wheelbase*.5+(p.hybrid?.22:.13),
      length:spec.halfLength+spec.radius,width:spec.halfWidth+spec.radius,
      profile:route.speeds(entry.model,entry.pace),reaction:.18+random()*.24,
      bias:random()*.44-.22,launch:.86+.14*random(),commit:0,side:0,
@@ -316,6 +318,7 @@ function makeGrandPrix(entries,laps,seed){
    arm=spectating||!gas(keys);
    for(const a of field){
      a.parked=false;a.s=a.safe=relative(a.p.s);a.stuck=0;
+     if(a.p.rb14)a.p.launchHold=true;
      Object.assign(a.p,{lap:1,timing:true,lapTime:0,brake:0})
    }
  }

@@ -275,10 +275,10 @@ function makePitTeam(parent){
    for(const b of kit)b.n=0;
    const elapsed=a.service,aligned=smooth(0,.43,elapsed)*(1-smooth(2.78,3.34,elapsed));
    const atX=mix(PIT.stall,v.x,aligned),atZ=mix(-PIT.stop,v.z,aligned),yaw=v.yaw*aligned;
-   const radius=v.sf26?.35792:v.w14?.363:v.r26?.354:v.x01?.336:v.mp421?.33:v.rb20?.36:v.w11?.335:v.formula?.326:v.sport?.321:.294;
+   const radius=v.rb14?rb14Contact.r:v.sf26?.35792:v.w14?.363:v.r26?.354:v.x01?.336:v.mp421?.33:v.rb20?.36:v.w11?.335:v.formula?.326:v.sport?.321:.294;
    for(const front of [true,false])for(const side of [-1,1]){
-     const axle=v.sf26?(front?.800125:.763569):v.w17?(front?.778849403:.736575983):v.mac26?(front?.772688:.734013):v.w14?(front?.836725:.8129088):v.rb22?(front?.791:.736):v.r26?(front?.804:.762):v.x01?(front?.85554:.83614):v.mp421?(front?.724:.7095):v.hybrid?(front?.845:v.rb20?.798:.795):v.formula?(front?.83:.795):v.sport?.783:.714;
-     const offset=v.sf26?(front?-1.521979:2.010998):v.w17?(front?-1.615315923:1.784913652):v.mac26?(front?-1.7000355:1.7000355):v.w14?(front?-1.9956338:1.5947785):v.r26?(front?-1.7:1.7):v.x01?(front?-1.55:1.49):v.mp421?(front?-1.68:1.48):v.rb20?(front?-1.9:1.7):v.w11?(front?-2:1.726):v.formula?(front?-1.6:1.36):(front?-1:1)*(v.sport?1.26:1.18);
+     const axle=v.rb14?(front?rb14Contact.front.x:rb14Contact.x):v.sf26?(front?.800125:.763569):v.w17?(front?.778849403:.736575983):v.mac26?(front?.772688:.734013):v.w14?(front?.836725:.8129088):v.rb22?(front?.791:.736):v.r26?(front?.804:.762):v.x01?(front?.85554:.83614):v.mp421?(front?.724:.7095):v.hybrid?(front?.845:v.rb20?.798:.795):v.formula?(front?.83:.795):v.sport?.783:.714;
+     const offset=v.rb14?(front?rb14Contact.front.z:rb14Contact.z):v.sf26?(front?-1.521979:2.010998):v.w17?(front?-1.615315923:1.784913652):v.mac26?(front?-1.7000355:1.7000355):v.w14?(front?-1.9956338:1.5947785):v.r26?(front?-1.7:1.7):v.x01?(front?-1.55:1.49):v.mp421?(front?-1.68:1.48):v.rb20?(front?-1.9:1.7):v.w11?(front?-2:1.726):v.formula?(front?-1.6:1.36):(front?-1:1)*(v.sport?1.26:1.18);
      heading=-yaw+(side<0?pi:0);ux=Math.cos(heading);uz=-Math.sin(heading);vx=Math.sin(heading);vz=ux;
      X=atX-Math.sin(yaw)*offset;Z=atZ+Math.cos(yaw)*offset;
      const phase=servicedCorner(elapsed,front,side);

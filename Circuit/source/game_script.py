@@ -48,6 +48,20 @@ def vehicle_script(folder: Path, installed: str = '') -> str:
             raise ValueError(f'Invalid pose table for {car}')
         return rest[:end]
 
+    if car == 'RB14':
+        # The dimensions and DRS linkage travel with each packed model.
+        # Reuse the RB22 studio optics and glove mesh binding. Never share
+        # its chassis or 2026 aero controls.
+        cockpit = folder.parents[1] / 'RB22/game'
+        studio = (cockpit / 'studio.js').read_text(encoding='utf-8')
+        studio = studio.replace('RB22', 'RB14').replace('rb22', 'rb14')
+        studio = studio.replace('if(!prepared){contacts();prepared=true}',
+                                'if(prepared!==root){contacts();prepared=root;previous=null}')
+        arms = (cockpit / 'arms.js').read_text(encoding='utf-8')
+        return '\n'.join([code('decoder'), code('display'), studio,
+                          code('vehicle').replace('/*ARM_KINEMATICS*/', arms)
+                          .replace('/*FLEX*/', code('flex')).replace('/*CONTACT*/', code('contact'))])
+
     decoder = code('decoder')
     body = code('vehicle')
     for token, value in [('/*ASSEMBLIES*/null', compact(folder / 'groups.json')),
@@ -66,3 +80,17 @@ def vehicle_script(folder: Path, installed: str = '') -> str:
         body = body.replace('/*ARM_TABLE*/null', poses('const arms='))
     separator = '' if car == 'RB22' else '\n'
     return separator.join([decoder, code('studio'), body])
+
+
+def with_karussell(body: bytes) -> bytes:
+    """Apply the native map button to a full game build or its archived base page."""
+    path = Path(__file__).resolve().parents[2] / 'Nordschleife/Karussell/game/source/entry.js'
+    marker = b" find('.broadcast').prepend(entry);\n"
+    start = body.rfind(b'// VD:raceui\n')
+    if start < 0 or body.find(b"// Garage additions begin", body.rfind(b'<script>')) < 0:
+        return body
+    i = body.index(marker, start) + len(marker)
+    if body.startswith(b'// Karussell start\n', i):
+        raise ValueError('The track selector has already been added')
+    return b''.join([body[:i], b'// Karussell start\n', path.read_text(encoding='utf-8').strip().encode('utf-8'),
+                     b'\n// Karussell end\n', body[i:]])
