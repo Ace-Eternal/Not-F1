@@ -9,7 +9,7 @@
 
 使用近期支持 WebGL 2 和 DecompressionStream 的桌面浏览器打开文件。两个独立 HTML 均包含 Vale Dourado 和全部 14 辆赛车。默认进入所选赛车的摄影棚，按 P 返回发车位。也可在文件名后面添加 `#cockpit`、`#race`、`#spectate` 或 `#grid`。
 
-[完整离线包](../../Play/RB14.zip) 内含主赛道、14 辆赛车、展厅、车库、Karussell 练习路段与署名。请完整解压后打开 `Garage/index.html`。包内 `Play/RB14D.html`、`Play/RB14.html`、`Play/RB14-Race.html`、`Play/RB14-TV.html` 引用同目录结构中的共用资源。单独复制文件时使用上表内嵌数据的独立 HTML。分发时保留署名，W14 和 E20 的许可限制非商业用途，并要求改编内容以相同方式共享。详见 [CREDITS.md](../CREDITS.md)。
+在仓库根目录运行 `python3 restore_assets.py --game Hall Play/RB14.html Play/RB14D.html`，即可使用车库、展厅和两份独立驾驶页面。独立 HTML 已内嵌车辆与赛道数据。整合 ZIP 的制作流程见下文。分发时保留署名，W14 和 E20 的许可限制非商业用途，并要求改编内容以相同方式共享。详见 [CREDITS.md](../CREDITS.md)。
 
 ## 驾驶操作
 
@@ -135,4 +135,4 @@ node RB14/game/distribution.cjs --report
 RB14/.venv/bin/python RB14/game/report.py --complete --check
 ```
 
-ZIP 内的 `SHA256SUMS` 包含每个分发文件的摘要。外层校验文件为 [RB14.zip.sha256](../../Play/RB14.zip.sha256)。独立 HTML 摘要见 [standalone.json](../checks/game/standalone.json)。所有发布脚本只写入本地项目。
+ZIP 内的 `SHA256SUMS` 包含每个分发文件的摘要。外层校验文件为 `Play/RB14.zip.sha256`。独立 HTML 摘要见 [standalone.json](../checks/game/standalone.json)。所有发布脚本只写入本地项目。

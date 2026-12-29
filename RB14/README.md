@@ -9,7 +9,7 @@
 
 [驾驶 3 号双车正赛](../index.html#rb14d-race)　[驾驶 33 号双车正赛](../index.html#rb14-race)　[双车观赛](../index.html#rb14d-spectate)　[迷彩图案区域检查](livery/index.html)
 
-[下载双车离线包](../Play/RB14.zip)。完整解压并保留目录结构，用支持 WebGL 2 的桌面浏览器打开游戏。两个独立 HTML 文件带有内嵌赛车和赛道数据，首次打开需要解压纹理和几何数据。包含车库与步行展厅的完整体验请使用 ZIP。各项许可见 [CREDITS.md](CREDITS.md)。
+在仓库根目录运行 `python3 restore_assets.py --game Hall Play/RB14.html Play/RB14D.html`，即可使用车库、展厅和两份独立驾驶页面。独立 HTML 已内嵌车辆与赛道数据。整合 ZIP 的制作流程见[发行说明](game/README.md#离线发行与核验)。
 
 ## 操作
 
