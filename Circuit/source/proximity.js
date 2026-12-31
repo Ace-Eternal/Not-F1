@@ -32,15 +32,17 @@ function makeProximityPass(uniforms,vertexShader,sceneUV){
       float slope=max(.0,dot(diff,normal)*inversesqrt(d2)-.091);
       return slope*max(.0,1.-d2*invR2);
    }
-   float horizon(vec2 uv,vec2 dir,float size,vec3 centre,vec3 normal,float r){
-      float result=0.;
-      float invR2=1./(r*r);
+   // Opposite directions use the same three rounded offsets. Retain the
+   // two independent horizons and all 24 depth samples.
+   float horizons(vec2 uv,vec2 dir,float size,vec3 centre,vec3 normal,float invR2){
+      vec2 result=vec2(0.);
       for(int i=0;i<3;i++){
         float fraction=(float(i)+.66)/3.;
-        vec2 tap=round(dir*(1.2+fraction*fraction*size));
-        result=max(result,elevation(uv+tap*texel,centre,normal,invR2));
+        vec2 tap=round(dir*(1.2+fraction*fraction*size))*texel;
+        result=max(result,vec2(elevation(uv+tap,centre,normal,invR2),
+                               elevation(uv-tap,centre,normal,invR2)));
       }
-      return result;
+      return result.x+result.y;
    }
    void main(){
       vec2 uv=(floor(tc/texel)+.5)*texel;
@@ -51,14 +53,14 @@ function makeProximityPass(uniforms,vertexShader,sceneUV){
       n*=inversesqrt(max(dot(n,n),1.e-23));
       float radius=mix(.031,.072,smoothstep(.05,.94,z))+.039*min(z,37.);
       float pixels=clamp(radius/(texel.y*lensScale.y*z),4.5,60.);
-      float occ=0.;
+      float occ=0.,invR2=1./(radius*radius);
       // An interleaved phase is constant in time. Neighbouring views of
       // the same surface supply the intervening angles during upsampling.
       vec2 v=mod(floor(gl_FragCoord.xy),2.);
       float phase=(v.x+2.*v.y)*.19634954;
       vec2 dir=vec2(cos(phase),sin(phase));
       for(int a=0;a<4;a++){
-        occ+=horizon(uv,dir,pixels,p,n,radius)+horizon(uv,-dir,pixels,p,n,radius);
+        occ+=horizons(uv,dir,pixels,p,n,invR2);
         dir=vec2(dir.x-dir.y,dir.x+dir.y)*.70710678;
       }
       occ*=.125*(1.-smoothstep(53.,102.,z));

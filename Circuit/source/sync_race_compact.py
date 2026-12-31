@@ -1,7 +1,8 @@
 """Preserve local assets, loaders and model launchers when refreshing game code.
 
-The default target is the compact edition. --renderers updates just graphics
-and race UI in all installed Play editions, leaving their physics unchanged.
+The default target is the compact edition. --renderers updates graphics and
+race UI in the five four-car editions, leaving their physics and cameras intact.
+The full-fleet RB14 editions have a separate builder in RB14/game/standalone.py.
 """
 import os
 from pathlib import Path
@@ -45,19 +46,25 @@ def sync(page):
     # the mirror helper. Restore just the two missing marker lines.
     if "// /VD:trees\n" not in js and "// VD:cockpits\n" not in js:
         replace("const glassClip=", "// /VD:trees\n// VD:cockpits\nconst glassClip=")
-    modules = ("trees", "sunlight", "visor", "pitlane", "racecars", "raceui", "rendering",
+    modules = ("trees", "sunlight", "visor", "road", "proximity", "optics",
+               "pitlane", "racecars", "raceui", "rendering",
                "worldkit", "foreshore", "scenery", "districts", "lakeside")
     if not renderers:
         modules += ("dynamics", "grandprix", "camera")
-    sources = {"VD:" + key: here / (key + ".js") for key in modules}
-    sources["W11:renderer"] = root / "W11/source/w11.js"
-    sources["VD:x01"] = root / "X01/source/x01.js"
-    for name, file in sources.items():
-        start, end = "// " + name + "\n", "// /" + name
-        assert js.count(start) == js.count(end) == 1
+    sources = {"VD:" + key: game_script(here / (key + ".js")) for key in modules}
+    sources["W11:renderer"] = game_script(root / "W11/source/w11.js")
+    sources["VD:x01"] = game_script(root / "X01/source/x01.js")
+    # Use the same order as pack.py. The chrome probe and the main loop
+    # must agree on which frame services the additional reflection camera.
+    sources["MP421:reflection"] = "\n".join(
+        game_script(root / "MP421/source" / name) for name in ("wing_mirror.js", "chrome.js", "studio.js"))
+    for name, body in sources.items():
+        start, end = "// " + name + "\n", "// /" + name + "\n"
+        if js.count(start) != 1 or js.count(end) != 1:
+            raise ValueError(f"Missing or ambiguous module {name} in {page}")
         i = js.index(start) + len(start)
         j = js.index(end, i)
-        js = js[:i] + game_script(file) + "\n" + js[j:]
+        js = js[:i] + body + "\n" + js[j:]
     payload = prefix + tag + js.encode(encoding, "backslashreplace")
     if "--check" in sys.argv:
         assert payload == page.read_bytes()

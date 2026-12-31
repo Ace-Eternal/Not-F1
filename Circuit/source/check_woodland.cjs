@@ -4,7 +4,7 @@
 const {edit,withGame}=require('./browser.cjs');
 const assert=require('node:assert/strict');
 function tests(){
- const T=THREE,{trunkMeshes,middle,plants,woods,understory,grasses,rocks,debris,buffers}=nature.layout();
+ const T=THREE,{trunkMeshes,middle,mirrorTrees,plants,woods,understory,grasses,rocks,debris,buffers}=nature.layout();
  options.sound=false;
  function verify(){
    const invalid=[],counts=plants.map(()=>0),q=vec(),normal=vec();
@@ -43,17 +43,30 @@ function tests(){
        }
      }
    }
-   let peaks=Array.from(buffers,()=>0);
+   if(middle.length!==mirrorTrees.length)throw Error('Incomplete reflection tree set');
+   for(const [i,main] of middle.entries()){
+     const reflected=mirrorTrees[i],a=main.geometry,b=reflected.geometry;
+     if(a.attributes.position!==b.attributes.position||a.index!==b.index||main.material!==reflected.material||
+        main.instanceMatrix===reflected.instanceMatrix||main.instanceColor===reflected.instanceColor||
+        a.attributes.lodDistance===b.attributes.lodDistance||main.layers.mask!==(1<<4)||reflected.layers.mask!==(1<<5))
+       invalid.push('tree buffers '+main.name)
+   }
+   let peaks=Array.from(buffers,()=>0),mirrored=0;
    for(let quality=0;quality<=2;quality++)for(let i=0;i<192;i++){
      const s=trackLength*i/192,p=sample(s);
      camera.position.set(p.x,p.y+1,p.z);camera.lookAt(p.x+p.tx,p.y+1,p.z+p.tz);
-     camera.fov=i%4===0?95:69;camera.updateMatrixWorld();nature(s,camera,quality);
+     camera.fov=i%4===0?95:69;camera.updateProjectionMatrix();camera.updateMatrixWorld();nature(s,camera,quality);
+     mirrorCamera.position.set(p.x,p.y-1,p.z);mirrorCamera.lookAt(p.x+p.tx,p.y-1,p.z+p.tz);
+     mirrorCamera.fov=camera.fov+3;mirrorCamera.aspect=camera.aspect;
+     mirrorCamera.updateProjectionMatrix();mirrorCamera.updateMatrixWorld();
+     nature.prepareReflection(mirrorCamera);
+     for(const mesh of mirrorTrees)mirrored+=mesh.count;
      for(const [index,mesh] of buffers.entries()){
        if(mesh.visible!==(mesh.count>0)||mesh.count>mesh.instanceMatrix.count)invalid.push('capacity '+mesh.name);
-       if(middle.includes(mesh)&&!(mesh.userData.primary<=mesh.userData.reflected&&mesh.userData.reflected<=mesh.count))invalid.push('prefix '+mesh.name);
        peaks[index]=Math.max(peaks[index],mesh.count/mesh.instanceMatrix.count)
      }
    }
+   if(!mirrored)invalid.push('empty road reflection');
    // Keep the car stationary. Resizing and looking directly down must both
    // widen the visible set without waiting for a driving movement.
    const saved={aspect:camera.aspect,fov:camera.fov,position:camera.position.clone(),orientation:camera.quaternion.clone()};
@@ -133,7 +146,7 @@ async function run(){
    }
    for(const task of [['rb20',680,2,0],['mp421',1207,2,1],['w11',2701,1,0],['x01',630,2,1],
      ['r26',732,0,1],['r26-27',2654,1,0],['sf26',1225,0,1],['rb22',423,1,1],
-     ['rb20',2245,2,2],['rb20',1991,2,1]]){
+     ['rb20',2245,2,2],['rb20',1991,2,1],['rb20',1160,2,0],['rb20',1226,2,4]]){
      const sample=await page.evaluate(a=>vdTool.drive(...a),task);
      console.log('Stream',...task,'at',...sample);
      assert(Math.abs(sample[0]-task[1])<11&&sample[1]===0&&sample[2]===0)
