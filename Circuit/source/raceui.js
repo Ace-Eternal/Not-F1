@@ -264,8 +264,13 @@ const raceUI=(()=>{
      old??={selection,dynamics,view:options.view,hud:options.hud};
      mountCar(carKeys.indexOf(gp.me.model));raceCars.attach(gp);
      grandPrix=gp;dynamics=gp;state=gp.state;state.steeringMode=steeringMode;
-     options.view=spectator?2:1;options.hud=true;options.paused=false;
+     options.view=spectator?2:1;options.hud=true;options.paused=true;
      if(spectator&&options.sound)audio.start();
+     // Prepare the actual field behind the setup panel. This also decodes
+     // the first engine while muted. Keep the race clock and input paused.
+     snap=true;paint(0);
+     await raceCars.finishLoading();
+     options.paused=false;
      try{localStorage.setItem(settingKey,JSON.stringify({slots,count,laps,player}))}catch{}
      dismiss()
    }catch(e){

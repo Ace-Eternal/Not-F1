@@ -165,7 +165,9 @@ const raceCars=(()=>{
    if(cached)for(const part of cached.layer.children)part.geometry.dispose();
    const joints=new Map(),layer=new T.Group();
    layer.name='Moving sun depth';
-   model.reflectionDetail?.(true);
+   // The X01 has a separate reflection-only index buffer. Its shadow
+   // still needs the complete original silhouette.
+   model.reflectionDetail?.(true,true);
    model.root.traverse(m=>{
      if(!rigidCaster(m)||
         !/^(Chassis|King..|Spin..|Rotor..|Camber..|Monocoque|Crimson \/ woven carbon|Upright ..)$/.test(m.parent.name))return;
@@ -414,11 +416,13 @@ const raceCars=(()=>{
  // frame to prepare the same dormant materials, outside the camera range.
  const parked=new WeakSet();
  function prepareGrid(){
-   if(parked.has(car)||!car.opponent||car.ready===false)return null;
+   if(parked.has(car)||car.ready===false)return null;
    parked.add(car);
-   driverGeometry(car);
+   // Solo-only cars such as the E20 still encounter the street and tyre
+   // materials. Only the fully assembled rigs need vehicle preparation.
    const {group,addModel}=samples();
-   addModel(car);group.position.y=-20000;
+   if(car.opponent){driverGeometry(car);addModel(car)}
+   group.position.y=-20000;
    scene.add(group);
    return group
  }
@@ -442,7 +446,7 @@ const raceCars=(()=>{
    // the grid. A race can be started from a paused solo outing.
    driverShadow(false);
    const previous=renderer.getRenderTarget(),view=options.view,position=camera.position.clone();
-   const saved=[],hidden=[],gl=renderer.getContext(),level=quality;
+   const saved=[],hidden=[],level=quality;
    const {group:extras,addModel}=samples();
    const eye=new T.PerspectiveCamera(59,1,.1,40);
    eye.position.set(0,2,7);eye.lookAt(0,.4,0);
@@ -484,8 +488,12 @@ const raceCars=(()=>{
      renderer.setRenderTarget(previous);renderer.shadowMap.needsUpdate=true;
      sample.dispose();if(flat!==sample)flat.dispose()
    }
-   // Do not block input waiting for queued texture transfers or count the
-   // load as racing time. No game state or physics steps are advanced here.
+   for(const [model] of pending)warmed.set(model,level)
+ }
+ // Include the real grid, shadow and reflection targets in the same
+ // upload fence as the individual car rigs. Never wait during a lap.
+ async function finishLoading(){
+   const gl=renderer.getContext();
    const fence=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);
    if(fence){
      gl.flush();
@@ -494,7 +502,6 @@ const raceCars=(()=>{
          await new Promise(resolve=>setTimeout(resolve,8))
      }finally{gl.deleteSync(fence)}
    }
-   for(const [model] of pending)warmed.set(model,level)
  }
  function attach(event){
    detach();
@@ -557,5 +564,5 @@ const raceCars=(()=>{
      model.update(dt,p,clock,item.low===0);
    }
  }
- return {prepare,prepareGrid,attach,detach,update,primary,driverShadow}
+ return {prepare,finishLoading,prepareGrid,attach,detach,update,primary,driverShadow}
 })();
