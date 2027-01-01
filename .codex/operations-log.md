@@ -110,3 +110,5 @@
 2026-12-27T22:11:58 Codex。21:59–22:11 Wait-Process 5160、27492、11064 结束后集齐九段双格式，cut.py release 封装。verify_video.py 对两卷各解码 5664 帧，CinemaGrade 与 FFmpeg 核对标题包、音频包、分段像素、播放时间与 23 个随机定位点。FFmpeg 比对解码 PCM 哈希也相同，MP4 为 aa7c9c8f5fd445f9 开头，ProRes 为 7fb369ea909eafdf 开头。FFmpeg 生成五段 960 帧同步对照。用 view_image 核对棚拍、冲线、展厅、片名与动态对照。print_full.ssim 均值 0.983916，原片及混音校验不变，日志 film_mux、film_verify_mp、film_verify_hq、film_regress、film_quality、film_compare、film_seek 和 film_ssim_final。提供正片与对照链接，update_up_next 随进度更新并清空。Start-Process 19812 整套回归 38 项通过。apply_patch 更新 plan、testing、verification、review-report。Git 默认 diff --check 把原生 CRLF 的回车报为行尾空白，ls-files --eol 确认为仓库既有换行约定，采用 -c core.whitespace=cr-at-eol 再查，未改动用户 Git 设置。
 
 2026-12-29T22:03:19 Codex | sequential-thinking、shrimp-task-manager、code-index 不可用，采用本地分步核对。PowerShell git status、ls-remote、fetch origin（首次断线，HTTP/1.1 重试成功）、临时浅克隆及 git show HEAD:HANDOFF.md、ls-tree 对比（临时大小统计中止）、worktree add --detach ../Not-F1-5a7331f origin/main、status 核验。21 个新提交，工作树干净，保留原改动。
+
+ 2027-01-01 12:20:13.046716 Codex 分批提交。sequential-thinking、shrimp-task-manager、code-index 不可用，使用本地 Git、Python、Node 检查工作树、合并冲突和语法。
