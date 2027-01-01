@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-27T20:53:17.693Z",
+  "by": "Codex",
+  "official": true,
+  "html": "8b2f286515a94bd15d5e8b17877b6ee2f2812df80ca759c323cea6cb94f99023",
+  "sync": "810368f8358c192a2c102a5f8dbab8eaedee765a10e8cbd2b9f661c5342a7920",
+  "details": "861ac5062cf4964d5c51857037ee3bdf3e6c7f63c3a844970ee23d55a90e1b0d",
+  "csv": "d83e2ca02559a82eca0a329967c9e41413aeba2a731d88ec0f58efd614171b81",
+  "clients": [
+    {
+      "client": "Chrome desktop",
+      "version": "159.0.8154.113",
+      "offline": true,
+      "layouts": [
+        [
+          1440,
+          900,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              1313.546875,
+              738.859375
+            ],
+            "bounds": [
+              62.21875,
+              21.5625,
+              1377.765625,
+              878.421875
+            ]
+          }
+        ],
+        [
+          1280,
+          720,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              993.546875,
+              558.859375
+            ],
+            "bounds": [
+              142.21875,
+              21.5625,
+              1137.765625,
+              698.421875
+            ]
+          }
+        ],
+        [
+          1024,
+          768,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              990,
+              556.875
+            ],
+            "bounds": [
+              16,
+              46.5625,
+              1008,
+              721.4375
+            ]
+          }
+        ],
+        [
+          768,
+          576,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              750,
+              421.875
+            ],
+            "bounds": [
+              8,
+              28.0625,
+              760,
+              547.9375
+            ]
+          }
+        ],
+        [
+          638,
+          480,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              620,
+              348.75
+            ],
+            "bounds": [
+              8,
+              16.625,
+              630,
+              463.375
+            ]
+          }
+        ],
+        [
+          580,
+          633,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              562,
+              316.125
+            ],
+            "bounds": [
+              8,
+              109.4375,
+              572,
+              523.5625
+            ]
+          }
+        ],
+        [
+          578,
+          640,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              560,
+              315
+            ],
+            "bounds": [
+              8,
+              93,
+              570,
+              547
+            ]
+          }
+        ],
+        [
+          1920,
+          1080,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              1633.546875,
+              918.859375
+            ],
+            "bounds": [
+              142.21875,
+              21.5625,
+              1777.765625,
+              1058.421875
+            ]
+          }
+        ]
+      ],
+      "starts": [
+        {
+          "start": 0.3133,
+          "duration": 5,
+          "size": [
+            3840,
+            2160
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Sync.mp4"
+        },
+        {
+          "start": 0.1441,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        },
+        {
+          "start": 5.1379,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        },
+        {
+          "start": 10.1525,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        },
+        {
+          "start": 15.1512,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        }
+      ],
+      "read": [
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 3,
+          "phase": 33,
+          "picture": 283,
+          "pts": 11.28
+        },
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 0,
+          "phase": 34,
+          "picture": 34,
+          "pts": 1.32
+        },
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 4,
+          "phase": 33,
+          "picture": 408,
+          "pts": 16.28
+        },
+        {
+          "lens": 1,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 2,
+          "phase": 33,
+          "picture": 158,
+          "pts": 6.28
+        },
+        {
+          "lens": 3,
+          "phase": 33,
+          "picture": 283,
+          "pts": 11.28
+        },
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 1,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 1,
+          "phase": 125,
+          "picture": 125,
+          "pts": 4.96
+        },
+        {
+          "lens": 2,
+          "phase": 1,
+          "picture": 126,
+          "pts": 5
+        },
+        {
+          "lens": 1,
+          "phase": 125,
+          "picture": 125,
+          "pts": 4.96
+        },
+        {
+          "lens": 4,
+          "phase": 125,
+          "picture": 500,
+          "pts": 19.96
+        },
+        {
+          "lens": 0,
+          "phase": 125,
+          "picture": 125,
+          "pts": 4.96
+        },
+        {
+          "lens": 0,
+          "phase": 1,
+          "picture": 1,
+          "pts": 0
+        },
+        {
+          "lens": 0,
+          "phase": 18,
+          "picture": 18,
+          "pts": 0.68
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "client": "Edge touch",
+      "version": "159.0.4402.78",
+      "offline": true,
+      "layouts": [
+        [
+          320,
+          568,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              302,
+              169.875
+            ],
+            "bounds": [
+              8,
+              129.5625,
+              312,
+              438.4375
+            ]
+          }
+        ],
+        [
+          360,
+          740,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              342,
+              192.375
+            ],
+            "bounds": [
+              8,
+              204.3125,
+              352,
+              535.6875
+            ]
+          }
+        ],
+        [
+          390,
+          844,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              372,
+              209.25
+            ],
+            "bounds": [
+              8,
+              247.875,
+              382,
+              596.125
+            ]
+          }
+        ],
+        [
+          430,
+          820,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              412,
+              231.75
+            ],
+            "bounds": [
+              8,
+              224.625,
+              422,
+              595.375
+            ]
+          }
+        ],
+        [
+          568,
+          320,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              550,
+              154
+            ],
+            "bounds": [
+              8,
+              13.5,
+              560,
+              306.5
+            ]
+          }
+        ],
+        [
+          579,
+          326,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              561,
+              218
+            ],
+            "bounds": [
+              8,
+              9,
+              571,
+              317
+            ]
+          }
+        ],
+        [
+          681,
+          390,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              663,
+              282
+            ],
+            "bounds": [
+              8,
+              9,
+              673,
+              381
+            ]
+          }
+        ],
+        [
+          844,
+          390,
+          {
+            "inside": true,
+            "clear": true,
+            "overflow": 0,
+            "y": 0,
+            "view": [
+              558,
+              282
+            ],
+            "bounds": [
+              142,
+              9,
+              702,
+              381
+            ]
+          }
+        ]
+      ],
+      "starts": [
+        {
+          "start": 0.1472,
+          "duration": 5,
+          "size": [
+            3840,
+            2160
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Sync.mp4"
+        },
+        {
+          "start": 0.1847,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        },
+        {
+          "start": 5.149,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        },
+        {
+          "start": 10.1423,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        },
+        {
+          "start": 15.1542,
+          "duration": 20,
+          "size": [
+            1920,
+            1080
+          ],
+          "muted": true,
+          "loop": true,
+          "src": "renders/aero/MCL40-Aero-Details.mp4"
+        }
+      ],
+      "read": [
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 3,
+          "phase": 33,
+          "picture": 283,
+          "pts": 11.28
+        },
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 0,
+          "phase": 34,
+          "picture": 34,
+          "pts": 1.32
+        },
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 4,
+          "phase": 33,
+          "picture": 408,
+          "pts": 16.28
+        },
+        {
+          "lens": 1,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 2,
+          "phase": 33,
+          "picture": 158,
+          "pts": 6.28
+        },
+        {
+          "lens": 3,
+          "phase": 33,
+          "picture": 283,
+          "pts": 11.28
+        },
+        {
+          "lens": 0,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 1,
+          "phase": 33,
+          "picture": 33,
+          "pts": 1.28
+        },
+        {
+          "lens": 1,
+          "phase": 125,
+          "picture": 125,
+          "pts": 4.96
+        },
+        {
+          "lens": 2,
+          "phase": 1,
+          "picture": 126,
+          "pts": 5
+        },
+        {
+          "lens": 1,
+          "phase": 125,
+          "picture": 125,
+          "pts": 4.96
+        },
+        {
+          "lens": 4,
+          "phase": 125,
+          "picture": 500,
+          "pts": 19.96
+        },
+        {
+          "lens": 0,
+          "phase": 125,
+          "picture": 125,
+          "pts": 4.96
+        },
+        {
+          "lens": 0,
+          "phase": 1,
+          "picture": 1,
+          "pts": 0
+        },
+        {
+          "lens": 0,
+          "phase": 18,
+          "picture": 18,
+          "pts": 0.68
+        }
+      ],
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

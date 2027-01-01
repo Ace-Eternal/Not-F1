@@ -1,0 +1,831 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "images": {
+    "Brake.png": {
+      "path": "renders/plates/Brake.png",
+      "sha256": "a0c0099c3b41e5ac718244dfb781280edc1beef40c1151a2c486421c12c9c36f",
+      "bytes": 10294751,
+      "size": [
+        3840,
+        2430
+      ],
+      "mean": 42.683,
+      "contrast": 47.327
+    },
+    "Buckle.png": {
+      "path": "renders/plates/Buckle.png",
+      "sha256": "0180028c0bf70fb38e149d6f1f2de01bf9e5340be153d598054ffd7bcb576d50",
+      "bytes": 11130701,
+      "size": [
+        3840,
+        2807
+      ],
+      "mean": 36.529,
+      "contrast": 26.203
+    },
+    "Cockpit.png": {
+      "path": "renders/plates/Cockpit.png",
+      "sha256": "c6150d2f997d151ed09f1234227fd8f40204ddc1b62933269c6b48f8e2a3461a",
+      "bytes": 11559202,
+      "size": [
+        3840,
+        2477
+      ],
+      "mean": 83.689,
+      "contrast": 59.249
+    },
+    "Cooling.png": {
+      "path": "renders/plates/Cooling.png",
+      "sha256": "068554b92eab9b76507ef5e2a5f25101b5ff60aac8361b8ccacaf947b592b615",
+      "bytes": 9790713,
+      "size": [
+        3840,
+        2165
+      ],
+      "mean": 57.164,
+      "contrast": 48.733
+    },
+    "Exhaust.png": {
+      "path": "renders/plates/Exhaust.png",
+      "sha256": "f509c8fbc0240c5bdcb0b758d8dbede2f93fa6ceb1298e5182f89c49b0b55a2f",
+      "bytes": 8093922,
+      "size": [
+        3840,
+        2135
+      ],
+      "mean": 37.383,
+      "contrast": 55.199
+    },
+    "FrontActuator.png": {
+      "path": "renders/plates/FrontActuator.png",
+      "sha256": "65aa8169d1ab4ca3d7393c1410eca46c0ee18f12d81f3605aaafd9597b103182",
+      "bytes": 8698885,
+      "size": [
+        3840,
+        2329
+      ],
+      "mean": 33.734,
+      "contrast": 47.587
+    },
+    "FrontWing.png": {
+      "path": "renders/plates/FrontWing.png",
+      "sha256": "1f4036a5c7fceb65734845e471de03f796290438c05169e4d04ef52c2a4ddcae",
+      "bytes": 7873414,
+      "size": [
+        3840,
+        1950
+      ],
+      "mean": 42.858,
+      "contrast": 46.432
+    },
+    "Halo.png": {
+      "path": "renders/plates/Halo.png",
+      "sha256": "3e0983bfe53424cb2b5a2a10a5c408c283950065ad8a2318f868840687622e14",
+      "bytes": 9152778,
+      "size": [
+        3840,
+        2089
+      ],
+      "mean": 72.869,
+      "contrast": 61.618
+    },
+    "Headers.png": {
+      "path": "renders/plates/Headers.png",
+      "sha256": "38c8484277a6e1623c242d12abec20d84e471f60e332d99d03b58ab238898dae",
+      "bytes": 9533199,
+      "size": [
+        3840,
+        2362
+      ],
+      "mean": 62.905,
+      "contrast": 63.626
+    },
+    "Hero.png": {
+      "path": "renders/plates/Hero.png",
+      "sha256": "687a54f6b7c1ff165b1fd4e7ca16955ae81d5cb82d580c4c4a3bb42868f3c5ea",
+      "bytes": 9803136,
+      "size": [
+        4608,
+        2248
+      ],
+      "mean": 37.852,
+      "contrast": 42.714
+    },
+    "Inlet.png": {
+      "path": "renders/plates/Inlet.png",
+      "sha256": "908bbe3e47cab7ef280c67b487cd9517ea8e326f0b64879b703a39ae1b146a7a",
+      "bytes": 8608207,
+      "size": [
+        3840,
+        2045
+      ],
+      "mean": 49.402,
+      "contrast": 56.899
+    },
+    "Lock.png": {
+      "path": "renders/plates/Lock.png",
+      "sha256": "2792db8856c06cf6b156b5739411623ddd92e2ba6f97bba038a9b7cd3b651c8c",
+      "bytes": 9428037,
+      "size": [
+        3840,
+        2543
+      ],
+      "mean": 55.442,
+      "contrast": 62.362
+    },
+    "Nose.png": {
+      "path": "renders/plates/Nose.png",
+      "sha256": "a4d6c570424308da647d96145dbaf1819345d86a0f1a7bc75330043e215ae6cf",
+      "bytes": 10643969,
+      "size": [
+        3840,
+        2344
+      ],
+      "mean": 51.652,
+      "contrast": 54.876
+    },
+    "Obsidian.png": {
+      "path": "renders/plates/Obsidian.png",
+      "sha256": "3a658e79ee2210a1a031c37dd82259cc3e2172b3e96a3a0be778b3603eaba7e9",
+      "bytes": 9134093,
+      "size": [
+        4608,
+        1920
+      ],
+      "mean": 36.696,
+      "contrast": 37.406
+    },
+    "Pedals.png": {
+      "path": "renders/plates/Pedals.png",
+      "sha256": "cacf8f7d0b89d12bd376f130d019934a32a2b2d32765ee636da659437c2486f5",
+      "bytes": 9742597,
+      "size": [
+        3200,
+        2667
+      ],
+      "mean": 54.266,
+      "contrast": 50.506
+    },
+    "PowerUnit.png": {
+      "path": "renders/plates/PowerUnit.png",
+      "sha256": "a4b6fd43595a6270983ec55a8392de59759dca415210ceed318d1cb02be01de2",
+      "bytes": 9219947,
+      "size": [
+        4320,
+        2170
+      ],
+      "mean": 53.698,
+      "contrast": 45.523
+    },
+    "Profile.png": {
+      "path": "renders/plates/Profile.png",
+      "sha256": "69c812d82cb5d51ef58811bf6cb9520be9b5ceebe1d3b26b1ee39e3ce76b7ee3",
+      "bytes": 8802860,
+      "size": [
+        4608,
+        1920
+      ],
+      "mean": 54.598,
+      "contrast": 53.654
+    },
+    "RearBrake.png": {
+      "path": "renders/plates/RearBrake.png",
+      "sha256": "6784acf585d51f2f013adf915d526fd3a33f63d1fef1fe02065c9918ee8a9f1b",
+      "bytes": 8231224,
+      "size": [
+        3840,
+        2370
+      ],
+      "mean": 22.295,
+      "contrast": 41.647
+    },
+    "RearQuarter.png": {
+      "path": "renders/plates/RearQuarter.png",
+      "sha256": "96c3d46802a78711d037889bcb6450d8fe711706af892d684f696424e67d70ab",
+      "bytes": 7619613,
+      "size": [
+        4200,
+        1909
+      ],
+      "mean": 35.276,
+      "contrast": 42.065
+    },
+    "RearWing.png": {
+      "path": "renders/plates/RearWing.png",
+      "sha256": "875d9aab969ea4b8829c1f3cff9573622cc60be6ba9d8dc3c019e8065703d1ec",
+      "bytes": 9321489,
+      "size": [
+        3840,
+        2055
+      ],
+      "mean": 58.215,
+      "contrast": 55.036
+    },
+    "Rotor.png": {
+      "path": "renders/plates/Rotor.png",
+      "sha256": "3c668ff39834b79af8c3d0d54eb6f46e03e0ff0e92899c4ce5f4f426f7a81326",
+      "bytes": 8019116,
+      "size": [
+        3840,
+        2233
+      ],
+      "mean": 52.225,
+      "contrast": 25.486
+    },
+    "Service.png": {
+      "path": "renders/plates/Service.png",
+      "sha256": "940b25399bf11036b69c2a880190ba4c89e7cafeae909790dfa8b0f27588bc13",
+      "bytes": 9572570,
+      "size": [
+        4320,
+        2334
+      ],
+      "mean": 39.286,
+      "contrast": 35.778
+    },
+    "Shield.png": {
+      "path": "renders/plates/Shield.png",
+      "sha256": "d083d3609ea82a7a33c22a2df74a9eed3e5ec3fa86104bdb631dd65342703286",
+      "bytes": 8535017,
+      "size": [
+        3840,
+        2341
+      ],
+      "mean": 22.821,
+      "contrast": 43.57
+    },
+    "Suspension.png": {
+      "path": "renders/plates/Suspension.png",
+      "sha256": "92b1ae828096a3ef00b2051e62f0d8e42af89115d674e8c1ef7a2eada7740b7f",
+      "bytes": 9595045,
+      "size": [
+        3840,
+        2169
+      ],
+      "mean": 50.666,
+      "contrast": 54.439
+    },
+    "Underfloor.png": {
+      "path": "renders/plates/Underfloor.png",
+      "sha256": "2fc0348f2e9d2daae28892f0dd5a365f996488c670f6e531e36ccde557cfa73e",
+      "bytes": 9760431,
+      "size": [
+        4608,
+        1936
+      ],
+      "mean": 35.307,
+      "contrast": 41.49
+    },
+    "UpperCooler.png": {
+      "path": "renders/plates/UpperCooler.png",
+      "sha256": "d7cd6496c2f7f5e5dc60be3f4645d736c32c78c4ad77ebdf8c3de98c6efc8115",
+      "bytes": 10165605,
+      "size": [
+        3840,
+        2271
+      ],
+      "mean": 59.67,
+      "contrast": 44.09
+    },
+    "Vertical.png": {
+      "path": "renders/plates/Vertical.png",
+      "sha256": "a45dfde3c700f72a2c5980659ed8582cad13f1eb02d540c382dd7fd7cfd589ca",
+      "bytes": 8873241,
+      "size": [
+        2160,
+        3840
+      ],
+      "mean": 50.758,
+      "contrast": 37.158
+    },
+    "WheelFace.png": {
+      "path": "renders/plates/WheelFace.png",
+      "sha256": "8281cc60fe02faf7e7259f36e35ad17ca048666c8cd003a92703534d0906c73a",
+      "bytes": 8540186,
+      "size": [
+        3840,
+        2362
+      ],
+      "mean": 54.757,
+      "contrast": 51.318
+    },
+    "Afterglow.png": {
+      "path": "renders/circuit/Afterglow.png",
+      "sha256": "cefb97821f4af6384889e699ec8f3338aee4c8c65568829632a50dc6dc9bfc9d",
+      "bytes": 9680776,
+      "size": [
+        4096,
+        2304
+      ],
+      "mean": 86.426,
+      "contrast": 58.555
+    },
+    "Apex.png": {
+      "path": "renders/circuit/Apex.png",
+      "sha256": "b94b6b3395057ad8f11003cedf69c56ae31050af89d25a2257878cb0918d78d5",
+      "bytes": 9427209,
+      "size": [
+        4096,
+        2304
+      ],
+      "mean": 120.224,
+      "contrast": 55.732
+    },
+    "Side.png": {
+      "path": "renders/Side.png",
+      "sha256": "025b1d989f4340960f69ccafd2a716f9fb2bfeeaf158c0d7633331de9ec94168",
+      "bytes": 4621891,
+      "size": [
+        3584,
+        1438
+      ],
+      "mean": 47.48,
+      "contrast": 56.027
+    },
+    "Front.png": {
+      "path": "renders/Front.png",
+      "sha256": "5d19e0a9225982e051ebb6a679f2aa8eed9ab8565efacffeaa6e4b0b3ef2298c",
+      "bytes": 4934460,
+      "size": [
+        3072,
+        1647
+      ],
+      "mean": 30.754,
+      "contrast": 40.182
+    },
+    "Rear.png": {
+      "path": "renders/Rear.png",
+      "sha256": "4f9bd3dc9afad31d66569105225e3b7aa3515a23813b0d048b3febdceffc0306",
+      "bytes": 4556630,
+      "size": [
+        3072,
+        1556
+      ],
+      "mean": 37.148,
+      "contrast": 57.175
+    },
+    "Top.png": {
+      "path": "renders/Top.png",
+      "sha256": "4c5c12afde0e225d11811247e246d4a392a8aee11599e766d3c66e86b7542917",
+      "bytes": 5110147,
+      "size": [
+        3456,
+        1422
+      ],
+      "mean": 59.75,
+      "contrast": 45.598
+    },
+    "Driver.png": {
+      "path": "renders/Driver.png",
+      "sha256": "0c5f98be9b49a4ced8711824b26912fca47d6585fe684a837c7788532c6dedea",
+      "bytes": 5812312,
+      "size": [
+        3200,
+        1708
+      ],
+      "mean": 42.011,
+      "contrast": 48.017
+    },
+    "WheelFront.png": {
+      "path": "renders/WheelFront.png",
+      "sha256": "4d5b74aa8f33a645e3291d19bddc6b08abf084ed416029c19eea479d728263ee",
+      "bytes": 6757799,
+      "size": [
+        3328,
+        2070
+      ],
+      "mean": 40.552,
+      "contrast": 42.616
+    },
+    "WheelBack.png": {
+      "path": "renders/WheelBack.png",
+      "sha256": "b80ba5f0e780a44cb4396a451947da7166a50de54b5cb161f6e8e2c965306ce7",
+      "bytes": 6734189,
+      "size": [
+        3328,
+        2106
+      ],
+      "mean": 44.12,
+      "contrast": 39.758
+    },
+    "HaloProof.png": {
+      "path": "checks/cinema/HaloProof.png",
+      "sha256": "e2b2dd3a6c2e20b951dd350404fc2c9383a08908ed3094358ca9b77b114a8a59",
+      "bytes": 2603454,
+      "size": [
+        2400,
+        1000
+      ],
+      "mean": 45.21,
+      "contrast": 45.569
+    },
+    "ClubProof.png": {
+      "path": "checks/cinema/ClubProof.png",
+      "sha256": "f773e88eaeac1bb5365dcb4a5563e260f553e2244d6eb09645ebf126347bf0e4",
+      "bytes": 2110608,
+      "size": [
+        2400,
+        972
+      ],
+      "mean": 122.78,
+      "contrast": 60.467
+    },
+    "PhotoQ.png": {
+      "path": "renders/comparison/PhotoQ.png",
+      "sha256": "97fb868a8329181d7418e17ccd54363663c57adf60b8f3c73577e10d20b23787",
+      "bytes": 3956898,
+      "size": [
+        2688,
+        1512
+      ],
+      "mean": 125.852,
+      "contrast": 54.01
+    },
+    "PhotoFP1.png": {
+      "path": "renders/comparison/PhotoFP1.png",
+      "sha256": "f941271a754b18ca644e844077ad8afa4f1fb9b4857e69ceb441383d25515154",
+      "bytes": 3785400,
+      "size": [
+        2688,
+        1512
+      ],
+      "mean": 88.808,
+      "contrast": 30.027
+    },
+    "PhotoRear.png": {
+      "path": "renders/comparison/PhotoRear.png",
+      "sha256": "9de3f8350715c095cb52677e253eb3ed0f924f8d2e507323f12820c0db1bdbba",
+      "bytes": 2491923,
+      "size": [
+        2100,
+        1399
+      ],
+      "mean": 19.063,
+      "contrast": 37.417
+    },
+    "Afterglow.jpg": {
+      "path": "renders/thumbs/Afterglow.jpg",
+      "sha256": "11ea030f3ec9df7934c18b8436a826596020ed8a1a758e4e06376fb6fbd83999",
+      "bytes": 134775,
+      "size": [
+        1080,
+        608
+      ],
+      "mean": 86.675,
+      "contrast": 58.532
+    },
+    "Apex.jpg": {
+      "path": "renders/thumbs/Apex.jpg",
+      "sha256": "2828f4d28b039617d679e16f3c9b63b37979d85b34f03d039e3f6900ad0db637",
+      "bytes": 137755,
+      "size": [
+        1080,
+        608
+      ],
+      "mean": 120.468,
+      "contrast": 55.755
+    },
+    "Brake.jpg": {
+      "path": "renders/thumbs/Brake.jpg",
+      "sha256": "636da56410da1287fa106039ba674fa257b5d8540fec569c60a8cae078c8bd42",
+      "bytes": 106396,
+      "size": [
+        1080,
+        684
+      ],
+      "mean": 43.017,
+      "contrast": 47.329
+    },
+    "Buckle.jpg": {
+      "path": "renders/thumbs/Buckle.jpg",
+      "sha256": "694718a482c3d37897bd71acb14fe0862ed0b9e10246bb504ed7c403d0f9e17c",
+      "bytes": 85285,
+      "size": [
+        1080,
+        790
+      ],
+      "mean": 36.763,
+      "contrast": 26.228
+    },
+    "Cockpit.jpg": {
+      "path": "renders/thumbs/Cockpit.jpg",
+      "sha256": "0e2d0fe837662013770bddaae62bf5b7e0158a92dd5be674b94aef65da8ddb8f",
+      "bytes": 168403,
+      "size": [
+        1080,
+        696
+      ],
+      "mean": 84.015,
+      "contrast": 59.24
+    },
+    "Cooling.jpg": {
+      "path": "renders/thumbs/Cooling.jpg",
+      "sha256": "5c717bae60e1ef611b06fb7b98d2fe2fb5130e80d4997abdbb1cf737907ba666",
+      "bytes": 101492,
+      "size": [
+        1080,
+        608
+      ],
+      "mean": 57.449,
+      "contrast": 48.769
+    },
+    "Exhaust.jpg": {
+      "path": "renders/thumbs/Exhaust.jpg",
+      "sha256": "98df424ebf279f64999a0452da832cdc71ec567cdd092129d10c08b1748a9374",
+      "bytes": 86237,
+      "size": [
+        1080,
+        600
+      ],
+      "mean": 37.83,
+      "contrast": 55.182
+    },
+    "FrontActuator.jpg": {
+      "path": "renders/thumbs/FrontActuator.jpg",
+      "sha256": "0557ed0790394af32e294566e622c7952083b7969055e0ec6f352eeab4c3f088",
+      "bytes": 80661,
+      "size": [
+        1080,
+        656
+      ],
+      "mean": 34.128,
+      "contrast": 47.563
+    },
+    "FrontWing.jpg": {
+      "path": "renders/thumbs/FrontWing.jpg",
+      "sha256": "820ad136498f92cea109797dca13274bb614d7f089067a195beda60125fb6078",
+      "bytes": 98244,
+      "size": [
+        1080,
+        548
+      ],
+      "mean": 43.226,
+      "contrast": 46.406
+    },
+    "Halo.jpg": {
+      "path": "renders/thumbs/Halo.jpg",
+      "sha256": "342c1fd62132896b973c473b6897fd8ac00bc516e040c5e7ccf76f41ee83a6f4",
+      "bytes": 134799,
+      "size": [
+        1080,
+        588
+      ],
+      "mean": 73.206,
+      "contrast": 61.634
+    },
+    "Headers.jpg": {
+      "path": "renders/thumbs/Headers.jpg",
+      "sha256": "f27fb462603202a5d403f53000503e0fd9590990703b29e8a86df8b81c47de3e",
+      "bytes": 106061,
+      "size": [
+        1080,
+        664
+      ],
+      "mean": 63.28,
+      "contrast": 63.638
+    },
+    "Hero.jpg": {
+      "path": "renders/thumbs/Hero.jpg",
+      "sha256": "9870905770818ed6e1f7c0f0a1e67da29f1880cc04cb2a5d84369368e12deebe",
+      "bytes": 95404,
+      "size": [
+        1080,
+        526
+      ],
+      "mean": 38.262,
+      "contrast": 42.74
+    },
+    "Inlet.jpg": {
+      "path": "renders/thumbs/Inlet.jpg",
+      "sha256": "23586b46851eefa2feab1af6c0ceca293a05e6820988ab981ecafe777024bff8",
+      "bytes": 113256,
+      "size": [
+        1080,
+        576
+      ],
+      "mean": 49.773,
+      "contrast": 56.924
+    },
+    "Lock.jpg": {
+      "path": "renders/thumbs/Lock.jpg",
+      "sha256": "e47b35e961e1127c51e3e6532c1a14b1f0083a24288e8a31d37a7b9a12f00d37",
+      "bytes": 112005,
+      "size": [
+        1080,
+        716
+      ],
+      "mean": 55.833,
+      "contrast": 62.359
+    },
+    "Nose.jpg": {
+      "path": "renders/thumbs/Nose.jpg",
+      "sha256": "dad243c6c9959096d478bbfd8d172c90d7d71d0bfa3fae0b0d753843ba812144",
+      "bytes": 137476,
+      "size": [
+        1080,
+        660
+      ],
+      "mean": 51.985,
+      "contrast": 54.874
+    },
+    "Obsidian.jpg": {
+      "path": "renders/thumbs/Obsidian.jpg",
+      "sha256": "ce291282c0d19b4034c6200d6984cb7176d35c0a1d335483cb4688f16ecb3cc4",
+      "bytes": 110162,
+      "size": [
+        1080,
+        450
+      ],
+      "mean": 37.229,
+      "contrast": 37.402
+    },
+    "Pedals.jpg": {
+      "path": "renders/thumbs/Pedals.jpg",
+      "sha256": "3b6f809678e58c8f4cd043c5e377f78b60383576ac8482ea1f8b4a0629d869f1",
+      "bytes": 177225,
+      "size": [
+        1080,
+        900
+      ],
+      "mean": 54.593,
+      "contrast": 50.522
+    },
+    "PowerUnit.jpg": {
+      "path": "renders/thumbs/PowerUnit.jpg",
+      "sha256": "4ddb77a41dd1ca14aefb159a0add1b4b6d57c2cd7586ccfcb88f9abddeb4ed89",
+      "bytes": 57162,
+      "size": [
+        1080,
+        542
+      ],
+      "mean": 54.068,
+      "contrast": 45.514
+    },
+    "Profile.jpg": {
+      "path": "renders/thumbs/Profile.jpg",
+      "sha256": "4e4512e70f3be5ab51e39906fd11b6cb1277b1e31e743c94a3983bbee3b6ae5a",
+      "bytes": 101293,
+      "size": [
+        1080,
+        450
+      ],
+      "mean": 55.103,
+      "contrast": 53.609
+    },
+    "RearBrake.jpg": {
+      "path": "renders/thumbs/RearBrake.jpg",
+      "sha256": "3511ea50c5882c7903a0c90ad472b34a9f875bbca3752bc02aa96205410b229c",
+      "bytes": 60567,
+      "size": [
+        1080,
+        666
+      ],
+      "mean": 22.606,
+      "contrast": 41.718
+    },
+    "RearQuarter.jpg": {
+      "path": "renders/thumbs/RearQuarter.jpg",
+      "sha256": "69935ccc85fc7df93639c20884f594ee0b6e38aa778495459bd288cab1109288",
+      "bytes": 81385,
+      "size": [
+        1080,
+        490
+      ],
+      "mean": 35.669,
+      "contrast": 42.133
+    },
+    "RearWing.jpg": {
+      "path": "renders/thumbs/RearWing.jpg",
+      "sha256": "3a1033e00452305d88aa753573c6356898d3a2821bb65388e265ee7eb2c7842d",
+      "bytes": 122912,
+      "size": [
+        1080,
+        578
+      ],
+      "mean": 58.602,
+      "contrast": 55.057
+    },
+    "Rotor.jpg": {
+      "path": "renders/thumbs/Rotor.jpg",
+      "sha256": "22c5fecdedbc4ad8caaba1a0c2b6575f7b3084f4cb722238da5be0f997b7c2bb",
+      "bytes": 62602,
+      "size": [
+        1080,
+        628
+      ],
+      "mean": 52.456,
+      "contrast": 25.591
+    },
+    "Service.jpg": {
+      "path": "renders/thumbs/Service.jpg",
+      "sha256": "6098e66f8027abce7205a23f867e120a583db63dcc6e256651678d6512967271",
+      "bytes": 96660,
+      "size": [
+        1080,
+        584
+      ],
+      "mean": 39.619,
+      "contrast": 35.757
+    },
+    "Shield.jpg": {
+      "path": "renders/thumbs/Shield.jpg",
+      "sha256": "0b688fbe258f57003b4cb29d9cc7e275bc46c6db31430c1a9e6e31becb40e902",
+      "bytes": 64762,
+      "size": [
+        1080,
+        658
+      ],
+      "mean": 23.108,
+      "contrast": 43.606
+    },
+    "Suspension.jpg": {
+      "path": "renders/thumbs/Suspension.jpg",
+      "sha256": "ed48c69e2cfee7a5086d1f0aad2669e71573a1062adb9b1209acf4221c38a84e",
+      "bytes": 100768,
+      "size": [
+        1080,
+        610
+      ],
+      "mean": 51.012,
+      "contrast": 54.438
+    },
+    "Underfloor.jpg": {
+      "path": "renders/thumbs/Underfloor.jpg",
+      "sha256": "811c7df50dd2a7d442f61f31d9a45fb082e4ab1393b2b4f9edfa8141c62404e5",
+      "bytes": 63422,
+      "size": [
+        1080,
+        454
+      ],
+      "mean": 35.642,
+      "contrast": 41.534
+    },
+    "UpperCooler.jpg": {
+      "path": "renders/thumbs/UpperCooler.jpg",
+      "sha256": "14a4e746880a28c8bd34be8c188ce9b79435d74b40129781ad261cf6892d6f5d",
+      "bytes": 112814,
+      "size": [
+        1080,
+        638
+      ],
+      "mean": 59.987,
+      "contrast": 44.107
+    },
+    "Vertical.jpg": {
+      "path": "renders/thumbs/Vertical.jpg",
+      "sha256": "c23b31e8269f0bb4d9cd0023aa03a0fea5279bef35cf9cf1c0ed8e0cff09f869",
+      "bytes": 257045,
+      "size": [
+        1080,
+        1920
+      ],
+      "mean": 50.932,
+      "contrast": 37.145
+    },
+    "WheelFace.jpg": {
+      "path": "renders/thumbs/WheelFace.jpg",
+      "sha256": "8a537562659be172948b7d43cb906ec1f0a52abc28c5641fb6aad6cb8ab8d445",
+      "bytes": 108377,
+      "size": [
+        1080,
+        664
+      ],
+      "mean": 55.034,
+      "contrast": 51.367
+    },
+    "Poster.jpg": {
+      "path": "renders/film/Poster.jpg",
+      "sha256": "0c63ed348af40ba2080545c7e51357cf2fc6259eb9785f1bedda18e005c8676e",
+      "bytes": 370208,
+      "size": [
+        2160,
+        900
+      ],
+      "mean": 37.07,
+      "contrast": 37.429
+    },
+    "Circuit.jpg": {
+      "path": "renders/film/Circuit.jpg",
+      "sha256": "8c573b6745132844cf4037af616f689bf648c9f3c1dd1d12cb35aa5bbd0972d8",
+      "bytes": 439159,
+      "size": [
+        2160,
+        1215
+      ],
+      "mean": 120.452,
+      "contrast": 55.763
+    },
+    "Instruments.jpg": {
+      "path": "renders/film/Instruments.jpg",
+      "sha256": "468ec040df992ccea012fb3c3e083e22c23e93d7d99a4f131670e4d13ac2edc0",
+      "bytes": 320671,
+      "size": [
+        2160,
+        1215
+      ],
+      "mean": 28.087,
+      "contrast": 46.481
+    }
+  }
+}

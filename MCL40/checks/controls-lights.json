@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-26",
+  "author": "Codex",
+  "blender": "5.3.1",
+  "original": 376,
+  "meshes": 43,
+  "triangles": 19818,
+  "signal": {
+    "0": 13,
+    "1": 15,
+    "2": 15
+  },
+  "passive": {
+    "3": 8,
+    "4": 8,
+    "0": 26
+  },
+  "fixtures": [
+    {
+      "name": "LSL L • warning cells lower",
+      "owner": "Chassis",
+      "source": 3,
+      "count": 4,
+      "material": "LSL • inactive yellow"
+    },
+    {
+      "name": "LSL L • warning cells upper",
+      "owner": "Chassis",
+      "source": 3,
+      "count": 4,
+      "material": "LSL • inactive yellow"
+    },
+    {
+      "name": "LSL R • warning cells lower",
+      "owner": "Chassis",
+      "source": 4,
+      "count": 4,
+      "material": "LSL • inactive yellow"
+    },
+    {
+      "name": "LSL R • warning cells upper",
+      "owner": "Chassis",
+      "source": 4,
+      "count": 4,
+      "material": "LSL • inactive yellow"
+    },
+    {
+      "name": "RIS • inner cells",
+      "owner": "RainCentre",
+      "source": 0,
+      "count": 13,
+      "material": "RIS • cold reflector"
+    },
+    {
+      "name": "RIS • red emitters",
+      "owner": "RainCentre",
+      "source": 0,
+      "count": 13,
+      "material": "Red diode"
+    },
+    {
+      "name": "RIS • outer cells",
+      "owner": "RainCentre",
+      "source": 0,
+      "count": 13,
+      "material": "RIS • cold reflector"
+    },
+    {
+      "name": "Plate L • red emitters",
+      "owner": "RainL",
+      "source": 1,
+      "count": 15,
+      "material": "Red diode"
+    },
+    {
+      "name": "Plate R • red emitters",
+      "owner": "RainR",
+      "source": 2,
+      "count": 15,
+      "material": "Red diode"
+    }
+  ],
+  "rain": [
+    [
+      0.0,
+      0.115
+    ],
+    [
+      1.0,
+      5.465
+    ],
+    [
+      0.46,
+      2.576
+    ]
+  ],
+  "glb_roundtrip": {
+    "scope": "fixtures only",
+    "bytes": 637384,
+    "new_meshes": 43,
+    "driven_banks": {
+      "RIS • red emitters": [
+        "RainCentre",
+        13
+      ],
+      "Plate L • red emitters": [
+        "RainL",
+        15
+      ],
+      "Plate R • red emitters": [
+        "RainR",
+        15
+      ]
+    }
+  }
+}

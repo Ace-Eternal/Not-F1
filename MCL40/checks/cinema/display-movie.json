@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "picture": {
+    "path": "renders/film/MCL40-Instruments.mp4",
+    "sha256": "ef84e21318c4f47ff70e57ff1d487de6e52af7cb88911d8f20ba7c9f6132dec6",
+    "bytes": 35726486
+  },
+  "sound": {
+    "path": "renders/film/MCL40-Instruments.wav",
+    "sha256": "bd510e558ee060633eaeb99094882936aa8ee7830035ee2a01b3361312fb9861",
+    "bytes": 2304044
+  },
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "level": 51,
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640033",
+    "width": 3840,
+    "height": 2160,
+    "coded_width": 3840,
+    "coded_height": 2160,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "time_base": "1/12288",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 98304,
+    "duration": "8.000000",
+    "bit_rate": "35399090",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "192",
+    "extradata_size": 51,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.24.100 libx264"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "mime_codec_string": "mp4a.40.2",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 1024,
+    "seek_preroll": 1024,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 384000,
+    "duration": "8.000000",
+    "bit_rate": "318321",
+    "nb_frames": "376",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler"
+    }
+  },
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/48000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 120000,
+      "end_time": "2.500000",
+      "tags": {
+        "title": "升挡出弯"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/48000",
+      "start": 120000,
+      "start_time": "2.500000",
+      "end": 240000,
+      "end_time": "5.000000",
+      "tags": {
+        "title": "直道释放"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/48000",
+      "start": 240000,
+      "start_time": "5.000000",
+      "end": 312000,
+      "end_time": "6.500000",
+      "tags": {
+        "title": "制动回收"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/48000",
+      "start": 312000,
+      "start_time": "6.500000",
+      "end": 384000,
+      "end_time": "8.000000",
+      "tags": {
+        "title": "降挡入弯"
+      }
+    }
+  ],
+  "tags": {
+    "major_brand": "isom",
+    "minor_version": "512",
+    "compatible_brands": "isomiso2avc1mp41",
+    "title": "McLaren MCL40 • Norris 1 / Power and recovery",
+    "artist": "Codex",
+    "date": "2026-12-27",
+    "encoder": "Lavf63.16.100",
+    "comment": "Original 3D car by Dave Love SketchFab https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7 | Reworked model, original animated LCD and indicators, animation and synthesized mechanical sound by Codex | Illustrative instrument data",
+    "copyright": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "keyframes": [
+    0,
+    48,
+    60,
+    108,
+    120,
+    156
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 59,
+      "min_y": 19.874537037037037,
+      "mean_y": 23.953338991769545,
+      "peak_pulse_fraction": 0.031574074074074074,
+      "peak_pulse_frame": 34,
+      "max_y": 27.415925925925926,
+      "max_delta": 13.383888888888889,
+      "peak": 36,
+      "average_delta": 9.095018309269724,
+      "first_delta": null
+    },
+    {
+      "start": 60,
+      "end": 119,
+      "min_y": 23.983117283950616,
+      "mean_y": 25.238332304526747,
+      "peak_pulse_fraction": 0.0025617283950617282,
+      "peak_pulse_frame": 94,
+      "max_y": 26.24888888888889,
+      "max_delta": 4.096450617283951,
+      "peak": 61,
+      "average_delta": 0.8796730487549697,
+      "first_delta": 4.836882716049383
+    },
+    {
+      "start": 120,
+      "end": 155,
+      "min_y": 23.77888888888889,
+      "mean_y": 25.286087105624144,
+      "peak_pulse_fraction": 0.031574074074074074,
+      "peak_pulse_frame": 154,
+      "max_y": 27.291172839506174,
+      "max_delta": 13.800462962962962,
+      "peak": 155,
+      "average_delta": 3.679654320987654,
+      "first_delta": 1.3280864197530864
+    },
+    {
+      "start": 156,
+      "end": 191,
+      "min_y": 20.432962962962964,
+      "mean_y": 23.723419924554182,
+      "peak_pulse_fraction": 0.0557716049382716,
+      "peak_pulse_frame": 168,
+      "max_y": 27.672345679012345,
+      "max_delta": 17.263024691358023,
+      "peak": 168,
+      "average_delta": 11.238039682539684,
+      "first_delta": 14.66175925925926
+    }
+  ],
+  "comparison": {
+    "channels": [
+      0.9979592109504932,
+      0.9979889942842919
+    ],
+    "intervals": [
+      0.9978332749987899,
+      0.9979547539763153,
+      0.9979136945323215,
+      0.998804077553362
+    ],
+    "peak_dBFS": -6.221598041306061,
+    "samples": 384000
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-28",
+  "by": "Codex",
+  "basis": "CamberFL",
+  "source": "af71047cf65d30a2673b87b3c56e4b00702fded33f7924d72f34901d94f49a6e",
+  "shell": [
+    "Shroud • disc jacket FL",
+    "Shroud • disc lip FL",
+    "Shroud • disc lip FL.001"
+  ],
+  "rotors": [
+    "Rotor • bevels FL",
+    "Rotor • bevels FL.001",
+    "Rotor • open galleries FL",
+    "Rotor • swept face FL",
+    "Rotor • swept face FL.001"
+  ],
+  "at_rest": {},
+  "directions": {
+    "outboard": {
+      "sign": -1,
+      "tests": [
+        [
+          0.25,
+          0
+        ],
+        [
+          0.5,
+          0
+        ],
+        [
+          0.75,
+          0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          1.25,
+          0
+        ],
+        [
+          1.5,
+          0
+        ],
+        [
+          1.75,
+          0
+        ],
+        [
+          2.0,
+          0
+        ],
+        [
+          2.25,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          2.75,
+          0
+        ],
+        [
+          3.0,
+          0
+        ],
+        [
+          3.25,
+          0
+        ],
+        [
+          3.5,
+          0
+        ],
+        [
+          3.75,
+          0
+        ],
+        [
+          4.0,
+          0
+        ],
+        [
+          4.25,
+          0
+        ],
+        [
+          4.5,
+          0
+        ],
+        [
+          4.75,
+          0
+        ],
+        [
+          5.0,
+          0
+        ],
+        [
+          5.25,
+          0
+        ],
+        [
+          5.5,
+          0
+        ],
+        [
+          5.75,
+          7248
+        ]
+      ],
+      "step_mm": 0.25,
+      "first_hit": {
+        "Shroud • disc jacket FL / Rotor • swept face FL": 7248
+      },
+      "last_clear_mm": 5.6298828125,
+      "first_overlap_mm": 5.630859375,
+      "pairs": {
+        "Shroud • disc jacket FL / Rotor • swept face FL": 7248
+      }
+    },
+    "inboard": {
+      "sign": 1,
+      "tests": [
+        [
+          0.25,
+          0
+        ],
+        [
+          0.5,
+          0
+        ],
+        [
+          0.75,
+          0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          1.25,
+          0
+        ],
+        [
+          1.5,
+          0
+        ],
+        [
+          1.75,
+          0
+        ],
+        [
+          2.0,
+          0
+        ],
+        [
+          2.25,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          2.75,
+          0
+        ],
+        [
+          3.0,
+          0
+        ],
+        [
+          3.25,
+          0
+        ],
+        [
+          3.5,
+          0
+        ],
+        [
+          3.75,
+          0
+        ],
+        [
+          4.0,
+          0
+        ],
+        [
+          4.25,
+          0
+        ],
+        [
+          4.5,
+          0
+        ],
+        [
+          4.75,
+          7250
+        ]
+      ],
+      "step_mm": 0.25,
+      "first_hit": {
+        "Shroud • disc jacket FL / Rotor • swept face FL.001": 7250
+      },
+      "last_clear_mm": 4.5,
+      "first_overlap_mm": 4.5009765625,
+      "pairs": {
+        "Shroud • disc jacket FL / Rotor • swept face FL.001": 7250
+      }
+    }
+  },
+  "passed": true
+}

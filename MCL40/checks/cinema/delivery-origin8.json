@@ -1,0 +1,637 @@
+{
+  "by": "Codex",
+  "utc": "2026-12-29T16:29:20+00:00",
+  "prior": "checks/cinema/delivery-origin.json",
+  "previous_sha256": "2015149234cf0262b398ec1addbe5f94ef047cd5e6dc8aa38ab8b17f1a9a18f9",
+  "inputs": {
+    "CREDITS.md": "928817024260809ba525c330590d44b5e34f3a97a53ca161f7752f0938083466",
+    "PROJECT-LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "original/Sketchfab/source/f1_2026_mcl40.glb": "f11dbe2b17373763b21a34f5ff58f58f5f4a091bb7af23500d5ff2286b00c3c5",
+    "source/BUILD.md": "bfd6b2ed2cd092f6b046e06732de1cde96e8d3a9b538db7851d39cc4ac61802c",
+    "source/aero.py": "4fb38ae77ac84acc163e8854a54a1c7b4762f4f058b4617c4376bfe7be490aeb",
+    "source/belt_maps.py": "5c0bb1bad2f5ae420110db4ff2c7f583eb75b184eecbd200aa15e6e281927447",
+    "source/brakes.py": "94424eb1846b783bc994b0778c94d1dbf07f0553fb6fe2cb75bc164f0d5d1515",
+    "source/build.py": "805414022cb007d96c383471c0e7f79c27a4bce66549432fe88c6e3a9261b1c0",
+    "source/calibrate.py": "c29afd8d59c69bb3b3a5816be626dd531b1d4d36e1897044e24091277bae5bd0",
+    "source/carbon_uv.py": "be20f3984ca71f30d88bc328758a2385984f2954ecfd120e3d88012e94a280c1",
+    "source/chapters.ffmeta": "fef9a218f79bb8bdc89d9b396b0e88509f14d49fea7787efc0c50e7fdadaf63b",
+    "source/cinema.py": "b561da16dc82c27172a48f3a143661f231519d89835f720d9c0a4cff03ad582f",
+    "source/circuit.ffmeta": "03bcb54dbad5b19cb9bff9611b14639dc701d2af12e484fa37b228a3428470fe",
+    "source/circuit_stills.py": "e2f63b2fd9735a38c707c594ba61a985360b44f0574855e88bb45f4e667a90a6",
+    "source/clearance.py": "b50d8890e3c678f67d86801331e319649859a44c6f83c4991105c335f002edaa",
+    "source/cockpit.py": "585eb8e44f58f7ec2b3596eb95a60f35f2452293f9e5e820f0c3f057dad3c3ab",
+    "source/comparison_test.cjs": "f138f42f6228fa96007650ffea03ad04a37bf5880ea48bcefe126fc6d494d2e1",
+    "source/controls.py": "e0ec040a57442c604a512ed5cfd6d3a9c9367fb79f13d39716252a26a5057247",
+    "source/controls_art.py": "aba5d3a7dd424114144a2e91cef9821996cf4ab0af4e5f7df466ec1a58e0b371",
+    "source/controls_check.py": "0eb387796abbc30a476616777766848afe6068cccc8d9328a9c0e5dc098b985a",
+    "source/controls_compare.py": "9fe2ca4b72c67c98f8b698fce879df739848baac44f7cdc8083c266d712270d6",
+    "source/cooling.py": "7c16896a0be1fd7ab752ce06b72f9ad7027d6bee6b68a7e8d4c4135640a19a43",
+    "source/engine_check.py": "ca6c7f9c7c3e9a608ccc5de6ae1fa970527d114f31f13524a97d79bbae2402e2",
+    "source/engine_maps.py": "7e41751633f67fb02a1a0492a50ecc1222be34784bec5b966553ff2e65f46d9d",
+    "source/film_check.py": "c8275ccda05703e9866551694bc84ea779c9cfe482f322afa3d7242599a76642",
+    "source/film_page.cjs": "1115b69bdebd79b2d2e46e36cb37cfc89666e4fdfe15446f24a0498d3be5a6f0",
+    "source/finish.py": "50a37caf8bf65a5a311d1a0f4c68aa2ad7cabde307f1071964f47198406fc4f8",
+    "source/finish_maps.py": "6e122dcc176f4be709b33a016a2d3733764f641ea4393c4b805feaddc53861cc",
+    "source/fit_surfaces.py": "76c8d3951e0155e954b275017dad73f5b1ee5eaf9c80abc72e5875b320e26464",
+    "source/fittings.py": "90747b3d10acb1f0676b618ab6ccae5d763a1b9aba1f62098194c49294c10293",
+    "source/foley.py": "96284bb4b07d1750ea6e86a610f206adf5ef763491328e2483525d66e831aaf3",
+    "source/foley_mechanics.py": "37d8fa36fc61884f52d882d652daf640938f04349e9e7612f9acf0a9624f2291",
+    "source/foley_motor.py": "eff9d532297ed0dd75e81ddfb1fda6245c6e85ff9f3e8578cc1f3f70c7afc567",
+    "source/foley_stage.py": "3b1bfd3a200d20ffdefff56ab987a3e45fbf7539c674f7c5d3a5f0a47c8e5742",
+    "source/framing.py": "659cece11de8d833190218b36ed4a32607ca145c7214dcef91c2fd3abac5810a",
+    "source/glb_finish.py": "bcb66feff14c18906c055beca59a0b6a113a30af5df132c66e1d681c26b20447",
+    "source/heat_maps.py": "b05927acbcbdeea5d4085fb5f3b80f6bfebcc6fe3428fcb3d5c24bd3b4902923",
+    "source/inspect_source.py": "93103796bab5ce8fdc155d0e31ee393ba2ff1c9f867b8e88718c364f8c31e0e1",
+    "source/instruments.ffmeta": "b8e4169093035207d8758c7e589463dd66bc85587c45dddbeb551ded95a4dba6",
+    "source/lighting_clusters.py": "0f8fa1cbca5c65545d0a1bef20b92530e7f46fef9e731b853da2a05e7e22be39",
+    "source/match_photo.py": "742bb331742a6db8678265c3ca5ca69eff64299c2af62899903a5bd3e1262d64",
+    "source/materials.py": "7cc5481b5aca27759bb73af8081dc7a26966b353bfb4396c7d83a88264a669ed",
+    "source/mechanisms.py": "b3cac49ec2a39e0d6e870c80a1b1920c87463cefefae8963439547f0b2ef5b1a",
+    "source/overlap.py": "278cdcfbcc63c9a5d51e0f880473d6c2c0d6bdcc43acd698d5c9309f67532aa3",
+    "source/pack.py": "f155d42d62df2fd98ea75185c4483266be206a0267ff93504b1b6ec295762c1a",
+    "source/parts.py": "ef4ab05f9d249efce5702dc7c65b351956d7bca85ebbf1226e54058f7262deff",
+    "source/pit_pose.py": "da658427486ff12dcfea1676b3b83dce76495ec0ddf9c97316adf99d0fa94c59",
+    "source/plumbing.py": "03e277ffcc13243c9c0e2d7f0dd7e5dbf9fa96ce249e7037953e47111d8c4cb3",
+    "source/powertrain.py": "fb350c64154e4c28840f07ce5c7df84b04ab1dc047a9f3db058e908647e0fea2",
+    "source/print_check.py": "c4226b0772934c6a4ae3091a18039ee435c410b6e7521ac989d1d55b05ef113a",
+    "source/projection.py": "543e2f2fb859093b88de9353ea7e9f502315222f88a2cf7f44aa3227f08d63a6",
+    "source/reference.py": "3c022a8dfd248690892b33071accfa6e12f6915a7aa01bb21efcfe171058532d",
+    "source/reference_stage.py": "86207b16cd0212a7c2232bdded1c976e34cf2f9eb1219fbe487fc761779181bf",
+    "source/render.py": "8a813fa09350f27f35cb4c00c107c011a25c815e09545ae27ba4c80d9dd6b749",
+    "source/rig.py": "0342215ff9bb82cc9111f9ef8748b401e07bc1050104eee7e0bd500219f4cd3e",
+    "source/roundtrip.py": "86b7b6d2829549e3332665f31058d33d4ab13c5caf257e10b2f17390fa4ceb61",
+    "source/shanghai_light.py": "fefad2a75c75ce2b7a50c8ff1d5b0039e1298c9c3296787227382503ac67244a",
+    "source/shell.py": "a8583809fe46eaa1c49fe11987de6df92b8f3604b636d88296c87f57e11ff298",
+    "source/sponsor_fit.py": "ad1b46fefcd7f09eb379d44b664206f6e263de74ed2f01918e4aedea79490810",
+    "source/stage.py": "13d791084acde3c0bf42436a07f3da5f9e1cf04f77754a657d6927db4270c897",
+    "source/structure.py": "abe2a2f4ec9223dc30e6409f479ae2ce87ac7db506358374c82c6acda669266e",
+    "source/travel_fit.py": "a16f01b72a29694270ee391a04ebf8021b369c5daed46bbf49f9e93e8a74ea41",
+    "source/tyre_profile.py": "a6bb207e00548d65081cc443f04a6d789e1ee6e1a6934fbccc1aaab945eac36d",
+    "source/validate.cjs": "d324606c064b098016774a82be56f868c48d34d456f281da303332a72c7ec334",
+    "source/verify_livery.py": "b3ccde8f45c3c47dab500f90b66a6b9d8bad7be72beef7196d9ba5d809502a98",
+    "source/wheel_assembly.py": "7440757811e582cad298d965bcaea24bdbd3b6ee10f27299d34e550e35081de4",
+    "source/wheel_fit.py": "56e690fcf19f634b3d220bcd32b87ade9ade125c9f05d09b6d2fc40be1323bf9",
+    "source/wheel_glb.py": "e67967b9f4fe1e411760d4d4d5b10fb48b4de1fdd6d6f64539def58ec285b74f",
+    "source/wheel_links.py": "7ddec4eb28d0ed3f8623b51edcb6946a13fddbedcd61efb362280e82a87f4f60",
+    "source/wheel_surface.py": "dfa612bc47fdbb80e71113760e655981f7b028a107308fa908408e1875501e7b",
+    "source/wheel_test.py": "99d1ed18c3c330023e465c94e6baba94fc913ab9bf7d9dc8bcd9eda05ec805d4",
+    "source/wheel_views.py": "bd1f65a5a769e08db1ef0577ca9bb8cfa8ef7bffe253b292ce2c17b159fc94a5",
+    "source/wheels.py": "74fd59528f4c6e2cae4486ca6e01e604426854df9d1d9747bccc32221c561bea",
+    "textures/Carbon.png": "4a03d4b20a89769a02d1ec6c9a1198b8ae693ccea734f04f3266161f8d23a0ad",
+    "textures/Carbon_N.png": "24cbc81cda7b7eee85c87bfa78a633de67eec4ac372a8f6197a4a1de9eaa1032",
+    "textures/Carbon_R.png": "e8373c3834fb96e028e1f028796b6c394d02fc151c34be46a65da86a30ae974d",
+    "textures/Microfibre.png": "6c9b310ed54be6fb35da24b5ca5c9c6cb248a3917f215328a21366d35f735ec2",
+    "textures/Microfibre_N.png": "a88ebb12380654dabb66b577d118fd48f14c852a3ff74bb51ab25463bdf6203c",
+    "textures/Microfibre_R.png": "4d342f8cbb66cde8d7c403efb4f8d46f57cbe9cfd49c7ce6c9c0616c0a62046f",
+    "textures/Slick.png": "8340f59ee20bfd262b3fb623f0d9b5e21d20a424385e04a9a496220603e60c00",
+    "textures/Slick_N.png": "45efb6e5b19a33a7ba34c4069e6c5349661d7b05594b4b6e1a88528546c74c63",
+    "textures/Slick_R.png": "03eb392a093222f97d99ad80fdcd84226c1c92616ce4019f2d9ea467c73e34c8"
+  },
+  "stages": {
+    "parts": {
+      "utc": "2026-12-29T16:29:23+00:00",
+      "s": 2.92
+    },
+    "inspect_source": {
+      "utc": "2026-12-29T16:29:27+00:00",
+      "s": 4.02
+    },
+    "wheel_fit": {
+      "utc": "2026-12-29T16:29:28+00:00",
+      "s": 0.86
+    },
+    "calibrate": {
+      "utc": "2026-12-29T16:29:28+00:00",
+      "s": 0.77
+    },
+    "match_photo": {
+      "utc": "2026-12-29T16:29:31+00:00",
+      "s": 2.38
+    },
+    "overlap": {
+      "utc": "2026-12-29T16:29:33+00:00",
+      "s": 2.19
+    },
+    "fit_surfaces": {
+      "utc": "2026-12-29T16:29:40+00:00",
+      "s": 7.24
+    },
+    "sponsor_fit": {
+      "utc": "2026-12-29T16:29:43+00:00",
+      "s": 2.95
+    },
+    "carbon_uv 3": {
+      "utc": "2026-12-29T16:29:50+00:00",
+      "s": 7.16
+    },
+    "carbon_uv 1": {
+      "utc": "2026-12-29T16:29:55+00:00",
+      "s": 4.77
+    },
+    "finish_maps": {
+      "utc": "2026-12-29T16:30:04+00:00",
+      "s": 6.84
+    },
+    "belt_maps": {
+      "utc": "2026-12-29T16:30:07+00:00",
+      "s": 2.3
+    },
+    "controls_art": {
+      "utc": "2026-12-29T16:30:10+00:00",
+      "s": 3.11
+    },
+    "wheel_surface": {
+      "utc": "2026-12-29T16:30:28+00:00",
+      "s": 18.48
+    },
+    "heat_maps": {
+      "utc": "2026-12-29T16:30:48+00:00",
+      "s": 20.17
+    },
+    "engine_maps": {
+      "utc": "2026-12-29T16:30:54+00:00",
+      "s": 5.5
+    },
+    "build": {
+      "utc": "2026-12-29T16:31:36+00:00",
+      "s": 41.22
+    },
+    "glb_finish": {
+      "utc": "2026-12-29T16:31:38+00:00",
+      "s": 2.28
+    },
+    "verify_livery": {
+      "utc": "2026-12-29T16:31:43+00:00",
+      "s": 4.59
+    },
+    "roundtrip": {
+      "utc": "2026-12-29T16:32:42+00:00",
+      "s": 59.48
+    },
+    "framing": {
+      "utc": "2026-12-29T16:32:54+00:00",
+      "s": 11.08
+    },
+    "controls_art --instruments": {
+      "utc": "2026-12-29T16:32:56+00:00",
+      "s": 2.09
+    },
+    "foley": {
+      "utc": "2026-12-29T16:33:28+00:00",
+      "s": 31.66
+    },
+    "foley --circuit": {
+      "utc": "2026-12-29T16:33:44+00:00",
+      "s": 16.14
+    },
+    "foley --instruments": {
+      "utc": "2026-12-29T16:33:55+00:00",
+      "s": 11.11
+    },
+    "instruments": {
+      "utc": "2026-12-29T16:34:09+00:00",
+      "s": 13.95
+    },
+    "check_instruments": {
+      "utc": "2026-12-29T16:34:16+00:00",
+      "s": 7.11
+    },
+    "donor": {
+      "utc": "2026-12-29T16:36:23+00:00",
+      "s": 16.55
+    },
+    "module": {
+      "utc": "2026-12-29T16:36:39+00:00",
+      "s": 15.84
+    },
+    "render -- WING_BLEND": {
+      "utc": "2026-12-29T16:36:51+00:00",
+      "s": 10.14
+    },
+    "film_check native_wings": {
+      "utc": "2026-12-29T16:37:45+00:00",
+      "s": 53.22
+    },
+    "render -- BRAKE_BLEND": {
+      "utc": "2026-12-29T16:37:56+00:00",
+      "s": 11.11
+    },
+    "render -- SECTION_BLEND": {
+      "utc": "2026-12-29T16:38:10+00:00",
+      "s": 14.3
+    },
+    "film_check native_section": {
+      "utc": "2026-12-29T16:38:54+00:00",
+      "s": 43.69
+    }
+  },
+  "changed": [
+    "source/framing.py",
+    "source/render.py"
+  ],
+  "starting_textures": [
+    "textures/Carbon.png",
+    "textures/Carbon_N.png",
+    "textures/Carbon_R.png",
+    "textures/Microfibre.png",
+    "textures/Microfibre_N.png",
+    "textures/Microfibre_R.png",
+    "textures/Slick.png",
+    "textures/Slick_N.png",
+    "textures/Slick_R.png"
+  ],
+  "caches_at_start": 0,
+  "native_at_start": 0,
+  "source_changes": [
+    "source/framing.py",
+    "source/render.py"
+  ],
+  "glb": {
+    "json_identical": true,
+    "bytes": 89827812,
+    "buffers": 8115,
+    "images": 78,
+    "unchanged_images": true,
+    "components": 4,
+    "max_angle_deg": 0.00529319775827092,
+    "differences": [
+      {
+        "mesh": "P Zero • tread RL",
+        "attribute": "TANGENT",
+        "view": 6885,
+        "rows": [
+          9022
+        ],
+        "components": 1,
+        "max_error": 9.998679161071777e-05,
+        "max_angle_deg": 0.00529319775827092,
+        "handedness_unchanged": true
+      },
+      {
+        "mesh": "P Zero • tread RR",
+        "attribute": "TANGENT",
+        "view": 7816,
+        "rows": [
+          2144,
+          5871,
+          10081
+        ],
+        "components": 3,
+        "max_error": 0.00010001659393310547,
+        "max_angle_deg": 0.0052062692737948986,
+        "handedness_unchanged": true
+      }
+    ],
+    "delivery_sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+    "rebuilt_sha256": "a5c8759dff1b0639b8e4060219b673b02d4c464fcf8488223ff3eead9adc076e"
+  },
+  "glb_comparison": "相同的两份 GLB 摘要，沿用第七次逐缓冲块差异记录。共四个轮胎切线标量，贴图、几何与索引相同。",
+  "textures": {
+    "matched": {
+      "textures/Belt.png": "54d1271de4fa514fc2b45783c37e195c1ae45e7798b36002f19213a2ec34526d",
+      "textures/BeltTag.png": "d0d8114bf6357ba0d8e61fc2e648848dcc1de598d9e03b8c8fd49beaab1676c6",
+      "textures/Belt_N.png": "1ac37f2587e63454a6dabec1e735c70135318851bee517ae976bc0d377815c4e",
+      "textures/Belt_R.png": "e1997da7340bc79d077456047608a68fc4dd3b6a60ea7707852e5a2b0736383b",
+      "textures/Carbon.png": "4a03d4b20a89769a02d1ec6c9a1198b8ae693ccea734f04f3266161f8d23a0ad",
+      "textures/Carbon_N.png": "24cbc81cda7b7eee85c87bfa78a633de67eec4ac372a8f6197a4a1de9eaa1032",
+      "textures/Carbon_R.png": "e8373c3834fb96e028e1f028796b6c394d02fc151c34be46a65da86a30ae974d",
+      "textures/Casting.png": "0768af81f58b95adccb0c9e34b616846d7438d4aab7448b40d8aa7602a155435",
+      "textures/Casting_MR.png": "4abe4bfdf6fa633e86d8981d055cbd569a6d26492c6c698361472185f9dd3c86",
+      "textures/HaloCat.png": "01ac2f53ab9930a1d3cece924b3898b5cc9ecc40e475618d3d05bf99758a6f73",
+      "textures/HaloClub.png": "4924ba3bbe20f8a53b9a658edb4b8d728525607662fce46686fa829718f98a53",
+      "textures/HaloWork.png": "71bffeaa4cc04ea1459584d99d53d4e3d875cff828475aae694f5ef27d7fb9e3",
+      "textures/LN1.png": "a9f3784eeba6240e793d78ecfb526cb011313576b336ca3b440253584631441e",
+      "textures/Lacquer_N.png": "717e5be73e115a97ebcdbf87867a9b689a765e962d28044419f74b77affd8cb7",
+      "textures/Lacquer_R.png": "ba0bf22b32784d9b6b8b77d74945f3f64652f1bb7956b1ed75483f5e8d475c0d",
+      "textures/Louvres.png": "0ba817d5fd7ca523caf8b074dc1af14a3daacfdb380958cbb424cb91837c3ab9",
+      "textures/Louvres_MR.png": "949f8bd788229ad4c94a04538007691a7b976e846ae302ceba051f4aeef6caf1",
+      "textures/Louvres_N.png": "c54a2172931ebadd1e8d8afcb10febf03eaa005b23987155640e413983b07395",
+      "textures/Microfibre.png": "6c9b310ed54be6fb35da24b5ca5c9c6cb248a3917f215328a21366d35f735ec2",
+      "textures/Microfibre_N.png": "a88ebb12380654dabb66b577d118fd48f14c852a3ff74bb51ab25463bdf6203c",
+      "textures/Microfibre_R.png": "4d342f8cbb66cde8d7c403efb4f8d46f57cbe9cfd49c7ce6c9c0616c0a62046f",
+      "textures/Papaya.png": "8d0fa4e13e18fcdfbf70771d35abb90c958089217480d9d3dc19a9ecf591c710",
+      "textures/Primaries.png": "ee58dc80e5cee75c0a55c3418aa2ac068c1c08ffb3ce21774a264a6e8b6dc5f6",
+      "textures/Primaries_MR.png": "c22585fe8fa8763778f89e97fdb4d6b03cd70d203f0d48d7239328ab34f40932",
+      "textures/Primaries_N.png": "867b8e39cc610bf5c48fb6c6dd1ade2f58a4f671b34b2220bb2734100b60b16e",
+      "textures/RotorBillet_N.png": "b198f9f13a208bcbaf6ba2d4f45053a8555fc4081d192affec97125c6beb7e6d",
+      "textures/RotorBillet_R.png": "45f0b866e9e776041ebf4bcf1419d8dfb29e9b7a0a55d10dc9ffb68305c7f981",
+      "textures/RotorFace.png": "35f9209a9b9ee826c07d9b80adc57ab0fc82ab8c2c8f16be6be956c4e7101858",
+      "textures/RotorFace_N.png": "7e256e2aefbcbf8966c6596bd1f14cf5f642ba91bca10ca0e81de7bc8c4590ff",
+      "textures/RotorFace_R.png": "9210157ff89f176a2e9dd09498d264e46f54fa9f38404b69d9526951f36ec2a9",
+      "textures/SWCheck.png": "830deb6da92737cd11b6670fecd0f56122f6896ab3570aaf746794a40fc4f836",
+      "textures/SWCloth.png": "f5590deef177579ce3ad8b237b16047f15d22363bee8e486c644ef3a5b48c33c",
+      "textures/SWCloth_N.png": "f8405b264af2a5c7b064e8db51942243f31a19b7edb4fd1ecf6936be1eef69eb",
+      "textures/SWCloth_R.png": "e0f9a4e5a0cb35b2a07af0de0b23b68d244fbed68e35fef97c24ecc236b8a482",
+      "textures/SWGrip.png": "defc16e0717910982f27382f5c416c387806bb16f78bff387fe696efbc91c381",
+      "textures/SWGrip_N.png": "74f42275525bcf655bed0b938b3f15bf05cffefb26da8f2c86ec12dbce36149f",
+      "textures/SWGrip_R.png": "f485b049e705ad492f14afade92cd9d73a2b5ff436c63a1d0ab18d1784ac5681",
+      "textures/SWKeys.png": "94054c7a8236a4c1c2a0c00b22d66bacbbf98d11e40959734d6b7dc2fcd699c1",
+      "textures/SWReturn.png": "537e5c093e2c8fb8f5bf95b9c1a886937c0b673908b310b10a20694147abc01b",
+      "textures/SWReturn_N.png": "02e88be3459dd6b3451d19ef1e043f5de36d98922f6b5df33fd80427b136916b",
+      "textures/SWReturn_R.png": "9f0f24b688dd7c32510bff70a72c8664f9a8397c603ec2c533a6728a065143b1",
+      "textures/SWRoll.png": "e0b76c2b63b7e5dd05fba1a4882ce4310176c22c0d00fbb94b7fbc8536113aa9",
+      "textures/SWScale.png": "61256ecc85f29ec547e110055de361e4ed753275c6f497b316e6a945e360d6d2",
+      "textures/SWTelemetry.png": "a82ec1276ae82340dcf2ce39b7a3b257e3b7fc6d130eebe84c1045411c08b59c",
+      "textures/Secondary.png": "d12ff336bff0251e298c38cb6a5c1a97ead1af6e5d50573adde6eb6978dd9bcc",
+      "textures/Secondary_MR.png": "176880d273f8e54eae7583685967d2a189cbf3e3c85ce36836e42b07a50b0530",
+      "textures/Secondary_N.png": "8e7a15bc7fdcb79717c39d236ecb4160e74731366bfec61302b1fc19b56825fb",
+      "textures/ShanghaiAllwyn.png": "7bcb292d5015eebd5b91d81ed610a646f9197816001aa55cd743bbbe73c9f313",
+      "textures/ShanghaiArrow.png": "c69ba266c8d2befc3c95e7e481485e6dc4005c414c42d9fc4a279858eb36a582",
+      "textures/ShanghaiCard.png": "b30b97408b980a853b9ccff3c397712ccf62fb9d2c77aab74e99e5bc2e6ee637",
+      "textures/ShanghaiNose.png": "2986ed4788ee22515d1ae3786198e0378e87145cbdef04a785a28c523ba9341e",
+      "textures/ShanghaiSide.png": "d8d0f8520c39361996cc2c57fff21a72bc1b170f497396f21182a41f7991bc05",
+      "textures/ShanghaiWing.png": "69c23b3dfe4f6567fefe3dfb3a6221c552a3ee27f735b3b9d35918e41aa6b212",
+      "textures/Sidewall.png": "8305ec22beca892942379eccde5e1e6226ab9378e2553733a454aeec1d343559",
+      "textures/Sidewall_N.png": "d515dd0faa09ee2de09cd42e0fe0ecc64c4f349f31d342b746a5f3bcd1ac4b91",
+      "textures/Sidewall_R.png": "705e49b6f7147b42a8bb41953b8adb61c64abedc7e1bbcdf42dc4a79b69dcc6d",
+      "textures/Slick.png": "8340f59ee20bfd262b3fb623f0d9b5e21d20a424385e04a9a496220603e60c00",
+      "textures/Slick_N.png": "45efb6e5b19a33a7ba34c4069e6c5349661d7b05594b4b6e1a88528546c74c63",
+      "textures/Slick_R.png": "03eb392a093222f97d99ad80fdcd84226c1c92616ce4019f2d9ea467c73e34c8",
+      "textures/Source00.png": "3a4162bb870f0a7290bbce4edac5c4133653af815d9c3bf3eaa2e6328f3d33ed",
+      "textures/Source01.png": "7e3276d5985daedef5d9c84894a3b9360f97af431500a3d4e4ee7f72ffeb4382",
+      "textures/Source02.png": "0cafac640e7c43c7eb93a129d219b7b1906ebba129389cf6992cc93cda869a5d",
+      "textures/Source03.png": "e0795896e22c3b09056d435c7b679a32252eaf35f648c9e8ef55891816bd1b27",
+      "textures/Source04.png": "056affa16ecc4c6c4a464065fed8ad8e898c203e0869ee7f0ce169568e8f693b",
+      "textures/Source05.png": "ba2bb0f541c6b5fe237f31aeab39600e02d0d53a56422c61515fe57c259217de",
+      "textures/Source06.png": "ba2bb0f541c6b5fe237f31aeab39600e02d0d53a56422c61515fe57c259217de",
+      "textures/Source07.png": "6b6ffa6a41b35fa4665caad0d5ef0920dd6f9a347b5662708ad564bbb94678b3",
+      "textures/Source08.png": "62c0ad654c115abc217ba7d79467a00bf29ae353da65ea7b552beb8ab9b5a536",
+      "textures/Source09.png": "efc617dd96f8ec99e25376dadadef7fbdaa48d8838e1e9b53e95285a3394fbf9",
+      "textures/Source10.png": "51bdd7d6a01720513754057b765e9d1034765685a255abf4a95d3025b6d26873",
+      "textures/Source11.png": "1690e6bc694244ae970a41707b18c8e08d177b1e1dad973c768ff3caa2c504fa",
+      "textures/Source12.png": "95468b075732750efac6947461c9488e0dc75ee720c3d38a2592103029ee9e94",
+      "textures/Source13.png": "eebfe5b8326d3010f5788ef5aeaa80775a03cd3991916b84bf8e918b4fc3b069",
+      "textures/Source14.png": "867385435037b98989733fea8c87d796898ba870ecb2df33f35fdfcb0cc2e0a4",
+      "textures/Source15.png": "8cebff11980c0a0a93bc0e7d9d15b15119aee6da05df1a3b8633f54dc8444603",
+      "textures/Source16.png": "b3003d883c7dc141ca2e4085295a859920f72129ec49df85091a0f9e5c6024e9",
+      "textures/Source17.png": "876e4d169408dff94d57eba7632183bea7f458b9d11cdc6b3f4946086187c1d2",
+      "textures/Source18.png": "1cfe5fe00412b13579d14bd282a337aa4f89d13d78f2aa30dcd3d4e9ecae06c0",
+      "textures/Source19.png": "595ea3297fc5a4bc7cc97ba7c8957a9a0bcbeae4a8d05af4acf769dbb2b753d2",
+      "textures/Source20.png": "fa8159627a5cfdc9308808d9aa2bee23040818c10f09b237bbc88a4735de165a",
+      "textures/Source21.png": "1c50a867c4775d878dbd1dbd5a0bdf414fc39d2227a1f739ca2c4bbb24e952c6",
+      "textures/Source22.png": "6b2d9fb099308c18224cade79d946ddfa1d0fe904aac6ebd6ad2db389d9ef890",
+      "textures/Source23.png": "e884e373f3d69e2e8f58f817b281d8e76e444f82d6e7ab14f74278e08dafbca5",
+      "textures/Source24.png": "e725bc386bc38c7cb057d4f2c31da166e67b97c0a415b168149ccbb1a271aac9",
+      "textures/Source25.png": "e725bc386bc38c7cb057d4f2c31da166e67b97c0a415b168149ccbb1a271aac9",
+      "textures/Source26.png": "e725bc386bc38c7cb057d4f2c31da166e67b97c0a415b168149ccbb1a271aac9",
+      "textures/Tailpipe.png": "82f04903c9dc425afc6e03935fe93e21367ee6f10582ab27c3b295fe6e8fbeae",
+      "textures/Tailpipe_MR.png": "05e9b5f482831569dc0ed6e11ab4147bf2d8d2adae6d519b7f5073ad30388b63",
+      "textures/Tailpipe_N.png": "03cdae54b039f0f668de568cf8351742276173bb5dc3a22a1d9caff88122a45a",
+      "textures/TyrePosition.png": "bdcabbf5b5762c969602186e3fadcf2ace965ea714dc0febb81a5edceff65f42",
+      "textures/WheelCut_N.png": "f0e8b5b7b5b44502e4914be8e159e8f6edf32023c11abb70f80e1ebb0465147a",
+      "textures/WheelCut_R.png": "822d69670fd14809bee4ad9927bac201ab6c5b4992b396f4677b210271a7738a",
+      "textures/WheelDish.png": "7e57fba470db7c2f7a48807177a131ab1f3b24b94b42af205270bbccb3edb256",
+      "textures/WheelLime.png": "31d8da9b67c572c1c5477ffdc093cf7f43dbeb7f3137de1dda2a1d2efe9c9757",
+      "textures/WheelLime_N.png": "acfae3fd994dbcf812bea30c082760256b6be285cc90dcce000770e3338fb8c4",
+      "textures/WheelLime_R.png": "e78e324c9cecabf4f9ddefa176ab17ee42a5f3b549eaf898a47f81f57f84f926",
+      "textures/WheelPolish_N.png": "a53e9419b8cc679af795c10d81ec16b13e9cb98268c96cae71b55b5f842ad67b",
+      "textures/WheelPolish_R.png": "3f300e3b40fca81f97cce38ccc4152209269ab8290e9c83e7ea481d328c4b772"
+    },
+    "different": {},
+    "missing": [],
+    "extra": []
+  },
+  "matched_media": {
+    "MCL40-Foley.wav": "dcaa482baa508814505e02f7d3ca39f67507df7d99b134d5e6d18fb9ddce5d2b",
+    "MCL40-Circuit.wav": "3f811620d0c533cff742938609a9a7a1bfcb206e448c7ab18c74c14bdfc0bd81",
+    "MCL40-Instruments.wav": "bd510e558ee060633eaeb99094882936aa8ee7830035ee2a01b3361312fb9861",
+    "run.json": "7a52ce9ec7dc6638264d4dce78dad45e27147c7e332386d84ed1c368ea6789bd",
+    "layout.json": "58f51474f09f38ff979a646d0457f76b53fe99a1b16b84eb5007afbf4608412b",
+    "Instruments.png": "4ef33805a921037b9f5d867f4fb177540e965490fa6423c3be9b657cb5dc3376"
+  },
+  "framing": {
+    "tests": 87,
+    "failed": [],
+    "view": "Studio/PowerUnit",
+    "visible_vertices": 68787,
+    "sha256": "f254a0839cab8748847fa2f5a704ab9bae79be7ac3e3f6670743c4cc1593dc2f"
+  },
+  "equal_reports": {
+    "delivery-socket-projection": {
+      "manifest": "checks/cinema/delivery-socket-projection.json",
+      "delivered": "35289faa808a3b90453576982a2947f951fd8c4095fbaa04c87be82ba4e7a23a",
+      "rebuilt": "7f3d1afaafe60b4f0a89429c39076c511c904c79570b7a53a2ad0d6791edfe40",
+      "identical_readings": true,
+      "omitted_key": "source"
+    },
+    "delivery-wing-paths": {
+      "manifest": "checks/cinema/delivery-wing-paths.json",
+      "delivered": "35289faa808a3b90453576982a2947f951fd8c4095fbaa04c87be82ba4e7a23a",
+      "rebuilt": "7f3d1afaafe60b4f0a89429c39076c511c904c79570b7a53a2ad0d6791edfe40",
+      "identical_readings": true,
+      "omitted_key": "source"
+    },
+    "delivery-wing-study": {
+      "manifest": "checks/cinema/delivery-wing-study.json",
+      "delivered": "35289faa808a3b90453576982a2947f951fd8c4095fbaa04c87be82ba4e7a23a",
+      "rebuilt": "7f3d1afaafe60b4f0a89429c39076c511c904c79570b7a53a2ad0d6791edfe40",
+      "identical_readings": true,
+      "omitted_key": "file_sha256"
+    },
+    "display-native": {
+      "manifest": "checks/cinema/display-native.json",
+      "delivered": "5622e0812148fe845ac816cf49aac8db7ebe8c99f805198d6fb437fabea62362",
+      "rebuilt": "b4919fb21d28fa1f487437bdec0e2e7f7eca0b625288387d3a56776c543162ec",
+      "identical_readings": true,
+      "omitted_key": "file_sha256"
+    },
+    "ink-glb": {
+      "manifest": "checks/cinema/ink-glb.json",
+      "delivered": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+      "rebuilt": "a5c8759dff1b0639b8e4060219b673b02d4c464fcf8488223ff3eead9adc076e",
+      "identical_readings": true,
+      "omitted_key": "sha256"
+    },
+    "section-native": {
+      "manifest": "checks/cinema/section-native.json",
+      "delivered": "bb401830447946d90f24d92985c44dd6b93a24c99169cce6a3cf6228bbaccfa1",
+      "rebuilt": "ffc0603aa2cf6c451dc13c327ccb205bef08d246dbae87cc4ffbd470983ff384",
+      "identical_readings": true,
+      "omitted_key": "source"
+    }
+  },
+  "rebuilt_roundtrip": {
+    "native": {
+      "images": 78,
+      "unpacked": [],
+      "invalid": []
+    },
+    "native_drivers": {
+      "total": 73,
+      "invalid": []
+    },
+    "loaded": {
+      "images": 78,
+      "unpacked": [],
+      "invalid": []
+    },
+    "objects": 2688,
+    "meshes": 2577,
+    "triangles": 1493536,
+    "groups": 110,
+    "gltf_bounds_m": [
+      [
+        -0.9603747725486755,
+        0.0,
+        -2.9641530513763428
+      ],
+      [
+        0.9603747725486755,
+        1.1456079483032227,
+        2.345863103866577
+      ]
+    ],
+    "missing": [],
+    "extra": [],
+    "hierarchy_or_topology_changed": {},
+    "materials_changed": {},
+    "max_surface_distance_um": 0.5990192448734888,
+    "worst_surface": "Suspension • Lower wishbone rear FR",
+    "matrix_error": 2.980232238769531e-07,
+    "motion": [
+      {
+        "setting": {
+          "Steer": 0,
+          "Roll": 0,
+          "Aero": 0,
+          "Service": 0,
+          "Upshift": 0,
+          "Downshift": 0,
+          "Clutch": 0,
+          "Throttle": 0,
+          "Brake": 0
+        },
+        "peak": 1.9371509552001953e-07,
+        "worst": "FrontRamL",
+        "over_limit": {}
+      },
+      {
+        "setting": {
+          "Steer": -18,
+          "Roll": 97,
+          "Aero": 1,
+          "Service": 0,
+          "Upshift": 1,
+          "Downshift": 1,
+          "Clutch": 1,
+          "Throttle": 1,
+          "Brake": 1
+        },
+        "peak": 2.980232238769531e-07,
+        "worst": "TieFL",
+        "over_limit": {}
+      },
+      {
+        "setting": {
+          "Steer": 18,
+          "Roll": 232,
+          "Aero": 0.375,
+          "Service": 0,
+          "Upshift": 0.25,
+          "Downshift": 0.25,
+          "Clutch": 0.25,
+          "Throttle": 0.25,
+          "Brake": 0.25
+        },
+        "peak": 3.5762786865234375e-07,
+        "worst": "RearRod",
+        "over_limit": {}
+      },
+      {
+        "setting": {
+          "Steer": 0,
+          "Roll": 360,
+          "Aero": 1,
+          "Service": 1,
+          "Upshift": 1,
+          "Downshift": 1,
+          "Clutch": 1,
+          "Throttle": 1,
+          "Brake": 1
+        },
+        "peak": 1.7881393432617188e-07,
+        "worst": "FrontRodL",
+        "over_limit": {}
+      },
+      {
+        "setting": {
+          "Steer": 0,
+          "Roll": 0,
+          "Aero": 0,
+          "Service": 0,
+          "Upshift": 0,
+          "Downshift": 0,
+          "Clutch": 0,
+          "Throttle": 0,
+          "Brake": 0
+        },
+        "peak": 1.9371509552001953e-07,
+        "worst": "FrontRamL",
+        "over_limit": {}
+      }
+    ],
+    "deviations_um": {}
+  },
+  "controls_smoke": {
+    "controls-after-face.png": {
+      "size": [
+        640,
+        429
+      ],
+      "sha256": "5479efc82dab5abb8b30eac3c251ec1bf1a1755ef6bb8e9f5ad978d37bbd23b4"
+    },
+    "controls-after-rear.png": {
+      "size": [
+        640,
+        429
+      ],
+      "sha256": "39032bf883bda1fd1e3aeb4474f6dc5ed34bef7fcf349b7528cdf8a7f0e8fb99"
+    },
+    "controls-before-face.png": {
+      "size": [
+        640,
+        429
+      ],
+      "sha256": "a5eee553198e30c8e395271d5b0d8267c1b9bca1cf1fe0a9d898e4eb0c4e3579"
+    },
+    "controls-before-rear.png": {
+      "size": [
+        640,
+        429
+      ],
+      "sha256": "95a3acffe19c57738feed5268c46b236fa4688f6196109b9f3e8c4b245a92d27"
+    }
+  },
+  "display": {
+    "same_timeline": true,
+    "reads": 192,
+    "manual": 7,
+    "layout_sha256": "58f51474f09f38ff979a646d0457f76b53fe99a1b16b84eb5007afbf4608412b"
+  },
+  "wings": {
+    "frames": 2000,
+    "identical": true,
+    "hinge_reads": 6000,
+    "poses": 8,
+    "delivered_sha256": "35289faa808a3b90453576982a2947f951fd8c4095fbaa04c87be82ba4e7a23a",
+    "reconstructed_sha256": "7f3d1afaafe60b4f0a89429c39076c511c904c79570b7a53a2ad0d6791edfe40",
+    "identical_pin_paths": true,
+    "pin_samples": 764,
+    "identical_sockets": true,
+    "socket_positions": 196
+  },
+  "section": {
+    "identical": true,
+    "frames": 360,
+    "readouts": 360,
+    "table": "0fa3deff0f66b309a8703a9eb3f8dbe580180d8cd24a65e176e67d4179d7d6b0",
+    "delivered_sha256": "bb401830447946d90f24d92985c44dd6b93a24c99169cce6a3cf6228bbaccfa1",
+    "reconstructed_sha256": "ffc0603aa2cf6c451dc13c327ccb205bef08d246dbae87cc4ffbd470983ff384",
+    "brake_sha256": "af71047cf65d30a2673b87b3c56e4b00702fded33f7924d72f34901d94f49a6e",
+    "reconstructed_brake_sha256": "a739ee77d607fa34dce4cb765060827d5ad61a0db49a37e2ad752cad4624e83c",
+    "bvh": 28080,
+    "composition": 4
+  },
+  "finished_utc": "2026-12-29T16:41:26+00:00",
+  "passed": true
+}

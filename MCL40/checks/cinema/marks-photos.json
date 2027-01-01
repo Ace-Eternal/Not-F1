@@ -1,0 +1,60 @@
+{
+ "by": "Codex",
+ "utc": "2026-12-27T21:18:36+00:00",
+ "file_sha256": "dce09f89660289199565985b81a6104894eff741151197df6a5a2ef51112e9e1",
+ "master": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361",
+ "csv_sha256": "f60cc32707d400a1f6d921f588964f2159f3568e7fd7ec6b0ca0c3dd26558cf2",
+ "images": [
+  {
+   "path": "renders/ink/Club.png",
+   "bytes": 43462396,
+   "sha256": "a1ef676545593bcd06863a2c4f0c3ada629831c4866b0cecec891bdf6e29b814",
+   "frame": 25,
+   "tag": "Club",
+   "ink": 15.9509,
+   "backing": 166.79319999999998,
+   "gap": 150.8423,
+   "bound": 110.04095000000002,
+   "inside": 5436,
+   "border": 5767
+  },
+  {
+   "path": "renders/ink/Halo.png",
+   "bytes": 42711960,
+   "sha256": "585cd13ff56d8aeabcc1e9c061b0bc274471951a486ea3bb7ce50defcd460648",
+   "frame": 155,
+   "tag": "Halo",
+   "ink": 251.14440000000002,
+   "backing": 44.7954,
+   "gap": 206.34900000000002,
+   "bound": 201.4212,
+   "inside": 5265,
+   "border": 3716
+  }
+ ],
+ "summary": {
+  "Club": {
+   "min_gap": 150.8423,
+   "gap_at": 25,
+   "min_bound": 110.04095000000002,
+   "bound_at": 25,
+   "frames": 1,
+   "pixels": 11203
+  },
+  "Halo": {
+   "min_gap": 206.34900000000002,
+   "gap_at": 155,
+   "min_bound": 201.4212,
+   "bound_at": 155,
+   "frames": 1,
+   "pixels": 8981
+  }
+ },
+ "depth": 16,
+ "spp": 160,
+ "size": [
+  5184,
+  2160
+ ],
+ "passed": true
+}

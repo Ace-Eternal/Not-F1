@@ -1,0 +1,53 @@
+{
+  "Endplate • inside ARROW L": {
+    "parent": "Chassis",
+    "triangles": 50,
+    "source": "3.1",
+    "match_error_um": 0.02113342290055442,
+    "min_normal_gap_mm": 0.1249777667767848,
+    "full_travel_mm": 0.0,
+    "states": 21,
+    "movement_error_um": 0.0,
+    "edge_length_error_um": 0.0,
+    "ink": {
+      "texture": "ShanghaiArrow.png",
+      "pixels": 48132,
+      "uncovered": 0,
+      "shared_edge_or_overlap": 0
+    }
+  },
+  "Endplate • inside ARROW R": {
+    "parent": "Chassis",
+    "triangles": 50,
+    "source": "3.1",
+    "match_error_um": 0.02113342290055442,
+    "min_normal_gap_mm": 0.1249777667767848,
+    "full_travel_mm": 0.0,
+    "states": 21,
+    "movement_error_um": 0.0,
+    "edge_length_error_um": 0.0,
+    "ink": {
+      "texture": "ShanghaiArrow.png",
+      "pixels": 48132,
+      "uncovered": 0,
+      "shared_edge_or_overlap": 0
+    }
+  },
+  "Active rear • DELL Shanghai": {
+    "parent": "RearFlap",
+    "triangles": 126,
+    "source": "1.12",
+    "match_error_um": 0.06838966502507918,
+    "min_normal_gap_mm": 0.14871869219302775,
+    "full_travel_mm": 74.66881140369497,
+    "states": 21,
+    "movement_error_um": 0.22198432740377566,
+    "edge_length_error_um": 0.0009571039932820824,
+    "ink": {
+      "texture": "ShanghaiWing.png",
+      "pixels": 74194,
+      "uncovered": 0,
+      "shared_edge_or_overlap": 0
+    }
+  }
+}

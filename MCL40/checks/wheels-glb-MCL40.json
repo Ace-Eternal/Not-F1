@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-27",
+  "author": "Codex",
+  "file": "MCL40.glb",
+  "links": {
+    "LowerFL": {
+      "rest_m": 0.6472458892235332,
+      "endpoint_error_m": 1.8825482831585865e-08,
+      "neutral_matrix_error": 1.9546967955363925e-07,
+      "modelled_scale": [
+        0.9999999807103604,
+        1.0063614718876555
+      ]
+    },
+    "LowerFR": {
+      "rest_m": 0.6473612766174408,
+      "endpoint_error_m": 9.328222044977085e-08,
+      "neutral_matrix_error": 3.4178520455507844e-07,
+      "modelled_scale": [
+        0.9999999876944684,
+        1.0063985671996487
+      ]
+    },
+    "TieFL": {
+      "rest_m": 0.47800936241347525,
+      "endpoint_error_m": 8.13469792710406e-08,
+      "neutral_matrix_error": 1.299281344735448e-07,
+      "modelled_scale": [
+        0.9965987244568976,
+        1.0188486494116615
+      ]
+    },
+    "TieFR": {
+      "rest_m": 0.47898438663743975,
+      "endpoint_error_m": 3.377490502957154e-08,
+      "neutral_matrix_error": 8.236155635277242e-08,
+      "modelled_scale": [
+        0.9967153943788711,
+        1.0184860389518273
+      ]
+    }
+  },
+  "tyres": {
+    "FL": {
+      "ground_m": -6.013500086776702e-09,
+      "vertices": 29652,
+      "axis": [
+        0.9975198699665773,
+        -0.07038543188659796,
+        0.0
+      ]
+    },
+    "FR": {
+      "ground_m": -6.013500086776702e-09,
+      "vertices": 29652,
+      "axis": [
+        0.9975198699665773,
+        0.07038543188659796,
+        0.0
+      ]
+    },
+    "RL": {
+      "ground_m": 0.0,
+      "vertices": 31098,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "RR": {
+      "ground_m": 0.0,
+      "vertices": 31098,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "brakes": {
+    "FL": {
+      "shield_nodes": 58,
+      "cells": 860,
+      "mouths": 2
+    },
+    "FR": {
+      "shield_nodes": 58,
+      "cells": 860,
+      "mouths": 2
+    },
+    "RL": {
+      "shield_nodes": 17,
+      "cells": 770,
+      "windows": 8,
+      "pins": 97
+    },
+    "RR": {
+      "shield_nodes": 17,
+      "cells": 770,
+      "windows": 8,
+      "pins": 97
+    }
+  }
+}

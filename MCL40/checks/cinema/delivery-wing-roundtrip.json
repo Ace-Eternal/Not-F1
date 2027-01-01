@@ -1,0 +1,122 @@
+{
+  "native": {
+    "images": 78,
+    "unpacked": [],
+    "invalid": []
+  },
+  "native_drivers": {
+    "total": 73,
+    "invalid": []
+  },
+  "loaded": {
+    "images": 78,
+    "unpacked": [],
+    "invalid": []
+  },
+  "objects": 2688,
+  "meshes": 2577,
+  "triangles": 1493536,
+  "groups": 110,
+  "gltf_bounds_m": [
+    [
+      -0.9603747725486755,
+      0.0,
+      -2.9641530513763428
+    ],
+    [
+      0.9603747725486755,
+      1.1456079483032227,
+      2.345863103866577
+    ]
+  ],
+  "missing": [],
+  "extra": [],
+  "hierarchy_or_topology_changed": {},
+  "materials_changed": {},
+  "max_surface_distance_um": 0.5990192448734888,
+  "worst_surface": "Suspension • Lower wishbone rear FR",
+  "matrix_error": 2.980232238769531e-07,
+  "motion": [
+    {
+      "setting": {
+        "Steer": 0,
+        "Roll": 0,
+        "Aero": 0,
+        "Service": 0,
+        "Upshift": 0,
+        "Downshift": 0,
+        "Clutch": 0,
+        "Throttle": 0,
+        "Brake": 0
+      },
+      "peak": 1.9371509552001953e-07,
+      "worst": "FrontRamL",
+      "over_limit": {}
+    },
+    {
+      "setting": {
+        "Steer": -18,
+        "Roll": 97,
+        "Aero": 1,
+        "Service": 0,
+        "Upshift": 1,
+        "Downshift": 1,
+        "Clutch": 1,
+        "Throttle": 1,
+        "Brake": 1
+      },
+      "peak": 2.980232238769531e-07,
+      "worst": "TieFL",
+      "over_limit": {}
+    },
+    {
+      "setting": {
+        "Steer": 18,
+        "Roll": 232,
+        "Aero": 0.375,
+        "Service": 0,
+        "Upshift": 0.25,
+        "Downshift": 0.25,
+        "Clutch": 0.25,
+        "Throttle": 0.25,
+        "Brake": 0.25
+      },
+      "peak": 3.5762786865234375e-07,
+      "worst": "RearRod",
+      "over_limit": {}
+    },
+    {
+      "setting": {
+        "Steer": 0,
+        "Roll": 360,
+        "Aero": 1,
+        "Service": 1,
+        "Upshift": 1,
+        "Downshift": 1,
+        "Clutch": 1,
+        "Throttle": 1,
+        "Brake": 1
+      },
+      "peak": 1.7881393432617188e-07,
+      "worst": "FrontRodL",
+      "over_limit": {}
+    },
+    {
+      "setting": {
+        "Steer": 0,
+        "Roll": 0,
+        "Aero": 0,
+        "Service": 0,
+        "Upshift": 0,
+        "Downshift": 0,
+        "Clutch": 0,
+        "Throttle": 0,
+        "Brake": 0
+      },
+      "peak": 1.9371509552001953e-07,
+      "worst": "FrontRamL",
+      "over_limit": {}
+    }
+  ],
+  "deviations_um": {}
+}

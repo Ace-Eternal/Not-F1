@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-27",
+  "author": "Codex",
+  "input": "MCL40-Brake.blend",
+  "images": [
+    [
+      "Carbon.png",
+      31862,
+      "//textures\\Carbon.png"
+    ],
+    [
+      "Carbon_N.png",
+      53202,
+      "//textures\\Carbon_N.png"
+    ],
+    [
+      "Carbon_R.png",
+      25700,
+      "//textures\\Carbon_R.png"
+    ],
+    [
+      "RotorBillet_N.png",
+      451768,
+      "//textures\\RotorBillet_N.png"
+    ],
+    [
+      "RotorBillet_R.png",
+      61826,
+      "//textures\\RotorBillet_R.png"
+    ],
+    [
+      "RotorFace.png",
+      1212794,
+      "//textures\\RotorFace.png"
+    ],
+    [
+      "RotorFace_N.png",
+      1754824,
+      "//textures\\RotorFace_N.png"
+    ],
+    [
+      "RotorFace_R.png",
+      156062,
+      "//textures\\RotorFace_R.png"
+    ],
+    [
+      "WheelCut_N.png",
+      200630,
+      "//textures\\WheelCut_N.png"
+    ],
+    [
+      "WheelCut_R.png",
+      26719,
+      "//textures\\WheelCut_R.png"
+    ]
+  ],
+  "paths": [
+    "//textures\\Carbon.png",
+    "//textures\\Carbon_N.png",
+    "//textures\\Carbon_R.png",
+    "//textures\\RotorBillet_N.png",
+    "//textures\\RotorBillet_R.png",
+    "//textures\\RotorFace.png",
+    "//textures\\RotorFace_N.png",
+    "//textures\\RotorFace_R.png",
+    "//textures\\WheelCut_N.png",
+    "//textures\\WheelCut_R.png"
+  ],
+  "assembly": {
+    "drivers": [
+      [
+        "SpinFL",
+        "rotation_euler",
+        "-v*pi/180"
+      ]
+    ],
+    "angles": [
+      -117.0,
+      0.0,
+      34.0,
+      177.0,
+      360.0
+    ],
+    "shield_parts": 58,
+    "stationary_parts": 52,
+    "cameras": [
+      "Brake",
+      "Shield",
+      "Rotor"
+    ],
+    "objects": 214,
+    "mesh_data": 191,
+    "lens": [
+      66.0,
+      36.0,
+      0.31894049048423767,
+      24.0,
+      1.72
+    ]
+  },
+  "bores": {
+    "holes": 860,
+    "sides": 48,
+    "rings": 10,
+    "rays": 11180,
+    "blocked": 0,
+    "min_inscribed_diameter_mm": 2.755997913216519,
+    "max_shift_mm": 4.431557298173812e-05,
+    "ring_radii_mm": [
+      1.481,
+      1.442732,
+      1.410289,
+      1.388612,
+      1.381,
+      1.381,
+      1.386328,
+      1.401503,
+      1.424212,
+      1.451
+    ]
+  },
+  "closed": {
+    "welded_vertices": 534920,
+    "faces": 536640,
+    "directed_repeats": 0,
+    "orientation_mismatch": 0,
+    "euler": -1720,
+    "genus": 861,
+    "min_area_mm2": 0.0024602599904483473,
+    "signed_volume_mm3": 1681387.409799029,
+    "folded": 0
+  },
+  "pass": true,
+  "file_sha256": "af71047cf65d30a2673b87b3c56e4b00702fded33f7924d72f34901d94f49a6e"
+}

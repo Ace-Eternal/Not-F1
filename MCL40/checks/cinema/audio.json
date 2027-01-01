@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "method": "FFmpeg loudnorm, EBU R128, input",
+  "measurements": {
+    "MCL40-Foley.wav": {
+      "i": -18.32,
+      "tp": -1.79,
+      "lra": 14.1,
+      "thresh": -29.46
+    },
+    "MCL40.mp4": {
+      "i": -18.36,
+      "tp": -1.78,
+      "lra": 14.1,
+      "thresh": -29.5
+    }
+  }
+}

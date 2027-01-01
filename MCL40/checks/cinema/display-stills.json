@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-27T12:45:18+00:00",
+  "by": "Codex",
+  "source": "5622e0812148fe845ac816cf49aac8db7ebe8c99f805198d6fb437fabea62362",
+  "images": {
+    "D0001": {
+      "path": "renders/instruments/D0001.png",
+      "bytes": 8095021,
+      "sha256": "f5cd1384475d4397332e2bd3a61f65355c198fe21a894b77e3e36730ff656891",
+      "size": [
+        3840,
+        2160
+      ],
+      "settings": "Cycles CPU 64",
+      "values": {
+        "Frame": "D0001",
+        "Blender_frame": "1",
+        "Time_s": "0.000000",
+        "WAV_start_sample": "0",
+        "Mode": "PUSH",
+        "Gear": "4",
+        "Speed_kmh": "170",
+        "RPM": "10540",
+        "Power_kW": "97",
+        "Charge_pct": "79",
+        "Aero_mode": "COR",
+        "Aero": "0.0000",
+        "Rev_LEDs": "7",
+        "Steer_input_deg": "-1.420000",
+        "Wheel_Y_deg": "-12.947531",
+        "Paddle_L_Z_deg": "0.000000",
+        "Paddle_R_Z_deg": "0.000000"
+      }
+    },
+    "D0057": {
+      "path": "renders/instruments/D0057.png",
+      "bytes": 8218522,
+      "sha256": "3544c47204d6add4a2c91dad9e72d241764dfa0a953f784cb708e40934a6205c",
+      "size": [
+        3840,
+        2160
+      ],
+      "settings": "Cycles CPU 64",
+      "values": {
+        "Frame": "D0057",
+        "Blender_frame": "57",
+        "Time_s": "2.333333",
+        "WAV_start_sample": "112000",
+        "Mode": "PUSH",
+        "Gear": "5",
+        "Speed_kmh": "229",
+        "RPM": "12337",
+        "Power_kW": "214",
+        "Charge_pct": "63",
+        "Aero_mode": "STR",
+        "Aero": "1.0000",
+        "Rev_LEDs": "15",
+        "Steer_input_deg": "-0.032840",
+        "Wheel_Y_deg": "-0.302056",
+        "Paddle_L_Z_deg": "0.000000",
+        "Paddle_R_Z_deg": "-1.810547"
+      }
+    },
+    "D0120": {
+      "path": "renders/instruments/D0120.png",
+      "bytes": 8223596,
+      "sha256": "f0154f6e5829a8f532c338be652c7db951d9e3f90b66e806c99d767a69c649a3",
+      "size": [
+        3840,
+        2160
+      ],
+      "settings": "Cycles CPU 64",
+      "values": {
+        "Frame": "D0120",
+        "Blender_frame": "120",
+        "Time_s": "4.958333",
+        "WAV_start_sample": "238000",
+        "Mode": "LIFT",
+        "Gear": "7",
+        "Speed_kmh": "278",
+        "RPM": "11507",
+        "Power_kW": "0",
+        "Charge_pct": "47",
+        "Aero_mode": "COR",
+        "Aero": "0.1040",
+        "Rev_LEDs": "12",
+        "Steer_input_deg": "0.066167",
+        "Wheel_Y_deg": "0.608596",
+        "Paddle_L_Z_deg": "0.000000",
+        "Paddle_R_Z_deg": "0.000000"
+      }
+    },
+    "D0143": {
+      "path": "renders/instruments/D0143.png",
+      "bytes": 8200440,
+      "sha256": "b2b2ce05fd8326fe558f333e67f06a11ed01304e32631a20efe77ceff3ea4376",
+      "size": [
+        3840,
+        2160
+      ],
+      "settings": "Cycles CPU 64",
+      "values": {
+        "Frame": "D0143",
+        "Blender_frame": "143",
+        "Time_s": "5.916667",
+        "WAV_start_sample": "284000",
+        "Mode": "REGEN",
+        "Gear": "6",
+        "Speed_kmh": "226",
+        "RPM": "10627",
+        "Power_kW": "-330",
+        "Charge_pct": "51",
+        "Aero_mode": "COR",
+        "Aero": "0.0000",
+        "Rev_LEDs": "7",
+        "Steer_input_deg": "0.008000",
+        "Wheel_Y_deg": "0.073584",
+        "Paddle_L_Z_deg": "0.000000",
+        "Paddle_R_Z_deg": "0.000000"
+      }
+    },
+    "D0192": {
+      "path": "renders/instruments/D0192.png",
+      "bytes": 8109006,
+      "sha256": "3b5050d6e3ab23401c7537282067a44a75a3f8cb335dd1e4f67f64b2da343d95",
+      "size": [
+        3840,
+        2160
+      ],
+      "settings": "Cycles CPU 64",
+      "values": {
+        "Frame": "D0192",
+        "Blender_frame": "192",
+        "Time_s": "7.958333",
+        "WAV_start_sample": "382000",
+        "Mode": "PUSH",
+        "Gear": "3",
+        "Speed_kmh": "147",
+        "RPM": "10834",
+        "Power_kW": "110",
+        "Charge_pct": "59",
+        "Aero_mode": "COR",
+        "Aero": "0.0000",
+        "Rev_LEDs": "8",
+        "Steer_input_deg": "1.460000",
+        "Wheel_Y_deg": "13.305686",
+        "Paddle_L_Z_deg": "0.000000",
+        "Paddle_R_Z_deg": "0.000000"
+      }
+    }
+  },
+  "passed": true
+}

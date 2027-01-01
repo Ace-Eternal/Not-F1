@@ -1,0 +1,880 @@
+{
+  "author": "Codex",
+  "date": "2026-12-26",
+  "blender": "5.3.1",
+  "scope": "Lac2 盘、盘帽、轴头、卡钳、制动导流件。各轮角只统计 Spin 与 Camber 下直接归属的网格和求值后的三角片。",
+  "baseline": "work/Lac2.blend",
+  "before_render": "work/draft/Lac2Brake.png",
+  "method": "work/gear-detail/proof.py",
+  "references": [
+    "https://www.mclaren.com/racing/formula-1/2026/what-is-the-technical-specification-of-our-2026-formula-1/",
+    "https://www.planetf1.com/features/japanese-gp-upgrades-ferrari-mercedes-red-bull-mclaren",
+    "https://www.as-web.jp/f1/1302505/attachment/kwn03624",
+    "https://apracing.com/news-media/british-engineering-in-the-fast-lane-ap-racing-supplies-8-out-of-10-f1-teams-at-silverstone",
+    "https://apracing.com/news-media/ap-racing-in-f1-2026",
+    "https://www.brembo.com/en/motorsport/formula1/carbon-fibers",
+    "https://www.brembo.com/en/motorsport/formula1"
+  ],
+  "evidence": "McLaren 公布 AP Racing 卡钳和碳碳通风盘及刹车片。MCL40 现场可见外轮廓、轴端及止动片。片厚、活塞数、局部切削槽与纹理是按同类样件做的视觉近似。",
+  "fixture": "保持整车、轮胎、锁母、轮轴位置、外倾和驱动器。仅在单个临时 Blender 进程内按正式源码重新生成四角制动并测试。",
+  "sha256": {
+    "work/Lac2.blend": "98c44aff39508ec967f4028cfb0397ce0103aecee0ba6c2f53eb982737d9d2d3",
+    "work/draft/Lac2Brake.png": "bccbde40c27f812f47cd1cb36a25e3633699feda0ea08866b5cf8587c2c29309",
+    "source/wheels.py": "74fd59528f4c6e2cae4486ca6e01e604426854df9d1d9747bccc32221c561bea",
+    "source/wheel_assembly.py": "ad11b34965876b87527d09787b90c01fba3dd37159f05a23e532f91e144c4eba",
+    "source/brakes.py": "39d61ffd1e9adb61f7808a6a2579dc5de7950b6c802b748642b9de4a2933cdf0",
+    "source/wheel_surface.py": "d9f0f2fd8d292b2dd036b00ae64f9fd64738b68626d05ab376b0b6f3d2642dd1",
+    "textures/WheelCut_N.png": "f0e8b5b7b5b44502e4914be8e159e8f6edf32023c11abb70f80e1ebb0465147a",
+    "textures/WheelCut_R.png": "822d69670fd14809bee4ad9927bac201ab6c5b4992b396f4677b210271a7738a",
+    "textures/RotorFace.png": "35f9209a9b9ee826c07d9b80adc57ab0fc82ab8c2c8f16be6be956c4e7101858",
+    "textures/RotorFace_N.png": "7e256e2aefbcbf8966c6596bd1f14cf5f642ba91bca10ca0e81de7bc8c4590ff",
+    "textures/RotorFace_R.png": "9210157ff89f176a2e9dd09498d264e46f54fa9f38404b69d9526951f36ec2a9",
+    "textures/RotorBillet_N.png": "b198f9f13a208bcbaf6ba2d4f45053a8555fc4081d192affec97125c6beb7e6d",
+    "textures/RotorBillet_R.png": "45f0b866e9e776041ebf4bcf1419d8dfb29e9b7a0a55d10dc9ffb68305c7f981"
+  },
+  "geometry": {
+    "stock": {
+      "LOD": 2,
+      "triangles": 205984,
+      "objects": 1072,
+      "tip_seam_max_deg": 4.09103700672301,
+      "axes_change_m": 0.0,
+      "static_intersections": {
+        "FL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "FR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        }
+      },
+      "degenerate_faces": [],
+      "stationary_joints_unchanged": true,
+      "connections": 0
+    },
+    "lod0": {
+      "LOD": 0,
+      "triangles": 139280,
+      "objects": 708,
+      "tip_seam_max_deg": 0.004411717840101746,
+      "axes_change_m": 0.0,
+      "static_intersections": {
+        "FL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "FR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        }
+      },
+      "degenerate_faces": [],
+      "stationary_joints_unchanged": false,
+      "connections": 240
+    },
+    "lod1": {
+      "LOD": 1,
+      "triangles": 183216,
+      "objects": 716,
+      "tip_seam_max_deg": 0.004181360421206755,
+      "axes_change_m": 0.0,
+      "static_intersections": {
+        "FL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "FR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        }
+      },
+      "degenerate_faces": [],
+      "stationary_joints_unchanged": false,
+      "connections": 240
+    },
+    "validated": {
+      "LOD": 2,
+      "triangles": 258528,
+      "objects": 724,
+      "tip_seam_max_deg": 0.00369438383299282,
+      "axes_change_m": 0.0,
+      "static_intersections": {
+        "FL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "FR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        }
+      },
+      "degenerate_faces": [],
+      "stationary_joints_unchanged": true,
+      "connections": 240
+    },
+    "final": {
+      "LOD": 2,
+      "triangles": 258528,
+      "objects": 724,
+      "tip_seam_max_deg": 0.00369438383299282,
+      "axes_change_m": 0.0,
+      "static_intersections": {
+        "FL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "FR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RL": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        },
+        "RR": {
+          "drive_caliper": 0,
+          "drive_rim": 0,
+          "rim_caliper": 0
+        }
+      },
+      "degenerate_faces": [],
+      "stationary_joints_unchanged": true,
+      "connections": 240
+    }
+  },
+  "delta": {
+    "objects": -348,
+    "triangles": 52544
+  },
+  "corner_measures": {
+    "FL": {
+      "tip_radius_mm": 28.820072174072266,
+      "tip_end_mm": 168.6599884033203,
+      "tip_seam_max_deg": 0.0036934739363081058,
+      "axes": [
+        [
+          -0.7752137184143066,
+          1.6656407117843628,
+          0.3551938831806183
+        ],
+        [
+          -0.7752137184143066,
+          1.6656407117843628,
+          0.3551938831806183
+        ],
+        [
+          -0.7752137184143066,
+          1.6656407117843628,
+          0.3551938831806183
+        ]
+      ],
+      "measures": {
+        "connections": {
+          "Axle • sprung dog / Axle • conical silver tip": [
+            2,
+            2
+          ],
+          "Axle • countersunk screw / Axle • conical silver tip": [
+            4,
+            4
+          ],
+          "Bobbin • recessed bushing / Bell • floating lug": [
+            12,
+            12
+          ],
+          "Hub • drive stud / Hub • base": [
+            6,
+            6
+          ],
+          "Caliper • Insulator / Caliper • friction pad": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Insulator": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Bore seat": [
+            6,
+            6
+          ],
+          "Caliper • Bore seat / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • bridge / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • mounting ear / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed boss / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed port / Caliper • bleed boss": [
+            2,
+            2
+          ]
+        },
+        "disc_diameter_mm": 334.0002,
+        "face_thickness_mm": 32.00001,
+        "wear_per_side_mm": 0.10002,
+        "band_mm": [
+          111.0,
+          163.0
+        ],
+        "pad_gap_mm": 0.50998
+      }
+    },
+    "FR": {
+      "tip_radius_mm": 28.820072174072266,
+      "tip_end_mm": 168.6599884033203,
+      "tip_seam_max_deg": 0.00369438383299282,
+      "axes": [
+        [
+          0.7752137184143066,
+          1.6656407117843628,
+          0.3551938831806183
+        ],
+        [
+          0.7752137184143066,
+          1.6656407117843628,
+          0.3551938831806183
+        ],
+        [
+          0.7752137184143066,
+          1.6656407117843628,
+          0.3551938831806183
+        ]
+      ],
+      "measures": {
+        "connections": {
+          "Axle • sprung dog / Axle • conical silver tip": [
+            2,
+            2
+          ],
+          "Axle • countersunk screw / Axle • conical silver tip": [
+            4,
+            4
+          ],
+          "Bobbin • recessed bushing / Bell • floating lug": [
+            12,
+            12
+          ],
+          "Hub • drive stud / Hub • base": [
+            6,
+            6
+          ],
+          "Caliper • Insulator / Caliper • friction pad": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Insulator": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Bore seat": [
+            6,
+            6
+          ],
+          "Caliper • Bore seat / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • bridge / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • mounting ear / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed boss / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed port / Caliper • bleed boss": [
+            2,
+            2
+          ]
+        },
+        "disc_diameter_mm": 334.0002,
+        "face_thickness_mm": 32.00001,
+        "wear_per_side_mm": 0.10002,
+        "band_mm": [
+          111.0,
+          163.0
+        ],
+        "pad_gap_mm": 0.50998
+      }
+    },
+    "RL": {
+      "tip_radius_mm": 28.82006072998047,
+      "tip_end_mm": 166.37998962402344,
+      "tip_seam_max_deg": 0.003615290265982152,
+      "axes": [
+        [
+          -0.736111581325531,
+          -1.5924526453018188,
+          0.35423949360847473
+        ],
+        [
+          -0.736111581325531,
+          -1.5924526453018188,
+          0.35423949360847473
+        ],
+        [
+          -0.736111581325531,
+          -1.5924526453018188,
+          0.35423949360847473
+        ]
+      ],
+      "measures": {
+        "connections": {
+          "Axle • sprung dog / Axle • conical silver tip": [
+            2,
+            2
+          ],
+          "Axle • countersunk screw / Axle • conical silver tip": [
+            4,
+            4
+          ],
+          "Bobbin • recessed bushing / Bell • floating lug": [
+            12,
+            12
+          ],
+          "Hub • drive stud / Hub • base": [
+            6,
+            6
+          ],
+          "Caliper • Insulator / Caliper • friction pad": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Insulator": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Bore seat": [
+            6,
+            6
+          ],
+          "Caliper • Bore seat / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • bridge / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • mounting ear / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed boss / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed port / Caliper • bleed boss": [
+            2,
+            2
+          ]
+        },
+        "disc_diameter_mm": 276.0001,
+        "face_thickness_mm": 32.00001,
+        "wear_per_side_mm": 0.09999,
+        "band_mm": [
+          91.0,
+          134.0
+        ],
+        "pad_gap_mm": 0.50995
+      }
+    },
+    "RR": {
+      "tip_radius_mm": 28.82006072998047,
+      "tip_end_mm": 166.37998962402344,
+      "tip_seam_max_deg": 0.0035621478813241516,
+      "axes": [
+        [
+          0.736111581325531,
+          -1.5924526453018188,
+          0.35423949360847473
+        ],
+        [
+          0.736111581325531,
+          -1.5924526453018188,
+          0.35423949360847473
+        ],
+        [
+          0.736111581325531,
+          -1.5924526453018188,
+          0.35423949360847473
+        ]
+      ],
+      "measures": {
+        "connections": {
+          "Axle • sprung dog / Axle • conical silver tip": [
+            2,
+            2
+          ],
+          "Axle • countersunk screw / Axle • conical silver tip": [
+            4,
+            4
+          ],
+          "Bobbin • recessed bushing / Bell • floating lug": [
+            12,
+            12
+          ],
+          "Hub • drive stud / Hub • base": [
+            6,
+            6
+          ],
+          "Caliper • Insulator / Caliper • friction pad": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Insulator": [
+            6,
+            6
+          ],
+          "Caliper • Piston / Caliper • Bore seat": [
+            6,
+            6
+          ],
+          "Caliper • Bore seat / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • bridge / Caliper • milled body": [
+            6,
+            6
+          ],
+          "Caliper • mounting ear / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed boss / Caliper • milled body": [
+            2,
+            2
+          ],
+          "Caliper • bleed port / Caliper • bleed boss": [
+            2,
+            2
+          ]
+        },
+        "disc_diameter_mm": 276.0001,
+        "face_thickness_mm": 32.00001,
+        "wear_per_side_mm": 0.09999,
+        "band_mm": [
+          91.0,
+          134.0
+        ],
+        "pad_gap_mm": 0.50995
+      }
+    }
+  },
+  "motion": {
+    "script": "source/wheel_assembly.py",
+    "runtime": "Blender --disable-autoexec -t 2",
+    "poses": 80,
+    "angular_range_deg": [
+      -18,
+      18
+    ],
+    "roll_deg": [
+      -36000,
+      36000
+    ],
+    "full_report": "work/gear-detail/validated/motion.json",
+    "corners": {
+      "FL": {
+        "contacts": {},
+        "min_ground_m": -2.7060679697044066e-08,
+        "max_ground_m": 2.405070671973597e-05,
+        "sampled_clearance_m": 0.025949792936444283,
+        "max_translation_error_m": 1.1920928955078125e-07,
+        "max_orientation_error": 2.0583997866197024e-05,
+        "links": {
+          "Tie": {
+            "error_m": 6.194296133799071e-07,
+            "min_scale": 0.98398756980896,
+            "max_scale": 1.0188486576080322
+          },
+          "Lower": {
+            "error_m": 1.365714012990793e-07,
+            "min_scale": 0.9955921173095703,
+            "max_scale": 1.0063616037368774
+          }
+        }
+      },
+      "FR": {
+        "contacts": {},
+        "min_ground_m": -2.7060679697044066e-08,
+        "max_ground_m": 2.405070671973597e-05,
+        "sampled_clearance_m": 0.021067066118121147,
+        "max_translation_error_m": 1.1920928955078125e-07,
+        "max_orientation_error": 2.0583997866197024e-05,
+        "links": {
+          "Tie": {
+            "error_m": 6.447228315664688e-07,
+            "min_scale": 0.9837400913238525,
+            "max_scale": 1.0184861421585083
+          },
+          "Lower": {
+            "error_m": 1.712013073529306e-07,
+            "min_scale": 0.9953956007957458,
+            "max_scale": 1.0063987970352173
+          }
+        }
+      },
+      "RL": {
+        "contacts": {},
+        "min_ground_m": 0.0,
+        "max_ground_m": 2.4233829920561334e-05,
+        "sampled_clearance_m": 0.032128382474184036,
+        "max_translation_error_m": 0.0,
+        "max_orientation_error": 2.0583997866197024e-05
+      },
+      "RR": {
+        "contacts": {},
+        "min_ground_m": 0.0,
+        "max_ground_m": 2.4233829920561334e-05,
+        "sampled_clearance_m": 0.02918422594666481,
+        "max_translation_error_m": 1.1920928955078125e-07,
+        "max_orientation_error": 2.0583997866197024e-05
+      }
+    }
+  },
+  "brakes_only_export": {
+    "bytes": 11206536,
+    "meshes": 724,
+    "textures": {
+      "RotorBillet": {
+        "normal_size": [
+          1024,
+          512
+        ],
+        "roughness_size": [
+          512,
+          256
+        ],
+        "mean_roughness": 0.29852,
+        "max_normal_delta": 0.0,
+        "max_roughness_delta": 0.0,
+        "strength": 0.7900000214576721
+      },
+      "WheelCut": {
+        "normal_size": [
+          768,
+          320
+        ],
+        "roughness_size": [
+          384,
+          160
+        ],
+        "mean_roughness": 0.24531,
+        "max_normal_delta": 0.0,
+        "max_roughness_delta": 0.0,
+        "strength": 0.6600000262260437
+      },
+      "RotorFace": {
+        "normal_size": [
+          2048,
+          512
+        ],
+        "roughness_size": [
+          1024,
+          256
+        ],
+        "mean_roughness": 0.49856,
+        "max_normal_delta": 0.0,
+        "max_roughness_delta": 0.0,
+        "strength": 0.7099999785423279,
+        "max_color_delta": 0.0
+      }
+    },
+    "missing_tangents": [],
+    "tip_seam_max_deg": 1.2074182697257333e-06,
+    "max_tangent_normal_dot": 0.00013132377187796695,
+    "max_normal_length_error": 1.4792432856403082e-07,
+    "max_tangent_length_error": 7.429673924697067e-05,
+    "triangles": 258528,
+    "primitives": 924,
+    "degenerate": {}
+  },
+  "final_export_matches": true,
+  "subassembly_glb_sha256": "d0cad819e5fd0fc93469f7403a505a8bfde748f80a64cd46bcbf2f8f751b49d6",
+  "roundtrip": {
+    "triangles": 258528,
+    "meshes": 724,
+    "packed_images": 10,
+    "tip_seam_max_deg": 0.003913423199952459,
+    "corners": {
+      "FL": {
+        "triangles": 64892,
+        "meshes": 181,
+        "tip_seam_max_deg": 0.0030857182042641784,
+        "tip_radius_mm": 28.820072174072266,
+        "tip_end_mm": 168.6599884033203,
+        "tip_seam_pairs": 26,
+        "custom_normals": true
+      },
+      "FR": {
+        "triangles": 64892,
+        "meshes": 181,
+        "tip_seam_max_deg": 0.0034499305955644636,
+        "tip_radius_mm": 28.820072174072266,
+        "tip_end_mm": 168.6599884033203,
+        "tip_seam_pairs": 26,
+        "custom_normals": true
+      },
+      "RL": {
+        "triangles": 64372,
+        "meshes": 181,
+        "tip_seam_max_deg": 0.0038892543086919066,
+        "tip_radius_mm": 28.82006072998047,
+        "tip_end_mm": 166.37998962402344,
+        "tip_seam_pairs": 26,
+        "custom_normals": true
+      },
+      "RR": {
+        "triangles": 64372,
+        "meshes": 181,
+        "tip_seam_max_deg": 0.003913423199952459,
+        "tip_radius_mm": 28.82006072998047,
+        "tip_end_mm": 166.37998962402344,
+        "tip_seam_pairs": 26,
+        "custom_normals": true
+      }
+    }
+  },
+  "maps_regenerated": {
+    "RotorBillet_N.png": "b198f9f13a208bcbaf6ba2d4f45053a8555fc4081d192affec97125c6beb7e6d",
+    "RotorBillet_R.png": "45f0b866e9e776041ebf4bcf1419d8dfb29e9b7a0a55d10dc9ffb68305c7f981",
+    "RotorFace.png": "35f9209a9b9ee826c07d9b80adc57ab0fc82ab8c2c8f16be6be956c4e7101858",
+    "RotorFace_N.png": "7e256e2aefbcbf8966c6596bd1f14cf5f642ba91bca10ca0e81de7bc8c4590ff",
+    "RotorFace_R.png": "9210157ff89f176a2e9dd09498d264e46f54fa9f38404b69d9526951f36ec2a9",
+    "Source08.png": "62c0ad654c115abc217ba7d79467a00bf29ae353da65ea7b552beb8ab9b5a536",
+    "WheelCut_N.png": "f0e8b5b7b5b44502e4914be8e159e8f6edf32023c11abb70f80e1ebb0465147a",
+    "WheelCut_R.png": "822d69670fd14809bee4ad9927bac201ab6c5b4992b396f4677b210271a7738a",
+    "WheelDish.png": "7e57fba470db7c2f7a48807177a131ab1f3b24b94b42af205270bbccb3edb256",
+    "WheelPolish_N.png": "a53e9419b8cc679af795c10d81ec16b13e9cb98268c96cae71b55b5f842ad67b",
+    "WheelPolish_R.png": "3f300e3b40fca81f97cce38ccc4152209269ab8290e9c83e7ea481d328c4b772"
+  },
+  "standalone": {
+    "standalone0": {
+      "script": "source/wheel_test.py",
+      "lod": 0,
+      "removed_rim_samples": 24,
+      "first_removed_m": 0.001,
+      "last_removed_m": 0.67,
+      "roll_deg": [
+        0,
+        7,
+        32,
+        71,
+        103,
+        190,
+        272,
+        353
+      ],
+      "contacts": 0,
+      "claims": 24,
+      "replaced_triangles": 21232
+    },
+    "standalone1": {
+      "script": "source/wheel_test.py",
+      "lod": 1,
+      "removed_rim_samples": 24,
+      "first_removed_m": 0.001,
+      "last_removed_m": 0.67,
+      "roll_deg": [
+        0,
+        7,
+        32,
+        71,
+        103,
+        190,
+        272,
+        353
+      ],
+      "contacts": 0,
+      "claims": 24,
+      "replaced_triangles": 21232
+    },
+    "standalone2": {
+      "script": "source/wheel_test.py",
+      "lod": 2,
+      "removed_rim_samples": 24,
+      "first_removed_m": 0.001,
+      "last_removed_m": 0.67,
+      "roll_deg": [
+        0,
+        7,
+        32,
+        71,
+        103,
+        190,
+        272,
+        353
+      ],
+      "contacts": 0,
+      "claims": 24,
+      "replaced_triangles": 21232
+    }
+  },
+  "face_roughness_mean": {
+    "swept": 0.4343891143798828,
+    "unswept": 0.6162296533584595
+  },
+  "renders": {
+    "engine": "Cycles CPU",
+    "threads": 2,
+    "samples": 12,
+    "seed": 14,
+    "denoising": true,
+    "sheets": [
+      "checks/wheels-detail-front.png",
+      "checks/wheels-detail-shaft.png",
+      "checks/wheels-detail-disc.png"
+    ],
+    "frames": {
+      "Brake": {
+        "size": [
+          880,
+          557
+        ],
+        "after": "work/gear-detail/final/Brake.png",
+        "before": "work/gear-detail/stock/Brake.png"
+      },
+      "Tip": {
+        "size": [
+          792,
+          545
+        ],
+        "after": "work/gear-detail/final/Tip.png",
+        "before": "work/gear-detail/stock/Tip.png"
+      },
+      "Cylinder": {
+        "size": [
+          810,
+          568
+        ],
+        "after": "work/gear-detail/final/Cylinder.png",
+        "before": "work/gear-detail/stock/Cylinder.png"
+      },
+      "Lock": {
+        "size": [
+          760,
+          503
+        ],
+        "after": "work/gear-detail/final/Lock.png",
+        "before": "work/gear-detail/stock/Lock.png"
+      },
+      "Disc": {
+        "size": [
+          748,
+          536
+        ],
+        "after": "work/gear-detail/final/Disc.png",
+        "before": "work/gear-detail/stock/Disc.png"
+      },
+      "BrakeRL": {
+        "size": [
+          816,
+          546
+        ],
+        "after": "work/gear-detail/final/BrakeRL.png",
+        "before": "work/gear-detail/stock/BrakeRL.png"
+      },
+      "BrakeFR": {
+        "size": [
+          780,
+          521
+        ],
+        "after": "work/gear-detail/final/BrakeFR.png",
+        "before": null
+      },
+      "BrakeRR": {
+        "size": [
+          780,
+          521
+        ],
+        "after": "work/gear-detail/final/BrakeRR.png",
+        "before": null
+      },
+      "Flank": {
+        "size": [
+          792,
+          538
+        ],
+        "after": "work/gear-detail/final/Flank.png",
+        "before": "work/gear-detail/stock/Flank.png"
+      },
+      "Shoulder": {
+        "size": [
+          738,
+          501
+        ],
+        "after": "work/gear-detail/final/Shoulder.png",
+        "before": null
+      }
+    }
+  },
+  "outcome": "静态和 80 姿态动态检查、独立装配 GLB、最终源几何与材质一致性通过。未写整车 blend、glb 和正式渲染。"
+}

@@ -1,0 +1,834 @@
+primitive,island,triangles,chapter,object,parent,material
+0,0,1374,15,Cockpit • coaming,Chassis,Liner
+0,0,926,15,Halo • side guards,Chassis,Liner
+0,0,4038,15,Halo • titanium arc,Chassis,Resin
+0,0,1798,15,Headrest • suede,Chassis,Microfibre
+0,1,944,7,Coke bottle • lower return,Chassis,Woven
+0,1,1026,7,Cooling channel and sidepod,Chassis,Woven
+0,1,2410,7,Sidepod • intake and undercut,Chassis,Woven
+0,2,868,3,Diffuser • lower exit,Chassis,Twill mist
+0,2,910,3,Floor • inlet vanes,Chassis,Twill mist
+0,2,2706,3,Floor • tunnels,Chassis,Twill mist
+0,3,1264,15,Halo • upper fairing,Chassis,Resin
+0,4,1184,15,Halo • upper fairing,Chassis,Resin
+0,5,330,7,Thermal duct,Chassis,Woven
+0,6,448,15,Halo • upper fairing,Chassis,Resin
+0,7,448,15,Halo • upper fairing,Chassis,Resin
+0,8,224,15,Halo • upper fairing,Chassis,Resin
+0,9,224,15,Halo • upper fairing,Chassis,Resin
+0,10,224,15,Halo • upper fairing,Chassis,Resin
+0,11,224,15,Halo • upper fairing,Chassis,Resin
+0,12,218,15,Halo • upper fairing,Chassis,Resin
+0,13,179,15,Halo • upper fairing,Chassis,Resin
+0,14,136,7,Outer shell • inserts,Chassis,Woven
+0,15,110,3,Floor • turning vanes L,Chassis,Twill mist
+0,16,110,3,Floor • turning vanes L,Chassis,Twill mist
+0,17,110,3,Floor • turning vanes L,Chassis,Twill mist
+0,18,110,3,Floor • turning vanes L,Chassis,Twill mist
+0,19,110,3,Floor • turning vanes R,Chassis,Twill mist
+0,20,110,3,Floor • turning vanes R,Chassis,Twill mist
+0,21,110,3,Floor • turning vanes R,Chassis,Twill mist
+0,22,110,3,Floor • turning vanes R,Chassis,Twill mist
+0,23,13,7,Outer shell • inserts,Chassis,Woven
+0,24,13,7,Outer shell • inserts,Chassis,Woven
+0,25,6,15,Halo • upper fairing,Chassis,Resin
+0,26,4,15,Halo • upper fairing,Chassis,Resin
+1,0,1630,1,Cockpit shoulders • Papaya,Chassis,MCL40 • Papaya
+1,0,134,1,Cockpit shoulders • Teal,Chassis,MCL40 • Teal
+1,0,32,1,Cockpit shoulders • Anthracite,Chassis,MCL40 • Anthracite
+1,0,4300,1,Engine cover • Papaya,Chassis,MCL40 • Papaya
+1,0,286,1,Engine cover • Teal,Chassis,MCL40 • Teal
+1,0,3710,1,Engine cover • Anthracite,Chassis,MCL40 • Anthracite
+1,0,348,1,Monocoque • upper shell • Navy,Chassis,MCL40 • Navy
+1,0,2424,1,Monocoque • upper shell • Papaya,Chassis,MCL40 • Papaya
+1,0,14,1,Monocoque • upper shell • Teal,Chassis,MCL40 • Teal
+1,0,662,1,Monocoque • upper shell • Anthracite,Chassis,MCL40 • Anthracite
+1,0,162,1,Nose • antenna cover • Papaya,Chassis,MCL40 • Papaya
+1,0,586,1,Nose • cover rebates,Chassis,Papaya seam
+1,0,190,1,Nose • rocker cover • Papaya,Chassis,MCL40 • Papaya
+1,0,324,1,Nose • steering rack cover • Papaya,Chassis,MCL40 • Papaya
+1,0,848,1,Nose • upper skin • Papaya,Chassis,MCL40 • Papaya
+1,0,130,1,Nose • upper skin • Anthracite,Chassis,MCL40 • Anthracite
+1,0,1266,1,Rollover • intake • Teal,Chassis,MCL40 • Teal
+1,1,1684,8,T-cam • housing • Anthracite,Chassis,MCL40 • Anthracite
+1,2,494,6,Rear endplate • L • Papaya,Chassis,MCL40 • Papaya
+1,2,365,6,Rear endplate • L • Anthracite,Chassis,MCL40 • Anthracite
+1,3,494,6,Rear endplate • R • Papaya,Chassis,MCL40 • Papaya
+1,3,365,6,Rear endplate • R • Anthracite,Chassis,MCL40 • Anthracite
+1,4,407,1,Sidepod • upper skin L • Papaya,Chassis,MCL40 • Papaya
+1,4,286,1,Sidepod • upper skin L • Anthracite,Chassis,MCL40 • Anthracite
+1,5,407,1,Sidepod • upper skin R • Papaya,Chassis,MCL40 • Papaya
+1,5,286,1,Sidepod • upper skin R • Anthracite,Chassis,MCL40 • Anthracite
+1,6,430,6,Rear plane • papaya • Papaya,Chassis,MCL40 • Papaya
+1,7,180,8,Mirror • painted shell L • Teal,Chassis,MCL40 • Teal
+1,7,118,8,Mirror • painted shell L • Anthracite,Chassis,MCL40 • Anthracite
+1,8,180,8,Mirror • painted shell R • Teal,Chassis,MCL40 • Teal
+1,8,118,8,Mirror • painted shell R • Anthracite,Chassis,MCL40 • Anthracite
+1,9,175,4,Fixed front • paint L • Papaya,Chassis,MCL40 • Papaya
+1,9,96,4,Fixed front • paint L • Anthracite,Chassis,MCL40 • Anthracite
+1,10,175,4,Fixed front • paint R • Papaya,Chassis,MCL40 • Papaya
+1,10,96,4,Fixed front • paint R • Anthracite,Chassis,MCL40 • Anthracite
+1,11,194,4,Fixed front • paint L • Anthracite,Chassis,MCL40 • Anthracite
+1,12,194,6,Active rear • Paint • primary • Papaya,RearFlap,MCL40 • Papaya
+1,13,194,4,Fixed front • paint R • Anthracite,Chassis,MCL40 • Anthracite
+1,14,193,1,Papaya trims L • Anthracite,Chassis,MCL40 • Anthracite
+1,15,193,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,16,178,4,Active front • Black paint L • Anthracite,FrontFlapL,MCL40 • Anthracite
+1,17,178,8,T-cam • housing • Anthracite,Chassis,MCL40 • Anthracite
+1,18,178,4,Active front • Black paint R • Anthracite,FrontFlapR,MCL40 • Anthracite
+1,19,122,4,Fixed front • paint L • Anthracite,Chassis,MCL40 • Anthracite
+1,20,122,1,Papaya trims L • Anthracite,Chassis,MCL40 • Anthracite
+1,21,122,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,22,122,4,Fixed front • paint R • Anthracite,Chassis,MCL40 • Anthracite
+1,23,60,4,Fixed front • paint L • Papaya,Chassis,MCL40 • Papaya
+1,23,60,4,Fixed front • paint L • Anthracite,Chassis,MCL40 • Anthracite
+1,24,60,4,Fixed front • paint R • Papaya,Chassis,MCL40 • Papaya
+1,24,60,4,Fixed front • paint R • Anthracite,Chassis,MCL40 • Anthracite
+1,25,112,1,Papaya trims L • Teal,Chassis,MCL40 • Teal
+1,26,112,1,Papaya trims R • Teal,Chassis,MCL40 • Teal
+1,27,106,6,Active rear • Paint • secondary • Papaya,RearFlap,MCL40 • Papaya
+1,28,96,1,Papaya trims L • Anthracite,Chassis,MCL40 • Anthracite
+1,33,96,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,34,92,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,35,91,4,Active front • Black paint L • Anthracite,FrontFlapL,MCL40 • Anthracite
+1,36,91,4,Active front • Black paint R • Anthracite,FrontFlapR,MCL40 • Anthracite
+1,37,90,1,Papaya trims L • Anthracite,Chassis,MCL40 • Anthracite
+1,38,90,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,39,89,12,Impact box • ring • Papaya,RainCentre,MCL40 • Papaya
+1,40,78,1,Papaya trims L • Anthracite,Chassis,MCL40 • Anthracite
+1,41,78,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,42,65,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,43,63,1,Papaya trims L • Anthracite,Chassis,MCL40 • Anthracite
+1,44,40,1,Papaya trims L • Anthracite,Chassis,MCL40 • Anthracite
+1,45,40,1,Papaya trims R • Anthracite,Chassis,MCL40 • Anthracite
+1,46,16,2,Deflection markers • Front L,Chassis,Papaya • anthracite • teal
+1,47,16,2,Deflection markers • Front L,Chassis,Papaya • anthracite • teal
+1,48,16,2,Deflection markers • Front L,Chassis,Papaya • anthracite • teal
+1,49,16,2,Deflection markers • Front L,Chassis,Papaya • anthracite • teal
+1,50,16,2,Deflection markers • Front L,Chassis,Papaya • anthracite • teal
+1,51,16,2,Deflection markers • Front L,Chassis,Papaya • anthracite • teal
+1,52,16,2,Deflection markers • Front L,Chassis,Papaya • anthracite • teal
+1,53,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,54,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,55,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,56,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,57,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,58,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,59,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,60,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,61,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,62,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,63,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,64,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,65,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,66,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,67,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,68,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,69,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,70,16,2,Deflection markers • Rear L,Chassis,Papaya • anthracite • teal
+1,71,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,72,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,73,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,74,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,75,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,76,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,77,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,78,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,79,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,80,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,81,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,82,16,6,Active rear • Paint • markers,RearFlap,Papaya • anthracite • teal
+1,83,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,84,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,85,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,86,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,87,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,88,16,2,Deflection markers • Rear R,Chassis,Papaya • anthracite • teal
+1,89,16,2,Deflection markers • Front R,Chassis,Papaya • anthracite • teal
+1,90,16,2,Deflection markers • Front R,Chassis,Papaya • anthracite • teal
+1,91,16,2,Deflection markers • Front R,Chassis,Papaya • anthracite • teal
+1,92,16,2,Deflection markers • Front R,Chassis,Papaya • anthracite • teal
+1,93,16,2,Deflection markers • Front R,Chassis,Papaya • anthracite • teal
+1,94,16,2,Deflection markers • Front R,Chassis,Papaya • anthracite • teal
+1,95,16,2,Deflection markers • Front R,Chassis,Papaya • anthracite • teal
+2,0,52,13,Exhaust • bore,Tailpipe,Soot
+2,1,600,6,Active rear • Tip hinges,RearFlap,Source02
+2,2,600,6,Active rear • Tip hinges,RearFlap,Source02
+2,3,334,4,Front wing • fixed hardware,Chassis,Source02
+2,4,286,9,Pitot and aerials,Chassis,Graphite
+2,5,251,4,Active front • Slots and bridge L,FrontFlapL,Source02
+2,6,251,4,Active front • Slots and bridge R,FrontFlapR,Source02
+2,7,233,5,Suspension • bulkhead L,Chassis,Source02
+2,8,233,5,Suspension • bulkhead R,Chassis,Source02
+2,10,176,9,Shell • instruments and ports,Chassis,Source02
+2,12,163,6,Active rear • Slot adjusters,RearFlap,Source02
+2,13,163,6,Active rear • Slot adjusters,RearFlap,Source02
+2,14,161,6,Active rear • Slot adjusters,RearFlap,Source02
+2,15,161,6,Active rear • Slot adjusters,RearFlap,Source02
+2,16,158,6,Active rear • Slot adjusters,RearFlap,Source02
+2,17,158,6,Active rear • Slot adjusters,RearFlap,Source02
+2,18,146,4,Front wing • fixed hardware,Chassis,Source02
+2,19,141,4,Active front • Slots and bridge L,FrontFlapL,Source02
+2,20,141,4,Active front • Slots and bridge L,FrontFlapL,Source02
+2,21,141,4,Active front • Slots and bridge L,FrontFlapL,Source02
+2,22,141,4,Active front • Slots and bridge R,FrontFlapR,Source02
+2,23,141,4,Active front • Slots and bridge R,FrontFlapR,Source02
+2,24,141,4,Active front • Slots and bridge R,FrontFlapR,Source02
+2,26,122,9,Shell • instruments and ports,Chassis,Source02
+2,27,120,5,Suspension • bulkhead L,Chassis,Source02
+2,28,120,5,Suspension • bulkhead L,Chassis,Source02
+2,29,120,5,Suspension • bulkhead R,Chassis,Source02
+2,30,120,5,Suspension • bulkhead R,Chassis,Source02
+2,31,82,6,Active rear • Slot adjusters,RearFlap,Source02
+2,32,82,6,Active rear • Slot adjusters,RearFlap,Source02
+2,33,80,9,Shell • instruments and ports,Chassis,Source02
+2,34,80,9,Shell • instruments and ports,Chassis,Source02
+2,36,80,9,Shell • instruments and ports,Chassis,Source02
+2,37,64,9,Pitot and aerials,Chassis,Gunmetal
+2,38,60,9,Shell • instruments and ports,Chassis,Source02
+2,39,60,9,Shell • instruments and ports,Chassis,Source02
+2,40,42,4,Front wing • fixed hardware,Chassis,Source02
+2,41,42,4,Front wing • fixed hardware,Chassis,Source02
+2,43,36,9,Pitot and aerials,Chassis,Gunmetal
+2,44,36,9,Pitot and aerials,Chassis,Gunmetal
+2,45,32,9,Shell • instruments and ports,Chassis,Source02
+2,46,32,9,Shell • instruments and ports,Chassis,Source02
+2,47,32,9,Shell • instruments and ports,Chassis,Source02
+2,48,32,9,Shell • instruments and ports,Chassis,Source02
+2,49,32,9,Shell • instruments and ports,Chassis,Source02
+2,51,28,6,Rear wing • fixed hardware,Chassis,Source02
+2,52,24,9,Shell • instruments and ports,Chassis,Source02
+2,149,16,4,Front wing • fixed hardware,Chassis,Source02
+2,271,14,9,Shell • fasteners,Chassis,Source02
+2,272,14,9,Shell • fasteners,Chassis,Source02
+2,273,14,9,Shell • fasteners,Chassis,Source02
+2,274,14,9,Shell • fasteners,Chassis,Source02
+2,275,12,9,Shell • fasteners,Chassis,Source02
+2,276,12,9,Shell • fasteners,Chassis,Source02
+2,277,12,9,Shell • fasteners,Chassis,Source02
+2,278,12,9,Shell • fasteners,Chassis,Source02
+2,279,10,9,Shell • fasteners,Chassis,Source02
+2,282,10,9,Shell • fasteners,Chassis,Source02
+2,283,10,9,Shell • fasteners,Chassis,Source02
+2,284,10,9,Shell • fasteners,Chassis,Source02
+2,287,8,9,Shell • fasteners,Chassis,Source02
+2,288,8,9,Shell • fasteners,Chassis,Source02
+2,289,8,6,Rear wing • fixed hardware,Chassis,Source02
+2,291,8,9,Shell • fasteners,Chassis,Source02
+2,292,8,9,Shell • fasteners,Chassis,Source02
+2,293,6,9,Shell • fasteners,Chassis,Source02
+2,294,6,9,Shell • fasteners,Chassis,Source02
+2,295,6,9,Shell • fasteners,Chassis,Source02
+2,296,6,9,Shell • fasteners,Chassis,Source02
+2,297,2,8,T-cam • optical insert,Chassis,Source02
+2,298,2,9,Shell • fasteners,Chassis,Source02
+3,0,3727,7,Crash structure • rear,Chassis,Carbon
+3,0,2946,3,Diffuser • throat and vanes,Chassis,Twill mist
+3,0,7916,3,Floor • sill and fences,Chassis,Twill mist
+3,0,3616,7,Nose • structural shell,Chassis,Carbon
+3,0,1094,6,Rear wing • actuator pod,Chassis,Carbon
+3,0,2552,6,Rear wing • fixed endplate L,Chassis,Carbon
+3,0,2546,6,Rear wing • fixed endplate R,Chassis,Carbon
+3,0,1862,6,Rear wing • fixed plane,Chassis,Carbon
+3,0,4932,7,Survival cell • outer laminate,Chassis,Carbon
+3,0,1676,7,Underbody • inner ducts,Chassis,Carbon
+3,1,2236,4,Front wing • endplate L,Chassis,Carbon
+3,1,2236,4,Front wing • endplate R,Chassis,Carbon
+3,1,1630,4,Front wing • mainplane,Chassis,Carbon
+3,2,3479,11,Upright and cooling • RL,KingRL,Woven
+3,3,3479,11,Upright and cooling • RR,KingRR,Woven
+3,4,2606,11,Upright and cooling • FL,KingFL,Woven
+3,5,2606,11,Upright and cooling • FR,KingFR,Woven
+3,6,1998,7,Airbox • throat and deflectors,Chassis,Resin
+3,7,1638,3,Diffuser • exterior L,Chassis,Twill mist
+3,8,1638,3,Diffuser • exterior R,Chassis,Twill mist
+3,9,1076,6,Active rear • Upper foil,RearFlap,Carbon
+3,10,1059,3,Floor • edge structures L,Chassis,Twill mist
+3,11,1059,3,Floor • edge structures R,Chassis,Twill mist
+3,12,1016,8,Mirror • stem and fairing L,Chassis,Resin
+3,13,1016,8,Mirror • stem and fairing R,Chassis,Resin
+3,14,978,11,Upright and cooling • FL,KingFL,Woven
+3,15,978,11,Upright and cooling • FR,KingFR,Woven
+3,16,956,4,Front wing • fixed detail R,Chassis,Carbon
+3,17,908,11,Upright and cooling • FL,KingFL,Woven
+3,18,908,11,Upright and cooling • FR,KingFR,Woven
+3,19,907,4,Active front • Medium foil L,FrontFlapL,Carbon
+3,20,907,4,Active front • Medium foil R,FrontFlapR,Carbon
+3,21,859,4,Active front • Upper foil L,FrontFlapL,Carbon
+3,22,859,4,Active front • Upper foil R,FrontFlapR,Carbon
+3,23,848,6,Active rear • Medium foil,RearFlap,Carbon
+3,24,620,5,Suspension • Pushrod FL,Chassis,Resin
+3,25,606,5,Suspension • Pushrod FR,Chassis,Resin
+3,26,562,5,Suspension • Lower wishbone rear FL,Chassis,Resin
+3,27,562,5,Suspension • Lower wishbone rear FR,Chassis,Resin
+3,28,554,5,Suspension • Steering arm FL,Chassis,Resin
+3,29,554,5,Suspension • Steering arm FR,Chassis,Resin
+3,30,511,4,Front wing • fixed detail L,Chassis,Carbon
+3,31,511,4,Front wing • fixed detail R,Chassis,Carbon
+3,32,490,3,Diffuser • exterior L,Chassis,Twill mist
+3,33,490,3,Diffuser • exterior R,Chassis,Twill mist
+3,34,478,3,Floor • edge structures L,Chassis,Twill mist
+3,35,478,3,Floor • edge structures R,Chassis,Twill mist
+3,36,456,3,Floor • edge structures L,Chassis,Twill mist
+3,37,456,3,Floor • edge structures R,Chassis,Twill mist
+3,38,444,5,Suspension • Rear upper wishbone RL,Chassis,Resin
+3,39,444,5,Suspension • Rear upper wishbone RR,Chassis,Resin
+3,40,438,5,Suspension • Upper wishbone leading FL,Chassis,Resin
+3,41,438,5,Suspension • Upper wishbone leading FR,Chassis,Resin
+3,42,431,5,Suspension • Lower wishbone leading FL,Chassis,Resin
+3,43,431,5,Suspension • Lower wishbone leading FR,Chassis,Resin
+3,44,410,5,Suspension • Lower wishbone rear RL,Chassis,Resin
+3,45,410,5,Suspension • Lower wishbone rear RR,Chassis,Resin
+3,46,359,5,Suspension • Toe link RL,Chassis,Resin
+3,47,359,5,Suspension • Toe link RR,Chassis,Resin
+3,48,358,7,Airbox • throat and deflectors,Chassis,Resin
+3,49,358,7,Airbox • throat and deflectors,Chassis,Resin
+3,50,307,5,Suspension • Inner track link FL,Chassis,Resin
+3,51,307,5,Suspension • Inner track link FR,Chassis,Resin
+3,52,271,4,Front wing • fixed detail L,Chassis,Carbon
+3,53,271,4,Front wing • fixed detail R,Chassis,Carbon
+3,54,266,7,Laminate and equipment R,Chassis,Carbon
+3,59,244,7,Laminate and equipment L,Chassis,Carbon
+3,60,244,7,Laminate and equipment R,Chassis,Carbon
+3,61,212,5,Suspension • Toe link fairing RL,Chassis,Resin
+3,62,212,5,Suspension • Toe link fairing RR,Chassis,Resin
+3,63,206,4,Front wing • fixed detail L,Chassis,Carbon
+3,64,206,4,Front wing • fixed detail R,Chassis,Carbon
+3,65,178,5,Suspension • clevis FL,Chassis,Resin
+3,66,149,11,Upright and cooling • RL,KingRL,Woven
+3,67,149,11,Upright and cooling • RR,KingRR,Woven
+3,68,141,5,Suspension • clevis FL,Chassis,Resin
+3,69,141,5,Suspension • clevis FR,Chassis,Resin
+3,70,136,3,Floor • edge structures R,Chassis,Twill mist
+3,71,130,4,Front wing • fixed detail L,Chassis,Carbon
+3,72,130,4,Front wing • fixed detail R,Chassis,Carbon
+3,73,125,3,Floor • edge structures L,Chassis,Twill mist
+3,74,125,3,Floor • edge structures R,Chassis,Twill mist
+3,75,120,5,Suspension • Pushrod RL,Chassis,Resin
+3,76,120,5,Suspension • Pushrod RR,Chassis,Resin
+3,77,113,8,Mirror • stem and fairing L,Chassis,Resin
+3,78,113,8,Mirror • stem and fairing R,Chassis,Resin
+3,79,103,5,Suspension • Toe fairing cap RL,Chassis,Resin
+3,80,103,5,Suspension • Toe fairing cap RR,Chassis,Resin
+3,81,91,5,Suspension • Trailing arm RL,Chassis,Resin
+3,82,88,8,Mirror • stem and fairing L,Chassis,Resin
+3,83,88,11,Upright and cooling • RL,KingRL,Woven
+3,84,88,11,Upright and cooling • RR,KingRR,Woven
+3,85,88,8,Mirror • stem and fairing R,Chassis,Resin
+3,86,78,5,Suspension • Upper arm RL,Chassis,Resin
+3,87,78,5,Suspension • Trailing arm RR,Chassis,Resin
+3,88,78,5,Suspension • Upper arm RR,Chassis,Resin
+3,89,76,11,Upright and cooling • FL,KingFL,Woven
+3,90,76,11,Upright and cooling • FR,KingFR,Woven
+3,91,72,11,Upright and cooling • FL,KingFL,Woven
+3,92,72,11,Upright and cooling • FR,KingFR,Woven
+3,93,68,11,Upright and cooling • FL,KingFL,Woven
+3,94,68,11,Upright and cooling • FR,KingFR,Woven
+3,95,67,11,Upright and cooling • RL,KingRL,Woven
+3,96,67,11,Upright and cooling • RR,KingRR,Woven
+3,97,64,11,Upright and cooling • FL,KingFL,Woven
+3,98,64,11,Upright and cooling • FL,KingFL,Woven
+3,99,64,11,Upright and cooling • FL,KingFL,Woven
+3,100,64,11,Upright and cooling • FR,KingFR,Woven
+3,101,64,11,Upright and cooling • FR,KingFR,Woven
+3,102,64,11,Upright and cooling • FR,KingFR,Woven
+3,103,62,11,Upright and cooling • FL,KingFL,Woven
+3,104,62,11,Upright and cooling • FR,KingFR,Woven
+3,105,60,11,Upright and cooling • RL,KingRL,Woven
+3,106,60,11,Upright and cooling • RL,KingRL,Woven
+3,107,60,11,Upright and cooling • RR,KingRR,Woven
+3,108,60,11,Upright and cooling • RR,KingRR,Woven
+3,109,58,11,Upright and cooling • FL,KingFL,Woven
+3,110,58,11,Upright and cooling • FR,KingFR,Woven
+3,111,56,11,Upright and cooling • FL,KingFL,Woven
+3,112,56,11,Upright and cooling • FR,KingFR,Woven
+3,113,52,11,Upright and cooling • RL,KingRL,Woven
+3,114,52,11,Upright and cooling • RR,KingRR,Woven
+3,115,48,5,Suspension • Rear spring link RL,Chassis,Resin
+3,116,48,5,Suspension • Rear spring link RR,Chassis,Resin
+3,117,38,3,Floor • edge structures L,Chassis,Twill mist
+3,118,38,3,Floor • edge structures R,Chassis,Twill mist
+3,119,37,11,Upright and cooling • FR,KingFR,Woven
+3,120,34,3,Floor • edge structures L,Chassis,Twill mist
+3,121,34,3,Floor • edge structures R,Chassis,Twill mist
+3,122,22,5,Suspension • clevis FL,Chassis,Resin
+3,123,22,5,Suspension • clevis FR,Chassis,Resin
+3,124,19,11,Upright and cooling • FL,KingFL,Woven
+3,125,18,11,Upright and cooling • FL,KingFL,Woven
+3,126,16,3,Floor • edge structures L,Chassis,Twill mist
+3,127,16,5,Suspension • clevis FL,Chassis,Resin
+3,128,16,5,Suspension • clevis FR,Chassis,Resin
+3,129,16,3,Floor • edge structures R,Chassis,Twill mist
+3,130,15,5,Suspension • clevis RL,Chassis,Resin
+3,131,15,5,Suspension • clevis RR,Chassis,Resin
+3,132,14,11,Upright and cooling • RL,KingRL,Woven
+3,133,14,7,Spine • vents L,Chassis,Twill mist
+3,134,14,7,Spine • vents L,Chassis,Twill mist
+3,135,14,7,Spine • vents L,Chassis,Twill mist
+3,136,14,7,Spine • vents L,Chassis,Twill mist
+3,137,14,7,Spine • vents L,Chassis,Twill mist
+3,138,14,7,Spine • vents L,Chassis,Twill mist
+3,139,14,7,Spine • vents L,Chassis,Twill mist
+3,140,14,7,Spine • vents L,Chassis,Twill mist
+3,141,14,7,Spine • vents L,Chassis,Twill mist
+3,142,14,7,Spine • vents R,Chassis,Twill mist
+3,143,14,7,Spine • vents R,Chassis,Twill mist
+3,144,14,7,Spine • vents R,Chassis,Twill mist
+3,145,14,7,Spine • vents R,Chassis,Twill mist
+3,146,14,7,Spine • vents R,Chassis,Twill mist
+3,147,14,7,Spine • vents R,Chassis,Twill mist
+3,148,14,7,Spine • vents R,Chassis,Twill mist
+3,149,14,7,Spine • vents R,Chassis,Twill mist
+3,150,14,7,Spine • vents R,Chassis,Twill mist
+3,151,14,11,Upright and cooling • RR,KingRR,Woven
+3,152,14,11,Upright and cooling • FR,KingFR,Woven
+3,153,13,5,Suspension • clevis RL,Chassis,Resin
+3,154,13,3,Floor • edge structures L,Chassis,Twill mist
+3,155,13,3,Floor • edge structures R,Chassis,Twill mist
+3,156,13,5,Suspension • clevis RR,Chassis,Resin
+3,157,13,5,Suspension • Trailing arm cap RR,Chassis,Resin
+3,158,12,3,Floor • edge structures L,Chassis,Twill mist
+3,159,12,3,Floor • edge structures L,Chassis,Twill mist
+3,160,12,3,Floor • edge structures L,Chassis,Twill mist
+3,161,12,3,Floor • edge structures L,Chassis,Twill mist
+3,162,12,3,Floor • edge structures R,Chassis,Twill mist
+3,163,12,3,Floor • edge structures R,Chassis,Twill mist
+3,164,12,3,Floor • edge structures R,Chassis,Twill mist
+3,165,12,3,Floor • edge structures R,Chassis,Twill mist
+3,166,10,5,Suspension • Tether FL,Chassis,Resin
+3,167,10,5,Suspension • Driveshaft RL,Chassis,Resin
+3,168,10,5,Suspension • Driveshaft RR,Chassis,Resin
+3,169,10,5,Suspension • Tether FR,Chassis,Resin
+4,0,310,2,Monocoque • print R,Chassis,McLaren • livery film
+4,0,26,2,Allwyn • Shanghai nose,Chassis,ShanghaiAllwyn
+4,2,330,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,3,330,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,4,125,2,Club Avolta • Shanghai L,Chassis,ShanghaiSide
+4,5,125,2,Club Avolta • Shanghai R,Chassis,ShanghaiSide
+4,6,268,2,Engine • print L,Chassis,McLaren • livery film
+4,7,268,2,Engine • print R,Chassis,McLaren • livery film
+4,8,191,2,Monocoque • print R,Chassis,McLaren • livery film
+4,9,179,2,Monocoque • print L,Chassis,McLaren • livery film
+4,10,179,2,Monocoque • print R,Chassis,McLaren • livery film
+4,11,172,6,Active rear • ETIHAD,RearFlap,McLaren • livery film
+4,12,139,2,Monocoque • print L,Chassis,McLaren • livery film
+4,13,139,2,Monocoque • print R,Chassis,McLaren • livery film
+4,14,125,2,Engine • print L,Chassis,McLaren • livery film
+4,15,125,2,Engine • print R,Chassis,McLaren • livery film
+4,16,120,6,Active rear • ETIHAD,RearFlap,McLaren • livery film
+4,17,120,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,18,112,2,Rear wing • print L,Chassis,McLaren • livery film
+4,19,112,2,Rear wing • print R,Chassis,McLaren • livery film
+4,20,111,2,Rear wing • print L,Chassis,McLaren • livery film
+4,21,111,2,Rear wing • print R,Chassis,McLaren • livery film
+4,22,98,4,Active front • Mastercard • lower L,FrontFlapL,McLaren • livery film
+4,23,98,4,Active front • Mastercard • lower R,FrontFlapR,McLaren • livery film
+4,24,97,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,25,97,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,26,91,2,Front wing • print L,Chassis,McLaren • livery film
+4,27,91,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,28,91,2,Front wing • print R,Chassis,McLaren • livery film
+4,29,84,2,Rear wing • print L,Chassis,McLaren • livery film
+4,30,84,2,Engine • print L,Chassis,McLaren • livery film
+4,31,84,2,Engine • print R,Chassis,McLaren • livery film
+4,32,84,2,Rear wing • print R,Chassis,McLaren • livery film
+4,33,81,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,34,72,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,35,62,2,Monocoque • print L,Chassis,McLaren • livery film
+4,36,62,2,Front wing • print R,Chassis,McLaren • livery film
+4,37,62,2,Monocoque • print R,Chassis,McLaren • livery film
+4,38,60,2,Monocoque • print L,Chassis,McLaren • livery film
+4,39,60,2,Monocoque • print R,Chassis,McLaren • livery film
+4,40,57,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,41,52,4,Active front • Mastercard • upper L,FrontFlapL,McLaren • livery film
+4,42,52,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,43,52,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,44,52,4,Active front • Mastercard • upper R,FrontFlapR,McLaren • livery film
+4,45,44,2,Monocoque • print L,Chassis,McLaren • livery film
+4,46,44,2,Front wing • print L,Chassis,McLaren • livery film
+4,47,44,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,48,44,2,Front wing • print R,Chassis,McLaren • livery film
+4,49,44,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,50,44,2,Monocoque • print R,Chassis,McLaren • livery film
+4,53,41,2,Engine • print L,Chassis,McLaren • livery film
+4,54,41,2,Engine • print R,Chassis,McLaren • livery film
+4,55,40,2,Front wing • print L,Chassis,McLaren • livery film
+4,56,40,2,Front wing • print R,Chassis,McLaren • livery film
+4,57,39,2,Monocoque • print L,Chassis,McLaren • livery film
+4,58,39,2,Monocoque • print R,Chassis,McLaren • livery film
+4,59,37,2,Monocoque • print L,Chassis,McLaren • livery film
+4,60,37,2,Nose • Shanghai L,Chassis,ShanghaiNose
+4,61,37,2,Nose • Shanghai R,Chassis,ShanghaiNose
+4,62,37,2,Monocoque • print R,Chassis,McLaren • livery film
+4,63,34,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,64,34,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,65,32,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,66,31,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,67,31,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,69,28,2,Front wing • print R,Chassis,McLaren • livery film
+4,73,24,2,Monocoque • print L,Chassis,McLaren • livery film
+4,74,24,2,Halo • Shanghai Club,Chassis,HaloClub
+4,75,24,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,76,24,2,Monocoque • print R,Chassis,McLaren • livery film
+4,77,22,2,Halo • Shanghai Work,Chassis,HaloWork
+4,78,22,2,Halo • Shanghai Cat,Chassis,HaloCat
+4,79,19,2,Monocoque • print L,Chassis,McLaren • livery film
+4,80,19,2,Monocoque • print R,Chassis,McLaren • livery film
+4,81,18,2,Monocoque • print L,Chassis,McLaren • livery film
+4,82,18,2,Monocoque • print R,Chassis,McLaren • livery film
+4,83,17,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,84,17,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,85,12,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,86,12,2,Helmet rail • print L,Chassis,McLaren • livery film
+4,87,12,2,Helmet rail • print R,Chassis,McLaren • livery film
+4,88,9,2,Monocoque • print L,Chassis,McLaren • livery film
+4,89,9,2,Engine • print L,Chassis,McLaren • livery film
+4,90,9,2,Engine • print R,Chassis,McLaren • livery film
+4,91,9,2,Monocoque • print R,Chassis,McLaren • livery film
+9,0,108,12,Light • centre substrate,RainCentre,Source09
+9,1,106,12,Light • endplate L,RainL,Source09
+9,2,106,12,Light • endplate R,RainR,Source09
+9,3,28,8,Mirror • repeater L,Chassis,Source09
+9,4,28,8,Mirror • repeater R,Chassis,Source09
+10,0,2264,16,Shoulder webbing L,Chassis,Harness • seat webbing
+10,1,2264,16,Shoulder webbing R,Chassis,Harness • seat webbing
+10,2,1169,16,Lap webbing L,Chassis,Harness • seat webbing
+10,3,1169,16,Lap webbing R,Chassis,Harness • seat webbing
+10,4,893,16,Harness • belt and pull L,Chassis,Harness • seat webbing
+10,5,893,16,Harness • belt and pull R,Chassis,Harness • seat webbing
+10,6,860,16,Lap webbing L,Chassis,Harness • seat webbing
+10,7,860,16,Lap webbing R,Chassis,Harness • seat webbing
+10,8,711,16,Harness • belt and pull L,Chassis,Harness • seat webbing
+10,9,711,16,Harness • belt and pull R,Chassis,Harness • seat webbing
+11,1,514,16,Harness • buckle and eyelets,Chassis,Steel
+11,3,336,16,Harness • buckle and eyelets,Chassis,Steel
+11,4,138,9,Service strap • L,Chassis,Aluminium
+11,5,138,9,Service strap • R,Chassis,Aluminium
+11,6,272,16,Harness • buckle and eyelets,Chassis,Steel
+11,12,168,16,Harness • buckle and eyelets,Chassis,Steel
+11,13,168,16,Harness • buckle and eyelets,Chassis,Steel
+11,14,164,16,Harness • buckle and eyelets,Chassis,Steel
+11,15,164,16,Harness • buckle and eyelets,Chassis,Steel
+11,16,120,16,Harness • buckle and eyelets,Chassis,Steel
+11,17,120,16,Harness • buckle and eyelets,Chassis,Steel
+11,18,104,16,Harness • buckle and eyelets,Chassis,Steel
+12,0,810,16,Seat • moulded pan,Chassis,Microfibre
+12,1,488,15,Tub • lower cell,Chassis,Source12
+12,1,72,15,Cell • inner laminate,Chassis,Liner
+12,2,430,17,V6 • block and covers,Combustion,Cast and plated
+12,3,406,7,Cell • monocoque and roll structure,Chassis,Woven
+12,4,400,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,5,176,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,6,176,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,9,228,15,Tub • knee pads,Chassis,Microfibre
+12,10,92,17,Radiator • end tanks L,CoolerL,Cast and plated
+12,10,10,17,Coolant • return seat L,CoolerL,Coupler
+12,10,56,17,Radiator • lower shroud L,CoolerL,Woven
+12,10,15,17,Radiator • side tank L,CoolerL,Cooler • alloy
+12,11,92,17,Radiator • end tanks R,CoolerR,Cast and plated
+12,11,10,17,Coolant • return seat R,CoolerR,Coupler
+12,11,56,17,Radiator • lower shroud R,CoolerR,Woven
+12,11,15,17,Radiator • side tank R,CoolerR,Cooler • alloy
+12,12,172,17,Turbine • casing,Turbine,Cast and plated
+12,15,82,17,Intake • duct and overhead cooler,Intake,Woven
+12,15,12,17,Overhead • cooler matrix,CoolerCentre,Heat exchanger
+12,15,36,17,Overhead • exit fences,CoolerCentre,Resin
+12,15,10,17,Overhead • header cap,CoolerCentre,Woven
+12,16,138,3,Underfloor • plank,Chassis,Source12
+12,17,133,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,20,122,17,Intake • upper plenum,Intake,Cast and plated
+12,21,108,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,22,102,17,Intake • upper clamp,Intake,Cast and plated
+12,24,96,17,V6 • upper pipes L 24,Combustion,Cast and plated
+12,25,96,8,T-cam • base bolts,Chassis,Gunmetal
+12,26,96,17,V6 • upper pipes R 26,Combustion,Cast and plated
+12,28,88,17,V6 • ancillaries R,Combustion,Cast and plated
+12,29,76,17,V6 • ancillaries R,Combustion,Cast and plated
+12,30,46,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,31,46,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,32,66,17,V6 • upper pipes L 32,Combustion,Cast and plated
+12,33,66,17,V6 • upper pipes R 33,Combustion,Cast and plated
+12,34,64,17,V6 • upper pipes L 34,Combustion,Cast and plated
+12,35,64,17,V6 • upper pipes R 35,Combustion,Cast and plated
+12,36,60,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,37,60,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,38,56,17,V6 • upper pipes L 38,Combustion,Cast and plated
+12,39,56,17,V6 • upper pipes R 39,Combustion,Cast and plated
+12,40,54,17,Cooling • fittings L,CoolerL,Cast and plated
+12,41,54,17,V6 • upper pipes L 41,Combustion,Cast and plated
+12,42,54,17,V6 • upper pipes R 42,Combustion,Cast and plated
+12,43,54,17,Cooling • fittings R,CoolerR,Cast and plated
+12,44,53,17,V6 • lower bank L,Combustion,Cast and plated
+12,45,53,17,V6 • lower bank R,Combustion,Cast and plated
+12,46,52,17,Manifold • collector L,ManifoldL,Heat shield
+12,47,34,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,48,52,17,Manifold • collector R,ManifoldR,Heat shield
+12,49,34,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,50,48,17,Transmission • fairing L,GearCase,Woven
+12,51,48,17,Transmission • fairing R,GearCase,Woven
+12,52,48,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,53,48,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,54,45,17,Cooling • fittings L,CoolerL,Cast and plated
+12,55,45,17,Cooling • fittings R,CoolerR,Cast and plated
+12,56,44,17,Cooling • fittings L,CoolerL,Cast and plated
+12,57,44,8,T-cam • base bolts,Chassis,Gunmetal
+12,58,44,8,T-cam • base bolts,Chassis,Gunmetal
+12,59,44,8,T-cam • base bolts,Chassis,Gunmetal
+12,60,44,8,T-cam • base bolts,Chassis,Gunmetal
+12,61,44,17,Cooling • fittings R,CoolerR,Cast and plated
+12,62,43,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,63,43,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,64,42,17,Intake • forwards manifold,Intake,Cast and plated
+12,65,42,17,V6 • ancillaries R,Combustion,Cast and plated
+12,66,40,17,V6 • upper pipes L 66,Combustion,Cast and plated
+12,67,40,17,V6 • ancillaries R,Combustion,Cast and plated
+12,68,40,17,V6 • upper pipes R 68,Combustion,Cast and plated
+12,69,38,17,V6 • upper pipes L 69,Combustion,Cast and plated
+12,70,38,17,Turbine • lines L,Turbine,Cast and plated
+12,71,38,17,Intake • inner throat,Intake,Woven
+12,72,38,17,Turbine • lines L,Turbine,Cast and plated
+12,73,38,17,V6 • upper pipes R 73,Combustion,Cast and plated
+12,74,38,17,Turbine • lines R,Turbine,Cast and plated
+12,75,38,17,Turbine • lines R,Turbine,Cast and plated
+12,76,38,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,77,38,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,78,36,17,V6 • upper pipes L 78,Combustion,Cast and plated
+12,79,36,17,V6 • upper pipes R 79,Combustion,Cast and plated
+12,80,34,17,Turbine • lines L,Turbine,Cast and plated
+12,81,34,17,V6 • ancillaries R,Combustion,Cast and plated
+12,82,34,17,V6 • ancillaries R,Combustion,Cast and plated
+12,83,34,17,Turbine • lines R,Turbine,Cast and plated
+12,84,32,17,Intake • forwards manifold,Intake,Cast and plated
+12,85,32,17,Intake • forwards manifold,Intake,Cast and plated
+12,86,30,15,Tub • left restraint,Chassis,Source12
+12,87,30,17,Ignition • pack L1,IgnitionL,Cast and plated
+12,88,30,17,Ignition • pack L2,IgnitionL,Cast and plated
+12,89,30,17,Ignition • pack L3,IgnitionL,Cast and plated
+12,90,30,17,V6 • ancillaries L,Combustion,Cast and plated
+12,91,30,17,V6 • ancillaries L,Combustion,Cast and plated
+12,92,30,17,V6 • ancillaries L,Combustion,Cast and plated
+12,93,30,17,V6 • ancillaries R,Combustion,Cast and plated
+12,94,30,17,V6 • ancillaries R,Combustion,Cast and plated
+12,95,30,17,V6 • ancillaries R,Combustion,Cast and plated
+12,96,30,17,Ignition • pack R2,IgnitionR,Cast and plated
+12,97,30,17,Ignition • pack R3,IgnitionR,Cast and plated
+12,98,30,17,Ignition • pack R1,IgnitionR,Cast and plated
+12,99,28,17,Ignition • keeper L,IgnitionL,Cast and plated
+12,100,28,17,Ignition • keeper L,IgnitionL,Cast and plated
+12,101,28,17,V6 • ancillaries L,Combustion,Cast and plated
+12,102,28,17,V6 • ancillaries R,Combustion,Cast and plated
+12,103,28,17,V6 • ancillaries R,Combustion,Cast and plated
+12,104,28,17,Ignition • keeper R,IgnitionR,Cast and plated
+12,105,28,17,Ignition • keeper R,IgnitionR,Cast and plated
+12,106,24,17,Coolant • lower tube L,CoolerL,Steel braid
+12,107,24,17,Cooling • fittings L,CoolerL,Cast and plated
+12,108,24,17,V6 • ancillaries L,Combustion,Cast and plated
+12,109,24,17,Manifold • coupling L,ManifoldL,Gas seal
+12,110,24,17,V6 • ancillaries L,Combustion,Cast and plated
+12,111,24,17,V6 • ancillaries R,Combustion,Cast and plated
+12,112,24,17,V6 • ancillaries R,Combustion,Cast and plated
+12,113,24,17,Manifold • coupling R,ManifoldR,Gas seal
+12,114,24,17,V6 • ancillaries R,Combustion,Cast and plated
+12,115,24,17,Coolant • lower tube R,CoolerR,Steel braid
+12,116,24,17,Cooling • fittings R,CoolerR,Cast and plated
+12,117,23,17,Turbine • lines L,Turbine,Cast and plated
+12,118,23,17,Turbine • lines L,Turbine,Cast and plated
+12,119,23,17,Turbine • lines R,Turbine,Cast and plated
+12,120,23,17,Turbine • lines R,Turbine,Cast and plated
+12,121,22,17,Radiator • clips L,CoolerL,End tank
+12,122,22,17,Radiator • clips L,CoolerL,End tank
+12,123,22,17,Radiator • clips L,CoolerL,End tank
+12,124,22,17,Cooling • fittings L,CoolerL,Cast and plated
+12,125,22,17,V6 • ancillaries R,Combustion,Cast and plated
+12,126,22,17,V6 • ancillaries L,Combustion,Cast and plated
+12,127,22,17,V6 • ancillaries L,Combustion,Cast and plated
+12,128,22,17,V6 • ancillaries L,Combustion,Cast and plated
+12,129,22,17,V6 • ancillaries L,Combustion,Cast and plated
+12,130,22,17,V6 • ancillaries R,Combustion,Cast and plated
+12,131,22,17,V6 • ancillaries R,Combustion,Cast and plated
+12,132,22,17,V6 • ancillaries R,Combustion,Cast and plated
+12,133,22,17,V6 • ancillaries R,Combustion,Cast and plated
+12,134,22,17,Cooling • fittings R,CoolerR,Cast and plated
+12,135,22,17,Radiator • clips R,CoolerR,End tank
+12,136,22,17,Radiator • clips R,CoolerR,End tank
+12,137,22,17,Radiator • clips R,CoolerR,End tank
+12,138,20,17,Cooling • fittings L,CoolerL,Cast and plated
+12,139,20,17,Cooling • fittings R,CoolerR,Cast and plated
+12,140,19,17,Intake • plenum cover L,Intake,Resin
+12,141,19,17,Intake • plenum cover R,Intake,Resin
+12,142,19,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,143,19,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,144,18,17,Turbine • lines L,Turbine,Cast and plated
+12,145,18,17,V6 • ancillaries L,Combustion,Cast and plated
+12,146,18,17,V6 • ancillaries R,Combustion,Cast and plated
+12,147,18,17,Turbine • lines R,Turbine,Cast and plated
+12,148,16,17,Cooling • fittings L,CoolerL,Cast and plated
+12,149,16,17,Cooling • fittings L,CoolerL,Cast and plated
+12,150,16,17,Cooling • fittings L,CoolerL,Cast and plated
+12,151,16,17,V6 • ancillaries L,Combustion,Cast and plated
+12,152,16,17,Turbine • lines L,Turbine,Cast and plated
+12,153,16,17,Turbine • lines L,Turbine,Cast and plated
+12,154,16,17,V6 • ancillaries L,Combustion,Cast and plated
+12,155,16,17,Turbine • lines L,Turbine,Cast and plated
+12,156,16,17,V6 • ancillaries L,Combustion,Cast and plated
+12,157,16,17,Intake • duct fittings,Intake,Cast and plated
+12,158,16,17,V6 • ancillaries L,Combustion,Cast and plated
+12,159,16,17,V6 • ancillaries L,Combustion,Cast and plated
+12,160,16,17,Turbine • lines R,Turbine,Cast and plated
+12,161,16,17,V6 • ancillaries R,Combustion,Cast and plated
+12,162,16,17,V6 • ancillaries R,Combustion,Cast and plated
+12,163,16,17,Intake • duct fittings,Intake,Cast and plated
+12,164,16,17,V6 • ancillaries R,Combustion,Cast and plated
+12,165,16,17,V6 • ancillaries R,Combustion,Cast and plated
+12,166,16,17,Turbine • lines R,Turbine,Cast and plated
+12,167,16,17,V6 • ancillaries R,Combustion,Cast and plated
+12,168,16,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,169,16,17,Turbine • lines R,Turbine,Cast and plated
+12,170,16,17,Cooling • fittings R,CoolerR,Cast and plated
+12,171,16,17,Cooling • fittings R,CoolerR,Cast and plated
+12,172,16,17,Cooling • fittings R,CoolerR,Cast and plated
+12,173,15,17,Cooling • fittings L,CoolerL,Cast and plated
+12,174,15,17,V6 • ancillaries L,Combustion,Cast and plated
+12,175,15,17,V6 • ancillaries R,Combustion,Cast and plated
+12,176,15,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,177,15,17,Cooling • fittings R,CoolerR,Cast and plated
+12,178,14,17,Cooling • fittings L,CoolerL,Cast and plated
+12,179,14,17,Cooling • fittings L,CoolerL,Cast and plated
+12,180,14,17,V6 • ancillaries L,Combustion,Cast and plated
+12,181,14,17,V6 • ancillaries L,Combustion,Cast and plated
+12,182,14,17,V6 • ancillaries R,Combustion,Cast and plated
+12,183,14,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,184,14,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,185,14,17,V6 • ancillaries R,Combustion,Cast and plated
+12,186,14,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,187,14,17,Cooling • fittings R,CoolerR,Cast and plated
+12,188,14,17,Cooling • fittings R,CoolerR,Cast and plated
+12,189,13,17,Cooling • fittings L,CoolerL,Cast and plated
+12,190,13,17,V6 • ancillaries L,Combustion,Cast and plated
+12,191,13,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,192,13,17,V6 • ancillaries R,Combustion,Cast and plated
+12,193,13,17,Cooling • fittings R,CoolerR,Cast and plated
+12,194,12,17,Cooling • fittings L,CoolerL,Cast and plated
+12,195,12,17,Cooling • fittings L,CoolerL,Cast and plated
+12,196,12,17,Cooling • fittings L,CoolerL,Cast and plated
+12,197,12,17,Cooling • fittings L,CoolerL,Cast and plated
+12,198,12,17,Cooling • fittings L,CoolerL,Cast and plated
+12,199,12,17,Cooling • fittings L,CoolerL,Cast and plated
+12,200,12,17,V6 • ancillaries L,Combustion,Cast and plated
+12,201,12,17,V6 • ancillaries R,Combustion,Cast and plated
+12,202,12,17,Cooling • fittings R,CoolerR,Cast and plated
+12,203,12,17,Cooling • fittings R,CoolerR,Cast and plated
+12,204,12,17,Cooling • fittings R,CoolerR,Cast and plated
+12,205,12,17,Cooling • fittings R,CoolerR,Cast and plated
+12,206,12,17,Cooling • fittings R,CoolerR,Cast and plated
+12,207,12,17,Cooling • fittings R,CoolerR,Cast and plated
+12,208,11,17,Cooling • fittings L,CoolerL,Cast and plated
+12,209,11,17,Cooling • fittings L,CoolerL,Cast and plated
+12,210,11,17,Intake • terminal tabs L,Intake,Steel braid
+12,211,11,17,Intake • terminal tabs L,Intake,Steel braid
+12,212,11,17,Intake • terminal tabs L,Intake,Steel braid
+12,213,11,17,Intake • terminal tabs R,Intake,Steel braid
+12,214,11,17,Intake • terminal tabs R,Intake,Steel braid
+12,215,11,17,Intake • terminal tabs R,Intake,Steel braid
+12,216,11,17,Cooling • fittings R,CoolerR,Cast and plated
+12,217,11,17,Cooling • fittings R,CoolerR,Cast and plated
+12,218,10,17,Cooling • fittings L,CoolerL,Cast and plated
+12,219,10,17,Cooling • fittings L,CoolerL,Cast and plated
+12,220,10,17,V6 • ancillaries L,Combustion,Cast and plated
+12,221,10,17,Turbine • lines L,Turbine,Cast and plated
+12,222,10,17,Intake • duct fittings,Intake,Cast and plated
+12,223,10,17,Intake • terminal block L,Intake,Panel
+12,224,10,17,Turbine • lines L,Turbine,Cast and plated
+12,225,10,17,Turbine • lines R,Turbine,Cast and plated
+12,226,10,17,Intake • terminal block R,Intake,Panel
+12,227,10,17,Intake • duct fittings,Intake,Cast and plated
+12,228,10,17,Turbine • lines R,Turbine,Cast and plated
+12,229,10,17,V6 • ancillaries R,Combustion,Cast and plated
+12,230,10,17,Cooling • fittings R,CoolerR,Cast and plated
+12,231,10,17,Cooling • fittings R,CoolerR,Cast and plated
+12,232,9,17,Cooling • fittings L,CoolerL,Cast and plated
+12,233,9,17,Cooling • fittings R,CoolerR,Cast and plated
+12,234,8,17,Cooling • fittings L,CoolerL,Cast and plated
+12,235,8,17,Cooling • fittings L,CoolerL,Cast and plated
+12,236,8,17,Cooling • fittings L,CoolerL,Cast and plated
+12,237,8,17,Turbine • lines L,Turbine,Cast and plated
+12,238,8,17,V6 • ancillaries L,Combustion,Cast and plated
+12,239,8,17,Intake • cooler fins,CoolerCentre,Woven
+12,240,8,17,Intake • cooler fins,CoolerCentre,Woven
+12,241,8,17,Intake • cooler fins,CoolerCentre,Woven
+12,242,8,17,Intake • cooler fins,CoolerCentre,Woven
+12,243,8,17,Intake • cooler fins,CoolerCentre,Woven
+12,244,8,17,Intake • cooler fins,CoolerCentre,Woven
+12,245,8,17,Intake • cooler fins,CoolerCentre,Woven
+12,246,8,17,Turbine • lines L,Turbine,Cast and plated
+12,247,8,7,Cell • lower airbox stay,Chassis,Woven
+12,248,8,17,Turbine • lines R,Turbine,Cast and plated
+12,249,8,17,V6 • ancillaries R,Combustion,Cast and plated
+12,250,8,17,Turbine • lines R,Turbine,Cast and plated
+12,251,8,17,Cooling • fittings R,CoolerR,Cast and plated
+12,252,8,17,Cooling • fittings R,CoolerR,Cast and plated
+12,253,8,17,Cooling • fittings R,CoolerR,Cast and plated
+12,254,7,17,Cooling • fittings L,CoolerL,Cast and plated
+12,255,7,15,Cockpit • switchgear and brackets,Chassis,Source12
+12,256,7,17,Cooling • fittings R,CoolerR,Cast and plated
+12,257,6,17,Radiator • inlet face L,CoolerL,Heat exchanger
+12,258,6,17,Radiator • outlet face L,CoolerL,Heat exchanger
+12,259,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,260,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,261,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,262,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,263,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,264,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,265,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,266,6,17,Cooling • fittings L,CoolerL,Cast and plated
+12,267,6,17,V6 • ancillaries L,Combustion,Cast and plated
+12,268,6,17,V6 • ancillaries L,Combustion,Cast and plated
+12,269,6,17,V6 • ancillaries L,Combustion,Cast and plated
+12,270,6,17,Turbine • lines L,Turbine,Cast and plated
+12,271,6,17,Turbine • lines L,Turbine,Cast and plated
+12,272,6,17,Turbine • lines R,Turbine,Cast and plated
+12,273,6,17,Turbine • lines R,Turbine,Cast and plated
+12,274,6,17,V6 • ancillaries R,Combustion,Cast and plated
+12,275,6,17,V6 • ancillaries R,Combustion,Cast and plated
+12,276,6,17,V6 • ancillaries R,Combustion,Cast and plated
+12,277,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,278,6,17,Radiator • inlet face R,CoolerR,Heat exchanger
+12,279,6,17,Radiator • outlet face R,CoolerR,Heat exchanger
+12,280,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,281,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,282,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,283,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,284,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,285,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,286,6,17,Cooling • fittings R,CoolerR,Cast and plated
+12,287,5,17,Turbine • lines L,Turbine,Cast and plated
+12,288,5,17,Turbine • lines R,Turbine,Cast and plated
+12,289,4,17,Cooling • fittings L,CoolerL,Cast and plated
+12,290,4,17,Cooling • fittings L,CoolerL,Cast and plated
+12,291,4,17,Cooling • fittings L,CoolerL,Cast and plated
+12,292,4,17,Cooling • fittings L,CoolerL,Cast and plated
+12,293,4,17,V6 • ancillaries L,Combustion,Cast and plated
+12,294,4,17,Intake • cooler fins,CoolerCentre,Woven
+12,295,4,17,Intake • cooler fins,CoolerCentre,Woven
+12,296,4,17,V6 • ancillaries R,Combustion,Cast and plated
+12,297,4,17,Cooling • fittings R,CoolerR,Cast and plated
+12,298,4,17,Cooling • fittings R,CoolerR,Cast and plated
+12,299,4,17,Cooling • fittings R,CoolerR,Cast and plated
+12,300,4,17,Cooling • fittings R,CoolerR,Cast and plated
+12,301,2,17,Cooling • fittings L,CoolerL,Cast and plated
+12,302,2,17,Exhaust • flange L,ManifoldL,Gas seal
+12,303,2,17,Intake • support pad L,Intake,Coupler
+12,304,2,7,Nose • bulkhead,Chassis,Liner
+12,305,2,17,Intake • support pad R,Intake,Coupler
+12,306,2,17,Exhaust • flange R,ManifoldR,Gas seal
+12,307,2,17,Cooling • fittings R,CoolerR,Cast and plated
+13,0,940,8,Screen • polycarbonate,Chassis,Windscreen
+14,0,38,8,Glass • L,MirrorL,Mirror L
+14,1,38,8,Glass • R,MirrorR,Mirror R
+15,0,640,2,Race number • 1,Chassis,LN1
+15,2,25,2,Lando • flag L,Chassis,Norris • lettering
+15,3,25,2,Lando • flag R,Chassis,Norris • lettering
+16,0,220,8,T-cam • fluorescent identity,Chassis,Camera yellow
+16,1,28,8,T-cam • fluorescent identity,Chassis,Camera yellow
+16,2,28,8,T-cam • fluorescent identity,Chassis,Camera yellow
+17,0,50,7,Trim • small fittings,Chassis,Black

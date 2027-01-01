@@ -1,0 +1,282 @@
+{
+  "operator": "Codex",
+  "date": "2026-12-27T12:45:15+00:00",
+  "media": {
+    "0000.png": "f5cd1384475d4397332e2bd3a61f65355c198fe21a894b77e3e36730ff656891",
+    "0056.png": "3544c47204d6add4a2c91dad9e72d241764dfa0a953f784cb708e40934a6205c",
+    "0119.png": "f0154f6e5829a8f532c338be652c7db951d9e3f90b66e806c99d767a69c649a3",
+    "0142.png": "b2b2ce05fd8326fe558f333e67f06a11ed01304e32631a20efe77ceff3ea4376",
+    "0191.png": "3b5050d6e3ab23401c7537282067a44a75a3f8cb335dd1e4f67f64b2da343d95"
+  },
+  "blend_sha256": "5622e0812148fe845ac816cf49aac8db7ebe8c99f805198d6fb437fabea62362",
+  "lcd_max_deviation_um": 0.24310270415835694,
+  "method": "Blender camera and LCD plane projection. Glyph matching by correlation across three filter scales. Segment centers sampled in RGB. LED aperture median intensity and hue. Read from actual pixels before comparing to the decoded Blender timeline.",
+  "width": 3840,
+  "height": 2160,
+  "frames": [
+    {
+      "frame": 1,
+      "read": {
+        "Gear": "4",
+        "Power state": "PUSH",
+        "Aero state": "COR",
+        "Speed": "170",
+        "Power": "+97",
+        "RPM": "10540",
+        "Charge": "79"
+      },
+      "lights": {
+        "Battery": 13,
+        "Electrical": 2,
+        "barLeft": 0.5,
+        "barRight": 45.0,
+        "barTone": "cyan",
+        "peaks": [
+          251,
+          251,
+          251,
+          251,
+          251,
+          252,
+          252,
+          59,
+          59,
+          59,
+          45,
+          44,
+          44,
+          44,
+          45
+        ],
+        "lamps": "GGGGGRR........"
+      },
+      "bar_error": 0.826,
+      "least_corr": [
+        0.9807,
+        0.4561,
+        "Power • 100"
+      ],
+      "least_margin": [
+        0.9846,
+        0.1349,
+        "RPM • 100"
+      ],
+      "errors": {}
+    },
+    {
+      "frame": 57,
+      "read": {
+        "Gear": "5",
+        "Power state": "PUSH",
+        "Aero state": "STR",
+        "Speed": "229",
+        "Power": "+214",
+        "RPM": "12337",
+        "Charge": "63"
+      },
+      "lights": {
+        "Battery": 10,
+        "Electrical": 5,
+        "barLeft": 0.5,
+        "barRight": 99.0,
+        "barTone": "cyan",
+        "peaks": [
+          251,
+          251,
+          251,
+          251,
+          251,
+          252,
+          252,
+          252,
+          252,
+          252,
+          249,
+          249,
+          249,
+          249,
+          249
+        ],
+        "lamps": "GGGGGRRRRRBBBBB"
+      },
+      "bar_error": 0.5,
+      "least_corr": [
+        0.9837,
+        0.1406,
+        "Charge • 1"
+      ],
+      "least_margin": [
+        0.9842,
+        0.126,
+        "Charge • 10"
+      ],
+      "errors": {}
+    },
+    {
+      "frame": 120,
+      "read": {
+        "Gear": "7",
+        "Power state": "LIFT",
+        "Aero state": "COR",
+        "Speed": "278",
+        "Power": "0",
+        "RPM": "11507",
+        "Charge": "47"
+      },
+      "lights": {
+        "Battery": 8,
+        "Electrical": 0,
+        "barLeft": 0.0,
+        "barRight": 0.0,
+        "peaks": [
+          251,
+          251,
+          251,
+          251,
+          251,
+          252,
+          252,
+          252,
+          252,
+          252,
+          249,
+          249,
+          45,
+          44,
+          44
+        ],
+        "lamps": "GGGGGRRRRRBB..."
+      },
+      "bar_error": 0.0,
+      "least_corr": [
+        0.9874,
+        0.1643,
+        "RPM • 100"
+      ],
+      "least_margin": [
+        0.9899,
+        0.1429,
+        "Speed • 1"
+      ],
+      "errors": {}
+    },
+    {
+      "frame": 143,
+      "read": {
+        "Gear": "6",
+        "Power state": "REGEN",
+        "Aero state": "COR",
+        "Speed": "226",
+        "Power": "-330",
+        "RPM": "10627",
+        "Charge": "51"
+      },
+      "lights": {
+        "Battery": 8,
+        "Electrical": -8,
+        "barLeft": 153.0,
+        "barRight": 0.0,
+        "barTone": "green",
+        "peaks": [
+          251,
+          251,
+          251,
+          251,
+          251,
+          252,
+          252,
+          58,
+          58,
+          57,
+          45,
+          45,
+          45,
+          45,
+          45
+        ],
+        "lamps": "GGGGGRR........"
+      },
+      "bar_error": 0.314,
+      "least_corr": [
+        0.983,
+        0.5885,
+        "Power • 1000"
+      ],
+      "least_margin": [
+        0.9862,
+        0.1404,
+        "RPM • 100"
+      ],
+      "errors": {}
+    },
+    {
+      "frame": 192,
+      "read": {
+        "Gear": "3",
+        "Power state": "PUSH",
+        "Aero state": "COR",
+        "Speed": "147",
+        "Power": "+110",
+        "RPM": "10834",
+        "Charge": "59"
+      },
+      "lights": {
+        "Battery": 9,
+        "Electrical": 3,
+        "barLeft": 0.5,
+        "barRight": 51.0,
+        "barTone": "cyan",
+        "peaks": [
+          251,
+          251,
+          251,
+          251,
+          251,
+          252,
+          252,
+          252,
+          57,
+          57,
+          45,
+          45,
+          45,
+          45,
+          45
+        ],
+        "lamps": "GGGGGRRR......."
+      },
+      "bar_error": 0.771,
+      "least_corr": [
+        0.9789,
+        0.4503,
+        "Power • 1000"
+      ],
+      "least_margin": [
+        0.9867,
+        0.1137,
+        "RPM • 100"
+      ],
+      "errors": {}
+    }
+  ],
+  "csv_sha256": "93a5aee2485bd0f81ddbf3c1d40c45cc93f7f6338b2edd066ff638512276a98e",
+  "summary": {
+    "frame_count": 5,
+    "results": 110,
+    "leds": 75,
+    "lit": 49,
+    "unlit": 26,
+    "lowest_on": 249,
+    "highest_off": 59,
+    "bar_error_max": 0.826,
+    "mismatched_frames": [],
+    "peak_ncc_min": 0.9789,
+    "smallest_margin": 0.1137,
+    "state_counts": {
+      "PUSH": 3,
+      "LIFT": 1,
+      "REGEN": 1
+    }
+  },
+  "pass": true
+}

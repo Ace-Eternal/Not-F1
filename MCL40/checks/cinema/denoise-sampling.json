@@ -1,0 +1,162 @@
+{
+  "utc": "2026-12-27",
+  "operator": "Codex",
+  "source": "MCL40-Film.blend",
+  "sha256": "5a11a34363f56e4e1f6f5dc39cd402437fcb5797fc482242ef0e78e617640d8c",
+  "experiment": "Cycles CPU 3 threads, 48/80/224, OpenImageDenoise BALANCED FAST, same native frames and camera region, 0-based master timeline",
+  "test_frames": {
+    "1082": {
+      "border_at_3840x1600": [
+        2086,
+        488,
+        602,
+        352
+      ],
+      "samples": {
+        "48": {
+          "threshold": 0.014,
+          "seconds": 34.06,
+          "pixels": [
+            602,
+            352
+          ],
+          "sha256": "35d4715de86e1acf71ddc4822cf66d282893d3eea19cc3db829cd013c265b3cf",
+          "vs224": {
+            "ssim_rgb": 0.981846,
+            "mae8": 1.8059,
+            "rmse8": 3.6947,
+            "p95": 7.0,
+            "p99": 15.0
+          }
+        },
+        "80": {
+          "threshold": 0.0115,
+          "seconds": 65.25,
+          "pixels": [
+            602,
+            352
+          ],
+          "sha256": "4f1b60fd0158d5c2801e4b86bd93b919efd8d446644bf75e040498a86b262b9b",
+          "vs224": {
+            "ssim_rgb": 0.985606,
+            "mae8": 1.5565,
+            "rmse8": 3.3019,
+            "p95": 6.0,
+            "p99": 14.0
+          }
+        },
+        "224": {
+          "threshold": 0.006,
+          "seconds": 180.48,
+          "pixels": [
+            602,
+            352
+          ],
+          "sha256": "8b7a40fb5af3c17eb8701f89bb10236a331dfda6c254c76303af8ae6f1e4fb7a"
+        }
+      }
+    },
+    "648": {
+      "border_at_3840x1600": [
+        1000,
+        330,
+        572,
+        420
+      ],
+      "samples": {
+        "48": {
+          "threshold": 0.014,
+          "seconds": 40.94,
+          "pixels": [
+            573,
+            420
+          ],
+          "sha256": "fa6bca531a8c0a3d37c5ad2617aad9d2d9203f7652bd5137f3f1954c0a5821e7",
+          "vs224": {
+            "ssim_rgb": 0.986642,
+            "mae8": 1.0591,
+            "rmse8": 2.2124,
+            "p95": 4.0,
+            "p99": 9.0
+          }
+        },
+        "80": {
+          "threshold": 0.0115,
+          "seconds": 57.24,
+          "pixels": [
+            573,
+            420
+          ],
+          "sha256": "6fc467518b87f76d53088f39413f445ccc2540c33c867741ac4314def08bafeb",
+          "vs224": {
+            "ssim_rgb": 0.991263,
+            "mae8": 0.8092,
+            "rmse8": 1.7191,
+            "p95": 3.0,
+            "p99": 7.0
+          }
+        },
+        "224": {
+          "threshold": 0.006,
+          "seconds": 173.93,
+          "pixels": [
+            573,
+            420
+          ],
+          "sha256": "2536d97310f078c8af54044242779f78d7b7a7b82ad5d4a1636d3511e6487844"
+        }
+      }
+    },
+    "462": {
+      "border_at_3840x1600": [
+        1497,
+        842,
+        572,
+        342
+      ],
+      "samples": {
+        "48": {
+          "threshold": 0.014,
+          "seconds": 30.28,
+          "pixels": [
+            572,
+            342
+          ],
+          "sha256": "ec158553aaeeb1b9e160670a3d0bada0be8c15b8b40737af28b8ec63a2ce3082",
+          "vs224": {
+            "ssim_rgb": 0.9913,
+            "mae8": 0.735,
+            "rmse8": 1.1661,
+            "p95": 2.0,
+            "p99": 4.0
+          }
+        },
+        "80": {
+          "threshold": 0.0115,
+          "seconds": 42.84,
+          "pixels": [
+            572,
+            342
+          ],
+          "sha256": "8a4fa333477b523011a2721943721003acebd1c911e641ea7fa4752f8d6840fb",
+          "vs224": {
+            "ssim_rgb": 0.993966,
+            "mae8": 0.5489,
+            "rmse8": 0.9154,
+            "p95": 2.0,
+            "p99": 3.0
+          }
+        },
+        "224": {
+          "threshold": 0.006,
+          "seconds": 123.6,
+          "pixels": [
+            572,
+            342
+          ],
+          "sha256": "92f1b4bd832969ded1e1ba5cae37fccaedf9e6d7c9ab130ecc1bac7e1ff7bfed"
+        }
+      }
+    }
+  }
+}

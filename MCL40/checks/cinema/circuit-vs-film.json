@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "movie": {
+    "path": "renders/film/MCL40-Circuit.mp4",
+    "sha256": "d8a3c6f748c8a7aa2f774b75bd0c389d1d8e42aa2925ef6a79209c5b4eacc490",
+    "bytes": 74490340
+  },
+  "reference": "PNG → BT.709, TV, YUV 4:2:0, 8 bit; FFmpeg psnr",
+  "full": {
+    "first": 0,
+    "last": 239,
+    "frames": 240,
+    "psnr_dB": 49.211,
+    "luma_dB": 48.752,
+    "worst_luma_dB": 47.24,
+    "worst_frame": 53
+  },
+  "chapters": [
+    {
+      "first": 0,
+      "last": 59,
+      "frames": 60,
+      "psnr_dB": 48.617,
+      "luma_dB": 48.124,
+      "worst_luma_dB": 47.24,
+      "worst_frame": 53
+    },
+    {
+      "first": 60,
+      "last": 119,
+      "frames": 60,
+      "psnr_dB": 50.673,
+      "luma_dB": 50.08,
+      "worst_luma_dB": 49.28,
+      "worst_frame": 116
+    },
+    {
+      "first": 120,
+      "last": 179,
+      "frames": 60,
+      "psnr_dB": 48.636,
+      "luma_dB": 48.225,
+      "worst_luma_dB": 47.38,
+      "worst_frame": 124
+    },
+    {
+      "first": 180,
+      "last": 239,
+      "frames": 60,
+      "psnr_dB": 49.222,
+      "luma_dB": 48.844,
+      "worst_luma_dB": 47.75,
+      "worst_frame": 183
+    }
+  ]
+}

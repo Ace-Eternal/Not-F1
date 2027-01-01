@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "frames": [
+    {
+      "path": "work/cinema/instruments/sequence/0000.png",
+      "sha256": "c3686f06b012c31e91016895f3fd329d97cfc636219e371075302bc6e3b0405d",
+      "bytes": 8097396
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0001.png",
+      "sha256": "9a4f81bc0aa6c8c7a50e736b1527944f7d9d4ddccc0acaf1a659b4205f091b32",
+      "bytes": 8008139
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0002.png",
+      "sha256": "6387ec8e5e50ea78013808fc70774d013447b9c21bc621d57a47c499d455e78e",
+      "bytes": 8021391
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0003.png",
+      "sha256": "c7f925b283622e4ba77562cfb0e12d94082b4a5197a15590ca74246a0a9510d3",
+      "bytes": 8002854
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0004.png",
+      "sha256": "19c0d6aeb79d33df9de72769c119539f346129479bf6a9be5b19a257fade69a0",
+      "bytes": 7996586
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0005.png",
+      "sha256": "89126590c45fb94ec8101408401656ddd19b50d01b801240b025a59ced69b295",
+      "bytes": 7988412
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0006.png",
+      "sha256": "0e0a882a90c0d1a7f2b0329016180603757cc659b53b2b9aea26346c6cc8bf3c",
+      "bytes": 7983253
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0007.png",
+      "sha256": "9b554a6340a24619c433f54fba6078563cb0a943bb730f69ca31fe9ec2e12dc6",
+      "bytes": 7977387
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0008.png",
+      "sha256": "24c7f4efda8df786f3ecbc2f97fa9d2a9ed14e353fc8f008a339b8b584b3e8c2",
+      "bytes": 7970994
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0009.png",
+      "sha256": "de3a880175d0cedcae3f4b4881abd5b96a9e3dad6904a9843bde3aea342829aa",
+      "bytes": 7968061
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0010.png",
+      "sha256": "1cd44e65def531948957307c9e53da8c033fd62338eab7ec6634fa8c217d4013",
+      "bytes": 7972835
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0011.png",
+      "sha256": "5fee3a83fbffa246d0f3546e689b6123fa6ff2c30be5b5c8057223b98fb35be2",
+      "bytes": 7972383
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0012.png",
+      "sha256": "17d13e35977d27cd0346d4994e4db7d3ab8920546e9d99f29a7ef6ebf8d5c60c",
+      "bytes": 7973271
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0013.png",
+      "sha256": "1ed7fce40a64a34b0c0203a6d5d0b49b89946fec0bb734f7d1876036a1aa5dc8",
+      "bytes": 7979021
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0014.png",
+      "sha256": "2f90715a426dfebe4b0652620152be0c93415d45cb1736d77b24638e3baafeb0",
+      "bytes": 7988899
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0015.png",
+      "sha256": "066170907bfa66774fc37f0c539be37a15625f6336ae22338056ecf5ee48cf25",
+      "bytes": 7994881
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0016.png",
+      "sha256": "1b4307460aa4ed38d16d550b196540467315da11889e47452dbdeb617eb561bb",
+      "bytes": 8010121
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0017.png",
+      "sha256": "5e0c63937a7e52831c509fcf74750cbe766a11932f5b454f4b6777cd8b7aaeab",
+      "bytes": 8019347
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0018.png",
+      "sha256": "ba86ebabc50a54cb2624a75b2ec1c316c04d42e4251500b76d6dde4657816d47",
+      "bytes": 8036006
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0019.png",
+      "sha256": "81d03a3775d2584503c8e1b7f78a02dbd41b67a3050e67d72cf5d1b4629b7dff",
+      "bytes": 8054651
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0020.png",
+      "sha256": "783250015e1a4714abb042ea759d3ffe18200e18cfd3fe4ea8967ebc1c28aa4b",
+      "bytes": 8074613
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0021.png",
+      "sha256": "d1de745d7cb6502b3f44c7aae5fda2133fee84fcedfc87d7d98a91fa02eafdfe",
+      "bytes": 8095342
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0022.png",
+      "sha256": "e90c6e35b3b767f3dc760370a006a3b8b02d5814efa7928eda811a5640bbb4df",
+      "bytes": 8112843
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0023.png",
+      "sha256": "c2e29b5fcbf1d5baf0c7cee1bdd729416ad333095f6cff773221900187be2779",
+      "bytes": 8124067
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0024.png",
+      "sha256": "05b26bee721dc4270f038b7e46566089fc2df6944cefe933c5ce95d1b2a7a270",
+      "bytes": 8137415
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0025.png",
+      "sha256": "b7a82332e69dbe37a2e783fd8f5d2f0cbc67c23065c990424fcae06a71ceb64d",
+      "bytes": 8160114
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0026.png",
+      "sha256": "61932ccf69836954cd427924915b37de3857ff066374e7b7255fa513c206eba2",
+      "bytes": 8179924
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0027.png",
+      "sha256": "c0a2e61c2d3632f356f189c0b11658c24b8dca98d38c9e73955e71c5af925c2e",
+      "bytes": 8196054
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0028.png",
+      "sha256": "a24ff8c35a36bd51eba634d4fea77c1ef6c333da63170f5a8ffa4f7a90de87a7",
+      "bytes": 8221555
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0029.png",
+      "sha256": "ef65396ee977a71b9fa2648a942a65c07198ed34d396b416eab82ee1d73791f1",
+      "bytes": 8245013
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0030.png",
+      "sha256": "f8e5c816f6acb6db6ca3d058f8103cb7f35475a8d72eee85b42479f4ed6a7e4a",
+      "bytes": 8264440
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0031.png",
+      "sha256": "9f9dbb0b8cfaeac829c09447be6c36b4a691a6ac913b3701a6a7bcc56bc31f16",
+      "bytes": 8283447
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0032.png",
+      "sha256": "d9874c154b7f9226fcca419cc0e8a78193fac9bb351f0ec3588e0351292615ac",
+      "bytes": 8298986
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0033.png",
+      "sha256": "5cf28c336c9b4cfa8ea0a5d1581a420d1d642f8fbc3cab1a9ff4a628672cda14",
+      "bytes": 8318876
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0034.png",
+      "sha256": "9c5067af796bd2f1863edd5a2023189f13b789eb3154d4060f5a1baa972be50d",
+      "bytes": 8319842
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0035.png",
+      "sha256": "05329da67df574c48c49683c21d2c80939dbd97439242af41bd675dc45eacdad",
+      "bytes": 8325527
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0036.png",
+      "sha256": "894e6a392d6b58f548bfbf1b3574c7e176439a978bfe0b6e9112ce9127da2115",
+      "bytes": 8327814
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0037.png",
+      "sha256": "b7c1d558ad6c22c01d6aa405823d945a3cf32f04473ff3c55bfe49ab010c5c55",
+      "bytes": 8331512
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0038.png",
+      "sha256": "22c81d44b09a054bd16de51c6bcaca84609aebc6d6ec33c6a63881b392257415",
+      "bytes": 8328056
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0039.png",
+      "sha256": "1034e508485a4391f1d6881ae55b54c2b969ce1f12baabc3c25000620ada775f",
+      "bytes": 8323229
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0040.png",
+      "sha256": "82c27c9a2476846e13b2e12b05e87c35697cce10c0765459e69e6296bcf49824",
+      "bytes": 8306829
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0041.png",
+      "sha256": "26e52b9a37dbf84089cca5c81e29d7f139f34552d8630650e13e9cf965eefa24",
+      "bytes": 8282635
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0042.png",
+      "sha256": "7142bfb2f4fa5d71b326994440520cd67d1150aa0f9a7e7a3f9d9d1a22a6a112",
+      "bytes": 8261708
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0043.png",
+      "sha256": "c56b63a571252357cc940203752578fff43cdefbd1f492c651a182dbcb987ad1",
+      "bytes": 8251162
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0044.png",
+      "sha256": "d592b89ed41f7b6eddb5e26b766b7ab157f4e5280d01af5f605fe6529dff7471",
+      "bytes": 8249011
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0045.png",
+      "sha256": "ae6082abaa0516cf296d32b90daf6c731e32c88b42af9d3f073754ad2540eb82",
+      "bytes": 8248432
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0046.png",
+      "sha256": "42ce24c489f2bd4b8cb46c3d46095b9b229fc637befaad4ce6983cadc886a6b8",
+      "bytes": 8243736
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0047.png",
+      "sha256": "b07629b3d2df46466f7c689e1699a04f523d2dcae7999d9d95bd9a1088789a94",
+      "bytes": 8246054
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0048.png",
+      "sha256": "da1490387b325f3fe0cb37825ed6d2d94d06752e70765539c83313ea54d248bc",
+      "bytes": 8248338
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0049.png",
+      "sha256": "e26950f5335aff706c8842803757b18553b8aff07110381c117c6e61d94da144",
+      "bytes": 8240644
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0050.png",
+      "sha256": "fef8568e2981f5022a25fd2c04c797ebf6fa53e0a5585a2e5053547e0bea2965",
+      "bytes": 8236499
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0051.png",
+      "sha256": "23592b91b2b3ed8ea7edb6c3beda85ce3f145262c216510c5cecaba0f2e3e430",
+      "bytes": 8232258
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0052.png",
+      "sha256": "d7017ac84fa18a62099d01cc721ac67503240675ebcdbe73ff728e62ec6ed310",
+      "bytes": 8231751
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0053.png",
+      "sha256": "cc377142fc4fec21073c0e1db3ad3a113a72f2c4692cc2baba61e94c19e9a0e4",
+      "bytes": 8226760
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0054.png",
+      "sha256": "fffd922728521fc2059ece054e93e794041da6ae13257cda52bd2a427fe9eb18",
+      "bytes": 8227616
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0055.png",
+      "sha256": "324c3a6ecb9501a654c9f9c0b26ac040a88d74519c682873e6f2a32f9647d7e3",
+      "bytes": 8227317
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0056.png",
+      "sha256": "646a51dd30ca97026feb116fc8e01236549cebf48572bcb4a69b598aff0a415e",
+      "bytes": 8218015
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0057.png",
+      "sha256": "814016dd7629a322b0bb31ccb15416def2afb3664612871394bf70c8583450bd",
+      "bytes": 8196390
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0058.png",
+      "sha256": "f439b738a8a8ffe5ff3bf20dd3fab921a4ede31afd7350134d6000fa6f38848c",
+      "bytes": 8194105
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0059.png",
+      "sha256": "674b27d127280f5996d0bdab640d892c7faa5d344cb0fedf1713f3e8c68cd82a",
+      "bytes": 8193128
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0060.png",
+      "sha256": "15258e4d13bf8a68ef85a8ce3dd4bb2ea52b1e9f2bab1168fbdd32b2034dfa54",
+      "bytes": 8194730
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0061.png",
+      "sha256": "fa9cf41743cfece0716c6329a2f3f00c37b32a8b19231a10a67552409c832ce7",
+      "bytes": 8191849
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0062.png",
+      "sha256": "f7c87b09b9de26d0196d3662023f348a2d80b54e3232ca3d3bfdb425b0b68299",
+      "bytes": 8184983
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0063.png",
+      "sha256": "2ca434a29b73550a75a3ff408593e75e53b8a1dc74808646b8acb74dd269aee9",
+      "bytes": 8193054
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0064.png",
+      "sha256": "c2e6e8f553ffd4ab0ab3efbf131f25555927c26913038c2b12356afadd24cce6",
+      "bytes": 8189594
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0065.png",
+      "sha256": "4c4e89e715375729439ca03fb9072d7b40437534bea73916813c570f771e4313",
+      "bytes": 8187024
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0066.png",
+      "sha256": "a2199857a2a707d98afe3a8f912f3a45632867719dd1cdc8bfbd9cc443f1a0f7",
+      "bytes": 8188988
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0067.png",
+      "sha256": "09641bd851e7532e07fa92caa830eeb5677421d22e518e01aacc2fd7cd03d8e4",
+      "bytes": 8191739
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0068.png",
+      "sha256": "360bfa6f9c6ca85e8763e87e7ddb42c4b6cf2868d58789dfb0372e4f0ca7bed0",
+      "bytes": 8190533
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0069.png",
+      "sha256": "68e1629713505eb24d7fa09189aa1fa3102687c6c012fd468c97898677243248",
+      "bytes": 8190658
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0070.png",
+      "sha256": "24f9fc6ccfd30599737ab981764b1adab8f50014bea65a1e90c6ddebb8e2a8c2",
+      "bytes": 8192769
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0071.png",
+      "sha256": "4951f4d7726c6779497ec430cf55d2db518750936da31d84d86ed99425889136",
+      "bytes": 8194547
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0072.png",
+      "sha256": "b7b5d7510db31b3ca85e7b4be7d2e9df87b0bd75e2c5df358fe76973a310a7e0",
+      "bytes": 8193322
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0073.png",
+      "sha256": "79f2fd98008f147c2b2b6b3b2a41abc54d57f078b8ec4b371ae9f8d6e59e17e2",
+      "bytes": 8200552
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0074.png",
+      "sha256": "6792f5cab65971d8dba26db6b1cba08f001a93391ad331718ef60432e8c531ef",
+      "bytes": 8195782
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0075.png",
+      "sha256": "7fdd0a526cf0dea5cb538615b29fc8773e314ca052a7986f670aa2826bb8c7df",
+      "bytes": 8195596
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0076.png",
+      "sha256": "c368642a87c2df9dc575355650e6ade97c92fa303abf8885874ebe80605d7c36",
+      "bytes": 8195845
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0077.png",
+      "sha256": "e7385d618b6a87c04cec097ed346dcb1b0b5e0c0996feed4f241a8f1a4136bab",
+      "bytes": 8201971
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0078.png",
+      "sha256": "fce22283f1e7d35c320276e2eda2634e53fa369c0366aea0ba54508c5fa2295d",
+      "bytes": 8204895
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0079.png",
+      "sha256": "a15a4254a906fb2b1beeb200713365b94e023fbda72d6e11e75d2c95d1920608",
+      "bytes": 8205857
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0080.png",
+      "sha256": "bed5c52a71d3a70346431d1cf1ef2c2e1e8169cb5adbd6f362683fbcca64c9b4",
+      "bytes": 8206648
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0081.png",
+      "sha256": "90ecc2e8d213e6c0cdcde8374d33b051cc1cab24393159ed70b00ee2cf55fc50",
+      "bytes": 8207187
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0082.png",
+      "sha256": "c25101f3c974c69a83b43862e5b2ae664add182babdb446c3c82de78aa400415",
+      "bytes": 8212103
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0083.png",
+      "sha256": "c2b64ec97a5c7f5ecd625c9f73946db8a3dea1301ffb039a6c4392a72e5c6ecb",
+      "bytes": 8210028
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0084.png",
+      "sha256": "fec06ed9e264b06fbf6aaebb351592ec2477dedae4f1ed73387abe9d65a2c7d1",
+      "bytes": 8217106
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0085.png",
+      "sha256": "b8ec195d392822dab24596ab648914f415d152baef39720ba011d41551501013",
+      "bytes": 8218202
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0086.png",
+      "sha256": "a392d4a221053d40cb2e08d2453365ecd0ae00aff9f92a8bf430b0b27e529f3d",
+      "bytes": 8220389
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0087.png",
+      "sha256": "f3c5ceb4e0c88c30edbdd5b68d58ecd64f41976932d141d167cbfb1f9b7fd182",
+      "bytes": 8223395
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0088.png",
+      "sha256": "d8f5b6a7bed833d681de2fa7508bb39d2963f82c12b4cf02754c052752adc9ac",
+      "bytes": 8227575
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0089.png",
+      "sha256": "866dd0da524d1cc1d500fbe1b8dc881db885308d05a7274672ec2ec24262979a",
+      "bytes": 8226507
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0090.png",
+      "sha256": "4ed75744bc7f28b2594c265a110c154d392cbcf537df2d27a1fd4d5e652cf804",
+      "bytes": 8227218
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0091.png",
+      "sha256": "5f3fcf1aabea850c0be64e43f9dbd13d7911ce11d7f9d7592bd60f6b9202c144",
+      "bytes": 8225656
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0092.png",
+      "sha256": "cc78b55137b0d6799a59fbe336d676f10a84e298097dab9107d78aa0ccf6f81a",
+      "bytes": 8226407
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0093.png",
+      "sha256": "ef6b5206194661378cf21ddefdb61c4bf3a21eac261b0d0d14ca8ab79a58b77d",
+      "bytes": 8223068
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0094.png",
+      "sha256": "f34d950783e2ad17e460fd051292eac6386d6611ab0e85fc012dd09502879943",
+      "bytes": 8208666
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0095.png",
+      "sha256": "56eeebb8be93e85ecb645dd09b5a92442d17dbb3e71b63df50160fb23f2d57da",
+      "bytes": 8211349
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0096.png",
+      "sha256": "6691424b311715c5e1f49ccfacf52f5f4a045b9a6743174e6e2504cb36508d7c",
+      "bytes": 8215410
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0097.png",
+      "sha256": "f3e6d207bb5899adeb9c070fd5c1ed4b6d4c92ab4f3056dc6910a9b10fb8cbd5",
+      "bytes": 8221795
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0098.png",
+      "sha256": "379bac9338eeee79dcc5d98c178040b3de961cf9a21754d8eae3000a11f296ee",
+      "bytes": 8220501
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0099.png",
+      "sha256": "bd38f841689c36d8b22366617de1d26ccdfd146eccffa92b9c11009d64f5781d",
+      "bytes": 8221900
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0100.png",
+      "sha256": "cbec0052720a7aad399c599d64bfe753068f30a3ab969f59e7acae7890baa96b",
+      "bytes": 8222355
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0101.png",
+      "sha256": "93fee245a1900af36d1e07a3d045bd074a7fdffd406a7b4d3d7691ed2ce449e3",
+      "bytes": 8221809
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0102.png",
+      "sha256": "9f1d27da1e14604530e86627c59b7e57afacb17ee0d8b737f8ce84d225e40aa4",
+      "bytes": 8223297
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0103.png",
+      "sha256": "f3772528f31b1b909ea939958b32db117aefd3b49247ba170b5b81042021831e",
+      "bytes": 8226756
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0104.png",
+      "sha256": "375881e5b27540350bdaf39b6ed1480922bad327e097c78ee1626de3a3271d53",
+      "bytes": 8222932
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0105.png",
+      "sha256": "972dfc1d96fdce2830fb9bca268beb01c987ecaafec19162b120671cc5e5be81",
+      "bytes": 8225183
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0106.png",
+      "sha256": "ca1dfa193dac6d18e0ef9aafcc4cf7ccc7b4c42ec6e30816fc6453a56579a04d",
+      "bytes": 8223226
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0107.png",
+      "sha256": "89a5a1cea5c3f99403ca80a7e4dc9c1e24afba8fa2667f666fc25bb938921057",
+      "bytes": 8229651
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0108.png",
+      "sha256": "e3442ac0af98360e638f3d016076d878e0f1888228f80767d623c491546d0897",
+      "bytes": 8225086
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0109.png",
+      "sha256": "1e1d97a933014649e4ac0a401138ee3f8efd869d549a62d964e153ae9b7ddb04",
+      "bytes": 8228190
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0110.png",
+      "sha256": "8ea401fb3cf764022bf99f6f91661cf0afb0de996da98e732718efcf87ec5a47",
+      "bytes": 8227643
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0111.png",
+      "sha256": "3963fe59c5ce58a52b036f7b588c1dbb0d99457a710a92a8e73741f644a15309",
+      "bytes": 8224707
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0112.png",
+      "sha256": "8ee56e81a60256a3517be8a84affa1d77458856206f4329b5f2d41d36471daf1",
+      "bytes": 8220370
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0113.png",
+      "sha256": "9eec7dfba71f4266d9ecf27e7342590706dba44f5c362776cc8c427ef898ae17",
+      "bytes": 8218542
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0114.png",
+      "sha256": "774739dc3383be0eea6f58de308140b2580809ff6d080d0b7c4252fc1c099590",
+      "bytes": 8217481
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0115.png",
+      "sha256": "99c25306d7ded9eaab810c17e096cf831a79e7906860853c0a213d03923a5b17",
+      "bytes": 8219260
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0116.png",
+      "sha256": "4f32cc1332b7d1f7f6715e8170043306c926071982cef23ad2d07c6230040422",
+      "bytes": 8223541
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0117.png",
+      "sha256": "cad823750899da687a6bd726a3b661e7981a8f7a88ac01fc39af141a7101ed77",
+      "bytes": 8220793
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0118.png",
+      "sha256": "dbb979ec70ba5f7e9ffa4e5a27243281bc9536af6e2f597627d9d1fdd672e417",
+      "bytes": 8221384
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0119.png",
+      "sha256": "4c58ff825045c9e89193c99487462cb24cce109588edeabd4dcd74c9c226dead",
+      "bytes": 8223436
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0120.png",
+      "sha256": "6be4615e1e2a5a810a72007b1124dc763528454bbf3d0231bae6c48815361d5d",
+      "bytes": 8224030
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0121.png",
+      "sha256": "6577a0964caec8f534597d175bd5096b5fcee47a0778eda31a5c93bfc454304e",
+      "bytes": 8221767
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0122.png",
+      "sha256": "a3afeca3cac4b2fab0b6084912baa91a91929a479dc10eed04c13ce10fdcca6a",
+      "bytes": 8218522
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0123.png",
+      "sha256": "65cd13cd3adcfd1b0126a702de04b19af34237a96f550ebd35c99b6df7b3b5b3",
+      "bytes": 8216312
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0124.png",
+      "sha256": "069d4045872fa162b44613b1d4d57031ce1c4571cff61a21f7dd51a1946e01ee",
+      "bytes": 8219568
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0125.png",
+      "sha256": "ccc42356dcddc0861a19f24ad6119d57bad76afc550ee0d60f42756d82efde31",
+      "bytes": 8232647
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0126.png",
+      "sha256": "09f2143047862f9733921c6dbd654303e8452ef007ec1b0ca9a72f3aed7d77d5",
+      "bytes": 8229512
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0127.png",
+      "sha256": "47286b730469cfce493466fe0240c7437dcba4c3f2252bca9440932bea044c51",
+      "bytes": 8228117
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0128.png",
+      "sha256": "bad450bf5bb2476c826dcb6a77f378b59822f9b3d605ea8af9eed56a2d1fce68",
+      "bytes": 8229777
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0129.png",
+      "sha256": "0e3b7b814320cc2d92ce08a1c7d35f74e5cf4b70cb42d15876b3af92082c1518",
+      "bytes": 8230380
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0130.png",
+      "sha256": "c7ed9dc5746e896e28eeb5e5cbd7cbdf442e3e25394fcc7c68b5c2df8df77b48",
+      "bytes": 8234545
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0131.png",
+      "sha256": "caf1f3d070c5677dddca41e296326d42ff6a1474a2a457d7bf7470b1f3d26a94",
+      "bytes": 8236994
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0132.png",
+      "sha256": "1a2b6f4cca413f90f77888abc790cf16115a1fbc254e79ac8a9c8d758c898d28",
+      "bytes": 8229148
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0133.png",
+      "sha256": "def8c0d4af5f67a950a623b0d572d1a924818477176201421c6e3b20aee9d3b8",
+      "bytes": 8224326
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0134.png",
+      "sha256": "d843aa851977e00624a99206f1901bb8066e56610a237b1e84ac21b52b65f807",
+      "bytes": 8219503
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0135.png",
+      "sha256": "d68c59201323790d1c8e6fab29ed4c3028659a66490c1ca01aed2626547bebb8",
+      "bytes": 8223534
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0136.png",
+      "sha256": "4ac3faf0afe467bf48802acdb5f4543b849f192c23f7f3aae2f078997ca7f762",
+      "bytes": 8220673
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0137.png",
+      "sha256": "0da5af03a4d120f4aa1ffe6983a59c960b950bdafa459eb5954285b136cae7e1",
+      "bytes": 8207400
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0138.png",
+      "sha256": "2da798b8b74d2a070b018ff8d69a60f94bb71b62962e2543a4efa89d47d43758",
+      "bytes": 8205257
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0139.png",
+      "sha256": "72578cb6fe7b1563d87a2dc071ca00a63c73d21f62b64c26ec0680e6632c97c3",
+      "bytes": 8200990
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0140.png",
+      "sha256": "64f1f919be072366187e26d912500e6693c3115588912648e4acc755bd705ea3",
+      "bytes": 8203499
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0141.png",
+      "sha256": "162838cada17724cf1bca17d4e48888fca028f1cc73b15b01104cb7218407de7",
+      "bytes": 8202620
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0142.png",
+      "sha256": "0a7f0f65f7b6553656078533682db852e62c303da41ed135e43dfa50d14457df",
+      "bytes": 8200888
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0143.png",
+      "sha256": "e90c36a6986c48e2fc8b76b64c6bb919f69d6c170ba6a440ac925b9b09622759",
+      "bytes": 8186005
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0144.png",
+      "sha256": "82e13be1f31fa484ffc3c0314c1ac37625856f721223335fa28445b187662fca",
+      "bytes": 8185165
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0145.png",
+      "sha256": "701a2534f94df47ba9d0fb0eb603f470e93f02718e15b091acbbb3cb7747caa7",
+      "bytes": 8176617
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0146.png",
+      "sha256": "27f319d3adcea280e1492f13de5c9680b802e629654b5bd089f8e7167dfec334",
+      "bytes": 8187048
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0147.png",
+      "sha256": "4a90e26d4963967f7ea1f1e49d59cc5b488eaec9548cfa4bdd0aafe5d2882059",
+      "bytes": 8198751
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0148.png",
+      "sha256": "c54db9128c4f43ba63efa717d7d3f227a7600a1d5376c5cf4e5380b37927add7",
+      "bytes": 8199264
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0149.png",
+      "sha256": "a0132841344ed57c7efae5d28bdc2da5134f13ea42ad4a1f490e3ae0a934466d",
+      "bytes": 8201690
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0150.png",
+      "sha256": "617c2298f7559876bdb042d9bf521e5bf9a1d4cf00156df407e1f55d320d6d51",
+      "bytes": 8207180
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0151.png",
+      "sha256": "52835677db4afd5e1b9b5cb0e07339f840d3c965541c62ae9bd2b2c6af719b1c",
+      "bytes": 8213605
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0152.png",
+      "sha256": "14aca43065c9b2b5b8b7ed4593b8b0318add9a3622d403273eb66c1e0cdba334",
+      "bytes": 8219258
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0153.png",
+      "sha256": "ee7e62513a776e5009d954b223c2f8bf7bae28b2f5518c4251c9c3b22daa1b8e",
+      "bytes": 8224383
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0154.png",
+      "sha256": "ae070cc0d9ecb0c438f44a783adc7900af257956f9025437f4ce7e89ecb66852",
+      "bytes": 8234789
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0155.png",
+      "sha256": "7cc9b7d49ade32695113fab6f24a48a2f2a22c56304c2c121a66e60290a8fd40",
+      "bytes": 8249636
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0156.png",
+      "sha256": "95528ea6b21d6b9b814987729c29c43c5f2f6a62237e3de6a6242f4ea438ea6a",
+      "bytes": 8254594
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0157.png",
+      "sha256": "24ab895d9c61925ac920247c38bdf49926e71ceb4965b9c2db46304b07b6f513",
+      "bytes": 8264083
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0158.png",
+      "sha256": "aae9adca6dcd79361914f64a213f61076b3adc4514ec033e9796a6d61c7cda8b",
+      "bytes": 8277127
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0159.png",
+      "sha256": "d95670ac57bc240a13540fd43ee56384acf47ceb1394334d3d1647a61bb66bfc",
+      "bytes": 8287716
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0160.png",
+      "sha256": "bed7faffa04b5c4363dabffe1624cdeecbdaeb1ba87778f9df71ea42ed5af21f",
+      "bytes": 8305757
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0161.png",
+      "sha256": "ef2c569a854fea2f7ed05b6243fd22ff13c1cbbb76b403634e6474b712c59e59",
+      "bytes": 8324093
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0162.png",
+      "sha256": "5424d120e9e966f3eddbf50b50a14d5d920079eccbbf70c304ca351c77355fa0",
+      "bytes": 8338492
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0163.png",
+      "sha256": "1e0a7ef7c281cef0b9a1b905feaadc6cedcc58cfa1bacf65b3162b54c870a9c7",
+      "bytes": 8358041
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0164.png",
+      "sha256": "f31896caf2b873171f9a4842fe9b7c219ec356f288827788326eb88caa3852a0",
+      "bytes": 8384475
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0165.png",
+      "sha256": "5e5c166ad80b6f5fe7b68e26aa81c5d3bab7e4b2d662e8e16233d35dd32b07c2",
+      "bytes": 8396795
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0166.png",
+      "sha256": "c66dbfdf7bdd91cde13fe73c684fb8974cee79a43300d7a6555e8d86d5451ad7",
+      "bytes": 8408441
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0167.png",
+      "sha256": "483b84d21553772b70994b5fa0138fa6758fde0d0ebf89edfcbf491319267971",
+      "bytes": 8428955
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0168.png",
+      "sha256": "ef3e928f1fd81e95e986a07d43867d931f5e7fc63a179382eb2a470be9a4b36a",
+      "bytes": 8456835
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0169.png",
+      "sha256": "66acc6252ab4fbcbac2851da42bd0c05af7e32c6defc6f5aa3d039f000c60604",
+      "bytes": 8461342
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0170.png",
+      "sha256": "be03004fc9a000d322f6d5927732715052b75410b056fb7be2a786ddd80a74af",
+      "bytes": 8437202
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0171.png",
+      "sha256": "ad65f0d2b16ae95d6b5eb46cd8ee3f2b3175dc5d3eb02f93d252fc4e2da4ef2f",
+      "bytes": 8410083
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0172.png",
+      "sha256": "949e6fa942d41fea5636604f73d2ea5d12363111fced2a442d970eaaea2a1cf4",
+      "bytes": 8380180
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0173.png",
+      "sha256": "f6d51f83460c0f5e295dcda756b82f7cd77339f25e6f9c8c2f786a5c0b17a9b3",
+      "bytes": 8352159
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0174.png",
+      "sha256": "417451dbf4bb01bb3466bd2ff7a3c49a9790b3779636ace53076736e94f02074",
+      "bytes": 8326767
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0175.png",
+      "sha256": "b5f661dc0bcb1db900ceec2cf1a4d5a600e29c28be843e146e81edcb39fa66bf",
+      "bytes": 8297884
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0176.png",
+      "sha256": "95bcd304a30ccf2868b869d918e8701bf1a269dc7652a5aa728d3fc6346a3d08",
+      "bytes": 8275599
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0177.png",
+      "sha256": "72f2cf91285a6ba6cd30717391046faf2cdacd128cdb34092421982b64575f28",
+      "bytes": 8249151
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0178.png",
+      "sha256": "1245a08d7750d823fdadd6c4d093c5ff66d37fab9cf86ad4f7b387973ca249f4",
+      "bytes": 8212422
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0179.png",
+      "sha256": "346acea290f31dba8a4a5f205c68c5ddf611f5efbfce552767f161f3940c4ff2",
+      "bytes": 8189643
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0180.png",
+      "sha256": "ecd4476deed3406c01ae2705ccdd24e60022077e87daaae81b567bd556a60fcc",
+      "bytes": 8158695
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0181.png",
+      "sha256": "ea165249206309b9e220dedc3b4d5b0ec26b8362e734a14cc6bb089e813da1ab",
+      "bytes": 8135691
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0182.png",
+      "sha256": "0a979b8bce8f111ba9f9a4028dedd2701b17cb187f4fc524374251637c5bc9fe",
+      "bytes": 8124359
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0183.png",
+      "sha256": "6ebb7c3f3e1986cfbaec81a1106ae2c11604e146e0c801cb181acfba13b8f5a9",
+      "bytes": 8103673
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0184.png",
+      "sha256": "c3774633d6f361b3278e8e777cbdedfcb1f4d9dffc3ad38bbd6a9d07e3fee8e7",
+      "bytes": 8099122
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0185.png",
+      "sha256": "4d7431db4e6b6750e844223300356e099d69cbe4fea3ab289bad25a95c8fd1dd",
+      "bytes": 8094166
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0186.png",
+      "sha256": "ede733c1df96ccb14c8a87bc92769af78c7cca741b7ed589dde59c6ec03d5dba",
+      "bytes": 8101955
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0187.png",
+      "sha256": "6af2d2e94ababe2f98cddadaf3ee6049ec63b452947798a9b0cd74b8f39ab45b",
+      "bytes": 8107925
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0188.png",
+      "sha256": "ddedba96211099d03ac3be93ae6bbcf04fd258b4901a25e5526d84541dce9e38",
+      "bytes": 8107156
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0189.png",
+      "sha256": "c2c37d5c9731a1f684b3115d0c6c52ae7313642817b47d8f483d1dce3b77b9e9",
+      "bytes": 8102362
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0190.png",
+      "sha256": "7d70742236f1cd30435c0d11e2ac59e1d5853d5ef90a829c6886aad8bc0d9f0d",
+      "bytes": 8065690
+    },
+    {
+      "path": "work/cinema/instruments/sequence/0191.png",
+      "sha256": "55f2e2deda129d4a40d56d604ef6c191a02f4a1145fc77367286483186be17c9",
+      "bytes": 8110784
+    }
+  ],
+  "bytes": 1575300799,
+  "unique_files": 192
+}

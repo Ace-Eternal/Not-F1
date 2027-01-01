@@ -1,0 +1,17 @@
+{
+  "triangles": 92103,
+  "raw_uv_span": [
+    0.0,
+    0.0
+  ],
+  "restored": 92098,
+  "fallback": 5,
+  "fallback_area_ratio": 5.889927759926417e-13,
+  "density": [
+    0.98414,
+    0.99593,
+    1.0,
+    1.00347,
+    1.01833
+  ]
+}

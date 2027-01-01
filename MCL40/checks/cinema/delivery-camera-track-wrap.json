@@ -1,0 +1,3443 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "native": "MCL40-Afterglow.blend",
+  "sha256": "8b7811e738eb70aee32296e78748dad6b2f68814ce44b80529e2761eebd0fa85",
+  "frame_origin": 0,
+  "parts": {
+    "Club Avolta • Shanghai R": {
+      "120": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "121": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "122": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "123": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "124": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "125": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "126": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "127": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "128": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "129": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "130": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "131": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "132": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "133": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "134": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "135": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "136": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "137": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "138": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "139": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "140": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "141": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "142": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "143": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "144": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "145": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "146": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "147": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "148": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "149": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "150": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "151": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "152": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "153": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "154": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "155": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "156": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "157": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "158": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "159": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "160": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "161": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "162": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "163": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "164": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "165": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "166": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "167": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "168": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "169": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "170": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "171": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "172": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "173": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "174": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "175": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "176": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "177": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "178": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "179": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "180": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "181": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "182": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "183": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "184": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "185": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "186": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "187": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "188": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "189": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "190": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "191": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "192": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "193": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "194": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "195": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "196": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "197": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "198": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "199": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "200": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "201": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "202": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "203": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "204": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "205": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "206": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "207": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "208": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "209": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "210": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "211": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "212": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "213": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "214": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "215": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "216": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "217": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "218": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "219": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "220": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "221": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 704,
+        "backside": 704,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 446
+        },
+        "crossed_faces": 5,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "222": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 2671,
+        "backside": 2671,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 1687
+        },
+        "crossed_faces": 4,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "223": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 2671,
+        "backside": 2671,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 879
+        },
+        "crossed_faces": 4,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "224": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 2671,
+        "backside": 2671,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 1473
+        },
+        "crossed_faces": 4,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "225": {
+        "texels": 50779,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 3635,
+        "backside": 3635,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 1670
+        },
+        "crossed_faces": 7,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "226": {
+        "texels": 50779,
+        "solid": 3,
+        "printed_above_solid": 3,
+        "wrapped": 7049,
+        "backside": 5994,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 4792,
+          "Sidepod • upper skin R • Papaya": 2
+        },
+        "crossed_faces": 11,
+        "nearest_mm": 18.8799,
+        "furthest_mm": 21.0174
+      },
+      "227": {
+        "texels": 50779,
+        "solid": 1026,
+        "printed_above_solid": 1026,
+        "wrapped": 7221,
+        "backside": 7221,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 3527,
+          "Sidepod • upper skin R • Papaya": 412
+        },
+        "crossed_faces": 15,
+        "nearest_mm": 15.3327,
+        "furthest_mm": 79.8515
+      },
+      "228": {
+        "texels": 50779,
+        "solid": 1790,
+        "printed_above_solid": 1790,
+        "wrapped": 9429,
+        "backside": 9326,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 4741,
+          "Sidepod • upper skin R • Papaya": 1023
+        },
+        "crossed_faces": 21,
+        "nearest_mm": 13.4398,
+        "furthest_mm": 100.4602
+      },
+      "229": {
+        "texels": 50779,
+        "solid": 3199,
+        "printed_above_solid": 3199,
+        "wrapped": 11104,
+        "backside": 9326,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 5880,
+          "Sidepod • upper skin R • Papaya": 1396
+        },
+        "crossed_faces": 26,
+        "nearest_mm": 14.3496,
+        "furthest_mm": 112.7224
+      },
+      "230": {
+        "texels": 50779,
+        "solid": 4200,
+        "printed_above_solid": 4200,
+        "wrapped": 11784,
+        "backside": 9326,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 6351,
+          "Sidepod • upper skin R • Papaya": 1549
+        },
+        "crossed_faces": 26,
+        "nearest_mm": 24.9823,
+        "furthest_mm": 118.9073
+      },
+      "231": {
+        "texels": 50779,
+        "solid": 5127,
+        "printed_above_solid": 5127,
+        "wrapped": 11784,
+        "backside": 11784,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 6039,
+          "Sidepod • upper skin R • Papaya": 1721
+        },
+        "crossed_faces": 26,
+        "nearest_mm": 20.7772,
+        "furthest_mm": 125.6185
+      },
+      "232": {
+        "texels": 50779,
+        "solid": 6542,
+        "printed_above_solid": 6542,
+        "wrapped": 13057,
+        "backside": 13057,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 5808,
+          "Sidepod • upper skin R • Papaya": 3310
+        },
+        "crossed_faces": 26,
+        "nearest_mm": 18.3629,
+        "furthest_mm": 132.8289
+      },
+      "233": {
+        "texels": 50779,
+        "solid": 8085,
+        "printed_above_solid": 8085,
+        "wrapped": 13261,
+        "backside": 13057,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Club Avolta • Shanghai R": 6100,
+          "Sidepod • upper skin R • Papaya": 4046
+        },
+        "crossed_faces": 31,
+        "nearest_mm": 16.4643,
+        "furthest_mm": 140.6108
+      },
+      "234": {
+        "texels": 50779,
+        "solid": 8946,
+        "printed_above_solid": 8946,
+        "wrapped": 13261,
+        "backside": 13261,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Sidepod • upper skin R • Papaya": 5336,
+          "Club Avolta • Shanghai R": 5491
+        },
+        "crossed_faces": 30,
+        "nearest_mm": 15.0788,
+        "furthest_mm": 149.0575
+      },
+      "235": {
+        "texels": 50779,
+        "solid": 9552,
+        "printed_above_solid": 9552,
+        "wrapped": 13261,
+        "backside": 13261,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Sidepod • upper skin R • Papaya": 5702,
+          "Club Avolta • Shanghai R": 5797
+        },
+        "crossed_faces": 31,
+        "nearest_mm": 14.5532,
+        "furthest_mm": 157.1291
+      },
+      "236": {
+        "texels": 50779,
+        "solid": 10041,
+        "printed_above_solid": 10041,
+        "wrapped": 13261,
+        "backside": 13261,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Sidepod • upper skin R • Papaya": 5808,
+          "Club Avolta • Shanghai R": 5776
+        },
+        "crossed_faces": 31,
+        "nearest_mm": 14.4353,
+        "furthest_mm": 162.2033
+      },
+      "237": {
+        "texels": 50779,
+        "solid": 10753,
+        "printed_above_solid": 10753,
+        "wrapped": 15698,
+        "backside": 15698,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Sidepod • upper skin R • Papaya": 6087,
+          "Club Avolta • Shanghai R": 7563
+        },
+        "crossed_faces": 33,
+        "nearest_mm": 20.8178,
+        "furthest_mm": 167.5047
+      },
+      "238": {
+        "texels": 50779,
+        "solid": 11339,
+        "printed_above_solid": 11339,
+        "wrapped": 18077,
+        "backside": 18077,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Sidepod • upper skin R • Papaya": 6632,
+          "Club Avolta • Shanghai R": 8713
+        },
+        "crossed_faces": 34,
+        "nearest_mm": 23.6966,
+        "furthest_mm": 172.9412
+      },
+      "239": {
+        "texels": 50779,
+        "solid": 11750,
+        "printed_above_solid": 11750,
+        "wrapped": 18077,
+        "backside": 18077,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Sidepod • upper skin R • Papaya": 7020,
+          "Club Avolta • Shanghai R": 8008
+        },
+        "crossed_faces": 34,
+        "nearest_mm": 18.3226,
+        "furthest_mm": 178.229
+      }
+    },
+    "Halo • Shanghai Cat": {
+      "120": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Helmet rail • print R": 4397,
+          "Halo • titanium arc": 8648
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.2106,
+        "furthest_mm": 72.1052
+      },
+      "121": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Helmet rail • print R": 4103,
+          "Halo • titanium arc": 8942
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.1917,
+        "furthest_mm": 72.173
+      },
+      "122": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Helmet rail • print R": 3844,
+          "Halo • titanium arc": 9201
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.1775,
+        "furthest_mm": 72.2443
+      },
+      "123": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Helmet rail • print R": 3624,
+          "Halo • titanium arc": 9421
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.1697,
+        "furthest_mm": 72.3192
+      },
+      "124": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9245,
+          "Helmet rail • print R": 3800
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.1692,
+        "furthest_mm": 72.3984
+      },
+      "125": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8718,
+          "Helmet rail • print R": 4327
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.176,
+        "furthest_mm": 72.4826
+      },
+      "126": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8124,
+          "Helmet rail • print R": 4921
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.189,
+        "furthest_mm": 72.5728
+      },
+      "127": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 7747,
+          "Helmet rail • print R": 5298
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 61.2066,
+        "furthest_mm": 72.6704
+      },
+      "128": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 7735,
+          "Helmet rail • print R": 5310
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 61.227,
+        "furthest_mm": 72.7768
+      },
+      "129": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8141,
+          "Helmet rail • print R": 4904
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 61.2484,
+        "furthest_mm": 72.8934
+      },
+      "130": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8595,
+          "Helmet rail • print R": 4450
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 61.27,
+        "furthest_mm": 73.0216
+      },
+      "131": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9170,
+          "Helmet rail • print R": 3875
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 61.2515,
+        "furthest_mm": 73.1626
+      },
+      "132": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9857,
+          "Helmet rail • print R": 3188
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.2238,
+        "furthest_mm": 73.2923
+      },
+      "133": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 10404,
+          "Helmet rail • print R": 2641
+        },
+        "crossed_faces": 24,
+        "nearest_mm": 61.198,
+        "furthest_mm": 73.3874
+      },
+      "134": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 10343,
+          "Helmet rail • print R": 2702
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 61.1768,
+        "furthest_mm": 73.4944
+      },
+      "135": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9907,
+          "Helmet rail • print R": 3138
+        },
+        "crossed_faces": 21,
+        "nearest_mm": 61.1629,
+        "furthest_mm": 73.6139
+      },
+      "136": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9582,
+          "Helmet rail • print R": 3463
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.1588,
+        "furthest_mm": 73.7468
+      },
+      "137": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9510,
+          "Helmet rail • print R": 3535
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.1659,
+        "furthest_mm": 73.8941
+      },
+      "138": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9177,
+          "Helmet rail • print R": 3868
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.1846,
+        "furthest_mm": 74.057
+      },
+      "139": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8782,
+          "Helmet rail • print R": 4263
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.2143,
+        "furthest_mm": 74.237
+      },
+      "140": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8947,
+          "Helmet rail • print R": 4098
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.254,
+        "furthest_mm": 74.4356
+      },
+      "141": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9536,
+          "Helmet rail • print R": 3509
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.3019,
+        "furthest_mm": 74.6543
+      },
+      "142": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9983,
+          "Helmet rail • print R": 3062
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.3567,
+        "furthest_mm": 74.8946
+      },
+      "143": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 10427,
+          "Helmet rail • print R": 2618
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.4178,
+        "furthest_mm": 75.1575
+      },
+      "144": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 10302,
+          "Helmet rail • print R": 2743
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.4852,
+        "furthest_mm": 75.4436
+      },
+      "145": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9851,
+          "Helmet rail • print R": 3194
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.5602,
+        "furthest_mm": 75.7534
+      },
+      "146": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9802,
+          "Helmet rail • print R": 3243
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 61.6447,
+        "furthest_mm": 76.0865
+      },
+      "147": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9322,
+          "Helmet rail • print R": 3723
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 61.7408,
+        "furthest_mm": 76.392
+      },
+      "148": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8235,
+          "Helmet rail • print R": 4810
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 61.8499,
+        "furthest_mm": 76.6566
+      },
+      "149": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 7876,
+          "Helmet rail • print R": 5169
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 61.9742,
+        "furthest_mm": 76.9408
+      },
+      "150": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8334,
+          "Helmet rail • print R": 4711
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 62.1142,
+        "furthest_mm": 77.2442
+      },
+      "151": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 8970,
+          "Helmet rail • print R": 4075
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 62.2691,
+        "furthest_mm": 77.5659
+      },
+      "152": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9603,
+          "Helmet rail • print R": 3442
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 62.437,
+        "furthest_mm": 77.904
+      },
+      "153": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 9973,
+          "Helmet rail • print R": 3072
+        },
+        "crossed_faces": 14,
+        "nearest_mm": 62.6151,
+        "furthest_mm": 78.2563
+      },
+      "154": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 10105,
+          "Helmet rail • print R": 2940
+        },
+        "crossed_faces": 15,
+        "nearest_mm": 62.8002,
+        "furthest_mm": 78.6141
+      },
+      "155": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 10427,
+          "Helmet rail • print R": 2618
+        },
+        "crossed_faces": 14,
+        "nearest_mm": 62.9893,
+        "furthest_mm": 78.9103
+      },
+      "156": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 10902,
+          "Helmet rail • print R": 2143
+        },
+        "crossed_faces": 14,
+        "nearest_mm": 63.1801,
+        "furthest_mm": 79.2137
+      },
+      "157": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 11170,
+          "Helmet rail • print R": 1875
+        },
+        "crossed_faces": 14,
+        "nearest_mm": 63.3711,
+        "furthest_mm": 79.5225
+      },
+      "158": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 11181,
+          "Helmet rail • print R": 1864
+        },
+        "crossed_faces": 15,
+        "nearest_mm": 63.5619,
+        "furthest_mm": 79.8352
+      },
+      "159": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 11028,
+          "Helmet rail • print R": 2017
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 63.7297,
+        "furthest_mm": 80.1508
+      },
+      "160": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 11360,
+          "Helmet rail • print R": 1685
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 63.8486,
+        "furthest_mm": 80.4607
+      },
+      "161": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 11925,
+          "Helmet rail • print R": 1120
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 63.9723,
+        "furthest_mm": 80.7719
+      },
+      "162": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12142,
+          "Helmet rail • print R": 903
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 64.1014,
+        "furthest_mm": 81.0836
+      },
+      "163": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12057,
+          "Helmet rail • print R": 988
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 64.2359,
+        "furthest_mm": 81.3946
+      },
+      "164": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 11999,
+          "Helmet rail • print R": 1046
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 64.3748,
+        "furthest_mm": 81.7036
+      },
+      "165": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12198,
+          "Helmet rail • print R": 847
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 64.5162,
+        "furthest_mm": 82.0091
+      },
+      "166": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12530,
+          "Helmet rail • print R": 515
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 64.6576,
+        "furthest_mm": 82.3095
+      },
+      "167": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12836,
+          "Helmet rail • print R": 209
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 64.7967,
+        "furthest_mm": 82.6036
+      },
+      "168": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13010,
+          "Helmet rail • print R": 35
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 64.9311,
+        "furthest_mm": 82.8901
+      },
+      "169": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 65.0595,
+        "furthest_mm": 83.1685
+      },
+      "170": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13012,
+          "Helmet rail • print R": 33
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 65.0699,
+        "furthest_mm": 83.4387
+      },
+      "171": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12850,
+          "Helmet rail • print R": 195
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 65.0155,
+        "furthest_mm": 83.7014
+      },
+      "172": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12651,
+          "Helmet rail • print R": 394
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 64.9615,
+        "furthest_mm": 83.9576
+      },
+      "173": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12463,
+          "Helmet rail • print R": 582
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 64.912,
+        "furthest_mm": 84.2086
+      },
+      "174": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12422,
+          "Helmet rail • print R": 623
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 64.8714,
+        "furthest_mm": 84.456
+      },
+      "175": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12481,
+          "Helmet rail • print R": 564
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 64.8427,
+        "furthest_mm": 84.7013
+      },
+      "176": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12546,
+          "Helmet rail • print R": 499
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 64.8271,
+        "furthest_mm": 84.9457
+      },
+      "177": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12570,
+          "Helmet rail • print R": 475
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 64.8234,
+        "furthest_mm": 85.1904
+      },
+      "178": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12550,
+          "Helmet rail • print R": 495
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 64.8284,
+        "furthest_mm": 85.436
+      },
+      "179": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12531,
+          "Helmet rail • print R": 514
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 64.8375,
+        "furthest_mm": 85.6832
+      },
+      "180": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 15,
+        "nearest_mm": 72.1792,
+        "furthest_mm": 125.7203
+      },
+      "181": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 71.2809,
+        "furthest_mm": 126.2412
+      },
+      "182": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 15,
+        "nearest_mm": 70.4113,
+        "furthest_mm": 126.7613
+      },
+      "183": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 15,
+        "nearest_mm": 69.5891,
+        "furthest_mm": 127.3058
+      },
+      "184": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 13,
+        "nearest_mm": 68.8132,
+        "furthest_mm": 127.7873
+      },
+      "185": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 11,
+        "nearest_mm": 68.0747,
+        "furthest_mm": 128.149
+      },
+      "186": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 11,
+        "nearest_mm": 67.3579,
+        "furthest_mm": 128.5411
+      },
+      "187": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 11,
+        "nearest_mm": 66.6439,
+        "furthest_mm": 128.9599
+      },
+      "188": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 11,
+        "nearest_mm": 65.9137,
+        "furthest_mm": 129.4007
+      },
+      "189": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 11,
+        "nearest_mm": 65.1529,
+        "furthest_mm": 129.8595
+      },
+      "190": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 12,
+        "nearest_mm": 64.3541,
+        "furthest_mm": 130.3347
+      },
+      "191": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 12,
+        "nearest_mm": 63.5185,
+        "furthest_mm": 130.828
+      },
+      "192": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 12,
+        "nearest_mm": 62.6549,
+        "furthest_mm": 131.3447
+      },
+      "193": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 61.2026,
+        "furthest_mm": 131.8933
+      },
+      "194": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 18,
+        "nearest_mm": 59.3832,
+        "furthest_mm": 132.4841
+      },
+      "195": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 57.4875,
+        "furthest_mm": 133.1274
+      },
+      "196": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 19,
+        "nearest_mm": 55.6907,
+        "furthest_mm": 133.8324
+      },
+      "197": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 19,
+        "nearest_mm": 53.9937,
+        "furthest_mm": 134.6052
+      },
+      "198": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 52.3894,
+        "furthest_mm": 135.4484
+      },
+      "199": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 16,
+        "nearest_mm": 50.8655,
+        "furthest_mm": 136.3612
+      },
+      "200": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 13045,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 49.4078,
+        "furthest_mm": 137.3188
+      },
+      "201": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 3063,
+        "wrapped": 3063,
+        "backside": 9982,
+        "covered_front": 3063,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 20,
+        "nearest_mm": 48.0038,
+        "furthest_mm": 138.3343
+      },
+      "202": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 3063,
+        "wrapped": 3063,
+        "backside": 9982,
+        "covered_front": 3063,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 17,
+        "nearest_mm": 46.6449,
+        "furthest_mm": 139.2078
+      },
+      "203": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 3063,
+        "wrapped": 3063,
+        "backside": 9982,
+        "covered_front": 3063,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 19,
+        "nearest_mm": 45.2636,
+        "furthest_mm": 139.2683
+      },
+      "204": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 3063,
+        "wrapped": 3063,
+        "backside": 9982,
+        "covered_front": 3063,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 43.8001,
+        "furthest_mm": 139.3378
+      },
+      "205": {
+        "texels": 13045,
+        "solid": 13045,
+        "printed_above_solid": 3055,
+        "wrapped": 3055,
+        "backside": 9982,
+        "covered_front": 3063,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 13045
+        },
+        "crossed_faces": 24,
+        "nearest_mm": 42.4076,
+        "furthest_mm": 139.4242
+      },
+      "206": {
+        "texels": 13045,
+        "solid": 12365,
+        "printed_above_solid": 2383,
+        "wrapped": 2772,
+        "backside": 9982,
+        "covered_front": 2383,
+        "film_only": 0,
+        "front": {
+          "Halo • titanium arc": 12365
+        },
+        "crossed_faces": 26,
+        "nearest_mm": 41.0892,
+        "furthest_mm": 139.5406
+      },
+      "207": {
+        "texels": 13045,
+        "solid": 10827,
+        "printed_above_solid": 9450,
+        "wrapped": 10191,
+        "backside": 1377,
+        "covered_front": 9450,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 461,
+          "Halo • titanium arc": 10366
+        },
+        "crossed_faces": 26,
+        "nearest_mm": 28.932,
+        "furthest_mm": 139.7028
+      },
+      "208": {
+        "texels": 13045,
+        "solid": 7242,
+        "printed_above_solid": 5865,
+        "wrapped": 7842,
+        "backside": 1377,
+        "covered_front": 5865,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 3090,
+          "Halo • titanium arc": 4152
+        },
+        "crossed_faces": 27,
+        "nearest_mm": 27.4298,
+        "furthest_mm": 139.9254
+      },
+      "209": {
+        "texels": 13045,
+        "solid": 4997,
+        "printed_above_solid": 3620,
+        "wrapped": 4743,
+        "backside": 1377,
+        "covered_front": 3620,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 2669,
+          "Halo • titanium arc": 2328
+        },
+        "crossed_faces": 29,
+        "nearest_mm": 29.78,
+        "furthest_mm": 140.2143
+      },
+      "210": {
+        "texels": 13045,
+        "solid": 3194,
+        "printed_above_solid": 1847,
+        "wrapped": 2920,
+        "backside": 1377,
+        "covered_front": 1817,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 1823,
+          "Halo • titanium arc": 1371
+        },
+        "crossed_faces": 27,
+        "nearest_mm": 30.6653,
+        "furthest_mm": 138.8112
+      },
+      "211": {
+        "texels": 13045,
+        "solid": 2204,
+        "printed_above_solid": 2204,
+        "wrapped": 2791,
+        "backside": 1377,
+        "covered_front": 827,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 1580,
+          "Halo • titanium arc": 624
+        },
+        "crossed_faces": 26,
+        "nearest_mm": 30.4136,
+        "furthest_mm": 136.8866
+      },
+      "212": {
+        "texels": 13045,
+        "solid": 1421,
+        "printed_above_solid": 1421,
+        "wrapped": 1920,
+        "backside": 0,
+        "covered_front": 1421,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 1188,
+          "Halo • titanium arc": 233
+        },
+        "crossed_faces": 22,
+        "nearest_mm": 29.7079,
+        "furthest_mm": 135.0841
+      },
+      "213": {
+        "texels": 13045,
+        "solid": 657,
+        "printed_above_solid": 657,
+        "wrapped": 1171,
+        "backside": 0,
+        "covered_front": 657,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 637,
+          "Halo • titanium arc": 20
+        },
+        "crossed_faces": 12,
+        "nearest_mm": 27.9589,
+        "furthest_mm": 131.2011
+      },
+      "214": {
+        "texels": 13045,
+        "solid": 68,
+        "printed_above_solid": 68,
+        "wrapped": 519,
+        "backside": 0,
+        "covered_front": 68,
+        "film_only": 0,
+        "front": {
+          "Papaya trims R • Anthracite": 68
+        },
+        "crossed_faces": 8,
+        "nearest_mm": 27.15,
+        "furthest_mm": 45.08
+      },
+      "215": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 7,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 2,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "216": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "217": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "218": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "219": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "220": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "221": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "222": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "223": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "224": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "225": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "226": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "227": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "228": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "229": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "230": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "231": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "232": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "233": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "234": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "235": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "236": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "237": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "238": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      },
+      "239": {
+        "texels": 13045,
+        "solid": 0,
+        "printed_above_solid": 0,
+        "wrapped": 0,
+        "backside": 0,
+        "covered_front": 0,
+        "film_only": 0,
+        "front": {},
+        "crossed_faces": 0,
+        "nearest_mm": null,
+        "furthest_mm": 0.0
+      }
+    }
+  },
+  "method": "float64 camera-centre to material texel centres, all evaluated camera-visible mesh objects including folded same print, opaque solids and alpha0.5 bilinear, no DOF or motion blur",
+  "seconds": 32.67
+}

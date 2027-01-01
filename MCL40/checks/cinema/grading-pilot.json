@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "movie": {
+    "path": "work/cinema/grading/qa.mp4",
+    "sha256": "ec7a0e222847a2ba1811ff2f189fb36ef31598e9c350c8a6063d67f9a38d8034",
+    "bytes": 1639238
+  },
+  "reference": "PNG → BT.709, TV, YUV 4:2:0, 8 bit; FFmpeg psnr",
+  "full": {
+    "first": 0,
+    "last": 5,
+    "frames": 6,
+    "psnr_dB": 48.666,
+    "luma_dB": 48.333,
+    "worst_luma_dB": 46.93,
+    "worst_frame": 5
+  },
+  "chapters": [
+    {
+      "first": 0,
+      "last": 1,
+      "frames": 2,
+      "psnr_dB": 48.745,
+      "luma_dB": 48.309,
+      "worst_luma_dB": 47.57,
+      "worst_frame": 0
+    },
+    {
+      "first": 2,
+      "last": 5,
+      "frames": 4,
+      "psnr_dB": 48.626,
+      "luma_dB": 48.344,
+      "worst_luma_dB": 46.93,
+      "worst_frame": 5
+    }
+  ]
+}

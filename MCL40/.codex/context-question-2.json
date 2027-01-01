@@ -1,0 +1,12 @@
+{
+  "日期": "2026-12-26",
+  "执行者": "Codex",
+  "优先级": "高",
+  "问题": "mcl39_sw 等材料名是否足以证明要重做整只盘？车号与广告位按哪一站？",
+  "处理依据": [
+    "reference/controls/README.md 区分 2025 复刻、加拿大实物、2026 匈牙利正面、巴林背面和上海车载。",
+    "checks/controls.json 统计 29414 个原始三角面，保留 21623，重做 3949，移除简化叠层 3842。",
+    "reference/README.md、checks/photo-registration.json 和 checks/sidepod-registration.json 记录上海站实车读点和贴花拟合。"
+  ],
+  "结论": "保留有效握把、按钮与旋钮，重做双向能量条、丝印和快拆。用上海站 1 号车为主要涂装参照。"
+}

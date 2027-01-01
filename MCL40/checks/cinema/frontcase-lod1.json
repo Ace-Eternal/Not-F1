@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-27",
+  "author": "Codex",
+  "description": "前钳罩开口、外罩干涉、轴承端接和动态检查",
+  "lod": 1,
+  "FL": {
+    "objects": 58,
+    "triangles": 21466,
+    "line_objects": 7,
+    "line_triangles": 516,
+    "ports": {
+      "mouths": 2,
+      "closed_edges": 3444,
+      "nonmanifold": 0,
+      "euler": -2,
+      "self_crossings": 0,
+      "volume_mm3": 52502.65485353508,
+      "open_rays": 34,
+      "blocked": 0,
+      "control_rays": 32,
+      "missed": 0
+    },
+    "crossings": {
+      "shell_to_caliper": 0,
+      "shell_to_upright": 0,
+      "line_to_upright": 0,
+      "shell_to_disc": 0,
+      "shell_to_rim": 0,
+      "shell_without_stays_to_outer": 0
+    },
+    "assembly_contacts": {
+      "seat_to_carrier": 54,
+      "strap_to_ring": 129,
+      "sleeve_to_clip": 272
+    },
+    "nearest_sample_mm": {
+      "caliper": 3.3001,
+      "upright": 4.2162,
+      "rim": 6.7172,
+      "rotor": 3.6045
+    },
+    "max_parent_drift": 1.993030309677124e-07,
+    "poses": 80
+  },
+  "FR": {
+    "objects": 58,
+    "triangles": 21466,
+    "line_objects": 7,
+    "line_triangles": 516,
+    "ports": {
+      "mouths": 2,
+      "closed_edges": 3444,
+      "nonmanifold": 0,
+      "euler": -2,
+      "self_crossings": 0,
+      "volume_mm3": 52614.86200685147,
+      "open_rays": 34,
+      "blocked": 0,
+      "control_rays": 32,
+      "missed": 0
+    },
+    "crossings": {
+      "shell_to_caliper": 0,
+      "shell_to_upright": 0,
+      "line_to_upright": 0,
+      "shell_to_disc": 0,
+      "shell_to_rim": 0,
+      "shell_without_stays_to_outer": 0
+    },
+    "assembly_contacts": {
+      "seat_to_carrier": 54,
+      "strap_to_ring": 128,
+      "sleeve_to_clip": 270
+    },
+    "nearest_sample_mm": {
+      "caliper": 3.3001,
+      "upright": 4.2345,
+      "rim": 6.7166,
+      "rotor": 3.6045
+    },
+    "max_parent_drift": 1.993030309677124e-07,
+    "poses": 80
+  }
+}

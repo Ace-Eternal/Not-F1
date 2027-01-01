@@ -1,0 +1,89 @@
+{
+  "utc": "2026-12-27T18:54:13+00:00",
+  "by": "Codex",
+  "source": "bb401830447946d90f24d92985c44dd6b93a24c99169cce6a3cf6228bbaccfa1",
+  "table_sha256": "0fa3deff0f66b309a8703a9eb3f8dbe580180d8cd24a65e176e67d4179d7d6b0",
+  "images": {
+    "Closed": {
+      "path": "renders/brake/Closed.png",
+      "bytes": 8597669,
+      "sha256": "54b460987a6f809e0a51cbb6c576087c3bbcc37fc60985255f14593995dde8e7",
+      "frame": 1,
+      "lens": "Exploded • FL",
+      "seconds": 638.4,
+      "full_mean": 35.86272338439262,
+      "full_std": 49.033626049427376,
+      "pilot_rgb_mae": 2.7178799598638417,
+      "anchors": [
+        "Shroud • disc feed FL",
+        "Shroud • disc caliper duct FL • Outer",
+        "Rotor • swept face FL.001",
+        "Drive • splined spindle FL",
+        "Bobbin • recessed bushing FL.006"
+      ],
+      "edge_margin_pc": 6.075
+    },
+    "Open": {
+      "path": "renders/brake/Open.png",
+      "bytes": 7714364,
+      "sha256": "e882f04e2ad4e0881828d668a17f8a1dcbdcec23a3ae637c808bdca32f186710",
+      "frame": 181,
+      "lens": "Exploded • FL",
+      "seconds": 361.7,
+      "full_mean": 26.007052405629224,
+      "full_std": 37.53356348404991,
+      "pilot_rgb_mae": 1.6629650269267897,
+      "anchors": [
+        "Shroud • disc feed FL",
+        "Shroud • disc jacket FL • B",
+        "Shroud • disc caliper duct FL • Inner",
+        "Shroud • disc caliper duct FL • Outer",
+        "Caliper • milled body FL.001",
+        "Rotor • open galleries FL",
+        "Axle • conical silver tip FL"
+      ],
+      "edge_margin_pc": 10.17
+    },
+    "PadFace": {
+      "path": "renders/brake/PadFace.png",
+      "bytes": 6974714,
+      "sha256": "e1201897e360bfa267bfd6750af39f208967fa156c6233f1dfe08b2376669f8b",
+      "frame": 181,
+      "lens": "Pads • outboard",
+      "seconds": 558.46,
+      "full_mean": 37.41943317202662,
+      "full_std": 56.712187217840984,
+      "pilot_rgb_mae": 1.6309934334197023,
+      "anchors": [
+        "Caliper • milled body FL.001",
+        "Caliper • friction pad FL",
+        "Caliper • bleed port FL",
+        "Caliper • bridge FL",
+        "Caliper • mounting ear FL"
+      ],
+      "edge_margin_pc": 13.0
+    },
+    "PadFeed": {
+      "path": "renders/brake/PadFeed.png",
+      "bytes": 6631692,
+      "sha256": "6ca7d78fb3d46b67ba086d0ac1ddf2f66051821d88e2ec54499dc48e69cffc51",
+      "frame": 181,
+      "lens": "Pads • return",
+      "seconds": 477.37,
+      "full_mean": 35.338822683279986,
+      "full_std": 52.24510164346325,
+      "pilot_rgb_mae": 1.1576963623431387,
+      "anchors": [
+        "Upright • line eye FL",
+        "Caliper • hydraulic line FL",
+        "Caliper • mounting ear FL.001",
+        "Caliper • Piston FL.005",
+        "Caliper • friction pad FL.001"
+      ],
+      "edge_margin_pc": 11.5
+    }
+  },
+  "passed": true,
+  "marker_count": 22,
+  "ray_tests": 198
+}

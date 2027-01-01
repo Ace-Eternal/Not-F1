@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-29T14:14:10+00:00",
+  "by": "Codex",
+  "source": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361",
+  "film": "ff9919e4cc2e96945efd972efc49e8587ac9c994b2ebc0ecf9d9330b1018de2a",
+  "shutter": "1c7b71706796e219b1526f294217d1db55226434552558e24d7f6c94340e9f0c",
+  "retake": [
+    199,
+    212,
+    216,
+    217
+  ],
+  "frames": {
+    "0199.png": {
+      "previous": "3f4a2b5a8a8f630f93841ad7c78535b1c6fd032f283d6185fcdbefbc401f3132",
+      "current": "576cfa627d9d176603c2ab7414a0faa3be2f5d0f07f5ee84e8442e9a600f2f98",
+      "frame": 200,
+      "changed_pixels": 149376,
+      "mae": 0.010685384114583333,
+      "peak": 12
+    },
+    "0212.png": {
+      "previous": "2125d7239cc6c5fbc894e6302e506179edf21a4695b9ae47d4938c01584064b5",
+      "current": "08eb4e838db3cde452ff2d240944c77fa9e1defbe2109db47ce80ea1f17fa48c",
+      "frame": 213,
+      "changed_pixels": 578,
+      "mae": 3.1358506944444444e-05,
+      "peak": 1
+    },
+    "0216.png": {
+      "previous": "cdeee390f2c1ef0e279621d6d10e32976e9f80f033805c1c7615d302fc224116",
+      "current": "02fc030038b5a320c86fd4665bdaa6fabb071df8da08c3ff50b1fefcdc046645",
+      "frame": 217,
+      "changed_pixels": 540,
+      "mae": 2.9296875e-05,
+      "peak": 1
+    },
+    "0217.png": {
+      "previous": "ad785b5d886344b5b281c47e42aabcadf33c24afbd9200cb68d924ec97aa8fd9",
+      "current": "3036490c572e6354dad08d591c75a0d17076eea09d208bcda04cd5586e5ef0c2",
+      "frame": 218,
+      "changed_pixels": 541,
+      "mae": 2.935112847222222e-05,
+      "peak": 1
+    }
+  },
+  "passed": true
+}

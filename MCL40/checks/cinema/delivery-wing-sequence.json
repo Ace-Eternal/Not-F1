@@ -1,0 +1,1430 @@
+{
+  "utc": "2026-12-27T20:49:56+00:00",
+  "by": "Codex",
+  "native": "35289faa808a3b90453576982a2947f951fd8c4095fbaa04c87be82ba4e7a23a",
+  "csv": "d83e2ca02559a82eca0a329967c9e41413aeba2a731d88ec0f58efd614171b81",
+  "meta": {
+    "AeroFront.ffconcat": "ce13309cc159d4685be8c9ee93351a89ca55499317c571901347ae7345eaccc7",
+    "AeroFrontLink.ffconcat": "14e99f175a5ddcb177d6a1fe68dee83d2b9eadb7e41017eff84da66b8ddc8c52",
+    "AeroRear.ffconcat": "0ef05c1a6bc4406c795c5010a5ea5ebd21d7fcf3cbfae05ade064b028e28782e",
+    "AeroRearLink.ffconcat": "ef8151f80d6118d334d7acd99b2b7e7fbf1ffbab41e6b5676c4b33ea591dbd0b",
+    "Detail.ffconcat": "0ecf01fce14827b53914adaea3c3935a4a76420a0682aadaa16021c05292ab0c",
+    "Detail.ffmeta": "302d3a06ae1aba2e0f7cab10c95547e1cece4be4e88c158b5f6fec26a8da6339",
+    "Instrument.ass": "4e97d4f0f8e45e52055e52b80824fe678bc4d0f9492316b7b6eaf4fcae64e111",
+    "Sync.ffmeta": "6b57db4356777683a09794b6980c7fe689644a359da287bd268e509899287a68"
+  },
+  "values": 500,
+  "size": [
+    1920,
+    1080
+  ],
+  "settings": {
+    "engine": "Cycles",
+    "device": "CPU",
+    "samples": 48,
+    "threshold": 0.014,
+    "OIDN": "BALANCED FAST",
+    "motion_blur": false
+  },
+  "views": {
+    "AeroFront": {
+      "n": 49,
+      "max": 0.5865972222222222,
+      "min": 0.0520679012345679,
+      "mean": 0.41867814429012346
+    },
+    "AeroFrontLink": {
+      "n": 49,
+      "max": 1.2745293209876543,
+      "min": 0.10184156378600823,
+      "mean": 0.8965328146433471
+    },
+    "AeroRear": {
+      "n": 49,
+      "max": 0.6152134773662551,
+      "min": 0.03406121399176955,
+      "mean": 0.3838173546810699
+    },
+    "AeroRearLink": {
+      "n": 49,
+      "max": 5.342240226337449,
+      "min": 0.11945216049382716,
+      "mean": 3.5313371270576135
+    }
+  },
+  "frames": {
+    "cam-0036.png": {
+      "bytes": 2335866,
+      "sha256": "da9c24b80ec0868367394bed60260162ad2e0f7e186bb9b2456a586ef394cc8d",
+      "view": "AeroFront",
+      "mean": 41.3668287037037,
+      "std": 53.452541418814896
+    },
+    "cam-0038.png": {
+      "bytes": 2336136,
+      "sha256": "5a521b3f4df9a2d836970edde0bfcaab55eec3e8c1c5e21d43d11784f6e871e4",
+      "view": "AeroFront",
+      "mean": 41.36645318930041,
+      "std": 53.45267415290921
+    },
+    "cam-0042.png": {
+      "bytes": 2334740,
+      "sha256": "10b959ff3187bf04f6ffb5d1e09fd57d43d1bf1cb74eb7db115cc0f8cbf92e97",
+      "view": "AeroFront",
+      "mean": 41.35991769547325,
+      "std": 53.44947757151722
+    },
+    "cam-0046.png": {
+      "bytes": 2336230,
+      "sha256": "22accd93fd5ce9aeb5edb18cf832f54d039cca45f3194a2d2e2330618453fd7b",
+      "view": "AeroFront",
+      "mean": 41.347746913580245,
+      "std": 53.442890060418904
+    },
+    "cam-0050.png": {
+      "bytes": 2335480,
+      "sha256": "f8264c2ade6a4cdc535d75e2e9751a894b492b57aac6308f64c54a31c3a9de5a",
+      "view": "AeroFront",
+      "mean": 41.32807098765432,
+      "std": 53.43189540515621
+    },
+    "cam-0054.png": {
+      "bytes": 2334063,
+      "sha256": "2bbcef641929f11c826bb5e2f68d1e71a2356081f9e8ab4780fd973dc268543a",
+      "view": "AeroFront",
+      "mean": 41.30539609053498,
+      "std": 53.41822174406262
+    },
+    "cam-0058.png": {
+      "bytes": 2334695,
+      "sha256": "7bf99170d86ce41c5c84e28c86e2661996f0bd4136932dc07750edb2958c7dc1",
+      "view": "AeroFront",
+      "mean": 41.276682098765434,
+      "std": 53.40148154280778
+    },
+    "cam-0062.png": {
+      "bytes": 2335157,
+      "sha256": "ad7910f403250209106fddc97cbcfde342589a11504913dd8f07a6edc0f12e72",
+      "view": "AeroFront",
+      "mean": 41.244704218106996,
+      "std": 53.38246082231938
+    },
+    "cam-0066.png": {
+      "bytes": 2334487,
+      "sha256": "fd432e9775f356b47d970148777b91a64caf9a5ff303e30e613bf1b9769c0ab2",
+      "view": "AeroFront",
+      "mean": 41.202921810699586,
+      "std": 53.35759089263976
+    },
+    "cam-0070.png": {
+      "bytes": 2333134,
+      "sha256": "db5630a77643dbbc649f2f34279c3e255497d300be778021bacbeb3053bf1268",
+      "view": "AeroFront",
+      "mean": 41.161496913580244,
+      "std": 53.33427182837462
+    },
+    "cam-0074.png": {
+      "bytes": 2332745,
+      "sha256": "f1cb41b96094f0e792b4a58b881471c877f450ece4ba7fdb6ac58b701e3fbae3",
+      "view": "AeroFront",
+      "mean": 41.113593106995886,
+      "std": 53.30549490858953
+    },
+    "cam-0078.png": {
+      "bytes": 2332798,
+      "sha256": "f865014bd51bff7903b5975a0b7ba4292072758f90f550276dd3ddf7c5b429d3",
+      "view": "AeroFront",
+      "mean": 41.05138374485597,
+      "std": 53.27244574792778
+    },
+    "cam-0082.png": {
+      "bytes": 2332180,
+      "sha256": "f1bc445fc1ecb9b9ddb22a4425995475d09d14f03ce14844777f28d7191a9d59",
+      "view": "AeroFront",
+      "mean": 40.98994598765432,
+      "std": 53.23933271162767
+    },
+    "cam-0086.png": {
+      "bytes": 2332597,
+      "sha256": "bd28bae842620e894e2b9ea28d76aa6bddfc5c0fc912b2fef6d3dd976e94b6ff",
+      "view": "AeroFront",
+      "mean": 40.922888374485595,
+      "std": 53.2018765506363
+    },
+    "cam-0090.png": {
+      "bytes": 2330196,
+      "sha256": "9b6c71fed50871fd01572b7aa5caefddad4a5eada8c1a1a0e628dc16bfb26e4d",
+      "view": "AeroFront",
+      "mean": 40.85447530864197,
+      "std": 53.167571884901996
+    },
+    "cam-0094.png": {
+      "bytes": 2329452,
+      "sha256": "6eacf40d00b99a7b071abe99fd7c4a52db0fecbbf0557faa9d027a11738837c2",
+      "view": "AeroFront",
+      "mean": 40.784140946502056,
+      "std": 53.12828285216491
+    },
+    "cam-0098.png": {
+      "bytes": 2329816,
+      "sha256": "58c69ff63c264c15e2f384e504059afcdeca0588ed01ba99accf9e86e18be32b",
+      "view": "AeroFront",
+      "mean": 40.70806069958848,
+      "std": 53.09014397889706
+    },
+    "cam-0102.png": {
+      "bytes": 2329689,
+      "sha256": "058aa25ffa75fdff9df924ea5f2fc981b7f9176b0b832daaaed2be9aaa47db6c",
+      "view": "AeroFront",
+      "mean": 40.62726080246914,
+      "std": 53.04632267110358
+    },
+    "cam-0106.png": {
+      "bytes": 2328934,
+      "sha256": "82acb1db0691e2832d384e2fc8afd3844388960512e5a792f7256b082d91403b",
+      "view": "AeroFront",
+      "mean": 40.54776748971194,
+      "std": 53.00829417354173
+    },
+    "cam-0110.png": {
+      "bytes": 2327970,
+      "sha256": "efd2214390af434f3e12f30e5e327c4b9c0b1e1a6d9cf73da005bcd29a46aef4",
+      "view": "AeroFront",
+      "mean": 40.46208333333333,
+      "std": 52.96905958417365
+    },
+    "cam-0114.png": {
+      "bytes": 2326649,
+      "sha256": "efc3266d7de96e78c29c00bfa72771d29b7b7e886e6d909ad62149a05de7bf3a",
+      "view": "AeroFront",
+      "mean": 40.37875514403292,
+      "std": 52.92888020122552
+    },
+    "cam-0118.png": {
+      "bytes": 2326561,
+      "sha256": "46d3cd2e3b48a417556c58837c1be43cead5bb027bd4d829806b4de365c02904",
+      "view": "AeroFront",
+      "mean": 40.29245370370371,
+      "std": 52.88712984983209
+    },
+    "cam-0122.png": {
+      "bytes": 2325940,
+      "sha256": "54b0eccc537dce96a9e30b0528a5f54a16f6568d76779908ec5ecd2ae216c0c7",
+      "view": "AeroFront",
+      "mean": 40.20438271604938,
+      "std": 52.84517453403423
+    },
+    "cam-0126.png": {
+      "bytes": 2323498,
+      "sha256": "f8851b93323d31b97f6dccf1502402960809073845bb8918bbd150acdfb8546c",
+      "view": "AeroFront",
+      "mean": 40.11587705761317,
+      "std": 52.80633745770312
+    },
+    "cam-0130.png": {
+      "bytes": 2323008,
+      "sha256": "fec9199d82204e6b26b4f94c771ef55a6b7dfbd49e2db2eeb22eb8f3b5fdcd24",
+      "view": "AeroFront",
+      "mean": 40.030182613168726,
+      "std": 52.76792570830492
+    },
+    "cam-0134.png": {
+      "bytes": 2321809,
+      "sha256": "9bf97066d1a405063555493f8fa6ab89cb658e4d8139155e977d674c881c65bd",
+      "view": "AeroFront",
+      "mean": 39.94596965020576,
+      "std": 52.73165260234099
+    },
+    "cam-0138.png": {
+      "bytes": 2321745,
+      "sha256": "0443bc99cf52c6c5cbec97239e77f25b589242cd398433ae6b3fbbb8e8b4104e",
+      "view": "AeroFront",
+      "mean": 39.8552829218107,
+      "std": 52.69542911253415
+    },
+    "cam-0142.png": {
+      "bytes": 2320445,
+      "sha256": "d1f2a72c2f8bca48a2c6665c272d69b86e8bf72df8dd8c255b53a065bcc26417",
+      "view": "AeroFront",
+      "mean": 39.77153549382716,
+      "std": 52.66286645297133
+    },
+    "cam-0146.png": {
+      "bytes": 2319425,
+      "sha256": "42dbbffdc5129e9d8a1bcbf9068c0ce59740ad743873e650783a024d1d8dc8d7",
+      "view": "AeroFront",
+      "mean": 39.69038837448559,
+      "std": 52.630711298767245
+    },
+    "cam-0150.png": {
+      "bytes": 2320261,
+      "sha256": "6d5cf36ddbaea1f8dcd3b08fedd42e58bad0fd3fdc4472eb9e8841364a7b484d",
+      "view": "AeroFront",
+      "mean": 39.61457818930041,
+      "std": 52.598613678814644
+    },
+    "cam-0154.png": {
+      "bytes": 2321049,
+      "sha256": "9ee1bfba23be28e7a2d8f92ffedfe823c0dfd311c7ffb05dbcba11122ff9fdcc",
+      "view": "AeroFront",
+      "mean": 39.53267489711934,
+      "std": 52.57052711586586
+    },
+    "cam-0158.png": {
+      "bytes": 2318826,
+      "sha256": "4aa19892a59a31452430a08613f476f8cf478bc37ceb14aa5c7a9938b1978e43",
+      "view": "AeroFront",
+      "mean": 39.45844393004115,
+      "std": 52.550559687833704
+    },
+    "cam-0162.png": {
+      "bytes": 2319014,
+      "sha256": "51d97f7c549646a9de2f8ecc030b2f36f18ca142b0fc4a5e2db03a89d4895a88",
+      "view": "AeroFront",
+      "mean": 39.382620884773665,
+      "std": 52.52439348953703
+    },
+    "cam-0166.png": {
+      "bytes": 2317367,
+      "sha256": "94c0b451689e1d164a1fcf274fdb8c04b67074ac77a18a552579168507dcd3c1",
+      "view": "AeroFront",
+      "mean": 39.30824074074074,
+      "std": 52.50738947595761
+    },
+    "cam-0170.png": {
+      "bytes": 2316458,
+      "sha256": "a78db73e1d9ec10c8c10fb208c530458f702f0e3ff0b1f896c3516e56e2e72db",
+      "view": "AeroFront",
+      "mean": 39.236350308641974,
+      "std": 52.48454284655093
+    },
+    "cam-0174.png": {
+      "bytes": 2310876,
+      "sha256": "f20974a10eda5c74ed4bfd8407bd819b675f20a9c32f173d05c8ba7463174c2e",
+      "view": "AeroFront",
+      "mean": 39.17076388888889,
+      "std": 52.464357033446376
+    },
+    "cam-0178.png": {
+      "bytes": 2314421,
+      "sha256": "5e71e2e495b72c8a4111d4d768a0c291935aa905d0b73a3321bcb7d00d92041d",
+      "view": "AeroFront",
+      "mean": 39.11275205761317,
+      "std": 52.44091460518042
+    },
+    "cam-0182.png": {
+      "bytes": 2311299,
+      "sha256": "1f21c2f4a5c8143d5af5c9d5bc14638f2c0a3c190b04b5ff939b52676770644f",
+      "view": "AeroFront",
+      "mean": 39.04795524691358,
+      "std": 52.41750286076675
+    },
+    "cam-0186.png": {
+      "bytes": 2311947,
+      "sha256": "f50b3f49722f78ef0a6b5a3155bac1d2d3b42fb8e7c042eba4502fba998597c5",
+      "view": "AeroFront",
+      "mean": 38.991486625514405,
+      "std": 52.39399222572771
+    },
+    "cam-0190.png": {
+      "bytes": 2309614,
+      "sha256": "d5bbf958e98c29f1f5f2322868676cd6251f2ba04cfa42232407d96c7183a8b5",
+      "view": "AeroFront",
+      "mean": 38.94246913580247,
+      "std": 52.37945530785723
+    },
+    "cam-0194.png": {
+      "bytes": 2311102,
+      "sha256": "632e74ebfd3e28883fb78c2a235f5703b520f40aa79898711013f7439370c143",
+      "view": "AeroFront",
+      "mean": 38.895234053497944,
+      "std": 52.3614132413108
+    },
+    "cam-0198.png": {
+      "bytes": 2309833,
+      "sha256": "df42de6aa4e2e819951b2f389e41adc57dfcf883da16320d044a3fe9216e1f39",
+      "view": "AeroFront",
+      "mean": 38.84970936213992,
+      "std": 52.342419029934426
+    },
+    "cam-0202.png": {
+      "bytes": 2308550,
+      "sha256": "7128c765cda28d9506b927d60a9669a26d5babc8f7b4d22cc8660d96bc288196",
+      "view": "AeroFront",
+      "mean": 38.815218621399175,
+      "std": 52.32844294185205
+    },
+    "cam-0206.png": {
+      "bytes": 2308219,
+      "sha256": "243c9da79e64aa2ea9d58635c860e091acf311b78f08c300be76874165acf463",
+      "view": "AeroFront",
+      "mean": 38.7777829218107,
+      "std": 52.31535550905964
+    },
+    "cam-0210.png": {
+      "bytes": 2307758,
+      "sha256": "5ad5078bda2cac8455ecf201a1929b08cdd589164f92f966643a1a4a74e10173",
+      "view": "AeroFront",
+      "mean": 38.750979938271605,
+      "std": 52.305188407836056
+    },
+    "cam-0214.png": {
+      "bytes": 2308583,
+      "sha256": "33c513a722abe45c9ac703ed77e9d016ec103a1b85b3368351f1b7e2806a8e35",
+      "view": "AeroFront",
+      "mean": 38.72886059670782,
+      "std": 52.29643853971689
+    },
+    "cam-0218.png": {
+      "bytes": 2307962,
+      "sha256": "bb702e5f2cb442cb883fe7acfebec5391ec54395c3e168689294346d1d233b7d",
+      "view": "AeroFront",
+      "mean": 38.711087962962964,
+      "std": 52.28816565919654
+    },
+    "cam-0222.png": {
+      "bytes": 2308381,
+      "sha256": "f906aadf759761442a0692b0d376f90260dd8cff952ccdbd0dcb1484410ffd69",
+      "view": "AeroFront",
+      "mean": 38.69949074074074,
+      "std": 52.283822787312126
+    },
+    "cam-0226.png": {
+      "bytes": 2306607,
+      "sha256": "5c6ad98501e8b0e5aa5841c0114fce05ed3974584de9338970278e32d3b5a8ed",
+      "view": "AeroFront",
+      "mean": 38.697181069958845,
+      "std": 52.28235858109889
+    },
+    "cam-0536.png": {
+      "bytes": 2320827,
+      "sha256": "1cead25194a5e5dee1cc6e87084dfa89dc07b254b72bcf0834a2b152e05eb072",
+      "view": "AeroFrontLink",
+      "mean": 33.48331018518518,
+      "std": 48.61484418734206
+    },
+    "cam-0538.png": {
+      "bytes": 2319565,
+      "sha256": "c932f6871e4150a0145db784e23e844cde92550fd802fa360de6cc3175250291",
+      "view": "AeroFrontLink",
+      "mean": 33.483119855967075,
+      "std": 48.61243440568211
+    },
+    "cam-0542.png": {
+      "bytes": 2320877,
+      "sha256": "324a1f0d9ca4f50e3c19e5b59a35735c59c79e3d681320aeab4e44902aca6a69",
+      "view": "AeroFrontLink",
+      "mean": 33.473078703703706,
+      "std": 48.60037135898717
+    },
+    "cam-0546.png": {
+      "bytes": 2318540,
+      "sha256": "8007d86ff0dcce33a53eb795e07b63fe9375c74557d3ef52dbf3a1936749420a",
+      "view": "AeroFrontLink",
+      "mean": 33.45670524691358,
+      "std": 48.58674127818711
+    },
+    "cam-0550.png": {
+      "bytes": 2317719,
+      "sha256": "a87e564221ae202c379d181db741ffe77518ce7002e10e96618b459847abb3cd",
+      "view": "AeroFrontLink",
+      "mean": 33.42992541152263,
+      "std": 48.5552064467977
+    },
+    "cam-0554.png": {
+      "bytes": 2315475,
+      "sha256": "e7aa4144033d219abf99bcfeca3d458a51b94773fb17f06e6accbba39fe5f69a",
+      "view": "AeroFrontLink",
+      "mean": 33.391239711934155,
+      "std": 48.51682111894601
+    },
+    "cam-0558.png": {
+      "bytes": 2317219,
+      "sha256": "461f1f76fdd54039b348398befafed95120e62b6e8803988fc1b29d33d90c373",
+      "view": "AeroFrontLink",
+      "mean": 33.344014917695475,
+      "std": 48.466077451244864
+    },
+    "cam-0562.png": {
+      "bytes": 2315798,
+      "sha256": "1ab1d2103d2cc1bbb2d81e658fef07b60a41ab78ce53fe98c2594981faf38815",
+      "view": "AeroFrontLink",
+      "mean": 33.28793209876543,
+      "std": 48.40567384867564
+    },
+    "cam-0566.png": {
+      "bytes": 2314345,
+      "sha256": "5c7c32fad507a9020186e99498cd6ffcc3bf1429f40c0ea4726f63363f2265ad",
+      "view": "AeroFrontLink",
+      "mean": 33.222258230452674,
+      "std": 48.339081389188614
+    },
+    "cam-0570.png": {
+      "bytes": 2312871,
+      "sha256": "44724fafee03c60136b6f4593fad271b7850cdff3936b521c9e56616d1de88e7",
+      "view": "AeroFrontLink",
+      "mean": 33.149963991769546,
+      "std": 48.26640343035292
+    },
+    "cam-0574.png": {
+      "bytes": 2311041,
+      "sha256": "cbb3011ec21b8e9ca01666a64c4019f64b1d694807e72227831fa9bb46fbbebd",
+      "view": "AeroFrontLink",
+      "mean": 33.075378086419754,
+      "std": 48.194998606442056
+    },
+    "cam-0578.png": {
+      "bytes": 2308752,
+      "sha256": "57720574eed4baf23ce6cbc5aa070a277bdd4024f761856d9cf748c2e559a7ed",
+      "view": "AeroFrontLink",
+      "mean": 32.99354681069959,
+      "std": 48.12492779132384
+    },
+    "cam-0582.png": {
+      "bytes": 2306984,
+      "sha256": "6f958f77801958d3a72033bae973189e4f38d0e0dbc7c798fdcf6e1b6ebf42e6",
+      "view": "AeroFrontLink",
+      "mean": 32.907209362139916,
+      "std": 48.04158406918895
+    },
+    "cam-0586.png": {
+      "bytes": 2306720,
+      "sha256": "dec345e8217f89a133c81990a1067c11272e6c72da6df584933d675373f08eae",
+      "view": "AeroFrontLink",
+      "mean": 32.82052726337449,
+      "std": 47.970725693805235
+    },
+    "cam-0590.png": {
+      "bytes": 2303510,
+      "sha256": "e910460e6abf02b7ffc491c3a70d43f060403aed8377e6f3c6e87a304a0713c5",
+      "view": "AeroFrontLink",
+      "mean": 32.732515432098765,
+      "std": 47.895276012897284
+    },
+    "cam-0594.png": {
+      "bytes": 2302282,
+      "sha256": "e78b7c616c35d077ba19dda770ad2a72ae4bc73cb54c11e65cca38a81e660317",
+      "view": "AeroFrontLink",
+      "mean": 32.639135802469134,
+      "std": 47.822094899429445
+    },
+    "cam-0598.png": {
+      "bytes": 2301448,
+      "sha256": "903fc297f1399047900129b959252b69e0757c581dfd2d1393a9e76cb4107635",
+      "view": "AeroFrontLink",
+      "mean": 32.55088220164609,
+      "std": 47.767081473795216
+    },
+    "cam-0602.png": {
+      "bytes": 2298415,
+      "sha256": "75de94defc339ab7432f3ae6a3fb3d2e01a968761088274e800f13d5a3c70e81",
+      "view": "AeroFrontLink",
+      "mean": 32.46212962962963,
+      "std": 47.699404075610644
+    },
+    "cam-0606.png": {
+      "bytes": 2296882,
+      "sha256": "3b582bfc76702d92ac0e8ff10d21210ceaa95f89b9eb815e2a21cb0332e3c700",
+      "view": "AeroFrontLink",
+      "mean": 32.36921296296296,
+      "std": 47.63741557702243
+    },
+    "cam-0610.png": {
+      "bytes": 2295128,
+      "sha256": "396feb2bb293edd2882987820cab923b04ef72dcfe1d09af0460d4bc9e1daa4e",
+      "view": "AeroFrontLink",
+      "mean": 32.28997170781893,
+      "std": 47.59880505910579
+    },
+    "cam-0614.png": {
+      "bytes": 2294531,
+      "sha256": "8d3d7b0f2e8c31502464179d52846c4217792a151a26be653c1c8d000e477acf",
+      "view": "AeroFrontLink",
+      "mean": 32.22050925925926,
+      "std": 47.56789983594381
+    },
+    "cam-0618.png": {
+      "bytes": 2292433,
+      "sha256": "6e9e3947b28b168d6eb78b53275b9f079735ec746728fac8685139cb7d12c8fd",
+      "view": "AeroFrontLink",
+      "mean": 32.146548353909466,
+      "std": 47.536106971088806
+    },
+    "cam-0622.png": {
+      "bytes": 2291504,
+      "sha256": "184dcd3275df357373da38121f76bf8927796fb318b8acc723f4920d224fe9a7",
+      "view": "AeroFrontLink",
+      "mean": 32.08957304526749,
+      "std": 47.54172259356395
+    },
+    "cam-0626.png": {
+      "bytes": 2288590,
+      "sha256": "d182bb58d79efceab0c75dda6d351fd7f5d42e309247d3e8f4463d6b83648be0",
+      "view": "AeroFrontLink",
+      "mean": 32.03337962962963,
+      "std": 47.53402660392913
+    },
+    "cam-0630.png": {
+      "bytes": 2289126,
+      "sha256": "5335f510e5ae52187ec10591f6c14c9c2456c95f8ad19d9638f99fa30ea2c9e5",
+      "view": "AeroFrontLink",
+      "mean": 31.98292438271605,
+      "std": 47.52039051284462
+    },
+    "cam-0634.png": {
+      "bytes": 2286089,
+      "sha256": "9a05f703e002177103bb6a96a52f602878d5de647918e554f71edfe4a9b471f7",
+      "view": "AeroFrontLink",
+      "mean": 31.945205761316874,
+      "std": 47.5323574179383
+    },
+    "cam-0638.png": {
+      "bytes": 2286338,
+      "sha256": "23903db443d62bd86ec944a930e32badcb0b3991439ca0a7cbfe5f3394a808f7",
+      "view": "AeroFrontLink",
+      "mean": 31.912633744855967,
+      "std": 47.55155558049723
+    },
+    "cam-0642.png": {
+      "bytes": 2285095,
+      "sha256": "3b0cc3953904df776d3a20ceb8ab23aee87e606aea58dc3460f66dd3aa6f309b",
+      "view": "AeroFrontLink",
+      "mean": 31.884819958847736,
+      "std": 47.564373858097326
+    },
+    "cam-0646.png": {
+      "bytes": 2282920,
+      "sha256": "80a3610645f989ee6d899eba90d4f9099f6b9be4a969a23748748dd51a46c8d9",
+      "view": "AeroFrontLink",
+      "mean": 31.87020576131687,
+      "std": 47.591125393426104
+    },
+    "cam-0650.png": {
+      "bytes": 2281879,
+      "sha256": "1c613d9b6d32313ca4f2e3ae207ac86d6abda61f27a4dd2cd7e8e2c5462d730c",
+      "view": "AeroFrontLink",
+      "mean": 31.850133744855967,
+      "std": 47.610740890373265
+    },
+    "cam-0654.png": {
+      "bytes": 2280871,
+      "sha256": "66cabd2aa23ced956df51d2fe6cda722907d7d2930b0231e432390431f7cc634",
+      "view": "AeroFrontLink",
+      "mean": 31.84198302469136,
+      "std": 47.63253237235467
+    },
+    "cam-0658.png": {
+      "bytes": 2279790,
+      "sha256": "ea463c0c001293c80f241f58513484604243f0f3ea77d2859e593df005d8b0b1",
+      "view": "AeroFrontLink",
+      "mean": 31.834997427983538,
+      "std": 47.66292784023545
+    },
+    "cam-0662.png": {
+      "bytes": 2278610,
+      "sha256": "733b39436787ff58aac44642c5ca7b7408aa98c2af0f41bce89749ae6e2b1946",
+      "view": "AeroFrontLink",
+      "mean": 31.82675925925926,
+      "std": 47.67922790538851
+    },
+    "cam-0666.png": {
+      "bytes": 2278047,
+      "sha256": "7bffb34debf9a765ab226d5d709828e0d5f03b853589e666e6350b030afcc115",
+      "view": "AeroFrontLink",
+      "mean": 31.838695987654322,
+      "std": 47.72467836398316
+    },
+    "cam-0670.png": {
+      "bytes": 2277345,
+      "sha256": "cda101baed418cca0f42569391909280ba8010d9689f7be568f6bf907bb357cf",
+      "view": "AeroFrontLink",
+      "mean": 31.845246913580247,
+      "std": 47.75732111631183
+    },
+    "cam-0674.png": {
+      "bytes": 2276352,
+      "sha256": "b21d812567e66463ae3386250a42eee477ad1a6eb28d251895c130779a80c0f2",
+      "view": "AeroFrontLink",
+      "mean": 31.847919238683126,
+      "std": 47.77967536651207
+    },
+    "cam-0678.png": {
+      "bytes": 2275298,
+      "sha256": "f22240a74e99c719d7c079168aaee4e9af2267b02d811c0146e23a63614ad51c",
+      "view": "AeroFrontLink",
+      "mean": 31.854382716049383,
+      "std": 47.80779902336508
+    },
+    "cam-0682.png": {
+      "bytes": 2275592,
+      "sha256": "d12d3d7d727cdaea22087d9739f9a04d6661c320e125fc868d6ad44c16576fdc",
+      "view": "AeroFrontLink",
+      "mean": 31.865388374485597,
+      "std": 47.826618657826316
+    },
+    "cam-0686.png": {
+      "bytes": 2273363,
+      "sha256": "da3b6df624d25c00ed1be8ca68eced26cda7d1cfdb90da2e0cbeff51bf72e147",
+      "view": "AeroFrontLink",
+      "mean": 31.876291152263374,
+      "std": 47.86285383673556
+    },
+    "cam-0690.png": {
+      "bytes": 2273209,
+      "sha256": "170461439d2532526d8f74de1c5cb2dfe07cfcb28a309f6e478df8be76889c83",
+      "view": "AeroFrontLink",
+      "mean": 31.889976851851852,
+      "std": 47.881169743411725
+    },
+    "cam-0694.png": {
+      "bytes": 2272110,
+      "sha256": "4c60aa57ed116f3c7dad35b90b7e1cadf140cd453a12e838466a7239a1e18ce5",
+      "view": "AeroFrontLink",
+      "mean": 31.890900205761316,
+      "std": 47.893976383028665
+    },
+    "cam-0698.png": {
+      "bytes": 2271222,
+      "sha256": "baf3a1329aac27bf9775782f984c668f4df1e314d1f15e8cb07def19065fdcfd",
+      "view": "AeroFrontLink",
+      "mean": 31.90142489711934,
+      "std": 47.90445050961449
+    },
+    "cam-0702.png": {
+      "bytes": 2270082,
+      "sha256": "0b0d13649298762b98a2aeb2467781a31b49e40bd0b7751266555eda54302e64",
+      "view": "AeroFrontLink",
+      "mean": 31.906512345679012,
+      "std": 47.92434350502579
+    },
+    "cam-0706.png": {
+      "bytes": 2270390,
+      "sha256": "4b5242564d6058a0e19b0c5031ac5d835f9a10e28fbab87d7bb54eaaf4f9d117",
+      "view": "AeroFrontLink",
+      "mean": 31.912672325102882,
+      "std": 47.932980421062084
+    },
+    "cam-0710.png": {
+      "bytes": 2268872,
+      "sha256": "00254b206de8336d9fb28bac230817077498689f6fd53a7b6d71dccea4ad3168",
+      "view": "AeroFrontLink",
+      "mean": 31.916087962962962,
+      "std": 47.93550975098641
+    },
+    "cam-0714.png": {
+      "bytes": 2269716,
+      "sha256": "849e41c2b11e352390ba768aaaac712631234a7beb7dee934584a3378d9c0c03",
+      "view": "AeroFrontLink",
+      "mean": 31.92235596707819,
+      "std": 47.9473220264818
+    },
+    "cam-0718.png": {
+      "bytes": 2269667,
+      "sha256": "451fee63b0a5d8d93da6b721fe3bfeaa33869dff5eda1b31b8b41951d42f55b7",
+      "view": "AeroFrontLink",
+      "mean": 31.926664094650206,
+      "std": 47.952643068945235
+    },
+    "cam-0722.png": {
+      "bytes": 2269220,
+      "sha256": "a98bf37c5195c34fa50687ca6138ed3fa493f3464a8b10e1fd8e1ad9fa8ef0a4",
+      "view": "AeroFrontLink",
+      "mean": 31.92611368312757,
+      "std": 47.950787273769755
+    },
+    "cam-0726.png": {
+      "bytes": 2269006,
+      "sha256": "b74965bf56e1b39a77690c0195c15d029e5d1fadffaa4b1985b28e3b7ff6c3cc",
+      "view": "AeroFrontLink",
+      "mean": 31.92539866255144,
+      "std": 47.95098977864338
+    },
+    "cam-1036.png": {
+      "bytes": 2363995,
+      "sha256": "2930fc4f77e1836086c9147b6b51800623e6f5f1aebedb304031a6b443feb292",
+      "view": "AeroRear",
+      "mean": 55.30322530864198,
+      "std": 61.9879612041531
+    },
+    "cam-1038.png": {
+      "bytes": 2364005,
+      "sha256": "983becfc6f451524185723204a0aa1e0cb1cd19b1960953a903ba435faf50f58",
+      "view": "AeroRear",
+      "mean": 55.3023482510288,
+      "std": 61.9880472485411
+    },
+    "cam-1042.png": {
+      "bytes": 2363382,
+      "sha256": "04ac8ac9dda0a3237134f20cee3f2ae5178ee0d664cf66295fc597cc3b2a674d",
+      "view": "AeroRear",
+      "mean": 55.29846450617284,
+      "std": 61.9754690261941
+    },
+    "cam-1046.png": {
+      "bytes": 2363607,
+      "sha256": "73d0dfb2b43ce0da41e214d4be7da25bb053aa68f51988e14d31884b69bc3c32",
+      "view": "AeroRear",
+      "mean": 55.28943158436214,
+      "std": 61.95908639803999
+    },
+    "cam-1050.png": {
+      "bytes": 2363772,
+      "sha256": "83b48a88f414207d72607e14c17a4ae7e39334612a59efa1710e648b01314457",
+      "view": "AeroRear",
+      "mean": 55.28136574074074,
+      "std": 61.936518904098875
+    },
+    "cam-1054.png": {
+      "bytes": 2363210,
+      "sha256": "26e03c6e436ec61c265fc5a1f3862d355be3425bf4ce335b183f05ddad938d7e",
+      "view": "AeroRear",
+      "mean": 55.27213220164609,
+      "std": 61.90720397035362
+    },
+    "cam-1058.png": {
+      "bytes": 2361477,
+      "sha256": "79c3260dd9dde8fcb4ad68284994a2cb3b5d934b5ccd6971f7afef9313ca1a06",
+      "view": "AeroRear",
+      "mean": 55.259326131687246,
+      "std": 61.87170744416376
+    },
+    "cam-1062.png": {
+      "bytes": 2359480,
+      "sha256": "19cd2b98afd4c476cb5e1300dfdc4f819264244deb7a5561c8cfe12291c9731a",
+      "view": "AeroRear",
+      "mean": 55.24216563786008,
+      "std": 61.829748513778476
+    },
+    "cam-1066.png": {
+      "bytes": 2358385,
+      "sha256": "f4959264f5c730e040ccdc397cc0ae989e6d5cdefa2ab3207a278a6d5730c050",
+      "view": "AeroRear",
+      "mean": 55.226581790123454,
+      "std": 61.7921549408628
+    },
+    "cam-1070.png": {
+      "bytes": 2357754,
+      "sha256": "0d73bc638660639c79c0cabf7e676553b4f148f0508e6a1b19144b149b56927d",
+      "view": "AeroRear",
+      "mean": 55.21115997942387,
+      "std": 61.74362317286273
+    },
+    "cam-1074.png": {
+      "bytes": 2355562,
+      "sha256": "fdb85ecac488129053ce6743c46fa3a5cedb676e53e8ba1245ab9ce7a362e116",
+      "view": "AeroRear",
+      "mean": 55.1929603909465,
+      "std": 61.68861389003936
+    },
+    "cam-1078.png": {
+      "bytes": 2355049,
+      "sha256": "d1da62d3de0152584a4024812397d1a7abf231a688a0717c5513a79d85da2aa1",
+      "view": "AeroRear",
+      "mean": 55.16489197530864,
+      "std": 61.62382752028348
+    },
+    "cam-1082.png": {
+      "bytes": 2354986,
+      "sha256": "cbde033a6df24d34f0c8702ab19881d81b97b193a0ceb4c7b6188ad4d65ee1ed",
+      "view": "AeroRear",
+      "mean": 55.142662037037034,
+      "std": 61.55111579716912
+    },
+    "cam-1086.png": {
+      "bytes": 2356295,
+      "sha256": "a1f072281724782b6950852354c843a03d759cf30381df5479154248910ba849",
+      "view": "AeroRear",
+      "mean": 55.12281121399177,
+      "std": 61.47321284383946
+    },
+    "cam-1090.png": {
+      "bytes": 2355747,
+      "sha256": "dcdc39475fd574a481502447eee5ef841b46d31ff592f2a06a43ea243d4e28e4",
+      "view": "AeroRear",
+      "mean": 55.10853652263374,
+      "std": 61.395338752574844
+    },
+    "cam-1094.png": {
+      "bytes": 2354908,
+      "sha256": "82ff72771f09b9baf069803ca8e3dfac098dbe7363e840e51eec9283261b78fc",
+      "view": "AeroRear",
+      "mean": 55.10422839506173,
+      "std": 61.32581807504365
+    },
+    "cam-1098.png": {
+      "bytes": 2356761,
+      "sha256": "720cb597bde014768950f2df3857c52ba909cc995cd9135507c2484af830d4b3",
+      "view": "AeroRear",
+      "mean": 55.10462448559671,
+      "std": 61.25419297996243
+    },
+    "cam-1102.png": {
+      "bytes": 2357779,
+      "sha256": "f2453a832ce85a3cf5ad64fad0fc28a6d708686e1fbff9502c7c081f10bd5dcb",
+      "view": "AeroRear",
+      "mean": 55.115640432098765,
+      "std": 61.18684960878167
+    },
+    "cam-1106.png": {
+      "bytes": 2359851,
+      "sha256": "0e5d9dc68a2e1ce86372f68a3b19136902aa598c0cfc04bc1204c13ebc1d6a06",
+      "view": "AeroRear",
+      "mean": 55.1326183127572,
+      "std": 61.111467926874084
+    },
+    "cam-1110.png": {
+      "bytes": 2360944,
+      "sha256": "91d32cd3625873cf3c0e10effb591333e4add8ec7131d9fc50c4e6d144928321",
+      "view": "AeroRear",
+      "mean": 55.16076646090535,
+      "std": 61.054052131836954
+    },
+    "cam-1114.png": {
+      "bytes": 2360611,
+      "sha256": "0c4ff169ca75d6677076b7c06cd7e44e57071f2902c2cf2deddd66addfaa3f3a",
+      "view": "AeroRear",
+      "mean": 55.20112397119342,
+      "std": 61.003640806413536
+    },
+    "cam-1118.png": {
+      "bytes": 2361373,
+      "sha256": "9bb209e3cdbc328b89e5a368e644c3bdec16601bfd47d036c829e4e475e69688",
+      "view": "AeroRear",
+      "mean": 55.23881172839506,
+      "std": 60.956638781604205
+    },
+    "cam-1122.png": {
+      "bytes": 2363199,
+      "sha256": "cf663791a9338d1c95fd7fe1ca205f26aa7a371ecd74cd7546204bc2c8c7a4bf",
+      "view": "AeroRear",
+      "mean": 55.278194444444445,
+      "std": 60.91254550102849
+    },
+    "cam-1126.png": {
+      "bytes": 2362737,
+      "sha256": "2c5dfed025d9013a57c15321495af92e8b868825530af7ccf8ef0459cec0d311",
+      "view": "AeroRear",
+      "mean": 55.31961419753087,
+      "std": 60.870865827925265
+    },
+    "cam-1130.png": {
+      "bytes": 2365749,
+      "sha256": "84562c8684203418f9bd062ade9ab72f982c01d38783a6608826ba82ed66504d",
+      "view": "AeroRear",
+      "mean": 55.358677983539096,
+      "std": 60.83286920422648
+    },
+    "cam-1134.png": {
+      "bytes": 2369469,
+      "sha256": "a40f06882b8b74ed2244cba4b54a93da1464a97393a685f24c86a63ff9eea3bb",
+      "view": "AeroRear",
+      "mean": 55.38156378600823,
+      "std": 60.77307920445357
+    },
+    "cam-1138.png": {
+      "bytes": 2372037,
+      "sha256": "f663638f5231d92cc11d60f9589655131fc2913965e98d11a5808138620cc6b2",
+      "view": "AeroRear",
+      "mean": 55.40121913580247,
+      "std": 60.7217606599933
+    },
+    "cam-1142.png": {
+      "bytes": 2373122,
+      "sha256": "4aebd79157b781621ad8b788e0ff16bfeb4559c23d489a523b32b774ebb280c2",
+      "view": "AeroRear",
+      "mean": 55.42954475308642,
+      "std": 60.66788740164228
+    },
+    "cam-1146.png": {
+      "bytes": 2375038,
+      "sha256": "c60cb37cd7ba870c9c54ca48cc87cbe7f498d1efc79373c29fc8e291360032b2",
+      "view": "AeroRear",
+      "mean": 55.44330761316873,
+      "std": 60.607876784788516
+    },
+    "cam-1150.png": {
+      "bytes": 2378211,
+      "sha256": "63691d37cc8dd659a6257084771d414c2efa9c75a75837e56caf4e3ca178d26b",
+      "view": "AeroRear",
+      "mean": 55.436712962962964,
+      "std": 60.52599309742844
+    },
+    "cam-1154.png": {
+      "bytes": 2381048,
+      "sha256": "f8687bd70de361a6282f826a98c231afd8597675f97df7cb4adf26182a4e5c8e",
+      "view": "AeroRear",
+      "mean": 55.42328446502058,
+      "std": 60.435581241128396
+    },
+    "cam-1158.png": {
+      "bytes": 2383414,
+      "sha256": "b564863aed5d4a4993c2db69d87e8f27996ab9692af64abd34db288249064d3f",
+      "view": "AeroRear",
+      "mean": 55.41554269547325,
+      "std": 60.36337472267612
+    },
+    "cam-1162.png": {
+      "bytes": 2384376,
+      "sha256": "3c6f770417605aedb409b2272334a2ce424c321c59aaf441c9af58384ab7117f",
+      "view": "AeroRear",
+      "mean": 55.44745884773663,
+      "std": 60.344890073193746
+    },
+    "cam-1166.png": {
+      "bytes": 2384804,
+      "sha256": "d0609894e11b8bfc43cba6e7ec4004560336049c38cb4993519f2e77aa806444",
+      "view": "AeroRear",
+      "mean": 55.46820987654321,
+      "std": 60.31990909147401
+    },
+    "cam-1170.png": {
+      "bytes": 2386739,
+      "sha256": "0c6e699cac7ee0c9f02e4d9f3ef77aa90cc7575b19fe59fe4f4cf65b990b1c76",
+      "view": "AeroRear",
+      "mean": 55.48190586419753,
+      "std": 60.299864205647545
+    },
+    "cam-1174.png": {
+      "bytes": 2388188,
+      "sha256": "0a03c4506a5bd5c664898866ca4afc5992ff4fce07e6e40da809cabab0b23682",
+      "view": "AeroRear",
+      "mean": 55.48979166666667,
+      "std": 60.270444115302276
+    },
+    "cam-1178.png": {
+      "bytes": 2389077,
+      "sha256": "f9e82ef6d1a8ef0ac5aa85176667a54fc70b7c9dcf9696a7f6aecf3860fe2061",
+      "view": "AeroRear",
+      "mean": 55.49542952674897,
+      "std": 60.25129427341012
+    },
+    "cam-1182.png": {
+      "bytes": 2389482,
+      "sha256": "8f7eb4c7fcf10ba3acfc745b6b3935984c7230a63852b2f6f37675fc7031dbb2",
+      "view": "AeroRear",
+      "mean": 55.4955658436214,
+      "std": 60.222070442688214
+    },
+    "cam-1186.png": {
+      "bytes": 2391040,
+      "sha256": "cc3ac3770d6514c0f078031f5c9ca1d9087af5348676fbd1ec8ad40e8843774a",
+      "view": "AeroRear",
+      "mean": 55.48164866255144,
+      "std": 60.18265687844446
+    },
+    "cam-1190.png": {
+      "bytes": 2391634,
+      "sha256": "afd384429687b96c5a05cc98f898131de7c8609fed625f0c22307a75a314568c",
+      "view": "AeroRear",
+      "mean": 55.466450617283954,
+      "std": 60.14407035205543
+    },
+    "cam-1194.png": {
+      "bytes": 2392248,
+      "sha256": "07a2f09a31b03f9b51a2d6fd530413f2a7be31c019cb63bc7c116d6e2898a59e",
+      "view": "AeroRear",
+      "mean": 55.43652520576131,
+      "std": 60.08818154583708
+    },
+    "cam-1198.png": {
+      "bytes": 2392475,
+      "sha256": "dc402ae3f1cb7856225b1be634ff074bf7b5e83fe36484fd1b55ef0a80e9fd0f",
+      "view": "AeroRear",
+      "mean": 55.40809927983539,
+      "std": 60.043443554882955
+    },
+    "cam-1202.png": {
+      "bytes": 2393810,
+      "sha256": "0954be799bb1610d078101ecd320637c6c24de0f66db9dcfeb638a51ae34c38c",
+      "view": "AeroRear",
+      "mean": 55.371003086419755,
+      "std": 59.98606273073942
+    },
+    "cam-1206.png": {
+      "bytes": 2394260,
+      "sha256": "e179e030ef987747e7a456e7e49f27cde03e7af778f7a590d1d7af320acc8a57",
+      "view": "AeroRear",
+      "mean": 55.35043209876543,
+      "std": 59.94941391046582
+    },
+    "cam-1210.png": {
+      "bytes": 2394905,
+      "sha256": "03441351688619e27dcf3b5a7eafd43f2e86fdfcedd1d338f5d0a99c31e5efb3",
+      "view": "AeroRear",
+      "mean": 55.3289146090535,
+      "std": 59.91756699605948
+    },
+    "cam-1214.png": {
+      "bytes": 2394310,
+      "sha256": "f9845704956de78f99d55a10e921ac5d9f7aed5c5d52b90579144a7b5cf0cd3b",
+      "view": "AeroRear",
+      "mean": 55.30817644032922,
+      "std": 59.89435627501558
+    },
+    "cam-1218.png": {
+      "bytes": 2394478,
+      "sha256": "4c89a6122c4f7191c12569e88a2ddb0a37bbbb60ebfc1f5f272be019fc499949",
+      "view": "AeroRear",
+      "mean": 55.29533693415638,
+      "std": 59.87354692399584
+    },
+    "cam-1222.png": {
+      "bytes": 2393947,
+      "sha256": "4d2a384dc53cdb3cc95b5ef0b3c169da0351bfe9c79edb45aa77645eb531f98b",
+      "view": "AeroRear",
+      "mean": 55.28547839506173,
+      "std": 59.85848768873341
+    },
+    "cam-1226.png": {
+      "bytes": 2394386,
+      "sha256": "f67122d42bc81503611d22e5e2f48335060df8d455469dda08af87fa33fbe245",
+      "view": "AeroRear",
+      "mean": 55.284951131687244,
+      "std": 59.856127092272644
+    },
+    "cam-1536.png": {
+      "bytes": 2514233,
+      "sha256": "23b66a8de0ec83b2909f6e7b6285bcb8d8bfb6b27c4a5342a5b04d4bc7f0339e",
+      "view": "AeroRearLink",
+      "mean": 131.26528034979424,
+      "std": 74.95543280986786
+    },
+    "cam-1538.png": {
+      "bytes": 2513829,
+      "sha256": "daa201a414d8a37bfa0b5a958f3b4147000c0f443ba8155aaf60580f60c44b20",
+      "view": "AeroRearLink",
+      "mean": 131.26887345679012,
+      "std": 74.95519207636086
+    },
+    "cam-1542.png": {
+      "bytes": 2513467,
+      "sha256": "ee8d76caacc29ae85af7ed51f55aec08ed45b27d0278eac996bff46c2c7f8750",
+      "view": "AeroRearLink",
+      "mean": 131.30247170781894,
+      "std": 74.95613134079095
+    },
+    "cam-1546.png": {
+      "bytes": 2513284,
+      "sha256": "f5524bda252cd28daa96769e35d59db5da24933aefe203567a9a1c86d0ea111f",
+      "view": "AeroRearLink",
+      "mean": 131.3586574074074,
+      "std": 74.95894240824691
+    },
+    "cam-1550.png": {
+      "bytes": 2512915,
+      "sha256": "aa48992580625db4403fad7edcd4966db37b1e7a5119e358ee56a77e17521253",
+      "view": "AeroRearLink",
+      "mean": 131.43661522633744,
+      "std": 74.97069561153519
+    },
+    "cam-1554.png": {
+      "bytes": 2512271,
+      "sha256": "a974854f70f7cff5b0dc80d3657ad03ea71b549958fea491996deded2f6134dc",
+      "view": "AeroRearLink",
+      "mean": 131.53667952674897,
+      "std": 74.98129250419716
+    },
+    "cam-1558.png": {
+      "bytes": 2510350,
+      "sha256": "8ce6f34ff6c3351501323d09b6f23a50361febb16314034f8f82b8b328f95318",
+      "view": "AeroRearLink",
+      "mean": 131.65709362139918,
+      "std": 74.98184161244718
+    },
+    "cam-1562.png": {
+      "bytes": 2508660,
+      "sha256": "93cf367428651da95e4b67514780b6d64388f208e7cc2a67f462507df2011d0d",
+      "view": "AeroRearLink",
+      "mean": 131.79414094650207,
+      "std": 74.97454697473373
+    },
+    "cam-1566.png": {
+      "bytes": 2504752,
+      "sha256": "9c10841835f60058dc529ea7f77fe5c17790a5a82130fab322554f2c94931b67",
+      "view": "AeroRearLink",
+      "mean": 131.96121399176954,
+      "std": 74.98183670850257
+    },
+    "cam-1570.png": {
+      "bytes": 2503519,
+      "sha256": "8381eca387e9d3ad7693fa1ba3e76af9307a32d08c17104c2b6156f9951f67a1",
+      "view": "AeroRearLink",
+      "mean": 132.15859567901234,
+      "std": 74.98349092431351
+    },
+    "cam-1574.png": {
+      "bytes": 2499347,
+      "sha256": "1b65ef5515ccb89a5e11f91a35c25bcb22399b19b47d77f794cfc6381010f7b1",
+      "view": "AeroRearLink",
+      "mean": 132.3670987654321,
+      "std": 74.98218973590375
+    },
+    "cam-1578.png": {
+      "bytes": 2496701,
+      "sha256": "0ae4f4028ac6dde82d5d20648ce6ed89dffc325ac7c30ce263ada9f82eca5b67",
+      "view": "AeroRearLink",
+      "mean": 132.6017824074074,
+      "std": 74.9713265861998
+    },
+    "cam-1582.png": {
+      "bytes": 2492261,
+      "sha256": "5537d3e2e5452beebed54e13942c6fc731bd2847177fc2c50b592a02ad734a73",
+      "view": "AeroRearLink",
+      "mean": 132.82876028806584,
+      "std": 74.97436834307135
+    },
+    "cam-1586.png": {
+      "bytes": 2488802,
+      "sha256": "c3254524cdfe7de196e41a66972e25cd9648acda4094808aabfcaf0b052c3323",
+      "view": "AeroRearLink",
+      "mean": 133.1203883744856,
+      "std": 74.95453316600081
+    },
+    "cam-1590.png": {
+      "bytes": 2485650,
+      "sha256": "4a165436b4384949e852813459f6c8c401a6076b4759b0bad750d710f37aa067",
+      "view": "AeroRearLink",
+      "mean": 133.4991306584362,
+      "std": 74.88389884920132
+    },
+    "cam-1594.png": {
+      "bytes": 2477854,
+      "sha256": "9a88a817103a220e02816d98932c304e3e0338049f6ea27f9c6176ee2721bd91",
+      "view": "AeroRearLink",
+      "mean": 133.81166666666667,
+      "std": 74.88260849654553
+    },
+    "cam-1598.png": {
+      "bytes": 2473914,
+      "sha256": "2e23316c9daeca570f14501e747dbcf1386396f5f6eacefb75d5ac80a92c1863",
+      "view": "AeroRearLink",
+      "mean": 134.06584104938273,
+      "std": 74.90097906883874
+    },
+    "cam-1602.png": {
+      "bytes": 2468659,
+      "sha256": "d3dd54e269b4b15334ecfe4ba012735675824a59a5a9df006a217b04c44cc407",
+      "view": "AeroRearLink",
+      "mean": 134.31458333333333,
+      "std": 74.9428821823362
+    },
+    "cam-1606.png": {
+      "bytes": 2463991,
+      "sha256": "2360703fbec2b1396cde3b4ee43035788a76b08de96d3acd3f96e829be0eb256",
+      "view": "AeroRearLink",
+      "mean": 134.56082818930042,
+      "std": 74.99558206146527
+    },
+    "cam-1610.png": {
+      "bytes": 2460802,
+      "sha256": "285cf5e91db46edabb89e4674b78dc0ed3fe4ee54b379dd0488d6ce559f615d1",
+      "view": "AeroRearLink",
+      "mean": 134.76054269547325,
+      "std": 75.0132667498989
+    },
+    "cam-1614.png": {
+      "bytes": 2461724,
+      "sha256": "5dd856b8946a511815d7eee463b9059927b293cd56f5e01be5c169b7241be27d",
+      "view": "AeroRearLink",
+      "mean": 134.89667952674898,
+      "std": 75.00760524734498
+    },
+    "cam-1618.png": {
+      "bytes": 2463598,
+      "sha256": "966563e25222425da6ab4fb6904b5c212c6a257254d872c29583e0de52790246",
+      "view": "AeroRearLink",
+      "mean": 135.014045781893,
+      "std": 74.99930737499085
+    },
+    "cam-1622.png": {
+      "bytes": 2467479,
+      "sha256": "80f752610877dba5551fbe47110eca63d4394ce1b25a86943e5db34f0b5d00e5",
+      "view": "AeroRearLink",
+      "mean": 135.1014274691358,
+      "std": 75.01089387973742
+    },
+    "cam-1626.png": {
+      "bytes": 2469125,
+      "sha256": "6844bd14dfff8648e81332c1ad53b9f19b1c11578157c94b60197263c572f89b",
+      "view": "AeroRearLink",
+      "mean": 135.17144032921811,
+      "std": 75.03689415718596
+    },
+    "cam-1630.png": {
+      "bytes": 2472553,
+      "sha256": "1b2d0873a68a7f0b38c4221e53ec629ec8025b0a454fa4a9d5fa0fda84d19f94",
+      "view": "AeroRearLink",
+      "mean": 135.23964763374485,
+      "std": 75.06942033836125
+    },
+    "cam-1634.png": {
+      "bytes": 2474634,
+      "sha256": "3bcdb9f4f2509c07c362df75e4be18eb632c29f05bc6d109ae77a0528dc2495a",
+      "view": "AeroRearLink",
+      "mean": 135.27756172839506,
+      "std": 75.11884901944018
+    },
+    "cam-1638.png": {
+      "bytes": 2477873,
+      "sha256": "689385be45c1a8b4042b486897e9fe53fd1f8eaba77fd62443f6c6dac2d4cdd2",
+      "view": "AeroRearLink",
+      "mean": 135.3154603909465,
+      "std": 75.16989504488227
+    },
+    "cam-1642.png": {
+      "bytes": 2481082,
+      "sha256": "1d381e3d3ce1e8400dd33225c014f7637369673e9b19b5767f0d29cd9c3dba7d",
+      "view": "AeroRearLink",
+      "mean": 135.331808127572,
+      "std": 75.22687255561115
+    },
+    "cam-1646.png": {
+      "bytes": 2485955,
+      "sha256": "504bea6d3f82274917e3dfa90250ad07940eaa4e78f47ea7909fb5b2636fa811",
+      "view": "AeroRearLink",
+      "mean": 135.3113940329218,
+      "std": 75.30928996581655
+    },
+    "cam-1650.png": {
+      "bytes": 2489711,
+      "sha256": "9f7843ff3518aaf57923f52de671eb4be470a5163aee8740339a715357a04f02",
+      "view": "AeroRearLink",
+      "mean": 135.2567695473251,
+      "std": 75.38487421047265
+    },
+    "cam-1654.png": {
+      "bytes": 2493259,
+      "sha256": "a157f460ca0c7805c046b2a0166624416a4c9c06a0da9f1d9179a40b75cf6a3e",
+      "view": "AeroRearLink",
+      "mean": 135.1648353909465,
+      "std": 75.48341368020213
+    },
+    "cam-1658.png": {
+      "bytes": 2496449,
+      "sha256": "be395c0a923f3822cba10a0354a9364036fa470c96fa190803ed7042510393aa",
+      "view": "AeroRearLink",
+      "mean": 135.07839763374486,
+      "std": 75.59215612276442
+    },
+    "cam-1662.png": {
+      "bytes": 2500148,
+      "sha256": "de668c0d7b08881c1ae6d08b3a9f5e71a7b369cf60a54317acd65617467381c7",
+      "view": "AeroRearLink",
+      "mean": 134.9996836419753,
+      "std": 75.69775203376757
+    },
+    "cam-1666.png": {
+      "bytes": 2503990,
+      "sha256": "223aa7bf907c5c330cde287d52918c409344c6f32dc33af9a0f2dcb358e25cc6",
+      "view": "AeroRearLink",
+      "mean": 134.9208024691358,
+      "std": 75.80512718806044
+    },
+    "cam-1670.png": {
+      "bytes": 2509678,
+      "sha256": "010cd3d8d3e99c4b79e7c3114b9fbde83e28b1b3390c1f00b97cf24565c21434",
+      "view": "AeroRearLink",
+      "mean": 134.81644547325104,
+      "std": 75.92676012043393
+    },
+    "cam-1674.png": {
+      "bytes": 2511973,
+      "sha256": "e134767ff6674ac5e0f0cb90c27819c43014a9babc84942fb85e783003845176",
+      "view": "AeroRearLink",
+      "mean": 134.69697530864198,
+      "std": 76.04925901287137
+    },
+    "cam-1678.png": {
+      "bytes": 2514362,
+      "sha256": "1cadaae13a3824ed2fc402ec3ef664be75d23fee021fcdc86d606962e03ebfc2",
+      "view": "AeroRearLink",
+      "mean": 134.55700874485598,
+      "std": 76.169188175858
+    },
+    "cam-1682.png": {
+      "bytes": 2518571,
+      "sha256": "053cf4769e0cbb424ed75443f6bc11ec9f3a91fd1b2a131941ac3af786e8ffbb",
+      "view": "AeroRearLink",
+      "mean": 134.3916769547325,
+      "std": 76.28033970817387
+    },
+    "cam-1686.png": {
+      "bytes": 2521141,
+      "sha256": "b5a7222c3517f55999f4e0cded1a48c0abf791e1422734e689b9c82b4c8909db",
+      "view": "AeroRearLink",
+      "mean": 134.22163323045268,
+      "std": 76.40306435212064
+    },
+    "cam-1690.png": {
+      "bytes": 2522493,
+      "sha256": "9ca6f43abb2baa9a32434ea88955887f7a99b9075e14e3b391cd390730fc70cd",
+      "view": "AeroRearLink",
+      "mean": 134.07314043209877,
+      "std": 76.49293353927715
+    },
+    "cam-1694.png": {
+      "bytes": 2525718,
+      "sha256": "61033ceb141bef5efe964df87fb8d427292bc79c1352f34f8a842664f3d928e3",
+      "view": "AeroRearLink",
+      "mean": 133.94159465020576,
+      "std": 76.58646082578323
+    },
+    "cam-1698.png": {
+      "bytes": 2528207,
+      "sha256": "8d4baeeba745d83f72e98f2a055dbe7fd2410a552c6c35137d0ddb7e08edc8d7",
+      "view": "AeroRearLink",
+      "mean": 133.82505915637861,
+      "std": 76.6686482240001
+    },
+    "cam-1702.png": {
+      "bytes": 2533209,
+      "sha256": "102725b2f8af595c8fb35ea541d28cae52c3c134ee9f4ed9e398c7cf171039c6",
+      "view": "AeroRearLink",
+      "mean": 133.73202417695472,
+      "std": 76.72424094326645
+    },
+    "cam-1706.png": {
+      "bytes": 2534413,
+      "sha256": "93be2bfbc9394de7f6d3f0b49ebbe818393387d2aecdd7d01330df01245bc84c",
+      "view": "AeroRearLink",
+      "mean": 133.64098508230452,
+      "std": 76.78397741060681
+    },
+    "cam-1710.png": {
+      "bytes": 2534567,
+      "sha256": "c7eb7d700403d7943462a6be6c36c815c5cefa33e9a1a97cb862d36b55e66d3a",
+      "view": "AeroRearLink",
+      "mean": 133.56735339506173,
+      "std": 76.83035977174633
+    },
+    "cam-1714.png": {
+      "bytes": 2534743,
+      "sha256": "7abe5a49460bd1743c6788de9caf20cd9e03c332692d57e9d5ad5f0a9cfbc862",
+      "view": "AeroRearLink",
+      "mean": 133.511478909465,
+      "std": 76.86504796516627
+    },
+    "cam-1718.png": {
+      "bytes": 2536915,
+      "sha256": "d57ddf3faeef11f59112821486b23b1733ebac444c887b2870c26f858385dd76",
+      "view": "AeroRearLink",
+      "mean": 133.45984567901235,
+      "std": 76.89727078976507
+    },
+    "cam-1722.png": {
+      "bytes": 2537671,
+      "sha256": "141ca43281971846ff574a1cc0fb6b856923b9a7febc73330931c8d9c670c5a9",
+      "view": "AeroRearLink",
+      "mean": 133.43014146090536,
+      "std": 76.91291760475528
+    },
+    "cam-1726.png": {
+      "bytes": 2539711,
+      "sha256": "35e1187bdf5c2af2d6b51d5f041a7fb7d16097732e63c1b67cdd3e3fda1eee5c",
+      "view": "AeroRearLink",
+      "mean": 133.4222505144033,
+      "std": 76.91897261418411
+    }
+  },
+  "passed": true
+}

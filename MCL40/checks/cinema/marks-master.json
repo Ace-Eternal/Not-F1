@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "author": "Codex",
+  "source": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361",
+  "marks": {
+    "Club": {
+      "object": "Club Avolta • Shanghai R",
+      "material": "ShanghaiSide",
+      "texture": [
+        2048,
+        1024
+      ],
+      "world_um": "42daf7a3a1cb1d3790e57714efe58979fd8a24bf3b356cdac16f1d5548ad6e4f",
+      "topology": "e81f2c5ce32a264634ddeb712a104d3c8962d55cd60de50639b81ed73e300d87",
+      "uv": "6d989080944ddf9dbbc2321ab9a5ced2b5324cb1bc38985fc8a215da7c3ca6c5",
+      "image": "d8d0f8520c39361996cc2c57fff21a72bc1b170f497396f21182a41f7991bc05"
+    },
+    "Halo": {
+      "object": "Halo • Shanghai Cat",
+      "material": "HaloCat",
+      "texture": [
+        2048,
+        288
+      ],
+      "world_um": "f16ea33c1eed3dc32ef452fd6f672da1e6a7d33f1453d420e6f3e2bfce99b07d",
+      "topology": "961c4b970b98a048a1c0d1e511236b8063dafdefbe42b6a465a0dd6c699ff95b",
+      "uv": "5c07c88c1cbf6bbc8210703c56cbbf7dd1c809bb4553bce0519fa4dac5404c4a",
+      "image": "01ac2f53ab9930a1d3cece924b3898b5cc9ecc40e475618d3d05bf99758a6f73"
+    }
+  }
+}

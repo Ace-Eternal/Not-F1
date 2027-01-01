@@ -1,0 +1,457 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "groups": {
+    "F": [
+      "Axle • centre punch FL",
+      "Axle • centre spot FL",
+      "Axle • collar line FL",
+      "Axle • conical silver tip FL",
+      "Axle • countersunk screw FL",
+      "Axle • countersunk screw FL.001",
+      "Axle • countersunk screw FL.002",
+      "Axle • countersunk screw FL.003",
+      "Axle • dog slot FL",
+      "Axle • dog slot FL.001",
+      "Axle • dog slot FL.002",
+      "Axle • dog slot FL.003",
+      "Axle • machined edge FL",
+      "Axle • sprung dog FL",
+      "Axle • sprung dog FL.001",
+      "Drive • bearing seat FL",
+      "Drive • helical thread FL",
+      "Drive • longitudinal spline FL",
+      "Drive • longitudinal spline FL.001",
+      "Drive • longitudinal spline FL.002",
+      "Drive • longitudinal spline FL.003",
+      "Drive • longitudinal spline FL.004",
+      "Drive • longitudinal spline FL.005",
+      "Drive • longitudinal spline FL.006",
+      "Drive • longitudinal spline FL.007",
+      "Drive • longitudinal spline FL.008",
+      "Drive • longitudinal spline FL.009",
+      "Drive • longitudinal spline FL.010",
+      "Drive • longitudinal spline FL.011",
+      "Drive • longitudinal spline FL.012",
+      "Drive • longitudinal spline FL.013",
+      "Drive • longitudinal spline FL.014",
+      "Drive • longitudinal spline FL.015",
+      "Drive • splined spindle FL",
+      "Hub • base FL",
+      "Hub • base FL.001",
+      "Hub • base FL.002",
+      "Hub • base FL.003",
+      "Hub • base FL.004",
+      "Hub • base FL.005",
+      "Hub • drive stud FL",
+      "Hub • drive stud FL.001",
+      "Hub • drive stud FL.002",
+      "Hub • drive stud FL.003",
+      "Hub • drive stud FL.004",
+      "Hub • drive stud FL.005"
+    ],
+    "D": [
+      "Bell • centre hat FL",
+      "Bell • floating lug FL",
+      "Bell • floating lug FL.001",
+      "Bell • floating lug FL.002",
+      "Bell • floating lug FL.003",
+      "Bell • floating lug FL.004",
+      "Bell • floating lug FL.005",
+      "Bell • floating lug FL.006",
+      "Bell • floating lug FL.007",
+      "Bell • floating lug FL.008",
+      "Bell • floating lug FL.009",
+      "Bell • floating lug FL.010",
+      "Bell • floating lug FL.011",
+      "Bell • retaining spring FL",
+      "Bell • turned land FL",
+      "Bobbin • recessed bushing FL",
+      "Bobbin • recessed bushing FL.001",
+      "Bobbin • recessed bushing FL.002",
+      "Bobbin • recessed bushing FL.003",
+      "Bobbin • recessed bushing FL.004",
+      "Bobbin • recessed bushing FL.005",
+      "Bobbin • recessed bushing FL.006",
+      "Bobbin • recessed bushing FL.007",
+      "Bobbin • recessed bushing FL.008",
+      "Bobbin • recessed bushing FL.009",
+      "Bobbin • recessed bushing FL.010",
+      "Bobbin • recessed bushing FL.011",
+      "Rotor • bevels FL",
+      "Rotor • bevels FL.001",
+      "Rotor • open galleries FL",
+      "Rotor • swept face FL",
+      "Rotor • swept face FL.001"
+    ],
+    "C": [
+      "Caliper • Bore seat FL",
+      "Caliper • Bore seat FL.001",
+      "Caliper • Bore seat FL.002",
+      "Caliper • Bore seat FL.003",
+      "Caliper • Bore seat FL.004",
+      "Caliper • Bore seat FL.005",
+      "Caliper • Insulator FL",
+      "Caliper • Insulator FL.001",
+      "Caliper • Insulator FL.002",
+      "Caliper • Insulator FL.003",
+      "Caliper • Insulator FL.004",
+      "Caliper • Insulator FL.005",
+      "Caliper • Piston FL",
+      "Caliper • Piston FL.001",
+      "Caliper • Piston FL.002",
+      "Caliper • Piston FL.003",
+      "Caliper • Piston FL.004",
+      "Caliper • Piston FL.005",
+      "Caliper • bleed boss FL",
+      "Caliper • bleed boss FL.001",
+      "Caliper • bleed port FL",
+      "Caliper • bleed port FL.001",
+      "Caliper • bridge FL",
+      "Caliper • bridge FL.001",
+      "Caliper • bridge FL.002",
+      "Caliper • crimp FL",
+      "Caliper • crimp FL.001",
+      "Caliper • end wall FL",
+      "Caliper • end wall FL.001",
+      "Caliper • end wall FL.002",
+      "Caliper • end wall FL.003",
+      "Caliper • friction pad FL",
+      "Caliper • friction pad FL.001",
+      "Caliper • hydraulic line FL",
+      "Caliper • milled body FL",
+      "Caliper • milled body FL.001",
+      "Caliper • mounting ear FL",
+      "Caliper • mounting ear FL.001",
+      "Caliper • pad end FL",
+      "Caliper • pad end FL.001",
+      "Caliper • pad end FL.002",
+      "Caliper • pad end FL.003",
+      "Upright • line eye FL",
+      "Upright • line neck FL",
+      "Upright • line saddle FL",
+      "Upright • line screw FL",
+      "Upright • line seal FL",
+      "Upright • line swage FL",
+      "Upright • line union FL"
+    ],
+    "A": [
+      "Shroud • disc band FL",
+      "Shroud • disc band FL.001",
+      "Shroud • disc braid FL",
+      "Shroud • disc feed FL",
+      "Shroud • disc feed drive FL",
+      "Shroud • disc feed drive FL.001",
+      "Shroud • disc feed seal FL",
+      "Shroud • disc feed seal FL.001",
+      "Shroud • disc feed seam FL",
+      "Shroud • disc feed washer FL",
+      "Shroud • disc feed washer FL.001",
+      "Shroud • disc ferrule FL",
+      "Shroud • disc ferrule FL.001",
+      "Shroud • disc ferrule mount FL",
+      "Shroud • disc ferrule mount FL.001",
+      "Shroud • disc hem FL",
+      "Shroud • disc jacket FL",
+      "Shroud • disc lip FL",
+      "Shroud • disc lip FL.001",
+      "Shroud • disc outer drive FL",
+      "Shroud • disc outer drive FL.001",
+      "Shroud • disc rolled edge FL",
+      "Shroud • disc socket FL",
+      "Shroud • disc socket FL.001",
+      "Shroud • disc stay FL",
+      "Shroud • disc stay FL.001",
+      "Shroud • disc washer FL",
+      "Shroud • disc washer FL.001"
+    ],
+    "B": [
+      "Shroud • disc ferrule mount FL.002",
+      "Shroud • disc ferrule mount FL.003",
+      "Shroud • disc hem FL.001",
+      "Shroud • disc jacket FL",
+      "Shroud • disc lip FL",
+      "Shroud • disc lip FL.001",
+      "Shroud • disc outer drive FL.002",
+      "Shroud • disc outer drive FL.003",
+      "Shroud • disc outer drive FL.004",
+      "Shroud • disc rolled edge FL.001",
+      "Shroud • disc socket FL.002",
+      "Shroud • disc socket FL.003",
+      "Shroud • disc socket FL.004",
+      "Shroud • disc stay FL.002",
+      "Shroud • disc stay FL.003",
+      "Shroud • disc stay FL.004",
+      "Shroud • disc washer FL.002",
+      "Shroud • disc washer FL.003",
+      "Shroud • disc washer FL.004"
+    ],
+    "E": [
+      "Upright • bearing carrier FL",
+      "Upright • bearing race FL",
+      "Upright • seal FL"
+    ],
+    "J": [
+      "Shroud • disc caliper duct FL",
+      "Shroud • disc caliper fence FL",
+      "Shroud • disc caliper fence FL.001",
+      "Shroud • disc caliper keeper FL",
+      "Shroud • disc caliper return FL",
+      "Shroud • disc caliper socket FL",
+      "Shroud • disc caliper trim FL",
+      "Shroud • disc hatch seam FL"
+    ],
+    "K": [
+      "Shroud • disc caliper duct FL",
+      "Shroud • disc caliper fence FL",
+      "Shroud • disc caliper fence FL.001",
+      "Shroud • disc caliper keeper FL.001",
+      "Shroud • disc caliper screw FL",
+      "Shroud • disc caliper screw FL.001",
+      "Shroud • disc caliper socket FL.001",
+      "Shroud • disc caliper trim FL.001",
+      "Shroud • disc caliper trim FL.002",
+      "Shroud • disc hatch seam FL"
+    ]
+  },
+  "portion": {
+    "Shroud • disc jacket FL": {
+      "verts": 3720,
+      "triangles": 7140,
+      "split": 59,
+      "cut_rad": 0.5738403925320598,
+      "seam_indices": [
+        59,
+        179,
+        299,
+        419,
+        539,
+        659,
+        779,
+        899,
+        1019,
+        1139,
+        1259,
+        1379,
+        1499,
+        1619,
+        1739,
+        1859,
+        1979,
+        2099,
+        2219,
+        2339,
+        2459,
+        2579,
+        2699,
+        2819,
+        2939,
+        3059,
+        3179,
+        3299,
+        3419,
+        3539,
+        3659
+      ],
+      "a_faces": 3540,
+      "b_faces": 3600,
+      "cap_size": 28
+    },
+    "Shroud • disc lip FL": {
+      "verts": 720,
+      "triangles": 1190,
+      "split": 59,
+      "cut_rad": 0.573882292141117,
+      "seam_indices": [
+        59,
+        179,
+        299,
+        419,
+        539,
+        659
+      ],
+      "a_faces": 590,
+      "b_faces": 600,
+      "cap_size": 4
+    },
+    "Shroud • disc lip FL.001": {
+      "verts": 720,
+      "triangles": 1190,
+      "split": 59,
+      "cut_rad": 0.5738826077561917,
+      "seam_indices": [
+        59,
+        179,
+        299,
+        419,
+        539,
+        659
+      ],
+      "a_faces": 590,
+      "b_faces": 600,
+      "cap_size": 4
+    },
+    "Shroud • disc caliper duct FL": {
+      "cut_x": 0.039,
+      "before_boundary": 0,
+      "J": {
+        "cap_sizes": [
+          44
+        ],
+        "edges": 44,
+        "boundary": 0,
+        "verts": 874,
+        "triangles": 1748
+      },
+      "K": {
+        "cap_sizes": [
+          44
+        ],
+        "edges": 44,
+        "boundary": 0,
+        "verts": 1138,
+        "triangles": 2276
+      }
+    },
+    "Shroud • disc caliper fence FL": {
+      "cut_x": 0.039,
+      "before_boundary": 0,
+      "J": {
+        "cap_sizes": [
+          10
+        ],
+        "edges": 10,
+        "boundary": 0,
+        "verts": 150,
+        "triangles": 296
+      },
+      "K": {
+        "cap_sizes": [
+          10
+        ],
+        "edges": 10,
+        "boundary": 0,
+        "verts": 210,
+        "triangles": 416
+      }
+    },
+    "Shroud • disc caliper fence FL.001": {
+      "cut_x": 0.039,
+      "before_boundary": 0,
+      "J": {
+        "cap_sizes": [
+          10
+        ],
+        "edges": 10,
+        "boundary": 0,
+        "verts": 150,
+        "triangles": 296
+      },
+      "K": {
+        "cap_sizes": [
+          10
+        ],
+        "edges": 10,
+        "boundary": 0,
+        "verts": 210,
+        "triangles": 416
+      }
+    },
+    "Shroud • disc hatch seam FL": {
+      "cut_x": 0.039,
+      "before_boundary": 12,
+      "J": {
+        "cap_sizes": [
+          6,
+          6
+        ],
+        "edges": 12,
+        "boundary": 12,
+        "verts": 204,
+        "triangles": 392
+      },
+      "K": {
+        "cap_sizes": [
+          6,
+          6
+        ],
+        "edges": 12,
+        "boundary": 0,
+        "verts": 210,
+        "triangles": 416
+      }
+    }
+  },
+  "overlap": {
+    "AB": {
+      "Shroud • disc jacket FL / Shroud • disc jacket FL": 3,
+      "Shroud • disc lip FL.001 / Shroud • disc jacket FL": 11,
+      "Shroud • disc lip FL / Shroud • disc jacket FL": 9
+    },
+    "AC": {},
+    "AD": {},
+    "AE": {},
+    "AF": {},
+    "AJ": {
+      "Shroud • disc ferrule mount FL / Shroud • disc caliper fence FL": 34
+    },
+    "AK": {
+      "Shroud • disc ferrule mount FL / Shroud • disc caliper fence FL": 22,
+      "Shroud • disc ferrule mount FL.001 / Shroud • disc caliper fence FL": 36,
+      "Shroud • disc braid FL / Shroud • disc caliper fence FL": 10
+    },
+    "BC": {},
+    "BD": {},
+    "BE": {},
+    "BF": {},
+    "BJ": {
+      "Shroud • disc ferrule mount FL.002 / Shroud • disc caliper fence FL.001": 32
+    },
+    "BK": {
+      "Shroud • disc ferrule mount FL.002 / Shroud • disc caliper fence FL.001": 26,
+      "Shroud • disc ferrule mount FL.003 / Shroud • disc caliper fence FL.001": 36
+    },
+    "CD": {},
+    "CE": {
+      "Upright • line saddle FL / Upright • bearing carrier FL": 54
+    },
+    "CF": {},
+    "CJ": {},
+    "CK": {},
+    "DE": {},
+    "DF": {
+      "Bell • centre hat FL / Hub • base FL.002": 50,
+      "Bell • turned land FL / Drive • bearing seat FL": 758,
+      "Bell • turned land FL / Hub • base FL.002": 32,
+      "Bell • centre hat FL / Drive • bearing seat FL": 763,
+      "Bell • centre hat FL / Hub • base FL.003": 50,
+      "Bell • turned land FL / Hub • base FL.003": 26,
+      "Bell • centre hat FL / Hub • base FL.004": 50,
+      "Bell • turned land FL / Hub • base FL.004": 34,
+      "Bell • centre hat FL / Hub • base FL.001": 50,
+      "Bell • turned land FL / Hub • base FL.001": 34,
+      "Bell • turned land FL / Hub • base FL": 26,
+      "Bell • centre hat FL / Hub • base FL": 50,
+      "Bell • centre hat FL / Hub • base FL.005": 50,
+      "Bell • turned land FL / Hub • base FL.005": 32
+    },
+    "DJ": {},
+    "DK": {},
+    "EF": {},
+    "EJ": {},
+    "EK": {},
+    "FJ": {},
+    "FK": {},
+    "JK": {
+      "Shroud • disc caliper duct FL / Shroud • disc caliper duct FL": 20,
+      "Shroud • disc caliper duct FL / Shroud • disc caliper fence FL.001": 9,
+      "Shroud • disc caliper fence FL.001 / Shroud • disc caliper duct FL": 4,
+      "Shroud • disc caliper fence FL.001 / Shroud • disc caliper fence FL.001": 4,
+      "Shroud • disc caliper duct FL / Shroud • disc hatch seam FL": 8,
+      "Shroud • disc hatch seam FL / Shroud • disc caliper duct FL": 14,
+      "Shroud • disc caliper fence FL / Shroud • disc caliper fence FL": 4,
+      "Shroud • disc caliper fence FL / Shroud • disc caliper duct FL": 6,
+      "Shroud • disc caliper duct FL / Shroud • disc caliper fence FL": 7
+    }
+  }
+}

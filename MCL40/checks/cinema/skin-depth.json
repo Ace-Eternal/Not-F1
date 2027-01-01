@@ -1,0 +1,18 @@
+{
+  "triangles": 4380,
+  "L": {
+    "sample": 10291,
+    "hits": 0,
+    "least_mm": null,
+    "where": []
+  },
+  "R": {
+    "sample": 10291,
+    "hits": 0,
+    "least_mm": null,
+    "where": []
+  },
+  "author": "Codex",
+  "date": "2026-12-27",
+  "sha256": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361"
+}

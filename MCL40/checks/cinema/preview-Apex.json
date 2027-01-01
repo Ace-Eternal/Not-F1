@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "movie": {
+    "path": "work/cinema/MCL40-Apex.mp4",
+    "sha256": "da237d431f6d94adfda1359690e40be8a70e69361e98111cdab2ef33b4fadef4",
+    "bytes": 37283884
+  },
+  "reference": "PNG → BT.709, TV, YUV 4:2:0, 8 bit; FFmpeg psnr",
+  "full": {
+    "first": 0,
+    "last": 119,
+    "frames": 120,
+    "psnr_dB": 49.524,
+    "luma_dB": 48.993,
+    "worst_luma_dB": 47.24,
+    "worst_frame": 53
+  },
+  "chapters": [
+    {
+      "first": 0,
+      "last": 59,
+      "frames": 60,
+      "psnr_dB": 48.617,
+      "luma_dB": 48.124,
+      "worst_luma_dB": 47.24,
+      "worst_frame": 53
+    },
+    {
+      "first": 60,
+      "last": 119,
+      "frames": 60,
+      "psnr_dB": 50.673,
+      "luma_dB": 50.08,
+      "worst_luma_dB": 49.26,
+      "worst_frame": 116
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "method": "FFmpeg loudnorm, EBU R128, input",
+  "measurements": {
+    "MCL40-Instruments.wav": {
+      "i": -18.45,
+      "tp": -6.17,
+      "lra": 4.4,
+      "thresh": -28.45
+    },
+    "MCL40-Instruments.mp4": {
+      "i": -18.48,
+      "tp": -6.2,
+      "lra": 4.5,
+      "thresh": -28.48
+    }
+  }
+}

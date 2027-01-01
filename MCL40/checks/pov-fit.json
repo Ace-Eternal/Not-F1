@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-26",
+  "executor": "Codex",
+  "file": "Trim3.blend",
+  "blender": "5.3.1",
+  "units": "mm",
+  "main_meshes_in_bounds": 306,
+  "added_meshes": 42,
+  "triangles": 649682,
+  "harness_meshes": 23,
+  "collisions": {},
+  "limb_collisions": {},
+  "hands": {
+    "POV • Hand L": {
+      "vertices": 57954,
+      "triangles": 115904,
+      "non_manifold_edges": 0,
+      "Euler": 2,
+      "self_intersections": 0,
+      "minimum_gap_mm": 0.2375,
+      "nearby_surfaces": {
+        "SW • ThumbInnerL index": 0.6628,
+        "SW • carbon grip return L": 0.2375,
+        "SW • elastomer grip L": 0.3405,
+        "SW • grip plug": 0.8932,
+        "SW • grip plug gasket": 0.8016,
+        "SW • lower rocker": 0.4915,
+        "SW • rocker finger pad L": 0.4122,
+        "SW • thumb bridges": 0.4361,
+        "SW • thumb knuckle L": 0.3759,
+        "SW • upper traction pad L": 0.9123
+      }
+    },
+    "POV • Hand R": {
+      "vertices": 57712,
+      "triangles": 115420,
+      "non_manifold_edges": 0,
+      "Euler": 2,
+      "self_intersections": 0,
+      "minimum_gap_mm": 0.2376,
+      "nearby_surfaces": {
+        "SW • ThumbInnerR index": 0.7941,
+        "SW • carbon grip return R": 0.2376,
+        "SW • elastomer grip R": 0.3406,
+        "SW • grip plug gasket.002": 0.8485,
+        "SW • grip plug.002": 0.9402,
+        "SW • lower rocker": 0.491,
+        "SW • rocker finger pad R": 0.4102,
+        "SW • thumb bridges": 0.4361,
+        "SW • thumb knuckle R": 0.3766,
+        "SW • upper traction pad R": 0.9131
+      }
+    }
+  },
+  "obstructed": [],
+  "contact_pair_count": 36,
+  "loose_thread_samples": {},
+  "trim_distances": {
+    "POV • Glove piping L": {
+      "sample_count": 78,
+      "outer_edge_mm": 0.5287
+    },
+    "POV • Glove side lock L": {
+      "sample_count": 114,
+      "outer_edge_mm": 0.502
+    },
+    "POV • Finger binding L": {
+      "sample_count": 537,
+      "outer_edge_mm": 1.0937
+    },
+    "POV • Finger overlock L": {
+      "sample_count": 1044,
+      "outer_edge_mm": 0.8076
+    },
+    "POV • Cuff binding L": {
+      "sample_count": 275,
+      "outer_edge_mm": 1.4702
+    },
+    "POV • Cuff binding L.001": {
+      "sample_count": 184,
+      "outer_edge_mm": 0.8822
+    },
+    "POV • Cuff lock stitch L": {
+      "sample_count": 975,
+      "outer_edge_mm": 0.6922
+    },
+    "POV • Cuff piping L": {
+      "sample_count": 132,
+      "outer_edge_mm": 0.6853
+    },
+    "POV • Sleeve side panel L": {
+      "sample_count": 68,
+      "outer_edge_mm": 0.8659
+    },
+    "POV • Sleeve run stitch L": {
+      "sample_count": 171,
+      "outer_edge_mm": 0.582
+    },
+    "POV • Trouser seam L": {
+      "sample_count": 392,
+      "outer_edge_mm": 0.7448
+    },
+    "POV • Trouser lock stitch L": {
+      "sample_count": 1289,
+      "outer_edge_mm": 0.3756
+    },
+    "POV • Knee dart L": {
+      "sample_count": 178,
+      "outer_edge_mm": 0.5797
+    },
+    "POV • Knee topstitch L": {
+      "sample_count": 198,
+      "outer_edge_mm": 0.3516
+    },
+    "POV • Knee binding L": {
+      "sample_count": 194,
+      "outer_edge_mm": 0.7734
+    },
+    "POV • Glove piping R": {
+      "sample_count": 78,
+      "outer_edge_mm": 0.5458
+    },
+    "POV • Glove side lock R": {
+      "sample_count": 116,
+      "outer_edge_mm": 0.4522
+    },
+    "POV • Finger binding R": {
+      "sample_count": 534,
+      "outer_edge_mm": 1.0899
+    },
+    "POV • Finger overlock R": {
+      "sample_count": 1037,
+      "outer_edge_mm": 0.9535
+    },
+    "POV • Cuff binding R": {
+      "sample_count": 275,
+      "outer_edge_mm": 1.4858
+    },
+    "POV • Cuff binding R.001": {
+      "sample_count": 184,
+      "outer_edge_mm": 0.8908
+    },
+    "POV • Cuff lock stitch R": {
+      "sample_count": 975,
+      "outer_edge_mm": 0.5944
+    },
+    "POV • Cuff piping R": {
+      "sample_count": 132,
+      "outer_edge_mm": 0.6763
+    },
+    "POV • Sleeve side panel R": {
+      "sample_count": 68,
+      "outer_edge_mm": 0.8191
+    },
+    "POV • Sleeve run stitch R": {
+      "sample_count": 175,
+      "outer_edge_mm": 0.5651
+    },
+    "POV • Trouser seam R": {
+      "sample_count": 392,
+      "outer_edge_mm": 0.7447
+    },
+    "POV • Trouser lock stitch R": {
+      "sample_count": 1289,
+      "outer_edge_mm": 0.3632
+    },
+    "POV • Knee dart R": {
+      "sample_count": 178,
+      "outer_edge_mm": 0.5799
+    },
+    "POV • Knee topstitch R": {
+      "sample_count": 210,
+      "outer_edge_mm": 0.3585
+    }
+  },
+  "degenerate_faces": {},
+  "boundary_samples": 1836,
+  "exposed_edges": [],
+  "eye": [
+    0.0,
+    769.0,
+    -105.0
+  ],
+  "target_count": 69,
+  "layer_idle_hidden": true,
+  "trim_samples": 11472,
+  "max_trim_distance_mm": 1.4858
+}

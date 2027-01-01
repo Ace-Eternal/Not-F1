@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>左前制动剖视 · MCL40</title>
+<style>
+:root{--orange:#ff8b24;--ice:#91dbe2;--muted:#a6adb4;--line:#303339;--panel:#14181d;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#0d0f12;color:#f5f6f7;font:15px/1.55 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+a{color:inherit;text-decoration:none}
+button{color:inherit;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--ice);outline-offset:4px}
+header,.heading,.bar,.tools,footer,.brand,nav,.transport,.pair{display:flex;align-items:center}
+header,.heading,.bar,footer,.pair{justify-content:space-between}
+header{padding:0 clamp(20px,4.5vw,90px);height:77px;border-bottom:1px solid var(--line)}
+.brand{gap:7px}
+.brand svg{width:18px;fill:var(--orange);transform:skew(-11deg)}
+.brand strong{font-size:25px;font-style:italic;letter-spacing:-1px;font-weight:900}
+.brand small{border-left:1px solid #474b51;padding-left:15px;margin-left:10px;font:10px/1.38 var(--mono);letter-spacing:.105em;color:var(--muted)}
+.tools{gap:25px;font-size:13px}
+.tools a{white-space:nowrap}
+.tools a:last-child{color:var(--orange)}
+main,footer{width:min(calc(100% - clamp(40px,8vw,180px)),1780px);margin:auto}
+.heading{gap:14px 25px;flex-wrap:wrap;margin:clamp(24px,3.3vh,50px) 0 24px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(26px,2.1vw,36px);line-height:1.24;font-weight:680;letter-spacing:.016em}
+h1 small{display:block;margin-bottom:8px;color:var(--orange);font:600 11px/1.3 var(--mono);letter-spacing:.145em}
+nav{gap:clamp(12px,2.1vw,45px);align-self:flex-end}
+nav a{border-bottom:2px solid transparent;padding:12px 0 9px;white-space:nowrap;font-size:14px;color:#c0c6cb}
+nav a span{font:11px var(--mono);vertical-align:1px;margin-right:8px;color:#858b94}
+nav [aria-current],nav [aria-current] span{color:var(--orange);border-color:currentColor}
+article{display:grid;grid-template-columns:minmax(0,1fr) clamp(270px,23vw,390px);gap:clamp(22px,3vw,64px);align-items:start}
+figure{margin:0;min-width:0}
+#stage{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:16/9;background:#030c17;box-shadow:0 0 0 1px #24292e;user-select:none}
+#stage img,#stage video,#pins{position:absolute;inset:0;width:100%;height:100%;display:block}
+#stage img,#stage video{object-fit:contain}
+#pins{pointer-events:none}
+.spot{position:absolute;display:grid;place-items:center;border:1.5px solid #fffffff7;color:white;
+ border-radius:50%;font:600 12px var(--mono);width:27px;aspect-ratio:1;
+ background:#0b101ac9;box-shadow:0 1px 6px #000b;pointer-events:all;transform:translate(-50%,-50%)}
+.spot[aria-pressed=true]{background:var(--orange);border-color:var(--orange);color:#18100a;box-shadow:0 0 0 4px #f90a,0 3px 10px #0007}
+.bar{gap:12px;margin:16px 0 10px;font-size:13px;min-height:39px}
+.bar>a{margin-left:auto;white-space:nowrap;color:var(--ice)}
+#toggle,#zoom,#rate,.transport button{border:1px solid #363b41;display:inline-flex;justify-content:center;align-items:center;border-radius:6px;min-height:38px;padding:0 14px}
+#zoom[aria-pressed=true],#toggle[aria-pressed=true]{border-color:#a96520;color:var(--orange)}
+.transport{gap:8px}
+.transport button{font-size:20px;min-width:38px;height:38px;padding:0 7px}
+#motionSlot{display:flex;gap:14px;align-items:center}
+#rate{font:600 13px var(--mono);min-width:62px;padding:0}
+#frame{font:550 14px var(--mono);color:var(--orange);font-variant-numeric:tabular-nums}
+#legend{color:var(--muted);font-size:13px}
+#legend b{color:var(--orange);font-weight:500}
+aside{min-width:0}
+#eyebrow{font:600 12px var(--mono);letter-spacing:.105em;color:var(--orange)}
+h2{font-size:clamp(20px,1.65vw,27px);font-weight:640;margin:6px 0 14px}
+#rows{border-top:1px solid var(--line)}
+.row{width:100%;display:flex;align-items:center;gap:14px;text-align:left;min-height:clamp(43px,5.25vh,56px);border-bottom:1px solid var(--line);font-size:14px}
+.row span{color:#8995a4;font:13px var(--mono);min-width:20px}
+.row::after{margin-left:auto;content:'›';font-size:17px;color:#828991}
+.row[aria-pressed=true],.row[aria-pressed=true] span,.row[aria-pressed=true]::after{color:var(--orange)}
+#explain{margin-top:22px;min-height:124px}
+#tag{display:inline-flex;align-items:center;gap:8px;color:var(--ice);font-size:13px;font-weight:600}
+#tag::before{content:'';display:block;width:16px;background:currentColor;height:2px}
+#copy{margin-top:6px;color:#d7dbe0;font-size:14px;line-height:1.8}
+#meta{font-size:12px;margin-top:16px;color:var(--muted);line-height:1.75}
+#meta a,footer a{border-bottom:1px solid #596068}
+footer{margin-top:34px;border-top:1px solid var(--line);padding:17px 0 30px;gap:16px;font-size:12px;color:#b1b7bf;flex-wrap:wrap}
+footer span:last-child{font:11px var(--mono);letter-spacing:.09em}
+#failure{margin-top:10px;color:var(--orange)}
+@media(hover:hover){a:hover,.row:hover,.row:hover span,.transport button:hover,#zoom:hover,#toggle:hover{color:var(--orange)}.spot:hover{border-color:var(--orange);color:#16100b;background:var(--orange)}}
+@media(max-width:1150px){.heading{margin-top:22px}article{grid-template-columns:minmax(0,1fr) 268px;gap:22px}.row{min-height:40px}.bar{font-size:12px}#copy{font-size:13px}#explain{min-height:109px;margin-top:16px}}
+@media(max-width:950px){article{grid-template-columns:1fr}#rows{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.row{min-height:45px}#explain{min-height:85px}#copy{font-size:14px}#meta{margin-top:8px}.heading{gap:9px}nav{justify-content:space-between;flex:1;min-width:min(100%,450px)}}
+@media(max-width:720px){.brand small,nav a span{display:none}.brand strong{font-size:20px}.brand svg{width:14px}header{height:61px;padding:0 14px}.tools{gap:15px;font-size:12px}main,footer{width:calc(100% - 28px)}.heading{margin:20px 0 13px;display:block}h1 small{font-size:10px}nav{margin-top:7px;gap:2px}nav a{font-size:13px;padding:9px 2px}h1{font-size:23px}.spot{font-size:10px;width:21px}.bar{gap:6px;flex-wrap:wrap;min-height:34px;margin-top:11px}#motionSlot{gap:8px}.transport{gap:5px}.transport button{min-width:34px;height:34px;min-height:34px}#rate{min-width:48px;min-height:34px}#legend{font-size:12px}.row{gap:6px;font-size:13px}.row span{font-size:11px;min-width:15px}h2{font-size:20px;margin-bottom:10px}#copy{line-height:1.65}footer{font-size:11px;padding-bottom:18px;margin-top:25px}#explain{min-height:92px}#eyebrow{font-size:11px}}
+@media(max-width:395px){.tools{gap:10px;font-size:11px}.brand strong{font-size:18px}.spot{width:17px;font-size:9px}.spot[aria-pressed=true]{box-shadow:0 0 0 2px #ff951d66}#frame{font-size:12px}.bar{font-size:11px}#rows{column-gap:10px}.row{font-size:12px}.row::after{font-size:12px}nav a{font-size:12px}}
+#photo{transform-origin:0 0}
+#photo.detail{cursor:zoom-out}
+#stage.detail #pins{visibility:hidden}
+@media(max-width:480px){#zoom,#toggle{padding:0 10px;min-height:35px}}
+@media(prefers-reduced-motion:no-preference){#stage.detail #photo{transition:transform .23s ease-out}}
+</style>
+</head>
+<body>
+<header>
+ <a class="brand" href="#Open" aria-label="MCL40 展开图">
+  <svg viewBox="0 0 21 34" aria-hidden="true"><path d="M1 10 10.5.5h9.8v33H14V5.6l-13 13Z"/></svg>
+  <strong>MCL40</strong><small>LANDO NORRIS<br>McLAREN / 2026</small>
+ </a>
+ <div class="tools">
+  <a href="renders/brake/README.md" target="_blank">制作说明</a>
+  <a href="renders/brake/MCL40-Section.csv" download>CSV ↓</a>
+  <a href="MCL40-Section.blend" download>Blender ↓</a>
+ </div>
+</header>
+<main>
+ <div class="heading">
+  <h1><small>FRONT LEFT　/　BRAKE STUDY</small>左前制动总成</h1>
+  <nav aria-label="镜头">
+   <a href="#Closed"><span>01</span>装配</a>
+   <a href="#Open"><span>02</span>拆分</a>
+   <a href="#PadFace"><span>03</span>摩擦片</a>
+   <a href="#PadFeed"><span>04</span>管路</a>
+  </nav>
+ </div>
+ <article>
+  <figure>
+   <div id="stage">
+    <img id="photo" alt="左前制动组件" draggable="false">
+    <div id="pins" role="group" aria-label="图中零件"></div>
+    <video id="clip" preload="none" muted loop playsinline controls hidden aria-label="左前制动总成剖切动画"></video>
+   </div>
+   <figcaption class="bar">
+    <button id="zoom" type="button" aria-pressed="false" title="放大当前零件或返回全景，快捷键 Z">局部放大</button>
+    <button id="toggle" type="button" aria-pressed="true">隐藏标注</button>
+    <div id="motionSlot" hidden>
+     <div class="transport"><button id="prev" title="上一帧" aria-label="上一帧">‹</button><button id="next" title="下一帧" aria-label="下一帧">›</button></div>
+     <a id="frame" title="本帧直达链接" href="#S0001">S0001</a>
+     <button id="rate" aria-label="切换播放倍速">1.0×</button>
+    </div>
+    <a id="original" target="_blank" rel="noreferrer">查看 4K 原片 ↗</a>
+   </figcaption>
+   <p id="legend"></p>
+   <p id="failure" role="alert" hidden>当前文件载入失败。请用上面的链接打开原片。</p>
+  </figure>
+  <aside>
+   <div id="eyebrow"></div>
+   <h2 id="headline"></h2>
+   <div id="rows" role="group" aria-label="部件与分镜"></div>
+   <div id="explain" aria-live="polite"><span id="tag"></span><p id="copy"></p></div>
+   <p id="meta">罩壳外观参照<a href="https://www.planetf1.com/features/f1-2026-uncovered-new-generation-cars-design" target="_blank" rel="noreferrer">上海站维修区影像</a>。照片未标车号，隐藏结构按原模型与安装空间推定。</p>
+  </aside>
+ </article>
+</main>
+<footer>
+ <span>原模型 <a href="https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7" target="_blank" rel="noreferrer">Dave Love SketchFab</a>　<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>　改编与动画 Codex</span>
+ <span>4K　 /　 4 VIEWS</span>
+</footer>
+<script>
+'use strict'
+const $=k=>document.getElementById(k)
+const clip=$('clip'),image=$('photo'),pins=$('pins'),rows=$('rows')
+const gallery={
+ "Closed": [
+  "装配状态",
+  "两套导流罩",
+  [
+   "盘罩进风肩",
+   "钳罩与双窗口",
+   "碳盘摩擦带",
+   "轮轴花键",
+   "浮动衬套"
+  ],
+  [
+   [
+    "实车外形参考",
+    "制动盘外缘有一圈独立罩件。浅色编织面沿盘缘转折，靠近下方钳罩时形成进风肩。"
+   ],
+   [
+    "实车外形参考",
+    "深色钳罩单独包住钳体，靠近底边有两个贯通口。两套罩件跟随轮架，车轴转动时保持静止。"
+   ],
+   [
+    "据原件细化",
+    "摩擦带上能看到环向磨痕。盘芯沿周向排布五排贯通孔，孔位和摩擦带宽度取自模型。"
+   ],
+   [
+    "装配推定",
+    "轮轴、盘帽和制动盘同步转动。花键的齿数和啮合深度依照装配空间设定。"
+   ],
+   [
+    "装配推定",
+    "摩擦环与盘帽之间以衬套和弹片连接。这里表达安装关系，未模拟摩擦环受热后的浮动。"
+   ]
+  ]
+ ],
+ "Open": [
+  "剖开展示",
+  "两道剖切，五组移动件",
+  [
+   "盘罩进风侧",
+   "盘罩回边侧",
+   "钳罩内片",
+   "钳罩外片",
+   "带管卡钳",
+   "盘芯通道",
+   "轴头"
+  ],
+  [
+   [
+    "观察剖切",
+    "浅色盘罩沿原有网格边剖开。带进风肩的半片先沿半径移开，再向车内侧移出。橙色细边标出切口。"
+   ],
+   [
+    "观察剖切",
+    "另一半保留内折边、安装带和末端隔套。整圈直拔时，模型向车外移动约 5.63 毫米或向内移动约 4.50 毫米，罩壳都会碰到盘面。"
+   ],
+   [
+    "观察剖切",
+    "切面在两道通风口之间。内侧半片保留折回的后唇。展开路线为观察而设，实车的装拆顺序尚未核实。"
+   ],
+   [
+    "观察剖切",
+    "外侧半片保留开口内壁和螺钉。内外两片先沿轴向分开，再同时下移，露出卡钳和管路。"
+   ],
+   [
+    "装配推定",
+    "钳体、摩擦片、管路及接头共 49 件，整组沿半径移出。最后复位时，先让摩擦片回到盘的两侧。"
+   ],
+   [
+    "模型数据",
+    "盘芯有五排、共 860 条径向通道。微距工程以 48 边孔壁和小圆角刻画孔口。实车照片不能确定孔数。"
+   ],
+   [
+    "据原件细化",
+    "带螺纹的轴头、轮毂与盘体同步转动。整个镜头旋转一周。剖开时放慢转速，便于观察盘缘。"
+   ]
+  ]
+ ],
+ "PadFace": [
+  "卡钳近景",
+  "摩擦片与钳桥",
+  [
+   "钳体外壳",
+   "摩擦片",
+   "放气口",
+   "钳桥",
+   "安装耳"
+  ],
+  [
+   [
+    "据原件细化",
+    "卡钳主体由内外两侧壳体与跨过盘缘的钳桥组成。高光沿加工面转折，凸台与相邻凹口都是实体。"
+   ],
+   [
+    "装配推定",
+    "深色摩擦片分别位于盘的内外两侧，内弧顺着盘面布置。画面保留了装配间隙，未模拟制动压力。"
+   ],
+   [
+    "装配推定",
+    "小型金属放气口位于钳体凸台上。外形和朝向按模型净空布置，内部阀路没有实车资料可核。"
+   ],
+   [
+    "装配推定",
+    "连接两侧壳体的钳桥跨过盘缘。桥体之间的开口可以看到摩擦片的背面。"
+   ],
+   [
+    "装配推定",
+    "安装耳定位在轮架一侧。转动轮轴时这部分与卡钳一起保持静止。"
+   ]
+  ]
+ ],
+ "PadFeed": [
+  "管路近景",
+  "从管座到钳体",
+  [
+   "管路接头",
+   "金属油管",
+   "内侧安装耳",
+   "活塞端部",
+   "内侧摩擦片"
+  ],
+  [
+   [
+    "装配推定",
+    "油管从轴承座一侧的环形接头引出。接头、密封件和夹座分开建模，随带管卡钳一起移动。"
+   ],
+   [
+    "装配推定",
+    "弯管连接接头与卡钳。端点按照盘罩、轮架和钳体之间的空间调整，真实液压管路线待核。"
+   ],
+   [
+    "装配推定",
+    "从反方向可以看到贴近油管的安装耳，以及它与摩擦片背面的相对位置。"
+   ],
+   [
+    "装配推定",
+    "摩擦片背面可见活塞端部。这里展示零件层次，活塞行程与液压结构没有参与动力学计算。"
+   ],
+   [
+    "装配推定",
+    "两块摩擦片之间的通道容纳制动盘。切换到「装配」可以看到制动盘在总成中的位置。"
+   ]
+  ]
+ ]
+}
+const points={"Closed":[[268,194],[368,346],[420,115],[472,214],[435,322]],"Open":[[148,165],[707,217],[203,356],[598,402],[405,402],[379,224],[528,229]],"PadFace":[[230,233],[392,262],[239,312],[361,395],[538,314]],"PadFeed":[[147,173],[287,237],[446,248],[676,190],[616,227]]}
+const folder='renders/brake/'
+const pad=(v,n=2)=>String(v).padStart(n,'0')
+let current='',selected=-1,markers=true,ticket=0,callback=0,cued=-1
+// 以射线验证过的落点为放大中心。接近画幅边缘时约束位移，避免出现空边。
+const scales={Closed:[2.35,3.2,3,3.5,4],Open:[1.95,1.95,3.35,3.15,3.25,4,3.75],PadFace:[2.35,2.55,3.7,3,2.6],PadFeed:[3.1,2.85,2.6,2.8,3]}
+let zoomed=false
+function focusPart(on,update=true){
+ zoomed=on&&current!=='motion'&&selected>=0
+ const zoom=$('zoom')
+ zoom.setAttribute('aria-pressed',String(zoomed))
+ zoom.textContent=zoomed?'返回全景':'局部放大'
+ $('stage').classList.toggle('detail',zoomed)
+ image.classList.toggle('detail',zoomed)
+ if(zoomed){
+  const [x,y]=points[current][selected],scale=scales[current][selected]
+  const fit=v=>100*Math.max(1-scale,Math.min(0,.5-v*scale))
+  image.style.transform='translate('+fit(x/864)+'%,'+fit(y/486)+'%) scale('+scale+')'
+ }else image.style.removeProperty('transform')
+ if(update&&current!=='motion'){
+  const target='#'+current+(zoomed?'-'+pad(selected+1):'')
+  if(location.hash!==target)history.replaceState(null,'',target)
+ }
+ $('toggle').hidden=current==='motion'||zoomed
+ if(current!=='motion'){
+  $('legend').innerHTML=zoomed?'<b>'+gallery[current][2][selected]+'</b>　可切换右侧或下方的零件。点击图片返回全景。':current==='Open'?'<b>橙色细边为示意切口。</b>　点选编号后可放大查看。剖开路线仅供观察。':'点选编号查看零件。按 Z 放大，按 H 隐藏或显示标注。'
+ }
+}
+function showPins(state){
+ markers=state
+ pins.hidden=!markers||current==='motion'
+ $('toggle').textContent=markers?'隐藏标注':'显示标注'
+ $('toggle').setAttribute('aria-pressed',String(markers))
+}
+function select(i){
+ if(i===selected)return
+ selected=i
+ const movie=current==='motion'
+ for(const parent of [rows,pins]){
+  Array.from(parent.children).forEach((child,j)=>child.setAttribute('aria-pressed',String(i===j)))
+ }
+ const [kind,description]=gallery[current][3][i]
+ $('tag').textContent=kind
+ $('copy').textContent=description
+ if(!movie&&zoomed)focusPart(true)
+}
+function view(){
+ const hash=location.hash.slice(1)
+ const [key,part]=hash.split('-')
+ const page=Object.hasOwn(gallery,key)?key:'Open'
+ const close=Object.hasOwn(gallery,key)&&/^\d\d$/.test(part)&&Number(part)>=1&&Number(part)<=gallery[key][2].length
+ const zoomTo=()=>{select(close?Number(part)-1:0);focusPart(close,false)}
+ if(current===page){
+  {zoomed=false;zoomTo()}
+  return
+ }
+ current=page
+ const movie=false
+ document.querySelectorAll('nav a').forEach(a=>{
+  if(a.hash==='#'+page)a.setAttribute('aria-current','page')
+  else a.removeAttribute('aria-current')
+ })
+ selected=-1
+ $('failure').hidden=true
+ clip.hidden=!movie
+ image.hidden=movie
+ $('motionSlot').hidden=!movie
+ $('toggle').hidden=movie
+ $('zoom').hidden=movie
+ focusPart(false,false)
+ pins.replaceChildren()
+ rows.replaceChildren()
+ const [eyebrow,title,names]=gallery[page]
+ $('eyebrow').textContent=eyebrow
+ $('headline').textContent=title
+ document.title=title+' · MCL40 左前制动'
+ for(const [i,caption] of names.entries()){
+  const row=document.createElement('button')
+  row.className='row'
+  const number=document.createElement('span')
+  number.textContent=pad(i+1)
+  row.append(number,document.createTextNode(caption))
+  row.addEventListener('click',()=>{
+   showPins(true);select(i)
+  })
+  rows.append(row)
+  if(movie)continue
+  const [x,y]=points[page][i]
+  const pin=document.createElement('button')
+  pin.className='spot'
+  pin.textContent=i+1
+  pin.style.left=100*x/864+'%'
+  pin.style.top=100*y/486+'%'
+  pin.setAttribute('aria-label',caption)
+  pin.title=caption
+  pin.addEventListener('click',()=>select(i))
+  pins.append(pin)
+ }
+ showPins(markers)
+ {
+  image.src=folder+page+'.png'
+  image.alt='MCL40 左前制动 · '+title
+  $('original').href=image.src
+  $('original').textContent='查看 4K 原图 ↗'
+  zoomTo()
+ }
+}
+image.addEventListener('error',()=>{if(!image.hidden)$('failure').hidden=false})
+$('toggle').onclick=()=>showPins(!markers)
+$('zoom').onclick=()=>focusPart(!zoomed)
+image.addEventListener('click',()=>{if(zoomed)focusPart(false)})
+window.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey)return
+ if(!e.repeat){
+  if(e.key.toLowerCase()==='h'){if(zoomed){focusPart(false);showPins(true)}else showPins(!markers)}
+  if(e.key.toLowerCase()==='z')focusPart(!zoomed)
+  if(e.key==='Escape'&&zoomed)focusPart(false)
+  if(['ArrowLeft','ArrowRight'].includes(e.key)){
+   e.preventDefault()
+   const n=gallery[current][2].length
+   select((selected+(e.key==='ArrowLeft'?-1:1)+n)%n)
+  }
+ }
+},{capture:true})
+window.addEventListener('hashchange',view)
+view()
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+;FFMETADATA1
+title=MCL40 / Active Aero / Detail
+artist=Codex
+album=McLaren MCL40 • Norris 1
+comment=Blender / mechanical study / 10x slow motion. Illustrative positions, no team telemetry. Model by Dave Love SketchFab under CC BY 4.0.
+[CHAPTER]
+TIMEBASE=1/25
+START=0
+END=125
+title=Front Flap
+[CHAPTER]
+TIMEBASE=1/25
+START=125
+END=250
+title=Front Link
+[CHAPTER]
+TIMEBASE=1/25
+START=250
+END=375
+title=Rear Flap
+[CHAPTER]
+TIMEBASE=1/25
+START=375
+END=500
+title=Rear Link

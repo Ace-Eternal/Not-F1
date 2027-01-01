@@ -1,0 +1,274 @@
+﻿material,island,triangles,parent,component,finish,action
+15,1,76,Rack,NORRIS 1 • projected from source artwork,Norris • lettering,重制
+18,0,20,LCD,Duplicate LCD planes removed,Telemetry,重制
+18,0,20,LCD,SW • LCD active matrix,Telemetry,保留
+18,1,4,LCD,Duplicate LCD planes removed,Telemetry,重制
+18,1,4,Rack,SW • display backer,Black,保留
+19,0,205,Rev14,Shift lens,SW • Rev 14 Blue,重制
+19,1,203,Rev13,Shift lens,SW • Rev 13 Blue,重制
+19,2,202,Rev02,Shift lens,SW • Rev 02 Green,重制
+19,3,200,Rev08,Shift lens,SW • Rev 08 Red,重制
+19,4,200,Rev11,Shift lens,SW • Rev 11 Blue,重制
+19,5,194,Rev12,Shift lens,SW • Rev 12 Blue,重制
+19,6,193,Rev05,Shift lens,SW • Rev 05 Red,重制
+19,7,193,Rev09,Shift lens,SW • Rev 09 Red,重制
+19,8,192,Rev10,Shift lens,SW • Rev 10 Blue,重制
+19,9,189,Rev00,Shift lens,SW • Rev 00 Green,重制
+19,10,189,Rev07,Shift lens,SW • Rev 07 Red,重制
+19,11,188,Rev06,Shift lens,SW • Rev 06 Red,重制
+19,12,186,Rev03,Shift lens,SW • Rev 03 Green,重制
+19,13,185,Rev04,Shift lens,SW • Rev 04 Green,重制
+19,14,184,Rev01,Shift lens,SW • Rev 01 Green,重制
+20,0,237,Rack,Overlapping coarse shell removed,Source20,重制
+20,0,301,Rack,SW • carbon grip return R,SW • grip return,保留
+20,0,412,Rack,SW • elastomer grip R,SW • palm rubber,保留
+20,0,1122,Rack,SW • thumb knuckle R,SW • barrel,保留
+20,1,236,Rack,Overlapping coarse shell removed,Source20,重制
+20,1,301,Rack,SW • carbon grip return L,SW • grip return,保留
+20,1,412,Rack,SW • elastomer grip L,SW • palm rubber,保留
+20,1,1087,Rack,SW • thumb knuckle L,SW • barrel,保留
+20,2,10,ClutchL,SW • clutch register L,SW • barrel,保留
+20,2,10,ClutchL,SW • clutch register L,SW • barrel,保留
+20,2,10,ClutchR,SW • clutch register R,SW • barrel,保留
+20,2,10,ClutchR,SW • clutch register R,SW • barrel,保留
+20,2,20,Rack,SW • clutch housing,SW • anodised lock,保留
+20,2,20,Rack,SW • clutch housing,SW • anodised lock,保留
+20,2,120,Rack,SW • clutch housing,SW • anodised lock,保留
+20,2,196,ClutchL,SW • clutch blade L,SW • plain weave,保留
+20,2,196,ClutchR,SW • clutch blade R,SW • plain weave,保留
+20,2,262,Rack,SW • clutch housing,SW • anodised lock,保留
+20,2,555,Rack,Overlapping coarse shell removed,Source20,重制
+20,3,538,Rack,SW • display surround,SW • switch body,保留
+20,4,104,Rack,Overlapping coarse shell removed,Source20,重制
+20,4,394,Rack,Turned quick release and involute appearance,SW • anodised lock,重制
+20,5,103,Rack,Overlapping coarse shell removed,Source20,重制
+20,5,264,Rack,SW • recessed rotary plate,SW • switch body,保留
+20,6,50,Rack,Overlapping coarse shell removed,Source20,重制
+20,6,152,PaddleL,SW • upper traction pad L,SW • grip pad,保留
+20,6,161,PaddleL,SW • upper carbon blade L,SW • plain weave,保留
+20,7,48,Rack,Overlapping coarse shell removed,Source20,重制
+20,7,152,PaddleR,SW • upper traction pad R,SW • grip pad,保留
+20,7,161,PaddleR,SW • upper carbon blade R,SW • plain weave,保留
+20,8,360,Rocker,SW • lower rocker,SW • plain weave,保留
+20,9,322,Rack,SW • clutch pivots,Gunmetal,保留
+20,10,322,Rack,SW • clutch pivots,Gunmetal,保留
+20,11,277,Rack,SW • switch escutcheons,SW • switch body,保留
+20,12,277,Rack,SW • switch escutcheons,SW • switch body,保留
+20,13,252,ThumbInnerR,SW • ThumbInnerR,SW • barrel,保留
+20,14,248,ThumbInnerL,SW • ThumbInnerL,SW • barrel,保留
+20,15,248,Rack,SW • clutch pivots,Gunmetal,保留
+20,16,248,Rack,SW • clutch pivots,Gunmetal,保留
+20,17,222,Rack,SW • switch escutcheons,SW • switch body,保留
+20,18,222,Rack,SW • switch escutcheons,SW • switch body,保留
+20,19,184,SelectorL,SW • rotary L,SW • barrel,保留
+20,20,182,SelectorM,SW • rotary M,SW • charcoal selector,保留
+20,21,182,SelectorR,SW • rotary R,SW • barrel,保留
+20,22,160,ToggleL,SW • toggle stem L,SW • barrel,保留
+20,23,160,ToggleR,SW • toggle stem R,SW • barrel,保留
+20,24,140,Rack,SW • thumb bridges,SW • barrel,保留
+20,25,140,Rack,SW • thumb bridges,SW • barrel,保留
+20,26,30,Rack,Overlapping coarse shell removed,Source20,重制
+20,26,90,Rack,SW • spindle register,SW • anodised lock,保留
+20,27,120,Rack,SW • clutch pivots,Gunmetal,保留
+20,28,114,ThumbLowerL,SW • ThumbLowerL,SW • barrel,保留
+20,29,114,ThumbLowerR,SW • ThumbLowerR,SW • barrel,保留
+20,30,20,Rack,Overlapping coarse shell removed,Source20,重制
+20,30,90,Rack,SW • rear toggles,SW • barrel,保留
+20,31,20,Rack,Overlapping coarse shell removed,Source20,重制
+20,31,90,Rack,SW • rear toggles,SW • barrel,保留
+20,32,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,32,96,ButtonB,SW • cap B,SW • switch body,保留
+20,33,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,33,96,ButtonAmber,SW • cap Amber,SW • switch body,保留
+20,34,5,Rack,Overlapping coarse shell removed,Source20,重制
+20,34,96,ButtonCancel,SW • cap Cancel,SW • switch body,保留
+20,35,96,ButtonStep10,SW • cap Step10,SW • switch body,保留
+20,36,96,ButtonRed,SW • cap Red,SW • switch body,保留
+20,37,96,ButtonX,SW • cap X,SW • switch body,保留
+20,38,96,ButtonN,SW • cap N,SW • switch body,保留
+20,39,96,ButtonC,SW • cap C,SW • switch body,保留
+20,40,96,ButtonPLS,SW • cap PLS,SW • switch body,保留
+20,41,96,ButtonStep1,SW • cap Step1,SW • switch body,保留
+20,42,82,ThumbUpperL,SW • ThumbUpperL,SW • barrel,保留
+20,43,82,ThumbUpperR,SW • ThumbUpperR,SW • barrel,保留
+20,44,80,Rack,Overlapping coarse shell removed,Source20,重制
+20,45,72,Rack,Overlapping coarse shell removed,Source20,重制
+20,46,58,Rack,SW • rear toggles,SW • barrel,保留
+20,47,58,ClutchL,SW • clutch cap bolts L,Steel,保留
+20,48,58,ClutchL,SW • clutch cap bolts L,Steel,保留
+20,49,58,ClutchR,SW • clutch cap bolts R,Steel,保留
+20,50,58,ClutchR,SW • clutch cap bolts R,Steel,保留
+20,51,58,Rack,SW • rear toggles,SW • barrel,保留
+20,52,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,52,48,Rack,Rear trigger alignment,SW • grip pad,重制
+20,53,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,53,48,Rack,Rear trigger alignment,SW • grip pad,重制
+20,54,46,Rack,SW • rear switch bezels,Steel,保留
+20,55,46,Rack,SW • rear switch bezels,Steel,保留
+20,56,46,Rack,SW • shift plungers,SW • boot,保留
+20,57,46,Rack,SW • shift plungers,SW • boot,保留
+20,58,46,Rack,SW • rear switch bezels,Steel,保留
+20,59,46,Rack,SW • rear switch bezels,Steel,保留
+20,60,46,Rack,SW • shift plungers,SW • boot,保留
+20,61,46,Rack,SW • shift plungers,SW • boot,保留
+20,62,42,ToggleL,SW • toggle stem L,SW • barrel,保留
+20,63,42,Rack,SW • clutch pivots,Gunmetal,保留
+20,64,42,Rack,SW • clutch pivots,Gunmetal,保留
+20,65,42,Rack,SW • clutch pivots,Gunmetal,保留
+20,66,42,Rack,SW • clutch pivots,Gunmetal,保留
+20,67,42,ToggleR,SW • toggle stem R,SW • barrel,保留
+20,68,5,Rack,Overlapping coarse shell removed,Source20,重制
+20,68,36,Rack,SW • rocker screws,SW • anodised lock,保留
+20,69,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,70,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,71,36,Rack,Overlapping coarse shell removed,Source20,重制
+20,72,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,73,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,74,36,ClutchL,SW • clutch cap bolts L,Steel,保留
+20,75,36,Rack,SW • clutch pivots,Gunmetal,保留
+20,76,36,ClutchL,SW • clutch cap bolts L,Steel,保留
+20,77,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,78,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,79,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,80,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,81,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,82,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,83,36,Rack,SW • rocker screws,SW • anodised lock,保留
+20,84,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,85,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,86,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,87,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,88,36,ClutchR,SW • clutch cap bolts R,Steel,保留
+20,89,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,90,36,Rack,SW • clutch pivots,Gunmetal,保留
+20,91,36,ClutchR,SW • clutch cap bolts R,Steel,保留
+20,92,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,93,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,94,36,Rack,Overlapping coarse shell removed,Source20,重制
+20,95,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,96,36,Rack,SW • retained fasteners and trims,Source20,保留
+20,97,35,Rack,SW • retained fasteners and trims,Source20,保留
+20,98,34,Rack,Overlapping coarse shell removed,Source20,重制
+20,99,32,Rack,SW • shift plungers,SW • boot,保留
+20,100,32,Rack,SW • shift plungers,SW • boot,保留
+20,101,31,Rack,Overlapping coarse shell removed,Source20,重制
+20,102,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,102,14,Rack,SW • rocker fulcrum,Aluminium,保留
+20,103,3,Rack,Overlapping coarse shell removed,Source20,重制
+20,103,16,Rack,SW • thumb bridges,SW • barrel,保留
+20,104,2,Rack,Overlapping coarse shell removed,Source20,重制
+20,104,16,Rack,SW • thumb bridges,SW • barrel,保留
+20,105,16,Rack,SW • thumb bridges,SW • barrel,保留
+20,106,16,Rack,SW • rear switch bezels,Steel,保留
+20,107,16,Rack,SW • rear switch bezels,Steel,保留
+20,108,16,Rack,SW • clutch pivots,Gunmetal,保留
+20,109,16,Rack,SW • clutch pivots,Gunmetal,保留
+20,110,16,Rack,SW • rear switch bezels,Steel,保留
+20,111,16,Rack,SW • rear switch bezels,Steel,保留
+20,112,16,Rack,SW • thumb bridges,SW • barrel,保留
+20,113,14,Rack,Overlapping coarse shell removed,Source20,重制
+20,114,13,Rack,Overlapping coarse shell removed,Source20,重制
+20,115,11,Rack,Overlapping coarse shell removed,Source20,重制
+20,116,11,Rack,Overlapping coarse shell removed,Source20,重制
+20,117,10,Rack,Overlapping coarse shell removed,Source20,重制
+20,118,10,Rack,Overlapping coarse shell removed,Source20,重制
+20,119,10,Rack,Overlapping coarse shell removed,Source20,重制
+20,120,9,Rack,Overlapping coarse shell removed,Source20,重制
+20,121,8,Rack,Overlapping coarse shell removed,Source20,重制
+20,122,8,Rack,Overlapping coarse shell removed,Source20,重制
+20,123,8,Rack,Overlapping coarse shell removed,Source20,重制
+20,124,8,Rack,Overlapping coarse shell removed,Source20,重制
+20,125,7,Rack,Overlapping coarse shell removed,Source20,重制
+20,126,7,Rack,Overlapping coarse shell removed,Source20,重制
+20,127,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,128,6,ToggleL,SW • toggle stem L,SW • barrel,保留
+20,129,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,130,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,131,6,Rack,Overlapping coarse shell removed,Source20,重制
+20,132,6,ToggleR,SW • toggle stem R,SW • barrel,保留
+20,133,5,Rack,Overlapping coarse shell removed,Source20,重制
+20,134,5,Rack,Overlapping coarse shell removed,Source20,重制
+20,135,4,Rack,Overlapping coarse shell removed,Source20,重制
+20,136,4,Rack,Overlapping coarse shell removed,Source20,重制
+20,137,4,Rack,Overlapping coarse shell removed,Source20,重制
+20,138,4,Rack,Overlapping coarse shell removed,Source20,重制
+20,139,4,Rack,Overlapping coarse shell removed,Source20,重制
+20,140,4,Rack,Overlapping coarse shell removed,Source20,重制
+20,141,3,Rack,Overlapping coarse shell removed,Source20,重制
+20,142,1,Rack,Overlapping coarse shell removed,Source20,重制
+21,0,32,MarshalL0,Marshal flag lens,SW • MarshalL0,重制
+21,1,32,MarshalL1,Marshal flag lens,SW • MarshalL1,重制
+21,2,32,MarshalL2,Marshal flag lens,SW • MarshalL2,重制
+21,3,32,MarshalR0,Marshal flag lens,SW • MarshalR0,重制
+21,4,32,MarshalR1,Marshal flag lens,SW • MarshalR1,重制
+21,5,32,MarshalR2,Marshal flag lens,SW • MarshalR2,重制
+22,0,1339,Rack,Overlapping coarse shell removed,Carbon,重制
+22,0,5220,Rack,SW • moulded carbon pan,SW • plain weave,保留
+22,1,10,Rack,Overlapping coarse shell removed,Carbon,重制
+22,1,70,Rack,SW • smoked light guide,SW • lens smoke,保留
+23,0,252,ThumbInnerR,SW • ThumbInnerR index,SW • index film,保留
+23,1,248,ThumbInnerL,SW • ThumbInnerL index,Steering • legends,保留
+23,2,26,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,2,207,Rack,SW • three selector scales,SW • rotary scale,保留
+23,3,25,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,3,96,ButtonStep10,SW • Step10 legend,Steering • legends,保留
+23,4,23,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,4,96,ButtonRed,SW • Red legend,SW • key caps,保留
+23,5,23,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,5,96,ButtonStep1,SW • Step1 legend,Steering • legends,保留
+23,6,21,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,6,96,ButtonX,SW • X legend,SW • key caps,保留
+23,7,21,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,7,96,ButtonB,SW • B legend,SW • key caps,保留
+23,8,21,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,8,96,ButtonN,SW • N legend,SW • key caps,保留
+23,9,114,ThumbLowerL,SW • ThumbLowerL index,Steering • legends,保留
+23,10,18,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,10,96,ButtonC,SW • C legend,SW • key caps,保留
+23,11,18,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,11,96,ButtonPLS,SW • PLS legend,SW • key caps,保留
+23,12,18,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,12,96,ButtonAmber,SW • Amber legend,SW • key caps,保留
+23,13,18,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,13,96,ButtonCancel,SW • Cancel legend,SW • key caps,保留
+23,14,114,ThumbLowerR,SW • ThumbLowerR index,Steering • legends,保留
+23,15,22,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,15,82,ThumbUpperL,SW • ThumbUpperL index,Steering • legends,保留
+23,16,22,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,16,82,ThumbUpperR,SW • ThumbUpperR index,SW • index film,保留
+23,17,76,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,18,76,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,19,15,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,19,50,Rack,Speedmark and Mastercard • projected once,Steering • legends,重制
+23,20,13,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,20,42,ToggleR,SW • toggle tip R,Steering • legends,保留
+23,21,10,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,21,36,Rack,SW • top Mastercard and priceless marks,Steering • legends,保留
+23,22,42,ToggleL,SW • toggle tip L,Steering • legends,保留
+23,23,30,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,24,26,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,25,3,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,25,22,SelectorL,SW • pointer L,Steering • legends,保留
+23,26,3,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,26,22,SelectorR,SW • pointer R,Steering • legends,保留
+23,27,5,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,27,18,Rack,Speedmark and Mastercard • projected once,Steering • legends,重制
+23,28,3,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,28,14,SelectorL,SW • pointer L,Steering • legends,保留
+23,29,3,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,29,14,SelectorL,SW • pointer L,Steering • legends,保留
+23,30,3,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,30,14,SelectorR,SW • pointer R,Steering • legends,保留
+23,31,3,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,31,14,SelectorR,SW • pointer R,Steering • legends,保留
+23,32,11,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,33,2,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,33,6,Rack,Witness mark replacing old lettering,SW • porcelain,重制
+23,34,2,Rack,Overlapping coarse shell removed,Steering • legends,重制
+23,34,6,Rack,Witness mark replacing old lettering,SW • porcelain,重制
+24,0,16,LCD,State of charge in the display,Telemetry,重制
+24,1,16,LCD,State of charge in the display,Telemetry,重制
+25,0,28,LCD,State of charge in the display,Telemetry,重制
+25,1,28,LCD,State of charge in the display,Telemetry,重制
+26,0,56,LCD,State of charge in the display,Telemetry,重制
+26,1,40,LCD,State of charge in the display,Telemetry,重制

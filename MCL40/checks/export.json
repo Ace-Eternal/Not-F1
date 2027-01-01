@@ -1,0 +1,17 @@
+{
+  "nodes": 2688,
+  "meshes": 2577,
+  "materials": 164,
+  "images": 78,
+  "bytes": 91961920,
+  "tangents": 22,
+  "normals": 69743,
+  "corners": 707208,
+  "removed": {
+    "TEXCOORD_1": 192,
+    "TANGENT": 230,
+    "TEXCOORD_0": 81
+  },
+  "saved_buffer_bytes": 2320104,
+  "triangles": 1493536
+}

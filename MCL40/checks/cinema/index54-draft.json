@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-27T06:17:49.288Z",
+  "author": "Codex",
+  "draft": true,
+  "source_sha256": "a9082070318b7529fdcbde8dbe2efd11e80a2119b84349efa70d208fb46a858f",
+  "motion": {
+    "samples": 1601,
+    "gears": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ledThresholds": 15
+  },
+  "visibilityCases": 11,
+  "interactiveViews": 54,
+  "dismantledViews": 4,
+  "photosVerified": 7,
+  "powertrain": {
+    "service": {
+      "_MCLBENCH": 108384,
+      "_MCLHEADERS": 86505
+    },
+    "profiles": {
+      "normal": 20152141,
+      "bench": 45874561,
+      "headers": 36952250
+    }
+  },
+  "brake": {
+    "counts": {
+      "carrier": 83220,
+      "rotating": 98376,
+      "stationary": 13020,
+      "jacket": 13316,
+      "outer": 6216,
+      "other": 1172796
+    },
+    "galleries": 61920,
+    "visible": {
+      "Brake": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 13020,
+        "jacket": 0,
+        "outer": 6216,
+        "other": 1172796
+      },
+      "Shield": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 13020,
+        "jacket": 13316,
+        "outer": 0,
+        "other": 0
+      },
+      "uncovered": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 13020,
+        "jacket": 0,
+        "outer": 0,
+        "other": 0
+      },
+      "Rotor": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 0,
+        "jacket": 0,
+        "outer": 0,
+        "other": 0
+      }
+    },
+    "travel73deg": {
+      "rotor": 0.19867079082545872,
+      "caliper": 0,
+      "shield": 0
+    }
+  },
+  "model": {
+    "sourceBytes": 88753196,
+    "shadedBytes": 96027112,
+    "shaded_sha256": "467f40b9d54fffdaa42b28e3ebe99ce73d6199f49ecc6a411a0a8b10d99b67fd",
+    "unchangedOriginalBytes": 86777040,
+    "nodes": 2544,
+    "primitives": 2711,
+    "triangles": 1386944,
+    "images": 78,
+    "materials": 160,
+    "framingVertices": 51058,
+    "links": [
+      "FrontRodL",
+      "FrontRodR",
+      "FrontRamL",
+      "FrontRamR",
+      "RearRod",
+      "RearRam"
+    ],
+    "rods": [
+      "LowerFL",
+      "LowerFR",
+      "TieFL",
+      "TieFR"
+    ]
+  },
+  "prints": {
+    "ClubProof": {
+      "mesh": "Club Avolta • Shanghai R",
+      "material": "ShanghaiSide",
+      "size": [
+        2048,
+        1024
+      ],
+      "box": [
+        437,
+        473,
+        1593,
+        571
+      ],
+      "uv": [
+        0.21337890625,
+        0.4619140625,
+        0.77783203125,
+        0.5576171875
+      ],
+      "projection": {
+        "desktop": {
+          "mesh": "Club_Avolta_•_Shanghai_R",
+          "material": "ShanghaiSide",
+          "count": 150,
+          "triangles": 44,
+          "clipped": 0,
+          "min": [
+            -0.7394502183507267,
+            -0.15506526682340657,
+            0.8660654210026062
+          ],
+          "max": [
+            0.7560453142611369,
+            0.2334781436452285,
+            0.872351799850495
+          ]
+        },
+        "portrait": {
+          "mesh": "Club_Avolta_•_Shanghai_R",
+          "material": "ShanghaiSide",
+          "count": 150,
+          "triangles": 44,
+          "clipped": 0,
+          "min": [
+            -0.7394502183507269,
+            -0.04621436467009432,
+            0.8660654210026062
+          ],
+          "max": [
+            0.756045314261137,
+            0.0695838874427334,
+            0.872351799850495
+          ]
+        }
+      }
+    },
+    "HaloProof": {
+      "mesh": "Halo • Shanghai Cat",
+      "material": "HaloCat",
+      "size": [
+        2048,
+        288
+      ],
+      "box": [
+        891,
+        38,
+        1156,
+        250
+      ],
+      "uv": [
+        0.43505859375,
+        0.13194444444444445,
+        0.564453125,
+        0.8680555555555556
+      ],
+      "projection": {
+        "desktop": {
+          "mesh": "Halo_•_Shanghai_Cat",
+          "material": "HaloCat",
+          "count": 16,
+          "triangles": 4,
+          "clipped": 0,
+          "min": [
+            -0.2396715383819836,
+            -0.34086166835799653,
+            0.8723277860631887
+          ],
+          "max": [
+            0.18789329153517859,
+            0.3843416514669778,
+            0.873002630430419
+          ]
+        },
+        "portrait": {
+          "mesh": "Halo_•_Shanghai_Cat",
+          "material": "HaloCat",
+          "count": 16,
+          "triangles": 4,
+          "clipped": 0,
+          "min": [
+            -0.2396715383819836,
+            -0.1015875815793931,
+            0.8723277860631887
+          ],
+          "max": [
+            0.18789329153517859,
+            0.1145459947457445,
+            0.873002630430419
+          ]
+        }
+      }
+    }
+  },
+  "original": {
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 33,
+    "numHints": 0,
+    "issues": {
+      "IMAGE_NPOT_DIMENSIONS": 33
+    }
+  },
+  "preview": {
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 33,
+    "numHints": 0,
+    "issues": {
+      "IMAGE_NPOT_DIMENSIONS": 33
+    }
+  },
+  "pass": true
+}

@@ -1,0 +1,139 @@
+{
+  "author": "Codex",
+  "date": "2026-12-26",
+  "partial": true,
+  "tests": [
+    {
+      "client": "Chrome",
+      "version": "159.0.8154.113",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "views": {
+        "Face": {
+          "title": "从原件到 2026 方向盘 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            647.328125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Face",
+          "input": 30,
+          "checked_regions": 4
+        },
+        "Back": {
+          "title": "拨片与快拆 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            647.328125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Back",
+          "input": 30,
+          "checked_regions": 4
+        }
+      },
+      "errors": [],
+      "external": [],
+      "layout_widths": [
+        900,
+        1020,
+        1024,
+        1280,
+        1366,
+        1440,
+        1920,
+        2560
+      ]
+    },
+    {
+      "client": "Edge touch",
+      "version": "159.0.4402.78",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "views": {
+        "Face": {
+          "title": "从原件到 2026 方向盘 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            239.828125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Face",
+          "input": 30,
+          "checked_regions": 4
+        },
+        "Back": {
+          "title": "拨片与快拆 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            239.828125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Back",
+          "input": 30,
+          "checked_regions": 4
+        }
+      },
+      "errors": [],
+      "external": [],
+      "layout_widths": [
+        320,
+        360,
+        390,
+        575,
+        680,
+        768,
+        844
+      ]
+    }
+  ],
+  "pass": true
+}

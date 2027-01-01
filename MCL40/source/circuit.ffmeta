@@ -1,0 +1,26 @@
+;FFMETADATA1
+title=McLaren MCL40 • Norris 1 / Circuit
+artist=Codex
+date=2026-12-27
+comment=Original 3D car by Dave Love SketchFab https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7 | Reworked model, original track and lights, animation and synthesized mechanical sound by Codex
+copyright=CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=60
+title=弯心跟拍
+[CHAPTER]
+TIMEBASE=1/24
+START=60
+END=120
+title=掠过侧箱
+[CHAPTER]
+TIMEBASE=1/24
+START=120
+END=180
+title=雨后出站
+[CHAPTER]
+TIMEBASE=1/24
+START=180
+END=240
+title=尾灯追视

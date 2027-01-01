@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-29T16:42:38.814Z",
+  "author": "Codex",
+  "draft": false,
+  "source_sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+  "motion": {
+    "samples": 1601,
+    "gears": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ledThresholds": 15,
+    "wingMS": 190,
+    "slowWingMS": 1900,
+    "wingSamples": 382
+  },
+  "visibilityCases": 13,
+  "interactiveViews": 55,
+  "dismantledViews": 4,
+  "photosVerified": 7,
+  "powertrain": {
+    "service": {
+      "_MCLBENCH": 108372,
+      "_MCLHEADERS": 86493
+    },
+    "profiles": {
+      "normal": 20149544,
+      "bench": 45867580,
+      "headers": 36945229
+    }
+  },
+  "brake": {
+    "counts": {
+      "carrier": 83220,
+      "rotating": 98376,
+      "stationary": 13536,
+      "jacket": 27232,
+      "outer": 6216,
+      "other": 1264956
+    },
+    "galleries": 61920,
+    "covers": {
+      "FL": {
+        "pieces": 58,
+        "triangles": 27232
+      },
+      "FR": {
+        "pieces": 58,
+        "triangles": 27232
+      }
+    },
+    "duct": {
+      "triangles": 3852,
+      "material": "Resin",
+      "mouths": 2,
+      "centresMM": [
+        -69,
+        35,
+        -14,
+        30
+      ]
+    },
+    "coatings": {
+      "Resin": {
+        "base": "Carbon",
+        "normal": "Carbon_N",
+        "roughness": "Carbon_R",
+        "metallic": 0.2199999988079071,
+        "coat": 0.25
+      },
+      "Woven": {
+        "base": "Carbon",
+        "normal": "Carbon_N",
+        "roughness": "Carbon_R",
+        "metallic": 0.18000000715255737,
+        "coat": 0.19300000369548798
+      },
+      "Shield • spun foil": {
+        "base": null,
+        "normal": "Carbon_N",
+        "roughness": "Carbon_R",
+        "metallic": 0.656000018119812,
+        "coat": 0.08100000023841858
+      }
+    },
+    "visible": {
+      "Brake": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 13536,
+        "jacket": 0,
+        "outer": 6216,
+        "other": 1264956
+      },
+      "Shield": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 13536,
+        "jacket": 27232,
+        "outer": 0,
+        "other": 0
+      },
+      "uncovered": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 13536,
+        "jacket": 0,
+        "outer": 0,
+        "other": 0
+      },
+      "Rotor": {
+        "carrier": 0,
+        "rotating": 98376,
+        "stationary": 0,
+        "jacket": 0,
+        "outer": 0,
+        "other": 0
+      }
+    },
+    "travel73deg": {
+      "rotor": 0.19867079082545872,
+      "caliper": 0,
+      "shield": 0,
+      "duct": 0
+    },
+    "projection": {
+      "desktop": {
+        "max": [
+          0.40374610986090886,
+          0.8415587440224404
+        ],
+        "zoom": 1
+      },
+      "portrait": {
+        "max": [
+          0.8951732231850614,
+          0.5560906909758779
+        ],
+        "zoom": 1.7978774348109234
+      },
+      "landscape": {
+        "max": [
+          0.292898374764753,
+          0.8415587440224404
+        ],
+        "zoom": 1
+      },
+      "narrow": {
+        "max": [
+          0.8951732231850609,
+          0.5179356357537925
+        ],
+        "zoom": 1.797877434810922
+      }
+    },
+    "sight": [
+      {
+        "x": -69,
+        "y": 35,
+        "through": 17,
+        "rim": 16,
+        "screen": [
+          -0.20456026521262266,
+          -0.5910239371906703,
+          0.860006191526257
+        ],
+        "material": "Woven",
+        "depthMM": 98.86927880407093
+      },
+      {
+        "x": -14,
+        "y": 30,
+        "through": 17,
+        "rim": 16,
+        "screen": [
+          -0.09644493902886746,
+          -0.5928853390853722,
+          0.8554327067682682
+        ],
+        "material": "CC • core",
+        "depthMM": 45.15132831235136
+      }
+    ]
+  },
+  "rearBrake": {
+    "counts": {
+      "carrier": 87378,
+      "rotating": 91896,
+      "stationary": 28588,
+      "jacket": 23296,
+      "outer": 6216,
+      "other": 1256162
+    },
+    "galleries": 55440,
+    "pinBank": 11252,
+    "ventCloth": 1728,
+    "windows": 8,
+    "pins": 97,
+    "visible": {
+      "RearBrake": {
+        "carrier": 0,
+        "rotating": 91896,
+        "stationary": 28588,
+        "jacket": 23296,
+        "outer": 0,
+        "other": 0
+      },
+      "uncovered": {
+        "carrier": 0,
+        "rotating": 91896,
+        "stationary": 28588,
+        "jacket": 0,
+        "outer": 0,
+        "other": 0
+      }
+    },
+    "travel73deg": {
+      "rotor": 0.16417108870758845,
+      "caliper": 0,
+      "shield": 0,
+      "pins": 0
+    },
+    "projection": {
+      "desktop": {
+        "max": [
+          0.527341268630397,
+          0.8151410459317263
+        ],
+        "zoom": 1
+      },
+      "portrait": {
+        "max": [
+          0.8949999999999997,
+          0.41231249312202933
+        ],
+        "zoom": 1.3594517301137998
+      },
+      "landscape": {
+        "max": [
+          0.382560715151998,
+          0.8151410459317263
+        ],
+        "zoom": 1
+      },
+      "narrow": {
+        "max": [
+          0.8949999999999992,
+          0.3840224925895281
+        ],
+        "zoom": 1.3594517301137994
+      }
+    },
+    "sight": {
+      "pins": {
+        "material": "Caliper • pin finish",
+        "samples": 48,
+        "hits": 41
+      },
+      "vents": {
+        "material": "Brake • vent cloth",
+        "samples": 48,
+        "hits": 3
+      }
+    }
+  },
+  "model": {
+    "sourceBytes": 91961920,
+    "shadedBytes": 99547576,
+    "shaded_sha256": "50181d600b3012ae5254f84d3b21e2048716fbaffedbafdfb42340d99e4b302c",
+    "unchangedOriginalBytes": 89827812,
+    "nodes": 2688,
+    "primitives": 2943,
+    "triangles": 1493536,
+    "images": 78,
+    "materials": 164,
+    "framingVertices": 51058,
+    "links": [
+      "FrontRodL",
+      "FrontRodR",
+      "FrontRamL",
+      "FrontRamR",
+      "RearRod",
+      "RearRam"
+    ],
+    "rods": [
+      "LowerFL",
+      "LowerFR",
+      "TieFL",
+      "TieFR"
+    ]
+  },
+  "prints": {
+    "ClubProof": {
+      "mesh": "Club Avolta • Shanghai R",
+      "material": "ShanghaiSide",
+      "size": [
+        2048,
+        1024
+      ],
+      "box": [
+        437,
+        473,
+        1593,
+        571
+      ],
+      "uv": [
+        0.21337890625,
+        0.4619140625,
+        0.77783203125,
+        0.5576171875
+      ],
+      "projection": {
+        "desktop": {
+          "mesh": "Club_Avolta_•_Shanghai_R",
+          "material": "ShanghaiSide",
+          "count": 150,
+          "triangles": 44,
+          "clipped": 0,
+          "min": [
+            -0.7394502183507253,
+            -0.1550652668234078,
+            0.8660654210026062
+          ],
+          "max": [
+            0.756045314261138,
+            0.23347814364522737,
+            0.872351799850495
+          ]
+        },
+        "portrait": {
+          "mesh": "Club_Avolta_•_Shanghai_R",
+          "material": "ShanghaiSide",
+          "count": 150,
+          "triangles": 44,
+          "clipped": 0,
+          "min": [
+            -0.7394502183507253,
+            -0.046214364670094925,
+            0.8660654210026062
+          ],
+          "max": [
+            0.7560453142611381,
+            0.06958388744273283,
+            0.872351799850495
+          ]
+        }
+      }
+    },
+    "HaloProof": {
+      "mesh": "Halo • Shanghai Cat",
+      "material": "HaloCat",
+      "size": [
+        2048,
+        288
+      ],
+      "box": [
+        891,
+        38,
+        1156,
+        250
+      ],
+      "uv": [
+        0.43505859375,
+        0.13194444444444445,
+        0.564453125,
+        0.8680555555555556
+      ],
+      "projection": {
+        "desktop": {
+          "mesh": "Halo_•_Shanghai_Cat",
+          "material": "HaloCat",
+          "count": 16,
+          "triangles": 4,
+          "clipped": 0,
+          "min": [
+            -0.2396715383819803,
+            -0.3408616683580017,
+            0.8723277860631886
+          ],
+          "max": [
+            0.18789329153518247,
+            0.3843416514669777,
+            0.8730026304304189
+          ]
+        },
+        "portrait": {
+          "mesh": "Halo_•_Shanghai_Cat",
+          "material": "HaloCat",
+          "count": 16,
+          "triangles": 4,
+          "clipped": 0,
+          "min": [
+            -0.2396715383819803,
+            -0.10158758157939439,
+            0.8723277860631886
+          ],
+          "max": [
+            0.18789329153518247,
+            0.11454599474574317,
+            0.8730026304304189
+          ]
+        }
+      }
+    }
+  },
+  "original": {
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 33,
+    "numHints": 0,
+    "issues": {
+      "IMAGE_NPOT_DIMENSIONS": 33
+    }
+  },
+  "preview": {
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 33,
+    "numHints": 0,
+    "issues": {
+      "IMAGE_NPOT_DIMENSIONS": 33
+    }
+  },
+  "pass": true
+}

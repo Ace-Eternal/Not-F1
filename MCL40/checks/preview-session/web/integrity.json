@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-26T11:45:49.998Z",
+  "author": "Codex",
+  "draft": true,
+  "source_sha256": "d89250f2073d05116d64ee985910431640bcac83216c53cd343f5a7318516101",
+  "motion": {
+    "samples": 1601,
+    "gears": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ledThresholds": 15
+  },
+  "visibilityCases": 6,
+  "interactiveViews": 49,
+  "dismantledViews": 3,
+  "photosVerified": 7,
+  "powertrain": {
+    "service": {
+      "_MCLBENCH": 52357,
+      "_MCLHEADERS": 41533
+    },
+    "profiles": {
+      "normal": 10534612,
+      "bench": 21471627,
+      "headers": 17807511
+    }
+  },
+  "model": {
+    "sourceBytes": 79678760,
+    "shadedBytes": 85426852,
+    "shaded_sha256": "52609f01b998fb0651b8ab95c176342bc930149b5113939a29c2cfb968bccdd6",
+    "unchangedOriginalBytes": 77943344,
+    "nodes": 2288,
+    "primitives": 2378,
+    "triangles": 1071743,
+    "images": 78,
+    "materials": 150,
+    "framingVertices": 51010,
+    "links": [
+      "FrontRodL",
+      "FrontRodR",
+      "FrontRamL",
+      "FrontRamR",
+      "RearRod",
+      "RearRam"
+    ],
+    "rods": [
+      "LowerFL",
+      "LowerFR",
+      "TieFL",
+      "TieFR"
+    ]
+  },
+  "original": {
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 33,
+    "numHints": 0,
+    "issues": {
+      "IMAGE_NPOT_DIMENSIONS": 33
+    }
+  },
+  "preview": {
+    "validator": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 33,
+    "numHints": 0,
+    "issues": {
+      "IMAGE_NPOT_DIMENSIONS": 33
+    }
+  },
+  "pass": true
+}

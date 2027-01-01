@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "picture": {
+    "path": "renders/film/MCL40.mp4",
+    "sha256": "7cf825c660c17e2a10d96e64e225459a020d23289cc26fd383b7565724702f91",
+    "bytes": 163555511
+  },
+  "sound": {
+    "path": "renders/film/MCL40-Foley.wav",
+    "sha256": "dcaa482baa508814505e02f7d3ca39f67507df7d99b134d5e6d18fb9ddce5d2b",
+    "bytes": 13824044
+  },
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "level": 51,
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "mime_codec_string": "avc1.640033",
+    "width": 3840,
+    "height": 1600,
+    "coded_width": 3840,
+    "coded_height": 1600,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "12:5",
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "time_base": "1/12288",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 589824,
+    "duration": "48.000000",
+    "bit_rate": "26934505",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "1152",
+    "extradata_size": 51,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "encoder": "Lavc63.24.100 libx264"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "mime_codec_string": "mp4a.40.2",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 1024,
+    "seek_preroll": 1024,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 2304000,
+    "duration": "48.000000",
+    "bit_rate": "318551",
+    "nb_frames": "2251",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler"
+    }
+  },
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/48000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 192000,
+      "end_time": "4.000000",
+      "tags": {
+        "title": "正面亮相"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/48000",
+      "start": 192000,
+      "start_time": "4.000000",
+      "end": 360000,
+      "end_time": "7.500000",
+      "tags": {
+        "title": "鼻锥与 1 号"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/48000",
+      "start": 360000,
+      "start_time": "7.500000",
+      "end": 528000,
+      "end_time": "11.000000",
+      "tags": {
+        "title": "前翼展开"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/48000",
+      "start": 528000,
+      "start_time": "11.000000",
+      "end": 696000,
+      "end_time": "14.500000",
+      "tags": {
+        "title": "拆轮"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/48000",
+      "start": 696000,
+      "start_time": "14.500000",
+      "end": 840000,
+      "end_time": "17.500000",
+      "tags": {
+        "title": "制动"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/48000",
+      "start": 840000,
+      "start_time": "17.500000",
+      "end": 1008000,
+      "end_time": "21.000000",
+      "tags": {
+        "title": "动力单元"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/48000",
+      "start": 1008000,
+      "start_time": "21.000000",
+      "end": 1176000,
+      "end_time": "24.500000",
+      "tags": {
+        "title": "驾驶舱"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/48000",
+      "start": 1176000,
+      "start_time": "24.500000",
+      "end": 1368000,
+      "end_time": "28.500000",
+      "tags": {
+        "title": "仪表"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/48000",
+      "start": 1368000,
+      "start_time": "28.500000",
+      "end": 1488000,
+      "end_time": "31.000000",
+      "tags": {
+        "title": "拨片"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/48000",
+      "start": 1488000,
+      "start_time": "31.000000",
+      "end": 1632000,
+      "end_time": "34.000000",
+      "tags": {
+        "title": "后翼展开"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/48000",
+      "start": 1632000,
+      "start_time": "34.000000",
+      "end": 1776000,
+      "end_time": "37.000000",
+      "tags": {
+        "title": "排气与点火"
+      }
+    },
+    {
+      "id": 11,
+      "time_base": "1/48000",
+      "start": 1776000,
+      "start_time": "37.000000",
+      "end": 1968000,
+      "end_time": "41.000000",
+      "tags": {
+        "title": "侧面"
+      }
+    },
+    {
+      "id": 12,
+      "time_base": "1/48000",
+      "start": 1968000,
+      "start_time": "41.000000",
+      "end": 2304000,
+      "end_time": "48.000000",
+      "tags": {
+        "title": "全景收束"
+      }
+    }
+  ],
+  "tags": {
+    "major_brand": "isom",
+    "minor_version": "512",
+    "compatible_brands": "isomiso2avc1mp41",
+    "title": "McLaren MCL40 • Norris 1",
+    "artist": "Codex",
+    "date": "2026-12-27",
+    "encoder": "Lavf63.16.100",
+    "comment": "Original 3D car by Dave Love SketchFab https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7 | Reworked model, new lights, animation and synthesized mechanical sound by Codex",
+    "copyright": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "keyframes": [
+    0,
+    48,
+    96,
+    144,
+    180,
+    228,
+    264,
+    312,
+    348,
+    396,
+    420,
+    468,
+    504,
+    552,
+    588,
+    636,
+    684,
+    732,
+    744,
+    792,
+    816,
+    864,
+    888,
+    936,
+    984,
+    1032,
+    1080,
+    1128
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 95,
+      "min_y": 1.7058333333333333,
+      "mean_y": 25.336459635416663,
+      "peak_pulse_fraction": 4.1666666666666665e-05,
+      "peak_pulse_frame": 70,
+      "max_y": 35.331,
+      "max_delta": 4.646041666666667,
+      "peak": 18,
+      "average_delta": 2.2643596491228064,
+      "first_delta": null
+    },
+    {
+      "start": 96,
+      "end": 179,
+      "min_y": 102.94320833333333,
+      "mean_y": 107.50536359126987,
+      "peak_pulse_fraction": 0.011833333333333333,
+      "peak_pulse_frame": 154,
+      "max_y": 113.03991666666667,
+      "max_delta": 9.085125,
+      "peak": 153,
+      "average_delta": 6.477204819277109,
+      "first_delta": 82.20779166666667
+    },
+    {
+      "start": 180,
+      "end": 263,
+      "min_y": 37.493625,
+      "mean_y": 40.29341567460318,
+      "peak_pulse_fraction": 0.005083333333333333,
+      "peak_pulse_frame": 181,
+      "max_y": 41.625708333333336,
+      "max_delta": 6.671916666666666,
+      "peak": 181,
+      "average_delta": 4.056889558232932,
+      "first_delta": 81.9545
+    },
+    {
+      "start": 264,
+      "end": 347,
+      "min_y": 38.27254166666667,
+      "mean_y": 40.44398511904762,
+      "peak_pulse_fraction": 0.000125,
+      "peak_pulse_frame": 305,
+      "max_y": 41.906416666666665,
+      "max_delta": 0.8884166666666666,
+      "peak": 312,
+      "average_delta": 0.5428308232931727,
+      "first_delta": 43.28675
+    },
+    {
+      "start": 348,
+      "end": 419,
+      "min_y": 35.60941666666667,
+      "mean_y": 41.815386574074076,
+      "peak_pulse_fraction": 0.006583333333333333,
+      "peak_pulse_frame": 370,
+      "max_y": 45.57825,
+      "max_delta": 8.820208333333333,
+      "peak": 419,
+      "average_delta": 5.74074765258216,
+      "first_delta": 42.20025
+    },
+    {
+      "start": 420,
+      "end": 503,
+      "min_y": 54.9955,
+      "mean_y": 63.05398363095238,
+      "peak_pulse_fraction": 0.0032083333333333334,
+      "peak_pulse_frame": 499,
+      "max_y": 67.07729166666667,
+      "max_delta": 12.4115,
+      "peak": 503,
+      "average_delta": 4.601154618473895,
+      "first_delta": 47.53366666666667
+    },
+    {
+      "start": 504,
+      "end": 587,
+      "min_y": 48.848625,
+      "mean_y": 59.47446478174602,
+      "peak_pulse_fraction": 0.01175,
+      "peak_pulse_frame": 586,
+      "max_y": 67.28254166666666,
+      "max_delta": 11.928958333333334,
+      "peak": 587,
+      "average_delta": 6.156950803212851,
+      "first_delta": 65.375625
+    },
+    {
+      "start": 588,
+      "end": 683,
+      "min_y": 29.85204166666667,
+      "mean_y": 39.11242534722222,
+      "peak_pulse_fraction": 0.0026666666666666666,
+      "peak_pulse_frame": 620,
+      "max_y": 46.861333333333334,
+      "max_delta": 4.92675,
+      "peak": 628,
+      "average_delta": 3.724117543859649,
+      "first_delta": 46.74366666666667
+    },
+    {
+      "start": 684,
+      "end": 743,
+      "min_y": 28.186208333333333,
+      "mean_y": 31.618631250000004,
+      "peak_pulse_fraction": 0.009875,
+      "peak_pulse_frame": 687,
+      "max_y": 35.81304166666666,
+      "max_delta": 8.755958333333334,
+      "peak": 685,
+      "average_delta": 4.589867231638418,
+      "first_delta": 30.497375
+    },
+    {
+      "start": 744,
+      "end": 815,
+      "min_y": 55.33625,
+      "mean_y": 60.61554398148149,
+      "peak_pulse_fraction": 0.007125,
+      "peak_pulse_frame": 775,
+      "max_y": 66.32741666666666,
+      "max_delta": 14.531125,
+      "peak": 745,
+      "average_delta": 5.405926056338028,
+      "first_delta": 50.44441666666667
+    },
+    {
+      "start": 816,
+      "end": 887,
+      "min_y": 28.51675,
+      "mean_y": 34.111530092592595,
+      "peak_pulse_fraction": 0.0025833333333333333,
+      "peak_pulse_frame": 857,
+      "max_y": 37.773,
+      "max_delta": 6.602416666666667,
+      "peak": 854,
+      "average_delta": 5.229778755868545,
+      "first_delta": 66.09829166666667
+    },
+    {
+      "start": 888,
+      "end": 983,
+      "min_y": 54.727125,
+      "mean_y": 55.58647395833333,
+      "peak_pulse_fraction": 0.0,
+      "peak_pulse_frame": 889,
+      "max_y": 55.843333333333334,
+      "max_delta": 2.6694166666666668,
+      "peak": 983,
+      "average_delta": 2.0763421052631577,
+      "first_delta": 62.21154166666667
+    },
+    {
+      "start": 984,
+      "end": 1151,
+      "min_y": 0.0,
+      "mean_y": 29.224041170634923,
+      "peak_pulse_fraction": 4.1666666666666665e-05,
+      "peak_pulse_frame": 1017,
+      "max_y": 41.598625,
+      "max_delta": 2.895,
+      "peak": 1025,
+      "average_delta": 1.7835027445109781,
+      "first_delta": 36.11258333333333
+    }
+  ],
+  "comparison": {
+    "channels": [
+      0.9979183926081436,
+      0.9979943160687118
+    ],
+    "intervals": [
+      0.9990927484527732,
+      0.9995451277408898,
+      0.9984751081326397,
+      0.9977113598596846,
+      0.9993640631946455,
+      0.9994189594652207,
+      0.9993957991051807,
+      0.9991961014751168,
+      0.9993336919010045,
+      0.9981319236429436,
+      0.9958577665604686,
+      0.9987993774196043,
+      0.9979750598804432
+    ],
+    "peak_dBFS": -2.2235249004052515,
+    "samples": 2304000
+  }
+}

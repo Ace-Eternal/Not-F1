@@ -1,0 +1,259 @@
+{
+  "utc": "2026-12-27",
+  "author": "Codex",
+  "frame": 84,
+  "value_range": "RGB 8 bit 0..255",
+  "regions": {
+    "nose": [
+      1644,
+      583,
+      700,
+      366
+    ],
+    "rollhoop": [
+      1720,
+      36,
+      580,
+      468
+    ],
+    "suspension": [
+      1033,
+      789,
+      492,
+      242
+    ],
+    "frontwing": [
+      830,
+      1030,
+      680,
+      420
+    ]
+  },
+  "reference_vs_optix": {
+    "reference": "oidn-study/0084.png",
+    "sample": "optix-study/0084.png",
+    "ssim": 0.991014,
+    "frame": {
+      "mae8": 0.6885,
+      "rmse8": 1.6115,
+      "p95_8": 3,
+      "p99_8": 7
+    },
+    "nose": {
+      "mae8": 1.2802,
+      "rmse8": 2.5905,
+      "p95_8": 5,
+      "p99_8": 11
+    },
+    "rollhoop": {
+      "mae8": 0.9781,
+      "rmse8": 2.0931,
+      "p95_8": 4,
+      "p99_8": 9
+    },
+    "suspension": {
+      "mae8": 0.9376,
+      "rmse8": 2.402,
+      "p95_8": 4,
+      "p99_8": 10
+    },
+    "frontwing": {
+      "mae8": 1.0335,
+      "rmse8": 2.2738,
+      "p95_8": 5,
+      "p99_8": 9
+    }
+  },
+  "reference_vs_balanced": {
+    "reference": "oidn-study/0084.png",
+    "sample": "film-fast-cpu/0084.png",
+    "ssim": 0.980868,
+    "frame": {
+      "mae8": 1.1521,
+      "rmse8": 2.8327,
+      "p95_8": 5,
+      "p99_8": 12
+    },
+    "nose": {
+      "mae8": 2.072,
+      "rmse8": 4.2225,
+      "p95_8": 8,
+      "p99_8": 18
+    },
+    "rollhoop": {
+      "mae8": 1.8219,
+      "rmse8": 4.0262,
+      "p95_8": 8,
+      "p99_8": 17
+    },
+    "suspension": {
+      "mae8": 1.7929,
+      "rmse8": 4.6528,
+      "p95_8": 8,
+      "p99_8": 20
+    },
+    "frontwing": {
+      "mae8": 1.7946,
+      "rmse8": 4.0441,
+      "p95_8": 8,
+      "p99_8": 17
+    }
+  },
+  "grouped_0084": {
+    "reference": "film-fast-cpu/0084.png",
+    "sample": "film-balanced-group/0084.png",
+    "ssim": 0.999997,
+    "frame": {
+      "mae8": 0.0004,
+      "rmse8": 0.0242,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "nose": {
+      "mae8": 0.0017,
+      "rmse8": 0.0438,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "rollhoop": {
+      "mae8": 0.0003,
+      "rmse8": 0.0251,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "suspension": {
+      "mae8": 0.0004,
+      "rmse8": 0.0199,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "frontwing": {
+      "mae8": 0.0001,
+      "rmse8": 0.0088,
+      "p95_8": 0,
+      "p99_8": 0
+    }
+  },
+  "grouped_0085": {
+    "reference": "film-fast-cpu/0085.png",
+    "sample": "film-balanced-group/0085.png",
+    "ssim": 0.999996,
+    "frame": {
+      "mae8": 0.0004,
+      "rmse8": 0.0231,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "nose": {
+      "mae8": 0.0015,
+      "rmse8": 0.0401,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "rollhoop": {
+      "mae8": 0.0,
+      "rmse8": 0.0061,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "suspension": {
+      "mae8": 0.0008,
+      "rmse8": 0.0277,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "frontwing": {
+      "mae8": 0.0001,
+      "rmse8": 0.0078,
+      "p95_8": 0,
+      "p99_8": 0
+    }
+  },
+  "grouped_0086": {
+    "reference": "film-fast-cpu/0086.png",
+    "sample": "film-balanced-group/0086.png",
+    "ssim": 0.999997,
+    "frame": {
+      "mae8": 0.0003,
+      "rmse8": 0.021,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "nose": {
+      "mae8": 0.0009,
+      "rmse8": 0.0302,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "rollhoop": {
+      "mae8": 0.0001,
+      "rmse8": 0.0092,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "suspension": {
+      "mae8": 0.0004,
+      "rmse8": 0.0188,
+      "p95_8": 0,
+      "p99_8": 0
+    },
+    "frontwing": {
+      "mae8": 0.0001,
+      "rmse8": 0.0085,
+      "p95_8": 0,
+      "p99_8": 0
+    }
+  },
+  "reference_vs_noPrefilter": {
+    "reference": "oidn-study/0084.png",
+    "sample": "film-balanced-nofilter/0084.png",
+    "ssim": 0.980535,
+    "frame": {
+      "mae8": 1.2073,
+      "rmse8": 3.0589,
+      "p95_8": 5,
+      "p99_8": 13
+    },
+    "nose": {
+      "mae8": 2.1935,
+      "rmse8": 4.5316,
+      "p95_8": 9,
+      "p99_8": 19
+    },
+    "rollhoop": {
+      "mae8": 2.0204,
+      "rmse8": 4.5299,
+      "p95_8": 9,
+      "p99_8": 18
+    },
+    "suspension": {
+      "mae8": 1.9147,
+      "rmse8": 5.0843,
+      "p95_8": 8,
+      "p99_8": 21
+    },
+    "frontwing": {
+      "mae8": 1.8652,
+      "rmse8": 4.3391,
+      "p95_8": 8,
+      "p99_8": 18
+    }
+  },
+  "macro_vs_noPrefilter": {
+    "reference": "optix-study/0135.png",
+    "sample": "film-balanced-nofilter/0135.png",
+    "ssim": 0.966233,
+    "frame": {
+      "mae8": 1.3404,
+      "rmse8": 2.4859,
+      "p95_8": 5,
+      "p99_8": 9
+    },
+    "number": {
+      "mae8": 0.9606,
+      "rmse8": 2.3563,
+      "p95_8": 4,
+      "p99_8": 10
+    }
+  }
+}

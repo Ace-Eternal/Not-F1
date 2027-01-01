@@ -1,0 +1,587 @@
+{
+  "timestamp": "2026-12-27T11:26:27+00:00",
+  "operator": "Codex",
+  "index.html": {
+    "previous": "2bb019f161e394f147f235e7fb0c8e7cf0a4bc08b2ec0f923053a5ee1ac4b39d",
+    "delivery": "9310ea36972bd69d72ade2f253dc6fc39357a0e1c16cd89ed9c4224cf472f51c"
+  },
+  "preview/live.min.js": {
+    "previous": "7bce02af470ba8e278cbed4bbb53ec8ae64f9635e22c4277a115cd777a13e180",
+    "delivery": "7bce02af470ba8e278cbed4bbb53ec8ae64f9635e22c4277a115cd777a13e180"
+  },
+  "preview/model.js": {
+    "previous": "b408219b35efe8da9f29d165398871300c918a5a3f0e4b8a6284a73dba78ed69",
+    "delivery": "b408219b35efe8da9f29d165398871300c918a5a3f0e4b8a6284a73dba78ed69"
+  },
+  "preview/build.json": {
+    "previous": "c2f940b215dd6531d55f9024eefa07d4872a0fe9e444abf0eab7ab381e378cbd",
+    "delivery": "b8aedca1fa6eef5290d62e5e0b6c511c8c3ee6becf04e9cc9db71c52e9322ceb"
+  },
+  "delta": "Only the film-link tooltip in index.html. Native binary, preview model and JS remain unchanged.",
+  "build_delta": {
+    "index_sha256": [
+      "2bb019f161e394f147f235e7fb0c8e7cf0a4bc08b2ec0f923053a5ee1ac4b39d",
+      "9310ea36972bd69d72ade2f253dc6fc39357a0e1c16cd89ed9c4224cf472f51c"
+    ]
+  },
+  "previous": [
+    {
+      "date": "2026-12-27T07:13:20.167Z",
+      "author": "Codex",
+      "offline": true,
+      "draft": false,
+      "quick": false,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "index_sha256": "2bb019f161e394f147f235e7fb0c8e7cf0a4bc08b2ec0f923053a5ee1ac4b39d",
+      "source_sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+      "warnings": [],
+      "errors": [],
+      "browser": "159.0.8154.113",
+      "galleryMS": 573,
+      "loadMS": 6253,
+      "reenterMS": 27,
+      "motion": [
+        {
+          "id": "Hero",
+          "elapsedMS": 3205,
+          "frames": 205,
+          "fps": 64,
+          "p95ms": 31.8,
+          "rpmSamples": 200,
+          "gears": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "Driver",
+          "elapsedMS": 3208,
+          "frames": 267,
+          "fps": 83.2,
+          "p95ms": 26.4,
+          "rpmSamples": 247,
+          "gears": [
+            6,
+            7,
+            8
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "WheelFront",
+          "elapsedMS": 3206,
+          "frames": 566,
+          "fps": 176.6,
+          "p95ms": 8,
+          "rpmSamples": 508,
+          "gears": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "contextLost": false
+        }
+      ],
+      "mirrors": [
+        {
+          "side": "L",
+          "region": [
+            629,
+            375,
+            727,
+            206
+          ],
+          "baselineBrightness": 54.15716714965523,
+          "warmPixels": 3369,
+          "wheelPixels": 53281,
+          "leftPatchPx": 1076,
+          "rightPatchPx": 1629,
+          "leftX": 873.2230483271376,
+          "rightX": 998.0638428483733
+        },
+        {
+          "side": "R",
+          "region": [
+            588,
+            375,
+            727,
+            206
+          ],
+          "baselineBrightness": 48.431413398147285,
+          "warmPixels": 3285,
+          "wheelPixels": 53302,
+          "leftPatchPx": 1632,
+          "rightPatchPx": 1144,
+          "leftX": 944.9325980392157,
+          "rightX": 1069.8041958041958
+        }
+      ],
+      "wings": {
+        "normal": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 190
+          },
+          "first": 0,
+          "value": 1,
+          "frames": 23,
+          "monotone": true,
+          "elapsedMS": 213
+        },
+        "slow": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 1900
+          },
+          "first": 1,
+          "value": 0,
+          "frames": 206,
+          "monotone": true,
+          "elapsedMS": 1916
+        },
+        "reduced": {
+          "wingMS": 190,
+          "slowWingMS": 1900,
+          "reduced": true,
+          "active": 0
+        }
+      },
+      "pass": true,
+      "camera_count": 55
+    },
+    {
+      "date": "2026-12-27T07:14:01.848Z",
+      "author": "Codex",
+      "offline": true,
+      "draft": false,
+      "quick": false,
+      "viewport": {
+        "width": 393,
+        "height": 852
+      },
+      "index_sha256": "2bb019f161e394f147f235e7fb0c8e7cf0a4bc08b2ec0f923053a5ee1ac4b39d",
+      "source_sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+      "warnings": [],
+      "errors": [],
+      "browser": "159.0.4402.78",
+      "galleryMS": 645,
+      "loadMS": 6962,
+      "reenterMS": 31,
+      "motion": [
+        {
+          "id": "Hero",
+          "elapsedMS": 3208,
+          "frames": 284,
+          "fps": 88.5,
+          "p95ms": 22.5,
+          "rpmSamples": 268,
+          "gears": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "Driver",
+          "elapsedMS": 3205,
+          "frames": 484,
+          "fps": 151,
+          "p95ms": 10.1,
+          "rpmSamples": 414,
+          "gears": [
+            6,
+            7,
+            8
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "WheelFront",
+          "elapsedMS": 3205,
+          "frames": 570,
+          "fps": 177.9,
+          "p95ms": 7.7,
+          "rpmSamples": 511,
+          "gears": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "contextLost": false
+        }
+      ],
+      "mirrors": [
+        {
+          "side": "L",
+          "region": [
+            170,
+            427,
+            201,
+            57
+          ],
+          "baselineBrightness": 57.27162433446801,
+          "warmPixels": 262,
+          "wheelPixels": 4100,
+          "leftPatchPx": 86,
+          "rightPatchPx": 138,
+          "leftX": 237.3953488372093,
+          "rightX": 271.8768115942029
+        },
+        {
+          "side": "R",
+          "region": [
+            159,
+            427,
+            201,
+            57
+          ],
+          "baselineBrightness": 50.45678042535859,
+          "warmPixels": 302,
+          "wheelPixels": 4147,
+          "leftPatchPx": 139,
+          "rightPatchPx": 109,
+          "leftX": 257.15107913669067,
+          "rightX": 291.60550458715596
+        }
+      ],
+      "wings": {
+        "normal": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 190
+          },
+          "first": 0,
+          "value": 1,
+          "frames": 17,
+          "monotone": true,
+          "elapsedMS": 212
+        },
+        "slow": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 1900
+          },
+          "first": 1,
+          "value": 0,
+          "frames": 162,
+          "monotone": true,
+          "elapsedMS": 1940
+        },
+        "reduced": {
+          "wingMS": 190,
+          "slowWingMS": 1900,
+          "reduced": true,
+          "active": 0
+        }
+      },
+      "pass": true,
+      "camera_count": 55
+    }
+  ],
+  "delivery": [
+    {
+      "date": "2026-12-27T11:22:17.823Z",
+      "author": "Codex",
+      "offline": true,
+      "draft": false,
+      "quick": false,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "index_sha256": "9310ea36972bd69d72ade2f253dc6fc39357a0e1c16cd89ed9c4224cf472f51c",
+      "source_sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+      "warnings": [],
+      "errors": [],
+      "browser": "159.0.8154.113",
+      "galleryMS": 577,
+      "loadMS": 6093,
+      "reenterMS": 54,
+      "motion": [
+        {
+          "id": "Hero",
+          "elapsedMS": 3208,
+          "frames": 236,
+          "fps": 73.6,
+          "p95ms": 36,
+          "rpmSamples": 227,
+          "gears": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "Driver",
+          "elapsedMS": 3208,
+          "frames": 290,
+          "fps": 90.4,
+          "p95ms": 25,
+          "rpmSamples": 260,
+          "gears": [
+            6,
+            7,
+            8
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "WheelFront",
+          "elapsedMS": 3204,
+          "frames": 565,
+          "fps": 176.3,
+          "p95ms": 7.8,
+          "rpmSamples": 505,
+          "gears": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "contextLost": false
+        }
+      ],
+      "mirrors": [
+        {
+          "side": "L",
+          "region": [
+            629,
+            375,
+            727,
+            206
+          ],
+          "baselineBrightness": 54.15716714965523,
+          "warmPixels": 3369,
+          "wheelPixels": 53281,
+          "leftPatchPx": 1076,
+          "rightPatchPx": 1629,
+          "leftX": 873.2230483271376,
+          "rightX": 998.0638428483733
+        },
+        {
+          "side": "R",
+          "region": [
+            588,
+            375,
+            727,
+            206
+          ],
+          "baselineBrightness": 48.431413398147285,
+          "warmPixels": 3285,
+          "wheelPixels": 53302,
+          "leftPatchPx": 1632,
+          "rightPatchPx": 1144,
+          "leftX": 944.9325980392157,
+          "rightX": 1069.8041958041958
+        }
+      ],
+      "wings": {
+        "normal": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 190
+          },
+          "first": 0,
+          "value": 1,
+          "frames": 26,
+          "monotone": true,
+          "elapsedMS": 214
+        },
+        "slow": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 1900
+          },
+          "first": 1,
+          "value": 0,
+          "frames": 183,
+          "monotone": true,
+          "elapsedMS": 1915
+        },
+        "reduced": {
+          "wingMS": 190,
+          "slowWingMS": 1900,
+          "reduced": true,
+          "active": 0
+        }
+      },
+      "pass": true,
+      "camera_count": 55
+    },
+    {
+      "date": "2026-12-27T11:23:05.275Z",
+      "author": "Codex",
+      "offline": true,
+      "draft": false,
+      "quick": false,
+      "viewport": {
+        "width": 393,
+        "height": 852
+      },
+      "index_sha256": "9310ea36972bd69d72ade2f253dc6fc39357a0e1c16cd89ed9c4224cf472f51c",
+      "source_sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+      "warnings": [],
+      "errors": [],
+      "browser": "159.0.4402.78",
+      "galleryMS": 510,
+      "loadMS": 6003,
+      "reenterMS": 32,
+      "motion": [
+        {
+          "id": "Hero",
+          "elapsedMS": 3205,
+          "frames": 325,
+          "fps": 101.4,
+          "p95ms": 19.1,
+          "rpmSamples": 321,
+          "gears": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "Driver",
+          "elapsedMS": 3203,
+          "frames": 546,
+          "fps": 170.5,
+          "p95ms": 10.8,
+          "rpmSamples": 454,
+          "gears": [
+            6,
+            7,
+            8
+          ],
+          "contextLost": false
+        },
+        {
+          "id": "WheelFront",
+          "elapsedMS": 3202,
+          "frames": 565,
+          "fps": 176.4,
+          "p95ms": 8.2,
+          "rpmSamples": 506,
+          "gears": [
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "contextLost": false
+        }
+      ],
+      "mirrors": [
+        {
+          "side": "L",
+          "region": [
+            170,
+            427,
+            201,
+            57
+          ],
+          "baselineBrightness": 57.27162433446801,
+          "warmPixels": 262,
+          "wheelPixels": 4100,
+          "leftPatchPx": 86,
+          "rightPatchPx": 138,
+          "leftX": 237.3953488372093,
+          "rightX": 271.8768115942029
+        },
+        {
+          "side": "R",
+          "region": [
+            159,
+            427,
+            201,
+            57
+          ],
+          "baselineBrightness": 50.45678042535859,
+          "warmPixels": 302,
+          "wheelPixels": 4147,
+          "leftPatchPx": 139,
+          "rightPatchPx": 109,
+          "leftX": 257.15107913669067,
+          "rightX": 291.60550458715596
+        }
+      ],
+      "wings": {
+        "normal": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 190
+          },
+          "first": 0,
+          "value": 1,
+          "frames": 24,
+          "monotone": true,
+          "elapsedMS": 214
+        },
+        "slow": {
+          "settings": {
+            "wingMS": 190,
+            "slowWingMS": 1900,
+            "reduced": false,
+            "active": 1900
+          },
+          "first": 1,
+          "value": 0,
+          "frames": 182,
+          "monotone": true,
+          "elapsedMS": 1918
+        },
+        "reduced": {
+          "wingMS": 190,
+          "slowWingMS": 1900,
+          "reduced": true,
+          "active": 0
+        }
+      },
+      "pass": true,
+      "camera_count": 55
+    }
+  ],
+  "pass": true
+}

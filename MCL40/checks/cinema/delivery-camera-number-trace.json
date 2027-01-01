@@ -1,0 +1,1105 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "native": "MCL40-Film.blend",
+  "sha256": "598b012a892ef0268e75fdc673609a903eaa1abeb0af15ed44443b6030bb873d",
+  "frame_origin": 0,
+  "parts": {
+    "Race number • 1": {
+      "96": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3035,
+        "solid": 3035,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2075,
+          "Radio • whip": 814,
+          "Radio • ferrule": 146
+        },
+        "crossed_faces": 143
+      },
+      "97": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3035,
+        "solid": 3035,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2073,
+          "Radio • whip": 819,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 147
+      },
+      "98": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3040,
+        "solid": 3040,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2078,
+          "Radio • whip": 822,
+          "Radio • ferrule": 140
+        },
+        "crossed_faces": 149
+      },
+      "99": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3043,
+        "solid": 3043,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2084,
+          "Radio • whip": 820,
+          "Radio • ferrule": 139
+        },
+        "crossed_faces": 150
+      },
+      "100": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3061,
+        "solid": 3061,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2096,
+          "Radio • whip": 822,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 146
+      },
+      "101": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3061,
+        "solid": 3061,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2101,
+          "Radio • whip": 819,
+          "Radio • ferrule": 141
+        },
+        "crossed_faces": 148
+      },
+      "102": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3067,
+        "solid": 3067,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2103,
+          "Radio • whip": 817,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 150
+      },
+      "103": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3076,
+        "solid": 3076,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2114,
+          "Radio • whip": 817,
+          "Radio • ferrule": 145
+        },
+        "crossed_faces": 150
+      },
+      "104": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3079,
+        "solid": 3079,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2117,
+          "Radio • whip": 818,
+          "Radio • ferrule": 144
+        },
+        "crossed_faces": 149
+      },
+      "105": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3082,
+        "solid": 3082,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2119,
+          "Radio • whip": 820,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 152
+      },
+      "106": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3086,
+        "solid": 3086,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2123,
+          "Radio • whip": 818,
+          "Radio • ferrule": 145
+        },
+        "crossed_faces": 149
+      },
+      "107": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3094,
+        "solid": 3094,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2129,
+          "Radio • whip": 819,
+          "Radio • ferrule": 146
+        },
+        "crossed_faces": 153
+      },
+      "108": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3102,
+        "solid": 3102,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2139,
+          "Radio • whip": 818,
+          "Radio • ferrule": 145
+        },
+        "crossed_faces": 149
+      },
+      "109": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3109,
+        "solid": 3109,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2147,
+          "Radio • whip": 820,
+          "Radio • ferrule": 142
+        },
+        "crossed_faces": 150
+      },
+      "110": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3119,
+        "solid": 3119,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2151,
+          "Radio • ferrule": 145,
+          "Radio • whip": 823
+        },
+        "crossed_faces": 154
+      },
+      "111": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3128,
+        "solid": 3128,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2161,
+          "Radio • ferrule": 149,
+          "Radio • whip": 818
+        },
+        "crossed_faces": 150
+      },
+      "112": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3126,
+        "solid": 3126,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2159,
+          "Radio • ferrule": 147,
+          "Radio • whip": 820
+        },
+        "crossed_faces": 152
+      },
+      "113": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3139,
+        "solid": 3139,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2167,
+          "Radio • ferrule": 145,
+          "Radio • whip": 827
+        },
+        "crossed_faces": 148
+      },
+      "114": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3142,
+        "solid": 3142,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2171,
+          "Radio • ferrule": 149,
+          "Radio • whip": 822
+        },
+        "crossed_faces": 150
+      },
+      "115": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3152,
+        "solid": 3152,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2182,
+          "Radio • ferrule": 146,
+          "Radio • whip": 824
+        },
+        "crossed_faces": 151
+      },
+      "116": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3160,
+        "solid": 3160,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2189,
+          "Radio • ferrule": 148,
+          "Radio • whip": 823
+        },
+        "crossed_faces": 150
+      },
+      "117": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3169,
+        "solid": 3169,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2196,
+          "Radio • whip": 826,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 150
+      },
+      "118": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3179,
+        "solid": 3179,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2210,
+          "Radio • whip": 822,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 149
+      },
+      "119": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3183,
+        "solid": 3183,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2211,
+          "Radio • whip": 824,
+          "Radio • ferrule": 148
+        },
+        "crossed_faces": 149
+      },
+      "120": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3195,
+        "solid": 3195,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2221,
+          "Radio • whip": 825,
+          "Radio • ferrule": 149
+        },
+        "crossed_faces": 147
+      },
+      "121": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3203,
+        "solid": 3203,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2228,
+          "Radio • whip": 826,
+          "Radio • ferrule": 149
+        },
+        "crossed_faces": 150
+      },
+      "122": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3217,
+        "solid": 3217,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2243,
+          "Radio • whip": 827,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 149
+      },
+      "123": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3218,
+        "solid": 3218,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2246,
+          "Radio • whip": 825,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 146
+      },
+      "124": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3231,
+        "solid": 3231,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2258,
+          "Radio • whip": 826,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 147
+      },
+      "125": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3235,
+        "solid": 3235,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2261,
+          "Radio • whip": 826,
+          "Radio • ferrule": 148
+        },
+        "crossed_faces": 148
+      },
+      "126": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3250,
+        "solid": 3250,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2272,
+          "Radio • whip": 826,
+          "Radio • ferrule": 152
+        },
+        "crossed_faces": 148
+      },
+      "127": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3250,
+        "solid": 3250,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2276,
+          "Radio • whip": 825,
+          "Radio • ferrule": 149
+        },
+        "crossed_faces": 145
+      },
+      "128": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3278,
+        "solid": 3278,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2292,
+          "Radio • whip": 843,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 140
+      },
+      "129": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3288,
+        "solid": 3288,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2308,
+          "Radio • whip": 829,
+          "Radio • ferrule": 151
+        },
+        "crossed_faces": 149
+      },
+      "130": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3280,
+        "solid": 3280,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2309,
+          "Radio • whip": 821,
+          "Radio • ferrule": 150
+        },
+        "crossed_faces": 148
+      },
+      "131": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3287,
+        "solid": 3287,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2318,
+          "Radio • whip": 819,
+          "Radio • ferrule": 150
+        },
+        "crossed_faces": 143
+      },
+      "132": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3291,
+        "solid": 3291,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2328,
+          "Radio • whip": 812,
+          "Radio • ferrule": 151
+        },
+        "crossed_faces": 144
+      },
+      "133": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3294,
+        "solid": 3294,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2333,
+          "Radio • whip": 808,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 146
+      },
+      "134": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3297,
+        "solid": 3297,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2342,
+          "Radio • whip": 802,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 147
+      },
+      "135": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3301,
+        "solid": 3301,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2354,
+          "Radio • whip": 791,
+          "Radio • ferrule": 156
+        },
+        "crossed_faces": 145
+      },
+      "136": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3300,
+        "solid": 3300,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2358,
+          "Radio • whip": 785,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 149
+      },
+      "137": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3302,
+        "solid": 3302,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2374,
+          "Radio • whip": 776,
+          "Radio • ferrule": 152
+        },
+        "crossed_faces": 145
+      },
+      "138": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3308,
+        "solid": 3308,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2380,
+          "Radio • whip": 771,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 147
+      },
+      "139": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3303,
+        "solid": 3303,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2391,
+          "Radio • whip": 759,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 148
+      },
+      "140": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3301,
+        "solid": 3301,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2399,
+          "Radio • whip": 745,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 146
+      },
+      "141": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3304,
+        "solid": 3304,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2411,
+          "Radio • whip": 738,
+          "Radio • ferrule": 155
+        },
+        "crossed_faces": 148
+      },
+      "142": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3306,
+        "solid": 3306,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2424,
+          "Radio • whip": 729,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 150
+      },
+      "143": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3310,
+        "solid": 3310,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2435,
+          "Radio • whip": 718,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 149
+      },
+      "144": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3304,
+        "solid": 3304,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2442,
+          "Radio • whip": 707,
+          "Radio • ferrule": 155
+        },
+        "crossed_faces": 153
+      },
+      "145": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3303,
+        "solid": 3303,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2450,
+          "Radio • whip": 695,
+          "Radio • ferrule": 158
+        },
+        "crossed_faces": 149
+      },
+      "146": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3302,
+        "solid": 3302,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2455,
+          "Radio • whip": 685,
+          "Radio • ferrule": 162
+        },
+        "crossed_faces": 151
+      },
+      "147": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3306,
+        "solid": 3306,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2471,
+          "Radio • whip": 676,
+          "Radio • ferrule": 159
+        },
+        "crossed_faces": 149
+      },
+      "148": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3310,
+        "solid": 3310,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2482,
+          "Radio • whip": 669,
+          "Radio • ferrule": 159
+        },
+        "crossed_faces": 151
+      },
+      "149": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3311,
+        "solid": 3311,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2496,
+          "Radio • whip": 658,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 148
+      },
+      "150": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3313,
+        "solid": 3313,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2499,
+          "Radio • whip": 652,
+          "Radio • ferrule": 162
+        },
+        "crossed_faces": 147
+      },
+      "151": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3310,
+        "solid": 3310,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2508,
+          "Radio • whip": 641,
+          "Radio • ferrule": 161
+        },
+        "crossed_faces": 151
+      },
+      "152": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3313,
+        "solid": 3313,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2519,
+          "Radio • whip": 633,
+          "Radio • ferrule": 161
+        },
+        "crossed_faces": 146
+      },
+      "153": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3319,
+        "solid": 3319,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2533,
+          "Radio • whip": 624,
+          "Radio • ferrule": 162
+        },
+        "crossed_faces": 150
+      },
+      "154": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3325,
+        "solid": 3325,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2550,
+          "Radio • whip": 610,
+          "Radio • ferrule": 165
+        },
+        "crossed_faces": 148
+      },
+      "155": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3329,
+        "solid": 3329,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2559,
+          "Radio • whip": 603,
+          "Radio • ferrule": 167
+        },
+        "crossed_faces": 145
+      },
+      "156": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3343,
+        "solid": 3343,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2584,
+          "Radio • whip": 595,
+          "Radio • ferrule": 164
+        },
+        "crossed_faces": 151
+      },
+      "157": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3341,
+        "solid": 3341,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2590,
+          "Radio • whip": 585,
+          "Radio • ferrule": 166
+        },
+        "crossed_faces": 149
+      },
+      "158": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3356,
+        "solid": 3356,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2610,
+          "Radio • whip": 580,
+          "Radio • ferrule": 166
+        },
+        "crossed_faces": 151
+      },
+      "159": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3363,
+        "solid": 3363,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2629,
+          "Radio • whip": 568,
+          "Radio • ferrule": 166
+        },
+        "crossed_faces": 148
+      },
+      "160": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3373,
+        "solid": 3373,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2644,
+          "Radio • whip": 564,
+          "Radio • ferrule": 165
+        },
+        "crossed_faces": 148
+      },
+      "161": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3384,
+        "solid": 3384,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2665,
+          "Radio • whip": 552,
+          "Radio • ferrule": 167
+        },
+        "crossed_faces": 150
+      },
+      "162": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3388,
+        "solid": 3388,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2679,
+          "Radio • whip": 542,
+          "Radio • ferrule": 167
+        },
+        "crossed_faces": 146
+      },
+      "163": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3401,
+        "solid": 3401,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2700,
+          "Radio • whip": 536,
+          "Radio • ferrule": 165
+        },
+        "crossed_faces": 151
+      },
+      "164": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3415,
+        "solid": 3415,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2718,
+          "Radio • whip": 527,
+          "Radio • ferrule": 170
+        },
+        "crossed_faces": 151
+      },
+      "165": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3423,
+        "solid": 3423,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2731,
+          "Radio • whip": 522,
+          "Radio • ferrule": 170
+        },
+        "crossed_faces": 152
+      },
+      "166": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3433,
+        "solid": 3433,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2750,
+          "Radio • whip": 511,
+          "Radio • ferrule": 172
+        },
+        "crossed_faces": 148
+      },
+      "167": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3445,
+        "solid": 3445,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2767,
+          "Radio • whip": 507,
+          "Radio • ferrule": 171
+        },
+        "crossed_faces": 149
+      },
+      "168": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3449,
+        "solid": 3449,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2782,
+          "Radio • whip": 498,
+          "Radio • ferrule": 169
+        },
+        "crossed_faces": 149
+      },
+      "169": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3459,
+        "solid": 3459,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2802,
+          "Radio • whip": 489,
+          "Radio • ferrule": 168
+        },
+        "crossed_faces": 149
+      },
+      "170": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3464,
+        "solid": 3464,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2809,
+          "Radio • whip": 486,
+          "Radio • ferrule": 169
+        },
+        "crossed_faces": 147
+      },
+      "171": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3478,
+        "solid": 3478,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2831,
+          "Radio • whip": 476,
+          "Radio • ferrule": 171
+        },
+        "crossed_faces": 150
+      },
+      "172": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3487,
+        "solid": 3487,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2841,
+          "Radio • whip": 470,
+          "Radio • ferrule": 176
+        },
+        "crossed_faces": 147
+      },
+      "173": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3493,
+        "solid": 3493,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2859,
+          "Radio • whip": 462,
+          "Radio • ferrule": 172
+        },
+        "crossed_faces": 152
+      },
+      "174": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3497,
+        "solid": 3497,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2868,
+          "Radio • whip": 455,
+          "Radio • ferrule": 174
+        },
+        "crossed_faces": 149
+      },
+      "175": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3513,
+        "solid": 3513,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2893,
+          "Radio • whip": 448,
+          "Radio • ferrule": 172
+        },
+        "crossed_faces": 147
+      },
+      "176": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3518,
+        "solid": 3518,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2898,
+          "Radio • whip": 445,
+          "Radio • ferrule": 175
+        },
+        "crossed_faces": 144
+      },
+      "177": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3518,
+        "solid": 3518,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2900,
+          "Radio • whip": 443,
+          "Radio • ferrule": 175
+        },
+        "crossed_faces": 150
+      },
+      "178": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3521,
+        "solid": 3521,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2907,
+          "Radio • whip": 440,
+          "Radio • ferrule": 174
+        },
+        "crossed_faces": 149
+      },
+      "179": {
+        "intersections": [],
+        "texels": 151975,
+        "blocked": 3541,
+        "solid": 3541,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2936,
+          "Radio • whip": 428,
+          "Radio • ferrule": 177
+        },
+        "crossed_faces": 146
+      }
+    }
+  },
+  "method": "float64 camera-centre to material texel centres, all evaluated camera-visible mesh objects except target, opaque solids and alpha0.5 bilinear, no DOF or motion blur",
+  "seconds": 17.02
+}

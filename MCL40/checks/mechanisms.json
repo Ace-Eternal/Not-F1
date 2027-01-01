@@ -1,0 +1,81 @@
+{
+  "FrontFlapL": {
+    "poses": 101,
+    "rotation_degrees": 9.5,
+    "labels": [
+      "Active front • Mastercard • lower L",
+      "Active front • Mastercard • upper L"
+    ],
+    "extremity_delta_mm": [
+      3.575,
+      -33.899,
+      12.061
+    ],
+    "min_overlap_mm": 24.7898,
+    "endpoint_distances_mm": [
+      111.3446,
+      123.2102
+    ],
+    "min_free_length_mm": 33.3446,
+    "max_label_error_um": 0.478
+  },
+  "FrontFlapR": {
+    "poses": 101,
+    "rotation_degrees": 9.5,
+    "labels": [
+      "Active front • Mastercard • lower R",
+      "Active front • Mastercard • upper R"
+    ],
+    "extremity_delta_mm": [
+      -3.575,
+      -33.899,
+      12.061
+    ],
+    "min_overlap_mm": 24.7898,
+    "endpoint_distances_mm": [
+      111.3446,
+      123.2102
+    ],
+    "min_free_length_mm": 33.3446,
+    "max_label_error_um": 0.4771
+  },
+  "RearFlap": {
+    "poses": 101,
+    "rotation_degrees": 27.0,
+    "labels": [
+      "Active rear • DELL Shanghai",
+      "Active rear • ETIHAD"
+    ],
+    "extremity_delta_mm": [
+      0.0,
+      71.902,
+      -35.015
+    ],
+    "min_overlap_mm": 7.8219,
+    "endpoint_distances_mm": [
+      160.0781,
+      95.8735
+    ],
+    "min_free_length_mm": 11.3735,
+    "max_label_error_um": 0.2666
+  },
+  "light_count": {
+    "0": 0,
+    "9299": 0,
+    "9300": 1,
+    "11140": 10,
+    "12099": 14,
+    "12100": 15,
+    "15000": 15
+  },
+  "steer_limits": [
+    -18,
+    18
+  ],
+  "full_paddle_stroke_rad": {
+    "PaddleL": 0.04,
+    "ClutchL": 0.14,
+    "PaddleR": -0.04,
+    "ClutchR": -0.14
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-27",
+  "author": "Codex",
+  "blender": "5.3.1",
+  "source": {
+    "all_source_triangles": 29414,
+    "retained": 21623,
+    "cleaned_or_replaced": 7791,
+    "source_uv_max_abs_error": 0.0,
+    "by_action": {
+      "重制": 3949,
+      "保留": 21623,
+      "去除重叠简化网格": 3842
+    }
+  },
+  "assembly": {
+    "named_nodes": 48,
+    "mesh_objects": 266,
+    "rack_glTF_m": [
+      0,
+      0.5599999999999999,
+      -0.641
+    ],
+    "lift_m": -0.014000000000000005,
+    "instanced_triangles": 67991,
+    "lcd": {
+      "size": [
+        1024,
+        592
+      ],
+      "uv": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    "rev_lamps_lit": 10,
+    "rpm_example": 11140,
+    "marshal_lamps": 6
+  },
+  "motion": {
+    "PaddleL": {
+      "pivot_glTF_m": [
+        -0.00585,
+        0.6018,
+        -0.6722
+      ],
+      "travel_rad": 0.04,
+      "samples": [
+        {
+          "fraction": 0.0,
+          "toward_driver_mm": -0.0,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.125,
+          "toward_driver_mm": 0.503,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.25,
+          "toward_driver_mm": 1.006,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.375,
+          "toward_driver_mm": 1.509,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.5,
+          "toward_driver_mm": 2.012,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.625,
+          "toward_driver_mm": 2.515,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.75,
+          "toward_driver_mm": 3.018,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.875,
+          "toward_driver_mm": 3.521,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 1.0,
+          "toward_driver_mm": 4.024,
+          "contact_pairs": {}
+        }
+      ]
+    },
+    "PaddleR": {
+      "pivot_glTF_m": [
+        0.00585,
+        0.6018,
+        -0.6722
+      ],
+      "travel_rad": -0.04,
+      "samples": [
+        {
+          "fraction": 0.0,
+          "toward_driver_mm": -0.0,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.125,
+          "toward_driver_mm": 0.503,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.25,
+          "toward_driver_mm": 1.006,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.375,
+          "toward_driver_mm": 1.509,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.5,
+          "toward_driver_mm": 2.012,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.625,
+          "toward_driver_mm": 2.515,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.75,
+          "toward_driver_mm": 3.018,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.875,
+          "toward_driver_mm": 3.521,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 1.0,
+          "toward_driver_mm": 4.024,
+          "contact_pairs": {}
+        }
+      ]
+    },
+    "ClutchL": {
+      "pivot_glTF_m": [
+        -0.02394,
+        0.5284,
+        -0.67245
+      ],
+      "travel_rad": 0.14,
+      "samples": [
+        {
+          "fraction": 0.0,
+          "toward_driver_mm": -0.0,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.125,
+          "toward_driver_mm": 1.541,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.25,
+          "toward_driver_mm": 3.093,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.375,
+          "toward_driver_mm": 4.657,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.5,
+          "toward_driver_mm": 6.231,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.625,
+          "toward_driver_mm": 7.814,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.75,
+          "toward_driver_mm": 9.408,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.875,
+          "toward_driver_mm": 11.01,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 1.0,
+          "toward_driver_mm": 12.621,
+          "contact_pairs": {}
+        }
+      ]
+    },
+    "ClutchR": {
+      "pivot_glTF_m": [
+        0.02394,
+        0.5284,
+        -0.67245
+      ],
+      "travel_rad": -0.14,
+      "samples": [
+        {
+          "fraction": 0.0,
+          "toward_driver_mm": -0.0,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.125,
+          "toward_driver_mm": 1.541,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.25,
+          "toward_driver_mm": 3.093,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.375,
+          "toward_driver_mm": 4.657,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.5,
+          "toward_driver_mm": 6.231,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.625,
+          "toward_driver_mm": 7.814,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.75,
+          "toward_driver_mm": 9.408,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 0.875,
+          "toward_driver_mm": 11.01,
+          "contact_pairs": {}
+        },
+        {
+          "fraction": 1.0,
+          "toward_driver_mm": 12.621,
+          "contact_pairs": {}
+        }
+      ]
+    }
+  },
+  "drivers": {
+    "tested": true,
+    "rpm_to_lit": {
+      "0": 0,
+      "9299": 0,
+      "9300": 1,
+      "11140": 10,
+      "12099": 14,
+      "12100": 15,
+      "15000": 15
+    },
+    "steer_degrees": [
+      -18,
+      18,
+      0
+    ],
+    "column_coherent": true
+  }
+}

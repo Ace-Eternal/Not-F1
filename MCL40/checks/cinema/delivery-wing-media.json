@@ -1,0 +1,97 @@
+{
+  "utc": "2026-12-27T20:52:10+00:00",
+  "by": "Codex",
+  "native": "35289faa808a3b90453576982a2947f951fd8c4095fbaa04c87be82ba4e7a23a",
+  "csv": "d83e2ca02559a82eca0a329967c9e41413aeba2a731d88ec0f58efd614171b81",
+  "files": {
+    "Sync": {
+      "path": "renders/aero/MCL40-Aero-Sync.mp4",
+      "bytes": 23920305,
+      "sha256": "810368f8358c192a2c102a5f8dbab8eaedee765a10e8cbd2b9f661c5342a7920",
+      "frames": 125,
+      "size": [
+        3840,
+        2160
+      ],
+      "duration": 5.0,
+      "fps": 25,
+      "video": "AVC High BT.709 limited",
+      "audio": false,
+      "chapters": [],
+      "psnr_y": 52.505305609505434,
+      "psnr": 51.736631736148524,
+      "min_y": 50.75,
+      "pts_verified": true
+    },
+    "Detail": {
+      "path": "renders/aero/MCL40-Aero-Details.mp4",
+      "bytes": 24979394,
+      "sha256": "861ac5062cf4964d5c51857037ee3bdf3e6c7f63c3a844970ee23d55a90e1b0d",
+      "frames": 500,
+      "size": [
+        1920,
+        1080
+      ],
+      "duration": 20.0,
+      "fps": 25,
+      "video": "AVC High BT.709 limited",
+      "audio": false,
+      "chapters": [
+        {
+          "id": 0,
+          "time_base": "1/1000",
+          "start": 0,
+          "start_time": "0.000000",
+          "end": 5000,
+          "end_time": "5.000000",
+          "tags": {
+            "title": "Front Flap"
+          }
+        },
+        {
+          "id": 1,
+          "time_base": "1/1000",
+          "start": 5000,
+          "start_time": "5.000000",
+          "end": 10000,
+          "end_time": "10.000000",
+          "tags": {
+            "title": "Front Link"
+          }
+        },
+        {
+          "id": 2,
+          "time_base": "1/1000",
+          "start": 10000,
+          "start_time": "10.000000",
+          "end": 15000,
+          "end_time": "15.000000",
+          "tags": {
+            "title": "Rear Flap"
+          }
+        },
+        {
+          "id": 3,
+          "time_base": "1/1000",
+          "start": 15000,
+          "start_time": "15.000000",
+          "end": 20000,
+          "end_time": "20.000000",
+          "tags": {
+            "title": "Rear Link"
+          }
+        }
+      ],
+      "psnr_y": 52.64585604049826,
+      "psnr": 51.97281258476223,
+      "min_y": 49.15,
+      "pts_verified": true
+    }
+  },
+  "poster": {
+    "path": "renders/aero/Sync.png",
+    "bytes": 8407257,
+    "sha256": "e5cd4e174c6ddd023d7aea2fd24a70984dcc3738319bba8124f1edad252b49a3"
+  },
+  "passed": true
+}

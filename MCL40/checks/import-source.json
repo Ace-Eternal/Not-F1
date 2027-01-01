@@ -1,0 +1,421 @@
+{
+  "version": "5.3.1",
+  "scale": 1.0,
+  "unit": "METRIC",
+  "parts": [
+    {
+      "name": "f1_2026_mcl40",
+      "rotation": [
+        0.7071068286895752,
+        0.7071068286895752,
+        0.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.3435885648505064e-07,
+          -1.0000001192092896,
+          0.0
+        ],
+        [
+          0.0,
+          1.0000001192092896,
+          -1.3435885648505064e-07,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "size": [
+        1.921323299407959,
+        1.1958507299423218,
+        5.30807638168335
+      ],
+      "vertex": 220347,
+      "faces": 276870,
+      "uv": [
+        "UVMap"
+      ],
+      "norms": [
+        0.9999997019767761,
+        1.000000238418579
+      ],
+      "split": true,
+      "materials": [
+        {
+          "name": "mclaren_carbon2",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_paint",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_detail",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_carbon1",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_decals",
+          "alpha": false
+        },
+        {
+          "name": "sidewall.008",
+          "alpha": false
+        },
+        {
+          "name": "tread_medium.008",
+          "alpha": false
+        },
+        {
+          "name": "discs.009",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_wheel_hub",
+          "alpha": false
+        },
+        {
+          "name": "rear_light_2.008",
+          "alpha": false
+        },
+        {
+          "name": "gp21_cinture",
+          "alpha": false
+        },
+        {
+          "name": "chrome.006",
+          "alpha": false
+        },
+        {
+          "name": "generics2",
+          "alpha": false
+        },
+        {
+          "name": "glass.001",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_mirror",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_number_1",
+          "alpha": false
+        },
+        {
+          "name": "mclaren_color",
+          "alpha": false
+        },
+        {
+          "name": "black_s",
+          "alpha": false
+        },
+        {
+          "name": "lcd_mcl39",
+          "alpha": false
+        },
+        {
+          "name": "clearled",
+          "alpha": false
+        },
+        {
+          "name": "mcl39_sw",
+          "alpha": false
+        },
+        {
+          "name": "indicator",
+          "alpha": false
+        },
+        {
+          "name": "mcl39_sw_carbon",
+          "alpha": false
+        },
+        {
+          "name": "sw_decals.004",
+          "alpha": false
+        },
+        {
+          "name": "kers_red.005",
+          "alpha": false
+        },
+        {
+          "name": "kers_brown",
+          "alpha": false
+        },
+        {
+          "name": "kers_green.005",
+          "alpha": false
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "name": "AC_black.DDS",
+      "packed": true,
+      "size": [
+        16,
+        16
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "AC_silver.dds",
+      "packed": true,
+      "size": [
+        8,
+        8
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "carbon-fiber",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "carbon_fiber_3.dds",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "carbon_fiber_nm_3.dds",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "colors": "Non-Color"
+    },
+    {
+      "name": "clearled.dds",
+      "packed": true,
+      "size": [
+        32,
+        32
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "color_gold",
+      "packed": true,
+      "size": [
+        64,
+        64
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "disc_d.dds",
+      "packed": true,
+      "size": [
+        64,
+        64
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "driver_color.dds",
+      "packed": true,
+      "size": [
+        64,
+        64
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "ext_carbon_fiber_d.dds",
+      "packed": true,
+      "size": [
+        128,
+        128
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "flat_nm.dds",
+      "packed": true,
+      "size": [
+        32,
+        32
+      ],
+      "colors": "Non-Color"
+    },
+    {
+      "name": "generic_main2_d",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "glass_da.dds",
+      "packed": true,
+      "size": [
+        128,
+        64
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "gp21_cinture.dds",
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "gp21_cinture_NM.dds",
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "colors": "Non-Color"
+    },
+    {
+      "name": "int_indicator_d.dds",
+      "packed": true,
+      "size": [
+        128,
+        128
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "LCD",
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mclaren_decal_da",
+      "packed": true,
+      "size": [
+        4096,
+        4096
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mclaren_details_d",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mclaren_driver_1",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mclaren_paint_d",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mclaren_steering_wheel_d",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mclaren_steering_wheel_decals_da",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mclaren_wheel_d",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "mirror",
+      "packed": true,
+      "size": [
+        128,
+        64
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "Normal.dds",
+      "packed": true,
+      "size": [
+        4096,
+        4096
+      ],
+      "colors": "Non-Color"
+    },
+    {
+      "name": "rear_light_2_d.dds",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ],
+      "colors": "sRGB"
+    },
+    {
+      "name": "S.dds",
+      "packed": true,
+      "size": [
+        4096,
+        4096
+      ],
+      "colors": "sRGB"
+    }
+  ]
+}

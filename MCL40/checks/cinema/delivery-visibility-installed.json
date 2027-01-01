@@ -1,0 +1,53 @@
+{
+  "author": "Codex",
+  "when": "2026-12-29T16:42:51+00:00",
+  "rebuilt_UTC": "2026-12-29T16:41:26+00:00",
+  "earlier": {
+    "preview/occlusion.py": "5a89419e080ef0315850242e9ebac915e356d249179b840f050afa5df5eeed55",
+    "preview/studio.js": "3ff8101c986a5ebfaae8f1be43d9952c8f776b40d38e45ec10c52dd8948b09e0",
+    "preview/check.mjs": "34c9a2dece7ad3f4668938628568b32b5764f7fab98b8fa760e43ac6d553ac42",
+    "preview/browser.cjs": "9ee62b080a2092caedffa00469980ebbe630992cb26773bb512a76aaeb775556",
+    "preview/README.md": "e5ceb192670563110cbf01a7398cc06eef05278563fbbcefd9c8d27c93cd89f4",
+    "preview/page.html": "bed41371671f4a70f14c912133181631c57eca6797a7717844106daae56f21e5",
+    "preview/build.json": "b8aedca1fa6eef5290d62e5e0b6c511c8c3ee6becf04e9cc9db71c52e9322ceb",
+    "preview/model.js": "b408219b35efe8da9f29d165398871300c918a5a3f0e4b8a6284a73dba78ed69",
+    "preview/live.min.js": "7bce02af470ba8e278cbed4bbb53ec8ae64f9635e22c4277a115cd777a13e180",
+    "index.html": "9310ea36972bd69d72ade2f253dc6fc39357a0e1c16cd89ed9c4224cf472f51c",
+    "source/framing.py": "3895cc9aa2b0c500c98c9786fe97145f40be4a23046cc22fff4b107d103a1e20",
+    "source/render.py": "0609c456402fe02352ebfeed720ad19b9b66e8c607ffa4d4c63b325bf960df7e",
+    "checks/framing.json": "137c0f5a921944227c8d8489fbbb74f07f51cb3650666a5bdb98da7389125cf2",
+    "checks/web/integrity.json": "04b1c6a3ce0ca0e9d2744ad33a51b641c3a296c96f40885009aefe4db7955402"
+  },
+  "current": {
+    "preview/occlusion.py": "5df73d8dd892ede4fbc1ee650a1631f638411cbbaca70f61536abe975fe2708a",
+    "preview/studio.js": "347e26f10efcbe7eacda3cbec684528596fbd8388bc415d5c2973d9634bd3d91",
+    "preview/check.mjs": "ef1c36f231015152fbced18874e4cf8fef352e8e49f4da4bcebe43650534d157",
+    "preview/browser.cjs": "b8576f9a14d92e581995965f6d2707a9d0f231f3c76b3ec65130a3dde2077f0e",
+    "preview/README.md": "b75a72c77148ff52774535af5c4f0f6b5e1f54eadc541e57793e60d689e38b4a",
+    "preview/page.html": "daca0ba4e6bde09e085512615c7bd774ef489442f340723f73058849f45e20ab",
+    "preview/build.json": "b3c373e860d801189a5a43723ebe913064dfba5e5de5a53e9a6b810fa0caf0c6",
+    "preview/model.js": "046475192342853b5105c7720392652ea791938f4e664c4646e4cdfed3380876",
+    "preview/live.min.js": "0ce5e6fa879dbd86e5d1e19ff38d153f054f43b492f0f1279a2e256580802cf6",
+    "index.html": "59c6a7931a5b6135b595e8b48c8fa2dbe3c98f58b33d964e36a3311ddf51abc4",
+    "source/framing.py": "659cece11de8d833190218b36ed4a32607ca145c7214dcef91c2fd3abac5810a",
+    "source/render.py": "8a813fa09350f27f35cb4c00c107c011a25c815e09545ae27ba4c80d9dd6b749",
+    "checks/framing.json": "f254a0839cab8748847fa2f5a704ab9bae79be7ac3e3f6670743c4cc1593dc2f",
+    "checks/web/integrity.json": "69d35d9b1bfb7d0d3b32bc2abbd1e23e33c08a0edd4a33fb98798124a37aeb0a",
+    "MCL40.blend": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361",
+    "MCL40.glb": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+    "MCL40-Film.blend": "ff9919e4cc2e96945efd972efc49e8587ac9c994b2ebc0ecf9d9330b1018de2a",
+    "preview/motion.js": "54b252a0ca88b3f24e6f783d55051c337d59e45059a6311d709d74d66037e25d",
+    "checks/axes.json": "5e510bcd99ecf971bd8aa1a4dfc6412565b880d2fad950a6a489006f1afd1b83",
+    "checks/cameras.json": "56ad0e4711492fb4308ab54808b41513c800ede14e81dd0a24d85b2b902c9ae1"
+  },
+  "service": {
+    "_MCLBENCH": 108372,
+    "_MCLHEADERS": 86493
+  },
+  "lens": {
+    "tests": 420,
+    "visible": 0,
+    "margin": 0.9257732629776001
+  },
+  "passed": true
+}

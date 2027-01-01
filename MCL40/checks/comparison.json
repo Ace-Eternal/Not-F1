@@ -1,0 +1,998 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "partial": false,
+  "tests": [
+    {
+      "client": "Chrome",
+      "version": "159.0.8154.113",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "views": {
+        "Q": {
+          "title": "上海站排位赛 · MCL40 对照",
+          "old": [
+            4220,
+            2374
+          ],
+          "current": [
+            2688,
+            1512
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            543.53125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Q",
+          "input": 30,
+          "pairs": 22,
+          "checked_regions": 4,
+          "cameras": [
+            "Hero",
+            "Nose",
+            "Suspension",
+            "Inlet"
+          ]
+        },
+        "FP1": {
+          "title": "上海站第一次练习 · MCL40 对照",
+          "old": [
+            3409,
+            1918
+          ],
+          "current": [
+            2688,
+            1512
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            543.53125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "FP1",
+          "input": 30,
+          "pairs": 22,
+          "checked_regions": 4,
+          "cameras": [
+            "Side",
+            "FrontActuator",
+            "Cockpit",
+            "RearWing"
+          ]
+        },
+        "Rear": {
+          "title": "车尾与扩散器 · MCL40 对照",
+          "old": [
+            2100,
+            1399
+          ],
+          "current": [
+            2100,
+            1399
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            643.734375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Rear",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Rear",
+            "RearWing",
+            "Exhaust",
+            "Diffuser"
+          ]
+        },
+        "Driver": {
+          "title": "车手眼位 · MCL40 对照",
+          "old": [
+            2400,
+            1281
+          ],
+          "current": [
+            3200,
+            1708
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            515.75
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Driver",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Driver",
+            "Halo",
+            "WheelFace",
+            "Mirror"
+          ]
+        },
+        "Face": {
+          "title": "从原件到 2026 方向盘 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            647.328125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Face",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "WheelFront",
+            "WheelFront",
+            "WheelFace",
+            "WheelFront"
+          ]
+        },
+        "Back": {
+          "title": "拨片与快拆 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            647.328125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Back",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "WheelBack",
+            "WheelBack",
+            "WheelBack",
+            "WheelBack"
+          ]
+        },
+        "Skin": {
+          "title": "侧箱高光 · MCL40 对照",
+          "old": [
+            3456,
+            1422
+          ],
+          "current": [
+            3456,
+            1422
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            397.578125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Skin",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Top",
+            "Inlet",
+            "Right",
+            "Halo"
+          ]
+        },
+        "Club": {
+          "title": "侧箱字标 · MCL40 对照",
+          "old": [
+            2400,
+            972
+          ],
+          "current": [
+            2400,
+            972
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            391.34375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Club",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "ClubProof",
+            "ClubProof",
+            "ClubProof",
+            "ClubProof"
+          ]
+        },
+        "Cat": {
+          "title": "Halo 跃豹 · MCL40 对照",
+          "old": [
+            2400,
+            1000
+          ],
+          "current": [
+            2400,
+            1000
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            402.609375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Cat",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "HaloProof",
+            "HaloProof",
+            "HaloProof",
+            "HaloProof"
+          ]
+        },
+        "Shield": {
+          "title": "前轮双导流罩 · MCL40 对照",
+          "old": [
+            3840,
+            2341
+          ],
+          "current": [
+            3840,
+            2341
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            589.078125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Shield",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Shield",
+            "Shield",
+            "Shield",
+            "Brake"
+          ]
+        },
+        "RearBrake": {
+          "title": "后盘透气窗与散热针 · MCL40 对照",
+          "old": [
+            3840,
+            2370
+          ],
+          "current": [
+            3840,
+            2370
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            596.375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "RearBrake",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "RearBrake",
+            "RearBrake",
+            "RearBrake",
+            "RearBrake"
+          ]
+        },
+        "Rotor": {
+          "title": "制动盘通风孔 · MCL40 对照",
+          "old": [
+            3840,
+            2233
+          ],
+          "current": [
+            3840,
+            2233
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            561.90625
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Rotor",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Rotor",
+            "Rotor",
+            "Rotor",
+            "Shield"
+          ]
+        },
+        "AeroFront": {
+          "title": "前翼襟翼 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            543.53125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroFront",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "checked_regions": 4,
+          "cameras": [
+            "FrontWing",
+            "FrontWing",
+            "FrontWing",
+            "FrontWing"
+          ]
+        },
+        "AeroFrontLink": {
+          "title": "前翼推杆 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            543.53125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroFrontLink",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "pin_errors_px": [
+            0.0000139563441070613,
+            0.00016495699654675268,
+            0.0002311491774676367,
+            0.00010284687941270245
+          ],
+          "checked_regions": 4,
+          "cameras": [
+            "FrontActuator",
+            "FrontActuator",
+            "FrontActuator",
+            "FrontWing"
+          ]
+        },
+        "AeroRear": {
+          "title": "后翼襟翼 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            543.53125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroRear",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "checked_regions": 4,
+          "cameras": [
+            "RearWing",
+            "RearWing",
+            "RearActuator",
+            "RearWing"
+          ]
+        },
+        "AeroRearLink": {
+          "title": "后翼推杆 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            966.296875,
+            543.53125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroRearLink",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "pin_errors_px": [
+            0.000024009364124444226,
+            0.00010946786695780271,
+            0.000024184072891077456,
+            0.0000863392058813699
+          ],
+          "checked_regions": 4,
+          "cameras": [
+            "RearActuator",
+            "RearActuator",
+            "RearActuator",
+            "RearWing"
+          ]
+        }
+      },
+      "errors": [],
+      "external": [],
+      "layout_widths": [
+        900,
+        1020,
+        1021,
+        1024,
+        1280,
+        1366,
+        1371,
+        1440,
+        1920,
+        1990,
+        1991,
+        2048,
+        2560
+      ]
+    },
+    {
+      "client": "Edge touch",
+      "version": "159.0.4402.78",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "views": {
+        "Q": {
+          "title": "上海站排位赛 · MCL40 对照",
+          "old": [
+            4220,
+            2374
+          ],
+          "current": [
+            2688,
+            1512
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            201.375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Q",
+          "input": 30,
+          "pairs": 22,
+          "checked_regions": 4,
+          "cameras": [
+            "Hero",
+            "Nose",
+            "Suspension",
+            "Inlet"
+          ]
+        },
+        "FP1": {
+          "title": "上海站第一次练习 · MCL40 对照",
+          "old": [
+            3409,
+            1918
+          ],
+          "current": [
+            2688,
+            1512
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            201.375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "FP1",
+          "input": 30,
+          "pairs": 22,
+          "checked_regions": 4,
+          "cameras": [
+            "Side",
+            "FrontActuator",
+            "Cockpit",
+            "RearWing"
+          ]
+        },
+        "Rear": {
+          "title": "车尾与扩散器 · MCL40 对照",
+          "old": [
+            2100,
+            1399
+          ],
+          "current": [
+            2100,
+            1399
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            238.484375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Rear",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Rear",
+            "RearWing",
+            "Exhaust",
+            "Diffuser"
+          ]
+        },
+        "Driver": {
+          "title": "车手眼位 · MCL40 对照",
+          "old": [
+            2400,
+            1281
+          ],
+          "current": [
+            3200,
+            1708
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            191.078125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Driver",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Driver",
+            "Halo",
+            "WheelFace",
+            "Mirror"
+          ]
+        },
+        "Face": {
+          "title": "从原件到 2026 方向盘 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            239.828125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Face",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "WheelFront",
+            "WheelFront",
+            "WheelFace",
+            "WheelFront"
+          ]
+        },
+        "Back": {
+          "title": "拨片与快拆 · MCL40 对照",
+          "old": [
+            2048,
+            1372
+          ],
+          "current": [
+            2048,
+            1372
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            239.828125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Back",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "WheelBack",
+            "WheelBack",
+            "WheelBack",
+            "WheelBack"
+          ]
+        },
+        "Skin": {
+          "title": "侧箱高光 · MCL40 对照",
+          "old": [
+            3456,
+            1422
+          ],
+          "current": [
+            3456,
+            1422
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            147.296875
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Skin",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Top",
+            "Inlet",
+            "Right",
+            "Halo"
+          ]
+        },
+        "Club": {
+          "title": "侧箱字标 · MCL40 对照",
+          "old": [
+            2400,
+            972
+          ],
+          "current": [
+            2400,
+            972
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            144.984375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Club",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "ClubProof",
+            "ClubProof",
+            "ClubProof",
+            "ClubProof"
+          ]
+        },
+        "Cat": {
+          "title": "Halo 跃豹 · MCL40 对照",
+          "old": [
+            2400,
+            1000
+          ],
+          "current": [
+            2400,
+            1000
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            149.15625
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Cat",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "HaloProof",
+            "HaloProof",
+            "HaloProof",
+            "HaloProof"
+          ]
+        },
+        "Shield": {
+          "title": "前轮双导流罩 · MCL40 对照",
+          "old": [
+            3840,
+            2341
+          ],
+          "current": [
+            3840,
+            2341
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            218.234375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Shield",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Shield",
+            "Shield",
+            "Shield",
+            "Brake"
+          ]
+        },
+        "RearBrake": {
+          "title": "后盘透气窗与散热针 · MCL40 对照",
+          "old": [
+            3840,
+            2370
+          ],
+          "current": [
+            3840,
+            2370
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            220.953125
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "RearBrake",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "RearBrake",
+            "RearBrake",
+            "RearBrake",
+            "RearBrake"
+          ]
+        },
+        "Rotor": {
+          "title": "制动盘通风孔 · MCL40 对照",
+          "old": [
+            3840,
+            2233
+          ],
+          "current": [
+            3840,
+            2233
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            208.171875
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "Rotor",
+          "input": 30,
+          "checked_regions": 4,
+          "cameras": [
+            "Rotor",
+            "Rotor",
+            "Rotor",
+            "Shield"
+          ]
+        },
+        "AeroFront": {
+          "title": "前翼襟翼 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            201.375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroFront",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "checked_regions": 4,
+          "cameras": [
+            "FrontWing",
+            "FrontWing",
+            "FrontWing",
+            "FrontWing"
+          ]
+        },
+        "AeroFrontLink": {
+          "title": "前翼推杆 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            201.375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroFrontLink",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "pin_errors_px": [
+            0.000005263811325447035,
+            0.0000735133429530334,
+            0.00003221342314557887,
+            0.00005289122975221261
+          ],
+          "checked_regions": 4,
+          "cameras": [
+            "FrontActuator",
+            "FrontActuator",
+            "FrontActuator",
+            "FrontWing"
+          ]
+        },
+        "AeroRear": {
+          "title": "后翼襟翼 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            201.375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroRear",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "checked_regions": 4,
+          "cameras": [
+            "RearWing",
+            "RearWing",
+            "RearActuator",
+            "RearWing"
+          ]
+        },
+        "AeroRearLink": {
+          "title": "后翼推杆 · MCL40 对照",
+          "old": [
+            3840,
+            2160
+          ],
+          "current": [
+            3840,
+            2160
+          ],
+          "horizontal_scroll": 0,
+          "rect": [
+            358,
+            201.375
+          ],
+          "indicators": 1,
+          "buttons": 4,
+          "cut": "50",
+          "ready": "AeroRearLink",
+          "input": 30,
+          "first_tap": 30,
+          "reset": 50,
+          "pin_errors_px": [
+            0.000006420338095070238,
+            0.0000618524063831662,
+            0.00001950226643976394,
+            0.00004804183294313504
+          ],
+          "checked_regions": 4,
+          "cameras": [
+            "RearActuator",
+            "RearActuator",
+            "RearActuator",
+            "RearWing"
+          ]
+        }
+      },
+      "errors": [],
+      "external": [],
+      "layout_widths": [
+        320,
+        360,
+        390,
+        575,
+        680,
+        681,
+        700,
+        768,
+        844
+      ]
+    }
+  ],
+  "pass": true
+}

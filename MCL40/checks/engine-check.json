@@ -1,0 +1,428 @@
+{
+  "ties": [
+    15,
+    15
+  ],
+  "objects": {
+    "Manifold • primary L1": {
+      "axis_distance_mm": 8.944114369636164e-05,
+      "radius_delta_mm": 1.1615199102976703e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary R1": {
+      "axis_distance_mm": 0.0001089423340993821,
+      "radius_delta_mm": 1.1615199102976703e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary L2": {
+      "axis_distance_mm": 0.00017077649795670124,
+      "radius_delta_mm": 1.267425973594527e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary R2": {
+      "axis_distance_mm": 0.00011299445570403544,
+      "radius_delta_mm": 1.267425973594527e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary L3": {
+      "axis_distance_mm": 8.285949030465511e-05,
+      "radius_delta_mm": 1.9100690057172187e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary R3": {
+      "axis_distance_mm": 0.00013916813352777437,
+      "radius_delta_mm": 1.9100690057172187e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Ignition • bridge L1": {
+      "outer": {}
+    },
+    "Ignition • bridge L2": {
+      "outer": {}
+    },
+    "Ignition • bridge L3": {
+      "outer": {}
+    },
+    "Ignition • bridge R1": {
+      "outer": {}
+    },
+    "Ignition • bridge R2": {
+      "outer": {}
+    },
+    "Ignition • bridge R3": {
+      "outer": {}
+    },
+    "Manifold • band L": {
+      "outer": {}
+    },
+    "Manifold • band lip L": {
+      "outer": {}
+    },
+    "Manifold • band lip L.001": {
+      "outer": {}
+    },
+    "Manifold • band lip R": {
+      "outer": {}
+    },
+    "Manifold • band lip R.001": {
+      "outer": {}
+    },
+    "Manifold • band R": {
+      "outer": {}
+    },
+    "Coolant • boot L flow": {
+      "outer": {}
+    },
+    "Coolant • boot L return": {
+      "outer": {}
+    },
+    "Coolant • hose L flow": {
+      "outer": {}
+    },
+    "Coolant • hose L return": {
+      "outer": {}
+    },
+    "Coolant • union L flow": {
+      "outer": {}
+    },
+    "Coolant • union L return": {
+      "outer": {}
+    },
+    "Coolant • union seat L flow": {
+      "outer": {}
+    },
+    "Coolant • union seat L return": {
+      "outer": {}
+    },
+    "Coolant • boot R flow": {
+      "outer": {}
+    },
+    "Coolant • boot R return": {
+      "outer": {}
+    },
+    "Coolant • hose R flow": {
+      "outer": {}
+    },
+    "Coolant • hose R return": {
+      "outer": {}
+    },
+    "Coolant • union R flow": {
+      "outer": {}
+    },
+    "Coolant • union R return": {
+      "outer": {}
+    },
+    "Coolant • union seat R flow": {
+      "outer": {}
+    },
+    "Coolant • union seat R return": {
+      "outer": {}
+    },
+    "Exhaust • annular transition": {
+      "rings": 59,
+      "closed_seam_mm": 0.0,
+      "self_contacts": 0,
+      "outer": {}
+    },
+    "Exhaust • rolled outlet": {
+      "rings": 35,
+      "closed_seam_mm": 0.0,
+      "self_contacts": 0,
+      "outer": {}
+    },
+    "outlet_joint_mm": 0.0
+  },
+  "primary_contacts": {},
+  "cooling": {
+    "source_faces": {
+      "10": 173,
+      "11": 173,
+      "15": 140,
+      "295": 4,
+      "294": 4,
+      "239": 8,
+      "240": 8,
+      "241": 8,
+      "242": 8,
+      "243": 8,
+      "244": 8,
+      "245": 8
+    },
+    "closed_edges": 930,
+    "volume_mm3": 37783.80158692474,
+    "seated_tips": 36,
+    "worst_end_mm": 6.291359750321135e-05,
+    "vanes": 9,
+    "sampled_core_clearance_mm": 0.8706703782081604,
+    "core_contacts": 0,
+    "outer_checked": [
+      "Intake • cooler fins",
+      "Overhead • aft A band",
+      "Overhead • aft A boot",
+      "Overhead • aft A elbow",
+      "Overhead • aft A flare",
+      "Overhead • aft A gland",
+      "Overhead • aft A hex",
+      "Overhead • aft A seat",
+      "Overhead • aft A seat lip",
+      "Overhead • aft A sleeve",
+      "Overhead • aft A swage",
+      "Overhead • aft A witness",
+      "Overhead • aft B band",
+      "Overhead • aft B boot",
+      "Overhead • aft B elbow",
+      "Overhead • aft B flare",
+      "Overhead • aft B gland",
+      "Overhead • aft B hex",
+      "Overhead • aft B seat",
+      "Overhead • aft B seat lip",
+      "Overhead • aft B sleeve",
+      "Overhead • aft B swage",
+      "Overhead • aft B witness",
+      "Overhead • bedding L",
+      "Overhead • bedding R",
+      "Overhead • braze line L",
+      "Overhead • braze line R",
+      "Overhead • bridge L1",
+      "Overhead • bridge L2",
+      "Overhead • bridge R1",
+      "Overhead • bridge R2",
+      "Overhead • bushing L1",
+      "Overhead • bushing L2",
+      "Overhead • bushing R1",
+      "Overhead • bushing R2",
+      "Overhead • cooler matrix",
+      "Overhead • discharge edge",
+      "Overhead • exit fences",
+      "Overhead • folded lip L",
+      "Overhead • folded lip R",
+      "Overhead • forward band",
+      "Overhead • forward boot",
+      "Overhead • forward elbow",
+      "Overhead • forward flare",
+      "Overhead • forward gland",
+      "Overhead • forward hex",
+      "Overhead • forward seat",
+      "Overhead • forward seat lip",
+      "Overhead • forward sleeve",
+      "Overhead • forward swage",
+      "Overhead • forward witness",
+      "Overhead • header cap",
+      "Overhead • header seal",
+      "Overhead • lug L1",
+      "Overhead • lug L2",
+      "Overhead • lug R1",
+      "Overhead • lug R2",
+      "Overhead • relief hex L1",
+      "Overhead • relief hex L2",
+      "Overhead • relief L1",
+      "Overhead • relief L2",
+      "Overhead • rolled vane returns",
+      "Overhead • saddle base L1",
+      "Overhead • saddle base L2",
+      "Overhead • saddle L1",
+      "Overhead • saddle L2",
+      "Overhead • side headers L",
+      "Overhead • side headers R",
+      "Overhead • tie bolts L Gas seal",
+      "Overhead • tie bolts L Gland",
+      "Overhead • tie bolts L Machined head",
+      "Overhead • tie bolts L Socket",
+      "Overhead • tie bolts L Steel",
+      "Overhead • tie bolts R Gas seal",
+      "Overhead • tie bolts R Gland",
+      "Overhead • tie bolts R Machined head",
+      "Overhead • tie bolts R Socket",
+      "Overhead • tie bolts R Steel",
+      "Overhead • upper crimp L",
+      "Overhead • upper crimp R",
+      "Coolant • jacket L",
+      "Coolant • swaged band L",
+      "Coolant • swaged band L.001",
+      "Radiator • bright arris L1",
+      "Radiator • bright arris L2",
+      "Radiator • clip heads L Gas seal",
+      "Radiator • clip heads L Gland",
+      "Radiator • clip heads L Machined head",
+      "Radiator • clip heads L Socket",
+      "Radiator • clip heads L Steel",
+      "Radiator • lower hem L",
+      "Radiator • pressed hem L1",
+      "Radiator • pressed hem L2",
+      "Radiator • pressed rib L1",
+      "Radiator • pressed rib L2",
+      "Radiator • pressed rib L3",
+      "Radiator • thermal facing L",
+      "Radiator • thermal inset L",
+      "Radiator • thermal swage L",
+      "Coolant • jacket R",
+      "Coolant • swaged band R",
+      "Coolant • swaged band R.001",
+      "Radiator • bright arris R1",
+      "Radiator • bright arris R2",
+      "Radiator • clip heads R Gas seal",
+      "Radiator • clip heads R Gland",
+      "Radiator • clip heads R Machined head",
+      "Radiator • clip heads R Socket",
+      "Radiator • clip heads R Steel",
+      "Radiator • lower hem R",
+      "Radiator • pressed hem R1",
+      "Radiator • pressed hem R2",
+      "Radiator • pressed rib R1",
+      "Radiator • pressed rib R2",
+      "Radiator • pressed rib R3",
+      "Intake • cap L",
+      "Intake • cap R",
+      "Intake • mount clip L",
+      "Intake • mount clip R",
+      "Intake • mount pad L",
+      "Intake • mount pad R",
+      "Intake • mount rib L",
+      "Intake • mount rib L.001",
+      "Intake • mount rib L.002",
+      "Intake • mount rib R",
+      "Intake • mount rib R.001",
+      "Intake • mount rib R.002",
+      "Intake • mount sockets L Gas seal",
+      "Intake • mount sockets L Gland",
+      "Intake • mount sockets L Machined head",
+      "Intake • mount sockets L Socket",
+      "Intake • mount sockets L Steel",
+      "Intake • mount sockets R Gas seal",
+      "Intake • mount sockets R Gland",
+      "Intake • mount sockets R Machined head",
+      "Intake • mount sockets R Socket",
+      "Intake • mount sockets R Steel",
+      "Intake • pad seal L",
+      "Intake • pad seal R",
+      "Intake • plenum sockets L Gas seal",
+      "Intake • plenum sockets L Gland",
+      "Intake • plenum sockets L Machined head",
+      "Intake • plenum sockets L Socket",
+      "Intake • plenum sockets L Steel",
+      "Intake • plenum sockets R Gas seal",
+      "Intake • plenum sockets R Gland",
+      "Intake • plenum sockets R Machined head",
+      "Intake • plenum sockets R Socket",
+      "Intake • plenum sockets R Steel"
+    ],
+    "lines": [
+      {
+        "name": "Overhead • forward sleeve",
+        "attachment": 140,
+        "core_to_skin_mm": 0.9255703091621399,
+        "core_to_swage_mm": 2.80057430267334,
+        "min_bend_mm": 21.132404327392578,
+        "sleeve_self_contacts": 0
+      },
+      {
+        "name": "Overhead • aft A sleeve",
+        "attachment": 118,
+        "core_to_skin_mm": 2.208523750305176,
+        "core_to_swage_mm": 2.799781084060669,
+        "min_bend_mm": 28.91435432434082,
+        "sleeve_self_contacts": 0
+      },
+      {
+        "name": "Overhead • aft B sleeve",
+        "attachment": 117,
+        "core_to_skin_mm": 1.0336503982543945,
+        "core_to_swage_mm": 2.7998838424682617,
+        "min_bend_mm": 17.457611083984375,
+        "sleeve_self_contacts": 0
+      }
+    ],
+    "line_contacts": {},
+    "fabric": [
+      {
+        "name": "Intake • cooler fins",
+        "repeat_per_m": 9.22,
+        "projected_triangles": 0,
+        "projected_area_ratio": 0.0,
+        "distortion_before": 2.2825594783134697,
+        "distortion_after": 1.025625630184893
+      },
+      {
+        "name": "Overhead • exit fences",
+        "repeat_per_m": 8.24,
+        "projected_triangles": 0,
+        "projected_area_ratio": 0.0,
+        "distortion_before": 2.035620072303663,
+        "distortion_after": 1.1266212919440037
+      },
+      {
+        "name": "Overhead • header cap",
+        "repeat_per_m": 8.24,
+        "projected_triangles": 0,
+        "projected_area_ratio": 0.0,
+        "distortion_before": 2.1295118479945723,
+        "distortion_after": 1.0484561352572368
+      },
+      {
+        "name": "Radiator • lower shroud L",
+        "repeat_per_m": 8.24,
+        "projected_triangles": 8,
+        "projected_area_ratio": 0.04898841010520699,
+        "distortion_before": 1.7437583506296108,
+        "distortion_after": 1.3757871046509318
+      },
+      {
+        "name": "Radiator • lower shroud R",
+        "repeat_per_m": 8.24,
+        "projected_triangles": 8,
+        "projected_area_ratio": 0.04898841010520699,
+        "distortion_before": 1.7437584152584302,
+        "distortion_after": 1.3757871714433312
+      },
+      {
+        "name": "Intake • duct and overhead cooler",
+        "repeat_per_m": 8.24,
+        "projected_triangles": 0,
+        "projected_area_ratio": 0.0,
+        "distortion_before": 2.172347094299687,
+        "distortion_after": 1.0967845609086215
+      },
+      {
+        "name": "Intake • plenum cover L",
+        "repeat_per_m": 8.24,
+        "projected_triangles": 0,
+        "projected_area_ratio": 0.0,
+        "distortion_before": 2.277493765381025,
+        "distortion_after": 1.0643032584324386
+      },
+      {
+        "name": "Intake • plenum cover R",
+        "repeat_per_m": 8.24,
+        "projected_triangles": 0,
+        "projected_area_ratio": 0.0,
+        "distortion_before": 2.2774937348958133,
+        "distortion_after": 1.0643033194059666
+      }
+    ],
+    "fitting_contacts": {
+      "Intake • mount pad L": 6,
+      "Intake • pad seal L": 82,
+      "Coolant • jacket L": 39,
+      "Radiator • lower hem L": 37,
+      "Overhead • bedding L": 470,
+      "Intake • mount pad R": 7,
+      "Intake • pad seal R": 82,
+      "Coolant • jacket R": 39,
+      "Radiator • lower hem R": 36,
+      "Overhead • bedding R": 470
+    }
+  },
+  "errors": []
+}

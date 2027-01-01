@@ -1,0 +1,131 @@
+{
+  "by": "Codex",
+  "utc": "2026-12-29T14:11:20+00:00",
+  "source": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361",
+  "measurement": "Mean absolute luminance change on 768 by 320 source reductions around the render restart. Frames indexed from zero.",
+  "full_headers": 1152,
+  "sampled": [
+    {
+      "index": 1066,
+      "sha256": "a51328f4e8c61ef22090fe4ffc89d9a622fda5affb3b255e92f7946b125374fd",
+      "luma": 36.63527
+    },
+    {
+      "index": 1067,
+      "sha256": "c2bc2554aff45a40fefa848f13620be2c38cf296b558eaf21f5bb6a8f460c95c",
+      "luma": 36.58666,
+      "difference": 4.38127
+    },
+    {
+      "index": 1068,
+      "sha256": "043887caefebe8be48321d920b9c47a926ab8c9fdb3e21017acd6eabba763217",
+      "luma": 36.52629,
+      "difference": 4.31956
+    },
+    {
+      "index": 1069,
+      "sha256": "537b42daf9f9a88f5f2f38b45333bbf7577d4d84a506d1f862b262a913ef2806",
+      "luma": 36.48443,
+      "difference": 4.23031
+    },
+    {
+      "index": 1070,
+      "sha256": "adf2aa47f4ffa68cea29f718b2d45c50db8e63940191180eb4b4f82495d72801",
+      "luma": 36.4351,
+      "difference": 4.16783
+    },
+    {
+      "index": 1071,
+      "sha256": "b784a4b748165b8701665ad04e6df2942c4d8bfdfbcbc1c2d909840dc87c68a8",
+      "luma": 36.38892,
+      "difference": 4.1101
+    },
+    {
+      "index": 1072,
+      "sha256": "5b8a221e67cd8a1b7fca260273b98c8feaba098da828e09e84708817e37015d0",
+      "luma": 36.33791,
+      "difference": 4.05522
+    },
+    {
+      "index": 1073,
+      "sha256": "aa8b919d57c1b2b3fb4ae1a9d8540e84f07813e4267c09b4ff84d452835c1b16",
+      "luma": 36.30039,
+      "difference": 3.99277
+    },
+    {
+      "index": 1074,
+      "sha256": "2a1f01f0ca84dbe27fdc69bede7993386abd496832695e5403e60e318118c6ea",
+      "luma": 36.25937,
+      "difference": 3.92955
+    },
+    {
+      "index": 1075,
+      "sha256": "69d235548ca5a35538d7e23b6635effee4cd48c47e792c1f7617ac1235ae6d75",
+      "luma": 36.22321,
+      "difference": 3.88066
+    },
+    {
+      "index": 1076,
+      "sha256": "061f1922e553ba91efe88fcd8cb3c95131918ced36158ff4e5bbf837f5c3b9bc",
+      "luma": 36.17779,
+      "difference": 3.84039
+    },
+    {
+      "index": 1077,
+      "sha256": "0cedce9f73c8c0410c1a31066c36ae7b1a477132f7263a3ae6e15d66ebc9da1d",
+      "luma": 36.1384,
+      "difference": 3.78947
+    },
+    {
+      "index": 1078,
+      "sha256": "b38ff7f67a130eba3d32cfb3889878ff00230dc58084c2d7798265df9844c3bd",
+      "luma": 36.10154,
+      "difference": 3.72956
+    },
+    {
+      "index": 1079,
+      "sha256": "c7cf1a309c3b466d6c65a162d9258317f33d31d13f3a8a6cba0ba5ba14cb0423",
+      "luma": 36.06091,
+      "difference": 3.67218
+    },
+    {
+      "index": 1080,
+      "sha256": "4862cb8cb2292c5f292a44c31cd121f975ec29121e3bddbfe030d96d7ca2816d",
+      "luma": 36.01615,
+      "difference": 3.6276
+    },
+    {
+      "index": 1081,
+      "sha256": "77f6ae2746e4189d293270f375c5f0365bfba5b51c99145e8d3f2d4a727ed462",
+      "luma": 35.97448,
+      "difference": 3.55608
+    },
+    {
+      "index": 1082,
+      "sha256": "b4e69c16c7d16f42d82803c31b3872b63c3016c50365ca64b84a7d601b8921b2",
+      "luma": 35.92967,
+      "difference": 3.4871
+    },
+    {
+      "index": 1083,
+      "sha256": "e2fc8b3e19d0b451a63bafbc3b56a92c741d14413cae9d5bd8b3f49ef411a1ed",
+      "luma": 35.89251,
+      "difference": 3.43034
+    },
+    {
+      "index": 1084,
+      "sha256": "1f97b9dd1545664996d263da762020ae1761f55a04277534ebbf6fc3246d608c",
+      "luma": 35.85516,
+      "difference": 3.37469
+    },
+    {
+      "index": 1085,
+      "sha256": "6844f9e7579fe509467d4c77c2b5021669ba667a3525fc5d909ee71e81c04b61",
+      "luma": 35.8218,
+      "difference": 3.31042
+    }
+  ],
+  "median_difference": 3.84039,
+  "last_luma": 0.12448860677083333,
+  "passed": true
+}

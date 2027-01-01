@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "movie": {
+    "path": "renders/film/MCL40-Instruments.mp4",
+    "sha256": "ef84e21318c4f47ff70e57ff1d487de6e52af7cb88911d8f20ba7c9f6132dec6",
+    "bytes": 35726486
+  },
+  "reference": "PNG → BT.709, TV, YUV 4:2:0, 8 bit; FFmpeg psnr",
+  "full": {
+    "first": 0,
+    "last": 191,
+    "frames": 192,
+    "psnr_dB": 50.829,
+    "luma_dB": 50.193,
+    "worst_luma_dB": 48.88,
+    "worst_frame": 37
+  },
+  "chapters": [
+    {
+      "first": 0,
+      "last": 59,
+      "frames": 60,
+      "psnr_dB": 50.533,
+      "luma_dB": 49.931,
+      "worst_luma_dB": 48.88,
+      "worst_frame": 37
+    },
+    {
+      "first": 60,
+      "last": 119,
+      "frames": 60,
+      "psnr_dB": 51.251,
+      "luma_dB": 50.673,
+      "worst_luma_dB": 49.47,
+      "worst_frame": 61
+    },
+    {
+      "first": 120,
+      "last": 155,
+      "frames": 36,
+      "psnr_dB": 50.823,
+      "luma_dB": 50.098,
+      "worst_luma_dB": 49.06,
+      "worst_frame": 153
+    },
+    {
+      "first": 156,
+      "last": 191,
+      "frames": 36,
+      "psnr_dB": 50.677,
+      "luma_dB": 49.989,
+      "worst_luma_dB": 49.02,
+      "worst_frame": 168
+    }
+  ]
+}

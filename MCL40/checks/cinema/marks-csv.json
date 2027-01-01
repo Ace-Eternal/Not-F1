@@ -1,0 +1,32 @@
+{
+  "by": "Codex",
+  "utc": "2026-12-29T17:48:21+00:00",
+  "file_sha256": "8af696eabf8872128f8a5550525ea79d7394cef6352a258340b789ee40f6a5b0",
+  "master": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361",
+  "csv_sha256": "f60cc32707d400a1f6d921f588964f2159f3568e7fd7ec6b0ca0c3dd26558cf2",
+  "rows": 192,
+  "views": 2,
+  "table": {
+    "path": "renders/ink/MCL40-Ink.csv",
+    "bytes": 23232,
+    "sha256": "f60cc32707d400a1f6d921f588964f2159f3568e7fd7ec6b0ca0c3dd26558cf2"
+  },
+  "passed": true,
+  "previous": "dce09f89660289199565985b81a6104894eff741151197df6a5a2ef51112e9e1",
+  "verified_utc": "2026-12-29T17:48:21+00:00",
+  "coverage_sha256": "5dfa3da3a56628f14fe93fb1ea0bc881a5cb08940b1a414a4a059738f394e32d",
+  "projection": "整车印刷原始取样中心。保留已有镜头表的坐标和单位，所有点经新工程 192 帧相机重新投射。精细覆盖与最外层余量另见 marks-coverage.json。",
+  "matched_cells": [
+    "Frame",
+    "Tag",
+    "Lens_mm",
+    "Focus_m",
+    "Left_px",
+    "Top_px",
+    "Right_px",
+    "Bottom_px",
+    "Visible_texels",
+    "Motion_px",
+    "Edge_margin_pct"
+  ]
+}

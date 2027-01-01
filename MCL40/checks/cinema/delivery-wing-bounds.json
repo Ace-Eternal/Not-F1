@@ -1,0 +1,426 @@
+{
+  "utc": "2026-12-27T11:35:01+00:00",
+  "by": "Codex",
+  "method": "Native and reimported GLB. 190 ms presentation setting. Full-car bounding box and triangle BVHs at both web ramps, including the displayed turn input. Discrete samples only.",
+  "notes": "No fluid model, physical actuation latency, rolling tyre deformation or contact inside a rigid assembly is inferred.",
+  "sources": {
+    "MCL40.blend": "312690054af69d94bd5c7072cd80ca889bc244d8f0b9f7ab7a633828e7b84965",
+    "MCL40.glb": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+    "preview/motion.js": "54b252a0ca88b3f24e6f783d55051c337d59e45059a6311d709d74d66037e25d",
+    "source/roundtrip.py": "86b7b6d2829549e3332665f31058d33d4ab13c5caf257e10b2f17390fa4ceb61",
+    "source/clearance.py": "b50d8890e3c678f67d86801331e319649859a44c6f83c4991105c335f002edaa"
+  },
+  "control": {
+    "date": "2026-12-27T11:32:33.255Z",
+    "by": "Codex",
+    "sha256": "54b252a0ca88b3f24e6f783d55051c337d59e45059a6311d709d74d66037e25d",
+    "wingMS": 190,
+    "slowWingMS": 1900,
+    "records": [
+      {
+        "time": 2.4,
+        "ms": 0,
+        "direction": "open",
+        "aero": 0,
+        "steer": -1
+      },
+      {
+        "time": 2.4019999999999997,
+        "ms": 2,
+        "direction": "open",
+        "aero": 0.0003300772707391024,
+        "steer": -0.9999852071330589
+      },
+      {
+        "time": 2.495,
+        "ms": 95,
+        "direction": "open",
+        "aero": 0.5000000000000014,
+        "steer": -0.9689262688614539
+      },
+      {
+        "time": 2.59,
+        "ms": 190,
+        "direction": "open",
+        "aero": 1,
+        "steer": -0.8851138545953361
+      }
+    ]
+  },
+  "value_order": [
+    "length_mm",
+    "overlap_mm",
+    "free_mm",
+    "pin_axis_offset_um",
+    "pivot_um",
+    "matrix_error"
+  ],
+  "native": {
+    "name": "native",
+    "meshes": 2577,
+    "moving": 75,
+    "fixed": 2502,
+    "foil_meshes": 51,
+    "triangles": 19224,
+    "labels": [
+      "Active front • Mastercard • lower L",
+      "Active front • Mastercard • lower R",
+      "Active front • Mastercard • upper L",
+      "Active front • Mastercard • upper R",
+      "Active rear • DELL Shanghai",
+      "Active rear • ETIHAD"
+    ],
+    "matrix_tests": 12,
+    "values": [
+      {
+        "FrontFlapL": [
+          111.344559,
+          36.655441,
+          33.344559,
+          0.016286,
+          0.0,
+          0.0
+        ],
+        "FrontFlapR": [
+          111.344559,
+          36.655441,
+          33.344559,
+          0.016286,
+          0.0,
+          0.0
+        ],
+        "RearFlap": [
+          160.07812,
+          7.82188,
+          75.57812,
+          0.01666,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "FrontFlapL": [
+          111.344559,
+          36.655441,
+          33.344559,
+          0.016286,
+          0.0,
+          4.8514433728996664e-05
+        ],
+        "FrontFlapR": [
+          111.344559,
+          36.655441,
+          33.344559,
+          0.016286,
+          0.0,
+          4.8514433728996664e-05
+        ],
+        "RearFlap": [
+          160.05578,
+          7.84422,
+          75.55578,
+          0.007451,
+          0.0,
+          9.633367881178856e-08
+        ]
+      },
+      {
+        "FrontFlapL": [
+          117.111086,
+          30.888914,
+          39.111086,
+          0.015612,
+          0.0,
+          7.450580596923828e-09
+        ],
+        "FrontFlapR": [
+          117.111086,
+          30.888914,
+          39.111086,
+          0.016023,
+          0.0,
+          7.450580596923828e-09
+        ],
+        "RearFlap": [
+          126.598409,
+          41.301591,
+          42.098409,
+          0.014901,
+          0.0,
+          7.450580596923828e-08
+        ]
+      },
+      {
+        "FrontFlapL": [
+          123.210201,
+          24.789799,
+          45.210201,
+          0.023506,
+          0.0,
+          1.4901161193847656e-08
+        ],
+        "FrontFlapR": [
+          123.210201,
+          24.789799,
+          45.210201,
+          0.023506,
+          0.0,
+          1.4901161193847656e-08
+        ],
+        "RearFlap": [
+          95.873506,
+          72.026494,
+          11.373506,
+          0.021073,
+          0.0,
+          5.960464477539063e-08
+        ]
+      }
+    ],
+    "intragroup_exclusion": "Same rigid groups excluded. Different flap, rod and sleeve groups tested.",
+    "excluded_from_vertex_delta": "Longitudinal roll around the axes of the pistons is not constrained. Separate axis and pin checks.",
+    "intersections": [],
+    "counts": {
+      "intergroup_pairs": 9312,
+      "broad_pairs": 750600,
+      "wide_contacts": 1988,
+      "bvh_pairs": 1988
+    },
+    "coverage": {
+      "FrontFlapL": {
+        "length_min_mm": 111.344559,
+        "length_max_mm": 123.210201,
+        "overlap_min_mm": 24.789799,
+        "free_min_mm": 33.344559,
+        "axis_deviation_max_um": 0.023506,
+        "pivot_max_um": 0.0,
+        "matrix_max": 4.8514433728996664e-05
+      },
+      "FrontFlapR": {
+        "length_min_mm": 111.344559,
+        "length_max_mm": 123.210201,
+        "overlap_min_mm": 24.789799,
+        "free_min_mm": 33.344559,
+        "axis_deviation_max_um": 0.023506,
+        "pivot_max_um": 0.0,
+        "matrix_max": 4.8514433728996664e-05
+      },
+      "RearFlap": {
+        "length_min_mm": 95.873506,
+        "length_max_mm": 160.07812,
+        "overlap_min_mm": 7.82188,
+        "free_min_mm": 11.373506,
+        "axis_deviation_max_um": 0.021073,
+        "pivot_max_um": 0.0,
+        "matrix_max": 9.633367881178856e-08
+      }
+    }
+  },
+  "loaded": {
+    "name": "imported",
+    "meshes": 2577,
+    "moving": 75,
+    "fixed": 2502,
+    "foil_meshes": 51,
+    "triangles": 19712,
+    "labels": [
+      "Active front • Mastercard • lower L",
+      "Active front • Mastercard • lower R",
+      "Active front • Mastercard • upper L",
+      "Active front • Mastercard • upper R",
+      "Active rear • DELL Shanghai",
+      "Active rear • ETIHAD"
+    ],
+    "matrix_tests": 12,
+    "values": [
+      {
+        "FrontFlapL": [
+          111.344559,
+          36.655441,
+          33.344559,
+          0.022311,
+          0.0,
+          0.0
+        ],
+        "FrontFlapR": [
+          111.344559,
+          36.655441,
+          33.344559,
+          0.022311,
+          0.0,
+          0.0
+        ],
+        "RearFlap": [
+          160.07812,
+          7.82188,
+          75.57812,
+          0.026863,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "FrontFlapL": [
+          111.348249,
+          36.651751,
+          33.348249,
+          0.231036,
+          0.0,
+          6.129994289949536e-10
+        ],
+        "FrontFlapR": [
+          111.348249,
+          36.651751,
+          33.348249,
+          0.231036,
+          0.0,
+          6.129994289949536e-10
+        ],
+        "RearFlap": [
+          160.05578,
+          7.84422,
+          75.55578,
+          0.026863,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "FrontFlapL": [
+          117.111044,
+          30.888956,
+          39.111044,
+          0.252903,
+          0.0,
+          7.916241884231567e-09
+        ],
+        "FrontFlapR": [
+          117.111044,
+          30.888956,
+          39.111044,
+          0.250123,
+          0.0,
+          7.916241884231567e-09
+        ],
+        "RearFlap": [
+          126.598409,
+          41.301591,
+          42.098409,
+          0.022352,
+          0.0,
+          1.4901161193847656e-08
+        ]
+      },
+      {
+        "FrontFlapL": [
+          123.210244,
+          24.789756,
+          45.210244,
+          0.016893,
+          0.0,
+          5.960464477539063e-08
+        ],
+        "FrontFlapR": [
+          123.210217,
+          24.789783,
+          45.210217,
+          0.00936,
+          0.0,
+          5.960464477539063e-08
+        ],
+        "RearFlap": [
+          95.873588,
+          72.026412,
+          11.373588,
+          0.08495,
+          0.0,
+          5.960464477539063e-08
+        ]
+      }
+    ],
+    "intragroup_exclusion": "Same rigid groups excluded. Different flap, rod and sleeve groups tested.",
+    "excluded_from_vertex_delta": "Longitudinal roll around the axes of the pistons is not constrained. Separate axis and pin checks.",
+    "intersections": [],
+    "pointwise": [
+      {
+        "foil_vertex_um": 0.0,
+        "livery_vertex_um": 0.0,
+        "axis_vector_abs": 1.9371509552001953e-07,
+        "pin_um": 0.0
+      },
+      {
+        "foil_vertex_um": 13.076073601895253,
+        "livery_vertex_um": 12.255620551339016,
+        "axis_vector_abs": 1.914380118250847e-05,
+        "pin_um": 4.65300536234281
+      },
+      {
+        "foil_vertex_um": 0.015348982363432736,
+        "livery_vertex_um": 0.014298659882841496,
+        "axis_vector_abs": 3.5762786865234375e-07,
+        "pin_um": 0.24073563054116676
+      },
+      {
+        "foil_vertex_um": 0.01642342356936311,
+        "livery_vertex_um": 0.01528356739581081,
+        "axis_vector_abs": 1.7881393432617188e-07,
+        "pin_um": 0.11920928955078125
+      }
+    ],
+    "counts": {
+      "matched_vertices": 91852,
+      "intergroup_pairs": 9312,
+      "broad_pairs": 750600,
+      "wide_contacts": 1988,
+      "bvh_pairs": 1988
+    },
+    "coverage": {
+      "FrontFlapL": {
+        "length_min_mm": 111.344559,
+        "length_max_mm": 123.210244,
+        "overlap_min_mm": 24.789756,
+        "free_min_mm": 33.344559,
+        "axis_deviation_max_um": 0.252903,
+        "pivot_max_um": 0.0,
+        "matrix_max": 5.960464477539063e-08
+      },
+      "FrontFlapR": {
+        "length_min_mm": 111.344559,
+        "length_max_mm": 123.210217,
+        "overlap_min_mm": 24.789783,
+        "free_min_mm": 33.344559,
+        "axis_deviation_max_um": 0.250123,
+        "pivot_max_um": 0.0,
+        "matrix_max": 5.960464477539063e-08
+      },
+      "RearFlap": {
+        "length_min_mm": 95.873588,
+        "length_max_mm": 160.07812,
+        "overlap_min_mm": 7.82188,
+        "free_min_mm": 11.373588,
+        "axis_deviation_max_um": 0.08495,
+        "pivot_max_um": 0.0,
+        "matrix_max": 5.960464477539063e-08
+      }
+    },
+    "vs_native_max": {
+      "axis_vector_abs": 1.914380118250847e-05,
+      "pin_um": 4.65300536234281,
+      "foil_vertex_um": 13.076073601895253,
+      "livery_vertex_um": 12.255620551339016
+    }
+  },
+  "pass": true,
+  "discrete_exceptions": [
+    {
+      "index": 1,
+      "ms": 2,
+      "direction": "open",
+      "aero": 0.0003300772707391024,
+      "foil_vertex_um": 13.076073601895253,
+      "livery_vertex_um": 12.255620551339016,
+      "axis_vector_abs": 1.914380118250847e-05,
+      "pin_um": 4.65300536234281
+    }
+  ]
+}

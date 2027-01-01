@@ -1,0 +1,136 @@
+{
+  "ties": [
+    15,
+    15
+  ],
+  "objects": {
+    "Manifold • primary L1": {
+      "axis_distance_mm": 8.944114369636164e-05,
+      "radius_delta_mm": 1.1615199102976703e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary R1": {
+      "axis_distance_mm": 0.0001089423340993821,
+      "radius_delta_mm": 1.1615199102976703e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary L2": {
+      "axis_distance_mm": 0.00017077649795670124,
+      "radius_delta_mm": 1.267425973594527e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary R2": {
+      "axis_distance_mm": 0.00011299445570403544,
+      "radius_delta_mm": 1.267425973594527e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary L3": {
+      "axis_distance_mm": 8.285949030465511e-05,
+      "radius_delta_mm": 1.9100690057172187e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Manifold • primary R3": {
+      "axis_distance_mm": 0.00013916813352777437,
+      "radius_delta_mm": 1.9100690057172187e-05,
+      "split_crossings": 0,
+      "reversals": false,
+      "outer": {}
+    },
+    "Ignition • bridge L1": {
+      "outer": {}
+    },
+    "Ignition • bridge L2": {
+      "outer": {}
+    },
+    "Ignition • bridge L3": {
+      "outer": {}
+    },
+    "Ignition • bridge R1": {
+      "outer": {}
+    },
+    "Ignition • bridge R2": {
+      "outer": {}
+    },
+    "Ignition • bridge R3": {
+      "outer": {}
+    },
+    "Manifold • band L": {
+      "outer": {}
+    },
+    "Manifold • band lip L": {
+      "outer": {}
+    },
+    "Manifold • band lip L.001": {
+      "outer": {}
+    },
+    "Manifold • band lip R": {
+      "outer": {}
+    },
+    "Manifold • band lip R.001": {
+      "outer": {}
+    },
+    "Manifold • band R": {
+      "outer": {}
+    },
+    "Coolant • boot L flow": {
+      "outer": {}
+    },
+    "Coolant • boot L return": {
+      "outer": {}
+    },
+    "Coolant • hose L flow": {
+      "outer": {}
+    },
+    "Coolant • hose L return": {
+      "outer": {}
+    },
+    "Coolant • union L flow": {
+      "outer": {}
+    },
+    "Coolant • union L return": {
+      "outer": {}
+    },
+    "Coolant • union seat L flow": {
+      "outer": {}
+    },
+    "Coolant • union seat L return": {
+      "outer": {}
+    },
+    "Coolant • boot R flow": {
+      "outer": {}
+    },
+    "Coolant • boot R return": {
+      "outer": {}
+    },
+    "Coolant • hose R flow": {
+      "outer": {}
+    },
+    "Coolant • hose R return": {
+      "outer": {}
+    },
+    "Coolant • union R flow": {
+      "outer": {}
+    },
+    "Coolant • union R return": {
+      "outer": {}
+    },
+    "Coolant • union seat R flow": {
+      "outer": {}
+    },
+    "Coolant • union seat R return": {
+      "outer": {}
+    }
+  },
+  "primary_contacts": {},
+  "errors": []
+}

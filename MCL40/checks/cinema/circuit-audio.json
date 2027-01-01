@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "method": "FFmpeg loudnorm, EBU R128, input",
+  "measurements": {
+    "MCL40-Circuit.wav": {
+      "i": -18.0,
+      "tp": -5.24,
+      "lra": 2.7,
+      "thresh": -28.0
+    },
+    "MCL40-Circuit.mp4": {
+      "i": -18.03,
+      "tp": -5.25,
+      "lra": 2.7,
+      "thresh": -28.03
+    }
+  }
+}

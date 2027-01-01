@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-26",
+  "executor": "Codex",
+  "scene": "work/Trim3.blend",
+  "backend": "Cycles CPU",
+  "threads": 2,
+  "samples": 8,
+  "texture_limit": null,
+  "persistent_data": false,
+  "source_driver_size": [
+    874,
+    466
+  ],
+  "max_difference": 1,
+  "mean_abs_difference": 1.636859455973391e-05,
+  "changed_pixels": 20,
+  "handlers": [
+    {
+      "event": "pre",
+      "camera": "POV",
+      "shown": true,
+      "expected": true
+    },
+    {
+      "event": "post",
+      "camera": "POV",
+      "shown": false,
+      "expected": false
+    },
+    {
+      "event": "pre",
+      "camera": "POVWheel",
+      "shown": true,
+      "expected": true
+    },
+    {
+      "event": "post",
+      "camera": "POVWheel",
+      "shown": false,
+      "expected": false
+    },
+    {
+      "event": "pre",
+      "camera": "POVR",
+      "shown": true,
+      "expected": true
+    },
+    {
+      "event": "post",
+      "camera": "POVR",
+      "shown": false,
+      "expected": false
+    },
+    {
+      "event": "pre",
+      "camera": "Driver",
+      "shown": false,
+      "expected": false
+    },
+    {
+      "event": "post",
+      "camera": "Driver",
+      "shown": false,
+      "expected": false
+    }
+  ],
+  "frames": {
+    "pov-eye": {
+      "dimensions": [
+        900,
+        480
+      ],
+      "sha256": "cf4766bf845f5b00dfd66c500b073800e0efa5e4d2e8fa7f96e0d379dc0fe0af"
+    },
+    "pov-wheel": {
+      "dimensions": [
+        900,
+        536
+      ],
+      "sha256": "eb5faeb9c9da95b8ffc7dcec72873a1b43aaa796963ebe7eaff7926490957e8a"
+    },
+    "pov-glove": {
+      "dimensions": [
+        852,
+        761
+      ],
+      "sha256": "570d20d03fdc223fe7a3efe3e3318c33a7cce386e7e4db4e60c61fc333b65ff6"
+    }
+  },
+  "textures": {
+    "POVCuff.png": {
+      "size": [
+        2048,
+        1024
+      ],
+      "rebuild_identical": true,
+      "sha256": "619c7d5d357abd7a07b7b6ecb9302af9ea66af84dfb314a96fcdc4d41cccc986"
+    },
+    "POVForearm.png": {
+      "size": [
+        3072,
+        1024
+      ],
+      "rebuild_identical": true,
+      "sha256": "7c7a87da1d8e73489f4decf36be7718dd523bf0b9fc10fb4af43aba2e6b48393"
+    },
+    "POVHand.png": {
+      "size": [
+        2048,
+        2048
+      ],
+      "rebuild_identical": true,
+      "sha256": "ee40853c12797b0e7811944ff215139845ffdba39dd769c20678fc9ab98a5868"
+    },
+    "POVWeave.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "rebuild_identical": true,
+      "sha256": "7a83ea6c66de120441b17239d4587f3f20c2a946ebf4cd347ee63da8185d3eb0"
+    }
+  },
+  "source_blend_sha256": "4be689f7abac0470e6625b09e4e46c079b4f19f7b3576cf13053775e4789ecb2",
+  "empty_repeat": {
+    "first": {
+      "max_difference": 1,
+      "mean_abs_difference": 2.455289183960087e-05,
+      "changed_pixels": 30
+    },
+    "after_pov": {
+      "max_difference": 1,
+      "mean_abs_difference": 1.9642313471680694e-05,
+      "changed_pixels": 24
+    }
+  },
+  "initial_test_3spp_changed_pixels": 0
+}

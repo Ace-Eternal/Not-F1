@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101215">
+  <meta name="color-scheme" content="dark">
+  <title>McLaren MCL40 · Lando Norris 1 号</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff8700' d='M5 11 14 2h10v28h-7V7l-12 12Z'/%3E%3C/svg%3E">
+  <style>/*STYLE*/</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M12 11v5M12 7.4v.45"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+  <symbol id="i-hide" viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12 12 26 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.25 8.25 0 1 1 1.2 7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.3"/><circle cx="15" cy="17" r="2.3"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M2 7h5l1.7-3h6.6L17 7h5v13H2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+</svg>
+<header>
+  <div id="brand">
+    <svg class="number" viewBox="0 0 21 34" aria-label="1 号"><path d="M1 10 10.5.5h9.8v33H14V5.6l-13 13Z"/></svg>
+    <h1>MCL40</h1>
+    <div class="driver"><b>LANDO NORRIS</b><span>McLAREN &nbsp; / &nbsp; 2026</span></div>
+  </div>
+  <nav class="modes" aria-label="展示模式">
+    <button id="gallery" aria-pressed="true" title="摄影棚图集 (V)"><svg><use href="#i-camera"/></svg>影棚图集</button>
+    <button id="live" aria-pressed="false" title="查看离线模型 (V)"><svg><use href="#i-box"/></svg>交互 3D</button>
+    <a href="comparison.html" id="compare">实车对照<svg><use href="#i-up"/></svg></a>
+    <a href="film.html" id="film" title="主片、赛道、仪表、技术短片与 30 张摄影">影片<svg><use href="#i-up"/></svg></a>
+  </nav>
+  <div class="utility">
+    <a id="license" href="CREDITS.md" target="_blank" title="模型与实拍照片的作者和许可">CC BY 4.0<svg><use href="#i-up"/></svg></a>
+    <button class="icon" id="help" title="操作与署名 (I)" aria-label="操作与署名"><svg><use href="#i-info"/></svg></button>
+    <button class="icon" id="clean" title="隐藏界面 (H)" aria-label="隐藏界面"><svg><use href="#i-hide"/></svg></button>
+    <button class="icon" id="expand" title="切换全屏 (F)" aria-label="切换全屏"><svg><use href="#i-full"/></svg></button>
+  </div>
+</header>
+<main>
+  <div id="scene">
+    <div id="wash"></div>
+    <div id="picture"><img id="photo" alt="McLaren MCL40 1 号" fetchpriority="high" draggable="false"></div>
+    <p id="parts" hidden>原件拆解<span>内部布局仅供示意</span></p>
+    <canvas id="stage" hidden aria-label="MCL40 交互模型"></canvas>
+    <div id="status" hidden role="status"><span id="spin"></span><span id="message"></span></div>
+    <div id="mirrors" hidden aria-label="车手视线">
+      <button id="lookL" title="查看左后视镜 (Q)">左镜</button>
+      <button id="ahead">前方</button>
+      <button id="lookR" title="查看右后视镜 (E)">右镜</button>
+    </div>
+    <div id="discTools" hidden aria-label="左前制动器独立检视">
+      <button id="discCover" aria-pressed="false">移开盘罩</button>
+      <button id="discSwitch">贯孔特写</button>
+      <button id="discAxle">切到左后</button>
+    </div>
+    <div id="overlay">
+      <div class="caption" aria-live="polite">
+        <span id="counter"></span>
+        <strong id="shotname"></strong>
+      </div>
+      <div class="tools" id="zoomBar">
+        <button class="icon" id="minus" title="缩小 (−)" aria-label="缩小"><svg><use href="#i-minus"/></svg></button>
+        <button id="zoom" title="恢复完整画面 (R)">100%</button>
+        <button class="icon" id="plus" title="放大 (+)" aria-label="放大"><svg><use href="#i-plus"/></svg></button>
+        <a id="original" target="_blank" title="查看原尺寸 PNG">原图<svg><use href="#i-up"/></svg></a>
+      </div>
+      <div class="tools" id="rigBar" hidden>
+        <button id="reset" class="icon" title="恢复当前机位 (R)" aria-label="恢复当前机位"><svg><use href="#i-reset"/></svg></button>
+        <button id="demo" aria-pressed="false" title="播放或暂停机构演示 (P)"><svg><use href="#i-play"/></svg><span>演示</span></button>
+        <button id="tune" aria-expanded="false" aria-controls="panel" title="调节机构与仪表 (T)"><svg><use href="#i-sliders"/></svg>控制台</button>
+      </div>
+    </div>
+    <button id="restore" class="icon" hidden title="恢复界面 (H)" aria-label="恢复界面"><svg><use href="#i-hide"/></svg></button>
+  </div>
+  <aside id="panel" hidden aria-label="模型控制台">
+    <div class="tabs">
+      <button id="mechanics" aria-pressed="true">机械</button>
+      <button id="display" aria-pressed="false">仪表</button>
+      <button id="dismiss" class="icon" title="关闭控制台" aria-label="关闭控制台"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="adjust" id="rig">
+      <div id="footwell" hidden>
+        <div>
+          <label for="brake">制动行程<output id="leftPedal"></output></label>
+          <input id="brake" type="range" min="0" max="100" value="0">
+        </div>
+        <div>
+          <label for="throttle">油门行程<output id="rightPedal"></output></label>
+          <input id="throttle" type="range" min="0" max="100" value="0">
+        </div>
+      </div>
+      <label for="steer">前轮转向<output id="angle"></output></label>
+      <input id="steer" type="range" min="-18" max="18" step=".5" value="0">
+      <label for="roll">车轮滚动<output id="degrees"></output></label>
+      <input id="roll" type="range" min="-180" max="180" value="0">
+      <label for="aero">前后主动翼<output id="percent"></output></label>
+      <input id="aero" type="range" min="0" max="100" value="0">
+      <label for="service">轮组外移<output id="distance"></output></label>
+      <input id="service" type="range" min="0" max="100" value="0">
+      <label for="clutch">离合拨片<output id="travel"></output></label>
+      <input id="clutch" type="range" min="0" max="100" value="0">
+      <label for="rain">尾灯亮度<output id="lamp"></output></label>
+      <input id="rain" type="range" min="0" max="100" value="46">
+      <div class="pair">
+        <button id="wing" title="前后翼同步切换，演示行程 190 毫秒 (G)">切至直道</button>
+        <button id="tyre">拆下轮组</button>
+      </div>
+      <div class="pair" id="cutaway" hidden>
+        <button id="wingSlow" title="以十分之一速度切换翼面 (Shift+G)">慢放翼面</button>
+        <button id="shroud" aria-pressed="false">隐藏制动罩</button>
+      </div>
+      <p>G 切换前后翼，Shift+G 慢放。拖动滑块可停在任意角度。</p>
+    </div>
+    <div class="adjust" id="dash" hidden>
+      <div class="telemetry">
+        <strong id="gear">N</strong>
+        <div><b id="current"></b><small> RPM</small></div>
+      </div>
+      <div class="pair" id="shifts">
+        <button id="downshift" title="左拨片降挡 (Z)">− 降挡</button>
+        <button id="upshift" title="右拨片升挡 (X)">＋ 升挡</button>
+      </div>
+      <label for="speed">车速<output id="velocity"></output></label>
+      <input id="speed" type="range" min="0" max="350" value="0">
+      <label for="energy">电池电量<output id="charge"></output></label>
+      <input id="energy" type="range" min="0" max="100" value="69">
+      <label for="power">电机功率<output id="deploy"></output></label>
+      <input id="power" type="range" min="-350" max="350" step="5" value="0">
+      <label for="rpm">转速与换挡灯<output id="leds"></output></label>
+      <input id="rpm" type="range" min="0" max="15000" step="10" value="11140">
+      <div class="pair" id="diagnostic">
+        <button id="flags" aria-pressed="false" title="用浅黄色点亮六枚旗灯，仅用于展示">旗灯自检</button>
+      </div>
+      <p>按 W 加速，按 S 减速。负功率表示回收能量。调整车速或挡位可恢复转速联动。</p>
+    </div>
+    <button id="zero"><svg><use href="#i-reset"/></svg>恢复中立姿态</button>
+  </aside>
+</main>
+<footer>
+  <button id="all" title="浏览全部机位 (C)" aria-label="全部机位"><svg><use href="#i-grid"/></svg><span>全部机位</span></button>
+  <button id="prev" class="icon" title="上一机位 (←)" aria-label="上一机位"><svg><use href="#i-left"/></svg></button>
+  <nav id="rail" aria-label="切换机位"></nav>
+  <button id="next" class="icon" title="下一机位 (→)" aria-label="下一机位"><svg><use href="#i-right"/></svg></button>
+</footer>
+<dialog id="cameras">
+  <div class="heading"><h2>全部机位</h2><button class="icon" aria-label="关闭机位列表" data-close><svg><use href="#i-close"/></svg></button></div>
+  <nav id="groups" aria-label="按部位筛选"></nav>
+  <div id="grid"></div>
+</dialog>
+<dialog id="instructions">
+  <div class="heading"><h2>操作与署名</h2><button class="icon" aria-label="关闭说明" data-close><svg><use href="#i-close"/></svg></button></div>
+  <p>点击图片放大，拖动查看细节。图集和 3D 会分别记住上次选中的机位。打开「交互 3D」后，拖动旋转，右键平移，滚轮或双指缩放。在车手眼位可转头查看左右后视镜。</p>
+  <dl>
+    <dt>← / →　C</dt><dd>切换机位　全部机位</dd>
+    <dt>+ / −　R</dt><dd>缩放　恢复当前机位</dd>
+    <dt>1 至 7</dt><dd>图集按顺序选图</dd>
+    <dt>1　2　3　4</dt><dd>3D 全景、车手眼位、方向盘正面和背面</dd>
+    <dt>5　6　7　8</dt><dd>3D 前翼、后翼、拆轮和底板</dd>
+    <dt>V　Esc</dt><dd>切换图集与 3D　退出当前操作</dd>
+    <dt>H　F</dt><dd>隐藏界面　全屏</dd>
+    <dt>T　P</dt><dd>控制台　机构演示</dd>
+    <dt>A / D</dt><dd>左右转向</dd>
+    <dt>G　Shift+G</dt><dd>切换前后翼　十分之一速度检视</dd>
+    <dt>W / S　Z / X</dt><dd>加减速　左右换挡拨片</dd>
+    <dt>Q / E</dt><dd>车手左镜或右镜，再按一次回正</dd>
+  </dl>
+  <p>整车演示每 16 秒循环一次，车轮按示例车速的 1/32 慢放。前后翼同步切换，展厅设定全行程为 190 毫秒。此时长仅供演示，车队问答未给出实测值。机械行程和仪表读数仅供展示，旗灯自检统一亮淡黄色。WebGL 2 实时布光与 Cycles 成图有差异。</p>
+  <p>「左前盘罩」和「左后制动器」可独立查看制动总成。点「转盘」或按 P 慢转制动盘，点「移开盘罩」查看固定的卡钳。前轮可选「贯孔特写」，在后轮可查看开窗导流罩和卡钳散热针。内侧结构为示意。</p>
+  <p id="partsInfo">「3D 机位」的机械组提供动力单元、侧箱散热器和中央冷却器特写。排气歧管机位会移去两侧冷却器，制动器机位会移开左前轮和内层盘罩。内部布局和隐蔽尺寸含推定。</p>
+  <p id="performance" hidden></p>
+  <div class="credit">
+    原车模型 <a href="https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7" target="_blank" rel="noopener">2026 McLaren MCL40</a> 由 Dave Love SketchFab 制作。Codex 于 2026-12-26 改编车身、轮组、方向盘、材质及机构。原件与改编模型均采用 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>。
+    <br>中国站一练与排位赛对照照片由 Liauzh 拍摄，采用 CC BY 4.0。
+    <br>Three.js r180 · MIT　<a href="CREDITS.md" target="_blank">来源与许可</a>　<a href="HANDOFF.md" target="_blank">制作说明</a>
+  </div>
+</dialog>
+<script>/*CATALOG*/</script>
+<script>/*GALLERY*/</script>
+</body>
+</html>
+

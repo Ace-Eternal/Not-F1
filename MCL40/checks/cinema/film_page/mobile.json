@@ -1,0 +1,1449 @@
+{
+  "author": "Codex",
+  "started": "2026-12-29T15:47:32.015Z",
+  "device": "mobile",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "url": "file:///D:/iscas2025/code/Not-F1/MCL40/film.html",
+  "views": [
+    {
+      "viewport": [
+        320,
+        640
+      ],
+      "player": [
+        320,
+        201.328125
+      ],
+      "spill": 0,
+      "navGap": 18.0625,
+      "navEnd": 18,
+      "controlsGap": 46.84375,
+      "contained": true,
+      "rail": 250,
+      "filters": 284
+    },
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "player": [
+        360,
+        218
+      ],
+      "spill": 0,
+      "navGap": 26.375,
+      "navEnd": 18,
+      "controlsGap": 76.84375,
+      "contained": true,
+      "rail": 290,
+      "filters": 324
+    },
+    {
+      "viewport": [
+        475,
+        750
+      ],
+      "player": [
+        475,
+        265.90625
+      ],
+      "spill": 0,
+      "navGap": 125.375,
+      "navEnd": 18,
+      "controlsGap": 191.84375,
+      "contained": true,
+      "rail": 405,
+      "filters": 439
+    },
+    {
+      "viewport": [
+        570,
+        756
+      ],
+      "player": [
+        570,
+        305.5
+      ],
+      "spill": 0,
+      "navGap": 203.34375,
+      "navEnd": 20.515625,
+      "controlsGap": 251.453125,
+      "contained": true,
+      "rail": 500,
+      "filters": 528.96875
+    },
+    {
+      "viewport": [
+        571,
+        760
+      ],
+      "player": [
+        571,
+        305.90625
+      ],
+      "spill": 0,
+      "navGap": 204.28125,
+      "navEnd": 20.546875,
+      "controlsGap": 252.421875,
+      "contained": true,
+      "rail": 501,
+      "filters": 529.90625
+    },
+    {
+      "viewport": [
+        620,
+        750
+      ],
+      "player": [
+        620,
+        326.328125
+      ],
+      "spill": 0,
+      "navGap": 249.75,
+      "navEnd": 22.3125,
+      "controlsGap": 299.65625,
+      "contained": true,
+      "rail": 550,
+      "filters": 575.375
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "player": [
+        844,
+        296.390625
+      ],
+      "spill": 0,
+      "navGap": 374.25,
+      "navEnd": 30.375,
+      "controlsGap": 431.359375,
+      "contained": true,
+      "rail": 746,
+      "filters": 314
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "player": [
+        390,
+        230.5
+      ],
+      "spill": 0,
+      "navGap": 56.375,
+      "navEnd": 18,
+      "controlsGap": 106.84375,
+      "contained": true,
+      "rail": 320,
+      "filters": 354
+    }
+  ],
+  "opened": [
+    "Apex",
+    "Afterglow",
+    "Apex",
+    "Afterglow",
+    "Apex",
+    "Vertical",
+    "Afterglow",
+    "Apex",
+    "Afterglow",
+    "Hero",
+    "RearQuarter",
+    "Vertical",
+    "Obsidian",
+    "Profile",
+    "Service",
+    "Underfloor",
+    "Nose",
+    "Inlet",
+    "FrontWing",
+    "RearWing",
+    "FrontActuator",
+    "Suspension",
+    "Cockpit",
+    "Halo",
+    "WheelFace",
+    "Buckle",
+    "Pedals",
+    "Brake",
+    "Lock",
+    "Shield",
+    "RearBrake",
+    "Rotor",
+    "PowerUnit",
+    "Cooling",
+    "UpperCooler",
+    "Headers",
+    "Exhaust"
+  ],
+  "errors": [],
+  "external": [],
+  "warnings": [],
+  "ok": true,
+  "browser": [
+    "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+    "159.0.4402.78"
+  ],
+  "track": {
+    "views": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "player": [
+          320,
+          248
+        ],
+        "spill": 0,
+        "navGap": 18.0625,
+        "navEnd": 18,
+        "controlsGap": 46.84375,
+        "contained": true,
+        "rail": 314,
+        "filters": 284
+      },
+      {
+        "viewport": [
+          360,
+          800
+        ],
+        "player": [
+          360,
+          270.5
+        ],
+        "spill": 0,
+        "navGap": 26.375,
+        "navEnd": 18,
+        "controlsGap": 76.84375,
+        "contained": true,
+        "rail": 354,
+        "filters": 324
+      },
+      {
+        "viewport": [
+          475,
+          750
+        ],
+        "player": [
+          475,
+          335.1875
+        ],
+        "spill": 0,
+        "navGap": 125.375,
+        "navEnd": 18,
+        "controlsGap": 191.84375,
+        "contained": true,
+        "rail": 469,
+        "filters": 439
+      },
+      {
+        "viewport": [
+          570,
+          756
+        ],
+        "player": [
+          570,
+          388.625
+        ],
+        "spill": 0,
+        "navGap": 203.34375,
+        "navEnd": 20.515625,
+        "controlsGap": 251.453125,
+        "contained": true,
+        "rail": 564,
+        "filters": 528.96875
+      },
+      {
+        "viewport": [
+          571,
+          760
+        ],
+        "player": [
+          571,
+          389.1875
+        ],
+        "spill": 0,
+        "navGap": 204.28125,
+        "navEnd": 20.546875,
+        "controlsGap": 252.421875,
+        "contained": true,
+        "rail": 565,
+        "filters": 529.90625
+      },
+      {
+        "viewport": [
+          620,
+          750
+        ],
+        "player": [
+          620,
+          416.75
+        ],
+        "spill": 0,
+        "navGap": 249.75,
+        "navEnd": 22.3125,
+        "controlsGap": 299.65625,
+        "contained": true,
+        "rail": 614,
+        "filters": 575.375
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "player": [
+          844,
+          296.390625
+        ],
+        "spill": 0,
+        "navGap": 374.25,
+        "navEnd": 30.375,
+        "controlsGap": 431.359375,
+        "contained": true,
+        "rail": 824,
+        "filters": 314
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "player": [
+          390,
+          287.375
+        ],
+        "spill": 0,
+        "navGap": 56.375,
+        "navEnd": 18,
+        "controlsGap": 106.84375,
+        "contained": true,
+        "rail": 384,
+        "filters": 354
+      }
+    ],
+    "played": [
+      0,
+      2.5,
+      5,
+      7.5
+    ],
+    "duration": 10,
+    "video": [
+      3840,
+      2160
+    ],
+    "poster": [
+      2160,
+      1215
+    ],
+    "chapters": [
+      0,
+      2.5,
+      5,
+      7.5
+    ],
+    "file": "MCL40-Circuit.mp4",
+    "title": "MCL40赛道",
+    "selected": "trackLink",
+    "paused": true,
+    "links": true,
+    "frames": [
+      {
+        "time": 5.010416,
+        "painted": 5,
+        "readout": "B0001",
+        "title": "MCL40-Afterglow.blend · 第 1 帧 · 点击定位，可复制本帧链接",
+        "shot": 5
+      },
+      {
+        "time": 4.96875,
+        "painted": 4.958333,
+        "readout": "A0120",
+        "title": "MCL40-Apex.blend · 第 120 帧 · 点击定位，可复制本帧链接",
+        "shot": 2.5
+      },
+      {
+        "time": 0.010416,
+        "painted": 0,
+        "readout": "A0001",
+        "title": "MCL40-Apex.blend · 第 1 帧 · 点击定位，可复制本帧链接",
+        "shot": 0
+      },
+      {
+        "time": 0.010416,
+        "painted": null,
+        "readout": "A0001",
+        "title": "MCL40-Apex.blend · 第 1 帧 · 点击定位，可复制本帧链接",
+        "shot": 0
+      },
+      {
+        "time": 9.96875,
+        "painted": 9.958333,
+        "readout": "B0120",
+        "title": "MCL40-Afterglow.blend · 第 120 帧 · 点击定位，可复制本帧链接",
+        "shot": 7.5
+      },
+      {
+        "time": 9.96875,
+        "painted": null,
+        "readout": "B0120",
+        "title": "MCL40-Afterglow.blend · 第 120 帧 · 点击定位，可复制本帧链接",
+        "shot": 7.5
+      }
+    ],
+    "rates": [
+      0.5,
+      0.25,
+      1
+    ],
+    "controls": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "hits": [],
+        "seek": 297.90625
+      },
+      {
+        "viewport": [
+          360,
+          800
+        ],
+        "hits": [],
+        "seek": 337.109375
+      },
+      {
+        "viewport": [
+          475,
+          750
+        ],
+        "hits": [],
+        "seek": 449.8125
+      },
+      {
+        "viewport": [
+          570,
+          756
+        ],
+        "hits": [],
+        "seek": 542.90625
+      },
+      {
+        "viewport": [
+          571,
+          760
+        ],
+        "hits": [],
+        "seek": 202.828125
+      },
+      {
+        "viewport": [
+          620,
+          750
+        ],
+        "hits": [],
+        "seek": 251.828125
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hits": [],
+        "seek": 312.21875
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hits": [],
+        "seek": 366.515625
+      }
+    ],
+    "history": true
+  },
+  "instruments": {
+    "views": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "player": [
+          320,
+          248
+        ],
+        "spill": 0,
+        "navGap": 18.0625,
+        "navEnd": 18,
+        "controlsGap": 46.84375,
+        "contained": true,
+        "rail": 314,
+        "filters": 284
+      },
+      {
+        "viewport": [
+          360,
+          800
+        ],
+        "player": [
+          360,
+          270.5
+        ],
+        "spill": 0,
+        "navGap": 26.375,
+        "navEnd": 18,
+        "controlsGap": 76.84375,
+        "contained": true,
+        "rail": 354,
+        "filters": 324
+      },
+      {
+        "viewport": [
+          475,
+          750
+        ],
+        "player": [
+          475,
+          335.1875
+        ],
+        "spill": 0,
+        "navGap": 125.375,
+        "navEnd": 18,
+        "controlsGap": 191.84375,
+        "contained": true,
+        "rail": 469,
+        "filters": 439
+      },
+      {
+        "viewport": [
+          570,
+          756
+        ],
+        "player": [
+          570,
+          388.625
+        ],
+        "spill": 0,
+        "navGap": 203.34375,
+        "navEnd": 20.515625,
+        "controlsGap": 251.453125,
+        "contained": true,
+        "rail": 564,
+        "filters": 528.96875
+      },
+      {
+        "viewport": [
+          571,
+          760
+        ],
+        "player": [
+          571,
+          389.1875
+        ],
+        "spill": 0,
+        "navGap": 204.28125,
+        "navEnd": 20.546875,
+        "controlsGap": 252.421875,
+        "contained": true,
+        "rail": 565,
+        "filters": 529.90625
+      },
+      {
+        "viewport": [
+          620,
+          750
+        ],
+        "player": [
+          620,
+          416.75
+        ],
+        "spill": 0,
+        "navGap": 249.75,
+        "navEnd": 22.3125,
+        "controlsGap": 299.65625,
+        "contained": true,
+        "rail": 614,
+        "filters": 575.375
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "player": [
+          844,
+          296.390625
+        ],
+        "spill": 0,
+        "navGap": 374.25,
+        "navEnd": 30.375,
+        "controlsGap": 431.359375,
+        "contained": true,
+        "rail": 824,
+        "filters": 314
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "player": [
+          390,
+          287.375
+        ],
+        "spill": 0,
+        "navGap": 56.375,
+        "navEnd": 18,
+        "controlsGap": 106.84375,
+        "contained": true,
+        "rail": 384,
+        "filters": 354
+      }
+    ],
+    "played": [
+      0,
+      2.5,
+      5,
+      6.5
+    ],
+    "duration": 8,
+    "video": [
+      3840,
+      2160
+    ],
+    "poster": [
+      2160,
+      1215
+    ],
+    "chapters": [
+      0,
+      2.5,
+      5,
+      6.5
+    ],
+    "file": "MCL40-Instruments.mp4",
+    "title": "MCL40仪表",
+    "selected": "displayLink",
+    "paused": true,
+    "links": true,
+    "frames": [
+      {
+        "time": 5.010416,
+        "painted": 5,
+        "readout": "D0121",
+        "title": "MCL40-Instruments.blend · 第 121 帧 · 点击定位，可复制本帧链接",
+        "shot": 5
+      },
+      {
+        "time": 4.96875,
+        "painted": 4.958333,
+        "readout": "D0120",
+        "title": "MCL40-Instruments.blend · 第 120 帧 · 点击定位，可复制本帧链接",
+        "shot": 2.5
+      },
+      {
+        "time": 0.010416,
+        "painted": 0,
+        "readout": "D0001",
+        "title": "MCL40-Instruments.blend · 第 1 帧 · 点击定位，可复制本帧链接",
+        "shot": 0
+      },
+      {
+        "time": 0.010416,
+        "painted": null,
+        "readout": "D0001",
+        "title": "MCL40-Instruments.blend · 第 1 帧 · 点击定位，可复制本帧链接",
+        "shot": 0
+      },
+      {
+        "time": 7.96875,
+        "painted": 7.958333,
+        "readout": "D0192",
+        "title": "MCL40-Instruments.blend · 第 192 帧 · 点击定位，可复制本帧链接",
+        "shot": 6.5
+      },
+      {
+        "time": 7.96875,
+        "painted": null,
+        "readout": "D0192",
+        "title": "MCL40-Instruments.blend · 第 192 帧 · 点击定位，可复制本帧链接",
+        "shot": 6.5
+      }
+    ],
+    "rates": [
+      0.5,
+      0.25,
+      1
+    ],
+    "controls": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "hits": [],
+        "seek": 297.90625
+      },
+      {
+        "viewport": [
+          360,
+          800
+        ],
+        "hits": [],
+        "seek": 337.109375
+      },
+      {
+        "viewport": [
+          475,
+          750
+        ],
+        "hits": [],
+        "seek": 449.8125
+      },
+      {
+        "viewport": [
+          570,
+          756
+        ],
+        "hits": [],
+        "seek": 542.90625
+      },
+      {
+        "viewport": [
+          571,
+          760
+        ],
+        "hits": [],
+        "seek": 202.828125
+      },
+      {
+        "viewport": [
+          620,
+          750
+        ],
+        "hits": [],
+        "seek": 251.828125
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hits": [],
+        "seek": 312.21875
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hits": [],
+        "seek": 366.515625
+      }
+    ],
+    "history": true
+  },
+  "movie": {
+    "duration": 48,
+    "video": [
+      3840,
+      1600
+    ],
+    "poster": [
+      2160,
+      900
+    ],
+    "starts": [
+      0,
+      4,
+      7.5,
+      11,
+      14.5,
+      17.5,
+      21,
+      24.5,
+      28.5,
+      31,
+      34,
+      37,
+      41
+    ],
+    "master": true,
+    "initiallyPaused": true,
+    "muted": false,
+    "frames": [
+      {
+        "time": 31.010416,
+        "painted": 31,
+        "readout": "F0745",
+        "title": "MCL40-Film.blend · 第 745 帧 · 点击定位，可复制本帧链接",
+        "shot": 31
+      },
+      {
+        "time": 30.96875,
+        "painted": 30.958333,
+        "readout": "F0744",
+        "title": "MCL40-Film.blend · 第 744 帧 · 点击定位，可复制本帧链接",
+        "shot": 28.5
+      },
+      {
+        "time": 0.010416,
+        "painted": 0,
+        "readout": "F0001",
+        "title": "MCL40-Film.blend · 第 1 帧 · 点击定位，可复制本帧链接",
+        "shot": 0
+      },
+      {
+        "time": 0.010416,
+        "painted": null,
+        "readout": "F0001",
+        "title": "MCL40-Film.blend · 第 1 帧 · 点击定位，可复制本帧链接",
+        "shot": 0
+      },
+      {
+        "time": 47.96875,
+        "painted": 47.958333,
+        "readout": "F1152",
+        "title": "MCL40-Film.blend · 第 1152 帧 · 点击定位，可复制本帧链接",
+        "shot": 41
+      },
+      {
+        "time": 47.96875,
+        "painted": null,
+        "readout": "F1152",
+        "title": "MCL40-Film.blend · 第 1152 帧 · 点击定位，可复制本帧链接",
+        "shot": 41
+      }
+    ],
+    "rates": [
+      0.5,
+      0.25,
+      1
+    ],
+    "controls": [
+      {
+        "viewport": [
+          320,
+          640
+        ],
+        "hits": [],
+        "seek": 297.90625
+      },
+      {
+        "viewport": [
+          360,
+          800
+        ],
+        "hits": [],
+        "seek": 337.109375
+      },
+      {
+        "viewport": [
+          475,
+          750
+        ],
+        "hits": [],
+        "seek": 449.8125
+      },
+      {
+        "viewport": [
+          570,
+          756
+        ],
+        "hits": [],
+        "seek": 542.90625
+      },
+      {
+        "viewport": [
+          571,
+          760
+        ],
+        "hits": [],
+        "seek": 202.828125
+      },
+      {
+        "viewport": [
+          620,
+          750
+        ],
+        "hits": [],
+        "seek": 251.828125
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hits": [],
+        "seek": 312.21875
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hits": [],
+        "seek": 366.515625
+      }
+    ],
+    "fullscreen": "cinema",
+    "played": [
+      0,
+      4,
+      7.5,
+      11,
+      14.5,
+      17.5,
+      21,
+      24.5,
+      28.5,
+      31,
+      34,
+      37,
+      41
+    ],
+    "replay": true
+  },
+  "cameras": {
+    "Apex": "Hero",
+    "Afterglow": "Tail",
+    "Vertical": "Spine",
+    "Hero": "Hero",
+    "RearQuarter": "RearQuarter",
+    "Obsidian": "Low",
+    "Profile": "Side",
+    "Service": "Service",
+    "Underfloor": "Underfloor",
+    "Nose": "Nose",
+    "Inlet": "Inlet",
+    "FrontWing": "FrontWing",
+    "RearWing": "RearWing",
+    "FrontActuator": "FrontActuator",
+    "Suspension": "Suspension",
+    "Cockpit": "Cockpit",
+    "Halo": "Halo",
+    "WheelFace": "WheelFace",
+    "Buckle": "Buckle",
+    "Pedals": "Pedals",
+    "Brake": "Brake",
+    "Lock": "Lock",
+    "Shield": "Shield",
+    "RearBrake": "RearBrake",
+    "Rotor": "Rotor",
+    "PowerUnit": "PowerUnit",
+    "Cooling": "Cooling",
+    "UpperCooler": "UpperCooler",
+    "Headers": "Headers",
+    "Exhaust": "Exhaust"
+  },
+  "notes": {
+    "Apex": 65,
+    "Afterglow": 57,
+    "Vertical": 46,
+    "Hero": 46,
+    "RearQuarter": 50,
+    "Obsidian": 36,
+    "Profile": 46,
+    "Service": 48,
+    "Underfloor": 39,
+    "Nose": 43,
+    "Inlet": 50,
+    "FrontWing": 51,
+    "RearWing": 46,
+    "FrontActuator": 50,
+    "Suspension": 41,
+    "Cockpit": 56,
+    "Halo": 56,
+    "WheelFace": 66,
+    "Buckle": 52,
+    "Pedals": 48,
+    "Brake": 54,
+    "Lock": 42,
+    "Shield": 65,
+    "RearBrake": 62,
+    "Rotor": 73,
+    "PowerUnit": 56,
+    "Cooling": 48,
+    "UpperCooler": 56,
+    "Headers": 51,
+    "Exhaust": 46
+  },
+  "thumbs": {
+    "Apex": [
+      "renders/thumbs/Apex.jpg",
+      1080,
+      608
+    ],
+    "Afterglow": [
+      "renders/thumbs/Afterglow.jpg",
+      1080,
+      608
+    ],
+    "Hero": [
+      "renders/thumbs/Hero.jpg",
+      1080,
+      526
+    ],
+    "RearQuarter": [
+      "renders/thumbs/RearQuarter.jpg",
+      1080,
+      490
+    ],
+    "Vertical": [
+      "renders/thumbs/Vertical.jpg",
+      1080,
+      1920
+    ],
+    "Obsidian": [
+      "renders/thumbs/Obsidian.jpg",
+      1080,
+      450
+    ],
+    "Profile": [
+      "renders/thumbs/Profile.jpg",
+      1080,
+      450
+    ],
+    "Service": [
+      "renders/thumbs/Service.jpg",
+      1080,
+      584
+    ],
+    "Underfloor": [
+      "renders/thumbs/Underfloor.jpg",
+      1080,
+      454
+    ],
+    "Nose": [
+      "renders/thumbs/Nose.jpg",
+      1080,
+      660
+    ],
+    "Inlet": [
+      "renders/thumbs/Inlet.jpg",
+      1080,
+      576
+    ],
+    "FrontWing": [
+      "renders/thumbs/FrontWing.jpg",
+      1080,
+      548
+    ],
+    "RearWing": [
+      "renders/thumbs/RearWing.jpg",
+      1080,
+      578
+    ],
+    "FrontActuator": [
+      "renders/thumbs/FrontActuator.jpg",
+      1080,
+      656
+    ],
+    "Suspension": [
+      "renders/thumbs/Suspension.jpg",
+      1080,
+      610
+    ],
+    "Cockpit": [
+      "renders/thumbs/Cockpit.jpg",
+      1080,
+      696
+    ],
+    "Halo": [
+      "renders/thumbs/Halo.jpg",
+      1080,
+      588
+    ],
+    "WheelFace": [
+      "renders/thumbs/WheelFace.jpg",
+      1080,
+      664
+    ],
+    "Buckle": [
+      "renders/thumbs/Buckle.jpg",
+      1080,
+      790
+    ],
+    "Pedals": [
+      "renders/thumbs/Pedals.jpg",
+      1080,
+      900
+    ],
+    "Brake": [
+      "renders/thumbs/Brake.jpg",
+      1080,
+      684
+    ],
+    "Lock": [
+      "renders/thumbs/Lock.jpg",
+      1080,
+      716
+    ],
+    "Shield": [
+      "renders/thumbs/Shield.jpg",
+      1080,
+      658
+    ],
+    "RearBrake": [
+      "renders/thumbs/RearBrake.jpg",
+      1080,
+      666
+    ],
+    "Rotor": [
+      "renders/thumbs/Rotor.jpg",
+      1080,
+      628
+    ],
+    "PowerUnit": [
+      "renders/thumbs/PowerUnit.jpg",
+      1080,
+      542
+    ],
+    "Cooling": [
+      "renders/thumbs/Cooling.jpg",
+      1080,
+      608
+    ],
+    "UpperCooler": [
+      "renders/thumbs/UpperCooler.jpg",
+      1080,
+      638
+    ],
+    "Headers": [
+      "renders/thumbs/Headers.jpg",
+      1080,
+      664
+    ],
+    "Exhaust": [
+      "renders/thumbs/Exhaust.jpg",
+      1080,
+      600
+    ]
+  },
+  "png": {
+    "Afterglow": [
+      4096,
+      2304
+    ],
+    "Apex": [
+      4096,
+      2304
+    ],
+    "Brake": [
+      3840,
+      2430
+    ],
+    "Buckle": [
+      3840,
+      2807
+    ],
+    "Cockpit": [
+      3840,
+      2477
+    ],
+    "Cooling": [
+      3840,
+      2165
+    ],
+    "Exhaust": [
+      3840,
+      2135
+    ],
+    "FrontActuator": [
+      3840,
+      2329
+    ],
+    "FrontWing": [
+      3840,
+      1950
+    ],
+    "Halo": [
+      3840,
+      2089
+    ],
+    "Headers": [
+      3840,
+      2362
+    ],
+    "Hero": [
+      4608,
+      2248
+    ],
+    "Inlet": [
+      3840,
+      2045
+    ],
+    "Lock": [
+      3840,
+      2543
+    ],
+    "Nose": [
+      3840,
+      2344
+    ],
+    "Obsidian": [
+      4608,
+      1920
+    ],
+    "Pedals": [
+      3200,
+      2667
+    ],
+    "PowerUnit": [
+      4320,
+      2170
+    ],
+    "Profile": [
+      4608,
+      1920
+    ],
+    "RearBrake": [
+      3840,
+      2370
+    ],
+    "RearQuarter": [
+      4200,
+      1909
+    ],
+    "RearWing": [
+      3840,
+      2055
+    ],
+    "Rotor": [
+      3840,
+      2233
+    ],
+    "Service": [
+      4320,
+      2334
+    ],
+    "Shield": [
+      3840,
+      2341
+    ],
+    "Suspension": [
+      3840,
+      2169
+    ],
+    "Underfloor": [
+      4608,
+      1936
+    ],
+    "UpperCooler": [
+      3840,
+      2271
+    ],
+    "Vertical": [
+      2160,
+      3840
+    ],
+    "WheelFace": [
+      3840,
+      2362
+    ]
+  },
+  "vertical": {
+    "landscapeHeight": 634.6875,
+    "portraitHeight": 656.125,
+    "displayed": [
+      369,
+      656
+    ]
+  },
+  "insets": {
+    "Apex": [
+      0,
+      207.65625,
+      0,
+      207.65625
+    ],
+    "Afterglow": [
+      0,
+      218.375,
+      0,
+      218.375
+    ],
+    "Hero": [
+      0,
+      232.9375,
+      0,
+      232.9375
+    ],
+    "RearQuarter": [
+      0,
+      239.4375,
+      0,
+      239.4375
+    ],
+    "Vertical": [
+      10.5,
+      0.0625,
+      10.5,
+      0.0625
+    ],
+    "Obsidian": [
+      0,
+      246.8125,
+      0,
+      246.8125
+    ],
+    "Profile": [
+      0,
+      246.8125,
+      0,
+      246.8125
+    ],
+    "Service": [
+      0,
+      222.7109375,
+      0,
+      222.7109375
+    ],
+    "Underfloor": [
+      0,
+      246.140625,
+      0,
+      246.140625
+    ],
+    "Nose": [
+      0,
+      209.03125,
+      0,
+      209.03125
+    ],
+    "Inlet": [
+      0,
+      224.21875,
+      0,
+      224.21875
+    ],
+    "FrontWing": [
+      0,
+      229.0390625,
+      0,
+      229.0390625
+    ],
+    "RearWing": [
+      0,
+      223.7109375,
+      0,
+      223.7109375
+    ],
+    "FrontActuator": [
+      0,
+      209.796875,
+      0,
+      209.796875
+    ],
+    "Suspension": [
+      0,
+      217.921875,
+      0,
+      217.921875
+    ],
+    "Cockpit": [
+      0,
+      191.5625,
+      0,
+      191.5625
+    ],
+    "Halo": [
+      0,
+      221.984375,
+      0,
+      221.984375
+    ],
+    "WheelFace": [
+      0,
+      197.3984375,
+      0,
+      197.3984375
+    ],
+    "Buckle": [
+      0,
+      185.5234375,
+      0,
+      185.5234375
+    ],
+    "Pedals": [
+      0,
+      165.546875,
+      0,
+      165.546875
+    ],
+    "Brake": [
+      0,
+      193.9453125,
+      0,
+      193.9453125
+    ],
+    "Lock": [
+      0,
+      198.9296875,
+      0,
+      198.9296875
+    ],
+    "Shield": [
+      0,
+      198.46875,
+      0,
+      198.46875
+    ],
+    "RearBrake": [
+      0,
+      196.9921875,
+      0,
+      196.9921875
+    ],
+    "Rotor": [
+      0,
+      203.953125,
+      0,
+      203.953125
+    ],
+    "PowerUnit": [
+      0,
+      219.3984375,
+      0,
+      219.3984375
+    ],
+    "Cooling": [
+      0,
+      218.125,
+      0,
+      218.125
+    ],
+    "UpperCooler": [
+      0,
+      202.0234375,
+      0,
+      202.0234375
+    ],
+    "Headers": [
+      0,
+      208.1171875,
+      0,
+      208.1171875
+    ],
+    "Exhaust": [
+      0,
+      219.6484375,
+      0,
+      219.6484375
+    ]
+  },
+  "ended": "2026-12-29T15:48:03.131Z"
+}

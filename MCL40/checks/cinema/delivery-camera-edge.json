@@ -1,0 +1,97 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "native": "MCL40-Afterglow.blend",
+  "sha256": "8b7811e738eb70aee32296e78748dad6b2f68814ce44b80529e2761eebd0fa85",
+  "film_frame_zero_based": 239,
+  "scene_frame": 120,
+  "pixel_xy_top_left": [
+    2751.3561336040666,
+    947.1067326779227
+  ],
+  "projected_count": 50779,
+  "single_precision_first": {
+    "Club Avolta • Shanghai R": 50778,
+    "Monocoque • print R": 1
+  },
+  "disputed_index": 33588,
+  "world": [
+    0.6911682082133505,
+    0.35476781294,
+    0.5533363344937239
+  ],
+  "eye": [
+    3.1861703395843506,
+    -7.695242881774902,
+    0.8474458456039429
+  ],
+  "disputed_single_precision_distance_m": 10.677271842956543,
+  "t_m": 8.432924061385567,
+  "test": "float64 ray triangle and wrapped bilinear alpha, disputed pair, full positive ray",
+  "sorted_hits": [
+    {
+      "name": "Club Avolta • Shanghai R",
+      "triangle": 92,
+      "separation_um": 5.052445652964366,
+      "uv": [
+        0.5539453162297174,
+        0.46923877093517463
+      ],
+      "texture": "ShanghaiSide.png",
+      "px": [
+        1133.9800076384613,
+        542.9994985623812
+      ],
+      "alpha": 1.0,
+      "quad": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Club Avolta • Shanghai R",
+      "triangle": 51,
+      "separation_um": 1.7763568394002505e-08,
+      "uv": [
+        0.5539550781249653,
+        0.469238281250002
+      ],
+      "texture": "ShanghaiSide.png",
+      "px": [
+        1133.9999999999288,
+        542.999999999998
+      ],
+      "alpha": 1.0,
+      "quad": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Monocoque • print R",
+      "triangle": 88,
+      "separation_um": -2244349.243526571,
+      "uv": [
+        0.09316034483894282,
+        1.5417820114521428
+      ],
+      "texture": "Source04.png",
+      "px": [
+        381.0847724603098,
+        1876.3608810920232
+      ],
+      "alpha": 1.0,
+      "quad": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "disputed_distance_behind_mm": 2244.347781570976
+}

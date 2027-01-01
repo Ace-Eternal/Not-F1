@@ -1,0 +1,954 @@
+{
+  "1.46": {
+    "gain": 0.86,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.516,
+    "final_mm": 0.261
+  },
+  "1.47": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 0.499,
+    "final_mm": 0.499
+  },
+  "1.48": {
+    "gain": 1.0,
+    "moved": 5,
+    "vertices": 18,
+    "raw_mm": 0.272,
+    "final_mm": 0.251
+  },
+  "1.49": {
+    "gain": 1.0,
+    "moved": 11,
+    "vertices": 18,
+    "raw_mm": 0.348,
+    "final_mm": 0.219
+  },
+  "1.50": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 0.46,
+    "final_mm": 0.46
+  },
+  "1.51": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.461,
+    "final_mm": 0.219
+  },
+  "1.52": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.461,
+    "final_mm": 0.219
+  },
+  "1.53": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.219
+  },
+  "1.54": {
+    "gain": 1.0,
+    "moved": 16,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.219
+  },
+  "1.55": {
+    "gain": 0.22,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.316
+  },
+  "1.56": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 1.035,
+    "final_mm": 1.035
+  },
+  "1.57": {
+    "gain": 1.0,
+    "moved": 8,
+    "vertices": 18,
+    "raw_mm": 0.281,
+    "final_mm": 0.219
+  },
+  "1.58": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.219
+  },
+  "1.59": {
+    "gain": 0.86,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.743,
+    "final_mm": 0.292
+  },
+  "1.60": {
+    "gain": 0.4,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.768,
+    "final_mm": 0.548
+  },
+  "1.61": {
+    "gain": 0.86,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.292
+  },
+  "1.62": {
+    "gain": 0.62,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.418
+  },
+  "1.63": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.753,
+    "final_mm": 0.219
+  },
+  "1.64": {
+    "gain": 1.0,
+    "moved": 2,
+    "vertices": 18,
+    "raw_mm": 0.239,
+    "final_mm": 0.235
+  },
+  "1.65": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.219
+  },
+  "1.66": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.219
+  },
+  "1.67": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 0.286,
+    "final_mm": 0.286
+  },
+  "1.68": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.342,
+    "final_mm": 0.219
+  },
+  "1.69": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.741,
+    "final_mm": 0.219
+  },
+  "1.70": {
+    "gain": 0.4,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.489,
+    "final_mm": 0.381
+  },
+  "1.71": {
+    "gain": 0.4,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.489,
+    "final_mm": 0.381
+  },
+  "1.72": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.741,
+    "final_mm": 0.219
+  },
+  "1.73": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.342,
+    "final_mm": 0.219
+  },
+  "1.74": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 0.286,
+    "final_mm": 0.286
+  },
+  "1.75": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.219
+  },
+  "1.76": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.219
+  },
+  "1.77": {
+    "gain": 1.0,
+    "moved": 2,
+    "vertices": 18,
+    "raw_mm": 0.239,
+    "final_mm": 0.235
+  },
+  "1.78": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.753,
+    "final_mm": 0.219
+  },
+  "1.79": {
+    "gain": 0.62,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.418
+  },
+  "1.80": {
+    "gain": 0.86,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.742,
+    "final_mm": 0.292
+  },
+  "1.81": {
+    "gain": 0.4,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.768,
+    "final_mm": 0.548
+  },
+  "1.82": {
+    "gain": 0.86,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.743,
+    "final_mm": 0.292
+  },
+  "1.83": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.219
+  },
+  "1.84": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 1.035,
+    "final_mm": 1.035
+  },
+  "1.85": {
+    "gain": 1.0,
+    "moved": 8,
+    "vertices": 18,
+    "raw_mm": 0.281,
+    "final_mm": 0.219
+  },
+  "1.86": {
+    "gain": 0.22,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.316
+  },
+  "1.87": {
+    "gain": 1.0,
+    "moved": 16,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.219
+  },
+  "1.88": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.343,
+    "final_mm": 0.219
+  },
+  "1.89": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.461,
+    "final_mm": 0.219
+  },
+  "1.90": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.461,
+    "final_mm": 0.219
+  },
+  "1.91": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 0.461,
+    "final_mm": 0.461
+  },
+  "1.92": {
+    "gain": 1.0,
+    "moved": 11,
+    "vertices": 18,
+    "raw_mm": 0.348,
+    "final_mm": 0.219
+  },
+  "1.93": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 18,
+    "raw_mm": 0.395,
+    "final_mm": 0.395
+  },
+  "1.94": {
+    "gain": 1.0,
+    "moved": 5,
+    "vertices": 18,
+    "raw_mm": 0.272,
+    "final_mm": 0.251
+  },
+  "1.95": {
+    "gain": 0.86,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.516,
+    "final_mm": 0.261
+  },
+  "4.0": {
+    "gain": 1.0,
+    "moved": 196,
+    "vertices": 196,
+    "raw_mm": 0.953,
+    "final_mm": 0.219
+  },
+  "4.2": {
+    "gain": 0.4,
+    "moved": 183,
+    "vertices": 192,
+    "raw_mm": 1.876,
+    "final_mm": 1.213
+  },
+  "4.3": {
+    "gain": 0.4,
+    "moved": 183,
+    "vertices": 192,
+    "raw_mm": 1.876,
+    "final_mm": 1.213
+  },
+  "4.4": {
+    "gain": 0.62,
+    "moved": 211,
+    "vertices": 211,
+    "raw_mm": 1.776,
+    "final_mm": 0.811
+  },
+  "4.5": {
+    "gain": 0.62,
+    "moved": 211,
+    "vertices": 211,
+    "raw_mm": 1.776,
+    "final_mm": 0.811
+  },
+  "4.6": {
+    "gain": 0.4,
+    "moved": 157,
+    "vertices": 161,
+    "raw_mm": 1.771,
+    "final_mm": 1.15
+  },
+  "4.7": {
+    "gain": 0.4,
+    "moved": 157,
+    "vertices": 161,
+    "raw_mm": 1.771,
+    "final_mm": 1.15
+  },
+  "4.8": {
+    "gain": 0.62,
+    "moved": 116,
+    "vertices": 117,
+    "raw_mm": 0.996,
+    "final_mm": 0.514
+  },
+  "4.9": {
+    "gain": 0.86,
+    "moved": 119,
+    "vertices": 119,
+    "raw_mm": 0.99,
+    "final_mm": 0.327
+  },
+  "4.10": {
+    "gain": 0.86,
+    "moved": 119,
+    "vertices": 119,
+    "raw_mm": 0.99,
+    "final_mm": 0.327
+  },
+  "4.11": {
+    "gain": 0.62,
+    "moved": 117,
+    "vertices": 117,
+    "raw_mm": 1.605,
+    "final_mm": 0.746
+  },
+  "4.12": {
+    "gain": 0.22,
+    "moved": 73,
+    "vertices": 91,
+    "raw_mm": 1.715,
+    "final_mm": 1.386
+  },
+  "4.13": {
+    "gain": 0.22,
+    "moved": 73,
+    "vertices": 91,
+    "raw_mm": 1.715,
+    "final_mm": 1.386
+  },
+  "4.14": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 81,
+    "raw_mm": 1.627,
+    "final_mm": 1.627
+  },
+  "4.15": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 81,
+    "raw_mm": 1.627,
+    "final_mm": 1.627
+  },
+  "4.16": {
+    "gain": 0.62,
+    "moved": 84,
+    "vertices": 84,
+    "raw_mm": 1.263,
+    "final_mm": 0.616
+  },
+  "4.18": {
+    "gain": 0.86,
+    "moved": 71,
+    "vertices": 71,
+    "raw_mm": 0.986,
+    "final_mm": 0.326
+  },
+  "4.19": {
+    "gain": 0.86,
+    "moved": 71,
+    "vertices": 71,
+    "raw_mm": 0.986,
+    "final_mm": 0.326
+  },
+  "4.20": {
+    "gain": 0.86,
+    "moved": 71,
+    "vertices": 71,
+    "raw_mm": 2.0,
+    "final_mm": 0.468
+  },
+  "4.21": {
+    "gain": 0.86,
+    "moved": 71,
+    "vertices": 71,
+    "raw_mm": 2.0,
+    "final_mm": 0.468
+  },
+  "4.22": {
+    "gain": 1.0,
+    "moved": 68,
+    "vertices": 68,
+    "raw_mm": 0.976,
+    "final_mm": 0.219
+  },
+  "4.23": {
+    "gain": 1.0,
+    "moved": 68,
+    "vertices": 68,
+    "raw_mm": 0.976,
+    "final_mm": 0.219
+  },
+  "4.24": {
+    "gain": 0.86,
+    "moved": 66,
+    "vertices": 66,
+    "raw_mm": 1.309,
+    "final_mm": 0.372
+  },
+  "4.25": {
+    "gain": 0.86,
+    "moved": 66,
+    "vertices": 66,
+    "raw_mm": 1.309,
+    "final_mm": 0.372
+  },
+  "4.26": {
+    "gain": 1.0,
+    "moved": 62,
+    "vertices": 62,
+    "raw_mm": 0.963,
+    "final_mm": 0.219
+  },
+  "4.28": {
+    "gain": 1.0,
+    "moved": 62,
+    "vertices": 62,
+    "raw_mm": 0.963,
+    "final_mm": 0.219
+  },
+  "4.29": {
+    "gain": 1.0,
+    "moved": 60,
+    "vertices": 60,
+    "raw_mm": 1.98,
+    "final_mm": 0.219
+  },
+  "4.30": {
+    "gain": 0.62,
+    "moved": 57,
+    "vertices": 57,
+    "raw_mm": 1.828,
+    "final_mm": 0.83
+  },
+  "4.31": {
+    "gain": 0.62,
+    "moved": 57,
+    "vertices": 57,
+    "raw_mm": 1.828,
+    "final_mm": 0.83
+  },
+  "4.32": {
+    "gain": 0.62,
+    "moved": 60,
+    "vertices": 60,
+    "raw_mm": 1.98,
+    "final_mm": 0.888
+  },
+  "4.34": {
+    "gain": 0.62,
+    "moved": 49,
+    "vertices": 49,
+    "raw_mm": 0.842,
+    "final_mm": 0.456
+  },
+  "4.35": {
+    "gain": 1.0,
+    "moved": 47,
+    "vertices": 47,
+    "raw_mm": 0.994,
+    "final_mm": 0.219
+  },
+  "4.36": {
+    "gain": 1.0,
+    "moved": 43,
+    "vertices": 43,
+    "raw_mm": 0.856,
+    "final_mm": 0.219
+  },
+  "4.37": {
+    "gain": 0.4,
+    "moved": 47,
+    "vertices": 47,
+    "raw_mm": 0.996,
+    "final_mm": 0.685
+  },
+  "4.38": {
+    "gain": 0.86,
+    "moved": 42,
+    "vertices": 42,
+    "raw_mm": 0.751,
+    "final_mm": 0.293
+  },
+  "4.39": {
+    "gain": 0.86,
+    "moved": 42,
+    "vertices": 42,
+    "raw_mm": 0.751,
+    "final_mm": 0.293
+  },
+  "4.41": {
+    "gain": 1.0,
+    "moved": 42,
+    "vertices": 42,
+    "raw_mm": 0.68,
+    "final_mm": 0.219
+  },
+  "4.42": {
+    "gain": 0.86,
+    "moved": 37,
+    "vertices": 37,
+    "raw_mm": 0.874,
+    "final_mm": 0.311
+  },
+  "4.43": {
+    "gain": 0.86,
+    "moved": 37,
+    "vertices": 37,
+    "raw_mm": 0.874,
+    "final_mm": 0.311
+  },
+  "4.44": {
+    "gain": 1.0,
+    "moved": 42,
+    "vertices": 42,
+    "raw_mm": 0.68,
+    "final_mm": 0.219
+  },
+  "4.45": {
+    "gain": 1.0,
+    "moved": 37,
+    "vertices": 37,
+    "raw_mm": 0.98,
+    "final_mm": 0.219
+  },
+  "4.46": {
+    "gain": 1.0,
+    "moved": 36,
+    "vertices": 36,
+    "raw_mm": 0.97,
+    "final_mm": 0.219
+  },
+  "4.47": {
+    "gain": 0.86,
+    "moved": 33,
+    "vertices": 33,
+    "raw_mm": 1.933,
+    "final_mm": 0.459
+  },
+  "4.48": {
+    "gain": 1.0,
+    "moved": 36,
+    "vertices": 36,
+    "raw_mm": 0.967,
+    "final_mm": 0.219
+  },
+  "4.49": {
+    "gain": 0.86,
+    "moved": 33,
+    "vertices": 33,
+    "raw_mm": 1.933,
+    "final_mm": 0.459
+  },
+  "4.50": {
+    "gain": 1.0,
+    "moved": 37,
+    "vertices": 37,
+    "raw_mm": 0.98,
+    "final_mm": 0.219
+  },
+  "4.51": {
+    "gain": 1.0,
+    "moved": 32,
+    "vertices": 32,
+    "raw_mm": 1.478,
+    "final_mm": 0.219
+  },
+  "4.52": {
+    "gain": 1.0,
+    "moved": 32,
+    "vertices": 32,
+    "raw_mm": 1.479,
+    "final_mm": 0.219
+  },
+  "4.53": {
+    "gain": 1.0,
+    "moved": 31,
+    "vertices": 31,
+    "raw_mm": 1.994,
+    "final_mm": 0.219
+  },
+  "4.54": {
+    "gain": 1.0,
+    "moved": 31,
+    "vertices": 31,
+    "raw_mm": 1.994,
+    "final_mm": 0.219
+  },
+  "4.55": {
+    "gain": 1.0,
+    "moved": 30,
+    "vertices": 30,
+    "raw_mm": 0.986,
+    "final_mm": 0.219
+  },
+  "4.56": {
+    "gain": 1.0,
+    "moved": 30,
+    "vertices": 30,
+    "raw_mm": 0.986,
+    "final_mm": 0.219
+  },
+  "4.57": {
+    "gain": 1.0,
+    "moved": 29,
+    "vertices": 29,
+    "raw_mm": 0.993,
+    "final_mm": 0.219
+  },
+  "4.58": {
+    "gain": 1.0,
+    "moved": 29,
+    "vertices": 29,
+    "raw_mm": 0.993,
+    "final_mm": 0.219
+  },
+  "4.59": {
+    "gain": 1.0,
+    "moved": 28,
+    "vertices": 28,
+    "raw_mm": 0.999,
+    "final_mm": 0.219
+  },
+  "4.60": {
+    "gain": 1.0,
+    "moved": 28,
+    "vertices": 28,
+    "raw_mm": 0.972,
+    "final_mm": 0.219
+  },
+  "4.61": {
+    "gain": 1.0,
+    "moved": 28,
+    "vertices": 28,
+    "raw_mm": 0.972,
+    "final_mm": 0.219
+  },
+  "4.62": {
+    "gain": 1.0,
+    "moved": 28,
+    "vertices": 28,
+    "raw_mm": 0.999,
+    "final_mm": 0.219
+  },
+  "4.63": {
+    "gain": 1.0,
+    "moved": 27,
+    "vertices": 27,
+    "raw_mm": 0.99,
+    "final_mm": 0.219
+  },
+  "4.64": {
+    "gain": 1.0,
+    "moved": 27,
+    "vertices": 27,
+    "raw_mm": 0.99,
+    "final_mm": 0.219
+  },
+  "4.65": {
+    "gain": 1.0,
+    "moved": 27,
+    "vertices": 27,
+    "raw_mm": 0.999,
+    "final_mm": 0.219
+  },
+  "4.66": {
+    "gain": 0.86,
+    "moved": 24,
+    "vertices": 24,
+    "raw_mm": 0.889,
+    "final_mm": 0.313
+  },
+  "4.67": {
+    "gain": 0.86,
+    "moved": 24,
+    "vertices": 24,
+    "raw_mm": 0.889,
+    "final_mm": 0.313
+  },
+  "4.68": {
+    "gain": 1.0,
+    "moved": 24,
+    "vertices": 24,
+    "raw_mm": 2.165,
+    "final_mm": 0.219
+  },
+  "4.69": {
+    "gain": 1.0,
+    "moved": 23,
+    "vertices": 23,
+    "raw_mm": 0.922,
+    "final_mm": 0.219
+  },
+  "4.70": {
+    "gain": 1.0,
+    "moved": 24,
+    "vertices": 24,
+    "raw_mm": 2.165,
+    "final_mm": 0.219
+  },
+  "4.73": {
+    "gain": 0.86,
+    "moved": 21,
+    "vertices": 21,
+    "raw_mm": 0.986,
+    "final_mm": 0.326
+  },
+  "4.74": {
+    "gain": 1.0,
+    "moved": 26,
+    "vertices": 26,
+    "raw_mm": 0.964,
+    "final_mm": 0.219
+  },
+  "4.75": {
+    "gain": 1.0,
+    "moved": 20,
+    "vertices": 20,
+    "raw_mm": 0.997,
+    "final_mm": 0.219
+  },
+  "4.76": {
+    "gain": 0.86,
+    "moved": 21,
+    "vertices": 21,
+    "raw_mm": 0.986,
+    "final_mm": 0.326
+  },
+  "4.77": {
+    "gain": 1.0,
+    "moved": 24,
+    "vertices": 24,
+    "raw_mm": 0.557,
+    "final_mm": 0.219
+  },
+  "4.78": {
+    "gain": 1.0,
+    "moved": 24,
+    "vertices": 24,
+    "raw_mm": 0.557,
+    "final_mm": 0.219
+  },
+  "4.79": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.999,
+    "final_mm": 0.219
+  },
+  "4.80": {
+    "gain": 1.0,
+    "moved": 18,
+    "vertices": 18,
+    "raw_mm": 0.999,
+    "final_mm": 0.219
+  },
+  "4.81": {
+    "gain": 1.0,
+    "moved": 20,
+    "vertices": 20,
+    "raw_mm": 0.532,
+    "final_mm": 0.219
+  },
+  "4.82": {
+    "gain": 1.0,
+    "moved": 20,
+    "vertices": 20,
+    "raw_mm": 0.532,
+    "final_mm": 0.219
+  },
+  "4.83": {
+    "gain": 1.0,
+    "moved": 16,
+    "vertices": 16,
+    "raw_mm": 1.0,
+    "final_mm": 0.219
+  },
+  "4.84": {
+    "gain": 1.0,
+    "moved": 16,
+    "vertices": 16,
+    "raw_mm": 1.0,
+    "final_mm": 0.219
+  },
+  "4.85": {
+    "gain": 0.0,
+    "moved": 0,
+    "vertices": 12,
+    "raw_mm": 0.154,
+    "final_mm": 0.154
+  },
+  "4.86": {
+    "gain": 1.0,
+    "moved": 12,
+    "vertices": 12,
+    "raw_mm": 0.987,
+    "final_mm": 0.219
+  },
+  "4.87": {
+    "gain": 1.0,
+    "moved": 12,
+    "vertices": 12,
+    "raw_mm": 0.987,
+    "final_mm": 0.219
+  },
+  "4.88": {
+    "gain": 1.0,
+    "moved": 10,
+    "vertices": 10,
+    "raw_mm": 0.976,
+    "final_mm": 0.219
+  },
+  "4.89": {
+    "gain": 1.0,
+    "moved": 11,
+    "vertices": 11,
+    "raw_mm": 1.0,
+    "final_mm": 0.219
+  },
+  "4.90": {
+    "gain": 1.0,
+    "moved": 11,
+    "vertices": 11,
+    "raw_mm": 1.0,
+    "final_mm": 0.219
+  },
+  "4.91": {
+    "gain": 0.86,
+    "moved": 10,
+    "vertices": 10,
+    "raw_mm": 0.976,
+    "final_mm": 0.325
+  },
+  "15.0": {
+    "gain": 1.0,
+    "moved": 284,
+    "vertices": 336,
+    "raw_mm": 3.845,
+    "final_mm": 0.219
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "validatorVersion": "2.0.0-dev.3.10",
+  "file": "MCL40.glb",
+  "numErrors": 0,
+  "numWarnings": 0,
+  "numInfos": 33,
+  "numHints": 0,
+  "truncated": false,
+  "groups": {
+    "IMAGE_NPOT_DIMENSIONS": {
+      "count": 33,
+      "severity": 2,
+      "message": "Image has non-power-of-two dimensions: 672x240.",
+      "pointer": "/images/3"
+    }
+  }
+}

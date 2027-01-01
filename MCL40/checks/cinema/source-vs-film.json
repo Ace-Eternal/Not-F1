@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "movie": {
+    "path": "renders/film/MCL40.mp4",
+    "sha256": "7cf825c660c17e2a10d96e64e225459a020d23289cc26fd383b7565724702f91",
+    "bytes": 163555511
+  },
+  "reference": "PNG → BT.709, TV, YUV 4:2:0, 8 bit; FFmpeg psnr",
+  "full": {
+    "first": 0,
+    "last": 1151,
+    "frames": 1152,
+    "psnr_dB": 48.833,
+    "luma_dB": 48.311,
+    "worst_luma_dB": 44.98,
+    "worst_frame": 815
+  },
+  "chapters": [
+    {
+      "first": 0,
+      "last": 95,
+      "frames": 96,
+      "psnr_dB": 49.163,
+      "luma_dB": 48.655,
+      "worst_luma_dB": 46.66,
+      "worst_frame": 95
+    },
+    {
+      "first": 96,
+      "last": 179,
+      "frames": 84,
+      "psnr_dB": 49.595,
+      "luma_dB": 49.149,
+      "worst_luma_dB": 48.25,
+      "worst_frame": 179
+    },
+    {
+      "first": 180,
+      "last": 263,
+      "frames": 84,
+      "psnr_dB": 48.682,
+      "luma_dB": 48.025,
+      "worst_luma_dB": 47.28,
+      "worst_frame": 235
+    },
+    {
+      "first": 264,
+      "last": 347,
+      "frames": 84,
+      "psnr_dB": 48.786,
+      "luma_dB": 48.754,
+      "worst_luma_dB": 47.66,
+      "worst_frame": 346
+    },
+    {
+      "first": 348,
+      "last": 419,
+      "frames": 72,
+      "psnr_dB": 50.883,
+      "luma_dB": 49.804,
+      "worst_luma_dB": 47.92,
+      "worst_frame": 351
+    },
+    {
+      "first": 420,
+      "last": 503,
+      "frames": 84,
+      "psnr_dB": 50.115,
+      "luma_dB": 49.142,
+      "worst_luma_dB": 48.29,
+      "worst_frame": 425
+    },
+    {
+      "first": 504,
+      "last": 587,
+      "frames": 84,
+      "psnr_dB": 47.945,
+      "luma_dB": 46.935,
+      "worst_luma_dB": 45.87,
+      "worst_frame": 587
+    },
+    {
+      "first": 588,
+      "last": 683,
+      "frames": 96,
+      "psnr_dB": 48.9,
+      "luma_dB": 48.264,
+      "worst_luma_dB": 47.39,
+      "worst_frame": 634
+    },
+    {
+      "first": 684,
+      "last": 743,
+      "frames": 60,
+      "psnr_dB": 49.854,
+      "luma_dB": 48.802,
+      "worst_luma_dB": 47.98,
+      "worst_frame": 743
+    },
+    {
+      "first": 744,
+      "last": 815,
+      "frames": 72,
+      "psnr_dB": 46.665,
+      "luma_dB": 46.09,
+      "worst_luma_dB": 44.98,
+      "worst_frame": 815
+    },
+    {
+      "first": 816,
+      "last": 887,
+      "frames": 72,
+      "psnr_dB": 49.818,
+      "luma_dB": 49.165,
+      "worst_luma_dB": 48.55,
+      "worst_frame": 886
+    },
+    {
+      "first": 888,
+      "last": 983,
+      "frames": 96,
+      "psnr_dB": 48.305,
+      "luma_dB": 48.225,
+      "worst_luma_dB": 47.28,
+      "worst_frame": 983
+    },
+    {
+      "first": 984,
+      "last": 1151,
+      "frames": 168,
+      "psnr_dB": 48.442,
+      "luma_dB": 48.389,
+      "worst_luma_dB": 46.81,
+      "worst_frame": 1030
+    }
+  ]
+}

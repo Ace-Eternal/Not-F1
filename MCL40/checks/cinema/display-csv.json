@@ -1,0 +1,40 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27T11:28:39+00:00",
+  "source": "5622e0812148fe845ac816cf49aac8db7ebe8c99f805198d6fb437fabea62362",
+  "file": "renders/instruments/MCL40-Instruments.csv",
+  "sha256": "93a5aee2485bd0f81ddbf3c1d40c45cc93f7f6338b2edd066ff638512276a98e",
+  "rows": 192,
+  "rate": 24,
+  "shifts": [
+    25,
+    58,
+    95,
+    136,
+    147,
+    159,
+    169
+  ],
+  "change_gear": [
+    5,
+    6,
+    7,
+    6,
+    5,
+    4,
+    3
+  ],
+  "checked_leds": 2880,
+  "checked_paddles": 384,
+  "wheel_deg": [
+    -12.947531,
+    15.620083
+  ],
+  "mode_counts": {
+    "PUSH": 127,
+    "LIFT": 12,
+    "REGEN": 53
+  },
+  "demonstration": true,
+  "passed": true
+}

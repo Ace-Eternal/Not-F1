@@ -1,0 +1,1525 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "native": "MCL40-Film.blend",
+  "sha256": "ff9919e4cc2e96945efd972efc49e8587ac9c994b2ebc0ecf9d9330b1018de2a",
+  "frame_origin": 0,
+  "parts": {
+    "Race number • 1": {
+      "96": {
+        "texels": 151975,
+        "solid": 3035,
+        "printed_above_solid": 0,
+        "wrapped": 1789,
+        "backside": 614,
+        "covered_front": 3035,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2075,
+          "Race number • 1": 1747,
+          "Radio • whip": 814,
+          "Radio • ferrule": 146
+        },
+        "crossed_faces": 166,
+        "nearest_mm": 0.0119,
+        "furthest_mm": 42.1947
+      },
+      "97": {
+        "texels": 151975,
+        "solid": 3035,
+        "printed_above_solid": 0,
+        "wrapped": 1795,
+        "backside": 614,
+        "covered_front": 3035,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2073,
+          "Race number • 1": 1753,
+          "Radio • whip": 819,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 170,
+        "nearest_mm": 0.0119,
+        "furthest_mm": 42.3565
+      },
+      "98": {
+        "texels": 151975,
+        "solid": 3040,
+        "printed_above_solid": 0,
+        "wrapped": 1808,
+        "backside": 614,
+        "covered_front": 3040,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2078,
+          "Race number • 1": 1767,
+          "Radio • whip": 822,
+          "Radio • ferrule": 140
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0118,
+        "furthest_mm": 42.3271
+      },
+      "99": {
+        "texels": 151975,
+        "solid": 3043,
+        "printed_above_solid": 0,
+        "wrapped": 1823,
+        "backside": 614,
+        "covered_front": 3043,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2084,
+          "Race number • 1": 1782,
+          "Radio • whip": 820,
+          "Radio • ferrule": 139
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0118,
+        "furthest_mm": 42.2586
+      },
+      "100": {
+        "texels": 151975,
+        "solid": 3061,
+        "printed_above_solid": 0,
+        "wrapped": 1838,
+        "backside": 614,
+        "covered_front": 3061,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2096,
+          "Race number • 1": 1797,
+          "Radio • whip": 822,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 169,
+        "nearest_mm": 0.0117,
+        "furthest_mm": 42.1325
+      },
+      "101": {
+        "texels": 151975,
+        "solid": 3061,
+        "printed_above_solid": 0,
+        "wrapped": 1853,
+        "backside": 614,
+        "covered_front": 3061,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2101,
+          "Race number • 1": 1813,
+          "Radio • whip": 819,
+          "Radio • ferrule": 141
+        },
+        "crossed_faces": 171,
+        "nearest_mm": 0.0117,
+        "furthest_mm": 42.073
+      },
+      "102": {
+        "texels": 151975,
+        "solid": 3067,
+        "printed_above_solid": 0,
+        "wrapped": 1868,
+        "backside": 614,
+        "covered_front": 3067,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2103,
+          "Race number • 1": 1830,
+          "Radio • whip": 817,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0116,
+        "furthest_mm": 42.0529
+      },
+      "103": {
+        "texels": 151975,
+        "solid": 3076,
+        "printed_above_solid": 0,
+        "wrapped": 1878,
+        "backside": 614,
+        "covered_front": 3076,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2114,
+          "Race number • 1": 1840,
+          "Radio • whip": 817,
+          "Radio • ferrule": 145
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0116,
+        "furthest_mm": 42.0567
+      },
+      "104": {
+        "texels": 151975,
+        "solid": 3079,
+        "printed_above_solid": 0,
+        "wrapped": 1885,
+        "backside": 614,
+        "covered_front": 3079,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2117,
+          "Race number • 1": 1848,
+          "Radio • whip": 818,
+          "Radio • ferrule": 144
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0116,
+        "furthest_mm": 42.0401
+      },
+      "105": {
+        "texels": 151975,
+        "solid": 3082,
+        "printed_above_solid": 0,
+        "wrapped": 1895,
+        "backside": 614,
+        "covered_front": 3082,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2119,
+          "Race number • 1": 1858,
+          "Radio • whip": 820,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 176,
+        "nearest_mm": 0.0115,
+        "furthest_mm": 42.063
+      },
+      "106": {
+        "texels": 151975,
+        "solid": 3086,
+        "printed_above_solid": 0,
+        "wrapped": 1917,
+        "backside": 614,
+        "covered_front": 3086,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2123,
+          "Race number • 1": 1877,
+          "Radio • whip": 818,
+          "Radio • ferrule": 145
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0115,
+        "furthest_mm": 42.0111
+      },
+      "107": {
+        "texels": 151975,
+        "solid": 3094,
+        "printed_above_solid": 0,
+        "wrapped": 1942,
+        "backside": 614,
+        "covered_front": 3094,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2129,
+          "Race number • 1": 1896,
+          "Radio • whip": 819,
+          "Radio • ferrule": 146
+        },
+        "crossed_faces": 178,
+        "nearest_mm": 0.0114,
+        "furthest_mm": 42.0
+      },
+      "108": {
+        "texels": 151975,
+        "solid": 3102,
+        "printed_above_solid": 0,
+        "wrapped": 1962,
+        "backside": 614,
+        "covered_front": 3102,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2139,
+          "Race number • 1": 1913,
+          "Radio • whip": 818,
+          "Radio • ferrule": 145
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0114,
+        "furthest_mm": 42.0646
+      },
+      "109": {
+        "texels": 151975,
+        "solid": 3109,
+        "printed_above_solid": 0,
+        "wrapped": 1980,
+        "backside": 614,
+        "covered_front": 3109,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2147,
+          "Race number • 1": 1931,
+          "Radio • whip": 820,
+          "Radio • ferrule": 142
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0113,
+        "furthest_mm": 42.1183
+      },
+      "110": {
+        "texels": 151975,
+        "solid": 3119,
+        "printed_above_solid": 0,
+        "wrapped": 2000,
+        "backside": 614,
+        "covered_front": 3119,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2151,
+          "Race number • 1": 1950,
+          "Radio • ferrule": 145,
+          "Radio • whip": 823
+        },
+        "crossed_faces": 179,
+        "nearest_mm": 0.0113,
+        "furthest_mm": 42.1494
+      },
+      "111": {
+        "texels": 151975,
+        "solid": 3128,
+        "printed_above_solid": 0,
+        "wrapped": 2020,
+        "backside": 614,
+        "covered_front": 3128,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2161,
+          "Race number • 1": 1969,
+          "Radio • ferrule": 149,
+          "Radio • whip": 818
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0112,
+        "furthest_mm": 42.1235
+      },
+      "112": {
+        "texels": 151975,
+        "solid": 3126,
+        "printed_above_solid": 0,
+        "wrapped": 2039,
+        "backside": 614,
+        "covered_front": 3126,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2159,
+          "Race number • 1": 1987,
+          "Radio • ferrule": 147,
+          "Radio • whip": 820
+        },
+        "crossed_faces": 177,
+        "nearest_mm": 0.0112,
+        "furthest_mm": 42.1299
+      },
+      "113": {
+        "texels": 151975,
+        "solid": 3139,
+        "printed_above_solid": 0,
+        "wrapped": 2060,
+        "backside": 614,
+        "covered_front": 3139,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2167,
+          "Race number • 1": 2009,
+          "Radio • ferrule": 145,
+          "Radio • whip": 827
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0111,
+        "furthest_mm": 42.1017
+      },
+      "114": {
+        "texels": 151975,
+        "solid": 3142,
+        "printed_above_solid": 0,
+        "wrapped": 2084,
+        "backside": 614,
+        "covered_front": 3142,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2171,
+          "Race number • 1": 2033,
+          "Radio • ferrule": 149,
+          "Radio • whip": 822
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0111,
+        "furthest_mm": 42.0618
+      },
+      "115": {
+        "texels": 151975,
+        "solid": 3152,
+        "printed_above_solid": 0,
+        "wrapped": 2104,
+        "backside": 614,
+        "covered_front": 3152,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2182,
+          "Race number • 1": 2053,
+          "Radio • ferrule": 146,
+          "Radio • whip": 824
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.011,
+        "furthest_mm": 42.0614
+      },
+      "116": {
+        "texels": 151975,
+        "solid": 3160,
+        "printed_above_solid": 0,
+        "wrapped": 2126,
+        "backside": 614,
+        "covered_front": 3160,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2189,
+          "Race number • 1": 2076,
+          "Radio • ferrule": 148,
+          "Radio • whip": 823
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.011,
+        "furthest_mm": 42.064
+      },
+      "117": {
+        "texels": 151975,
+        "solid": 3169,
+        "printed_above_solid": 0,
+        "wrapped": 2150,
+        "backside": 614,
+        "covered_front": 3169,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2196,
+          "Race number • 1": 2101,
+          "Radio • whip": 826,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0109,
+        "furthest_mm": 42.0295
+      },
+      "118": {
+        "texels": 151975,
+        "solid": 3179,
+        "printed_above_solid": 0,
+        "wrapped": 2174,
+        "backside": 614,
+        "covered_front": 3179,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2210,
+          "Race number • 1": 2126,
+          "Radio • whip": 822,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0109,
+        "furthest_mm": 41.9968
+      },
+      "119": {
+        "texels": 151975,
+        "solid": 3183,
+        "printed_above_solid": 0,
+        "wrapped": 2203,
+        "backside": 614,
+        "covered_front": 3183,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2211,
+          "Race number • 1": 2158,
+          "Radio • whip": 824,
+          "Radio • ferrule": 148
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0108,
+        "furthest_mm": 41.9919
+      },
+      "120": {
+        "texels": 151975,
+        "solid": 3195,
+        "printed_above_solid": 0,
+        "wrapped": 2224,
+        "backside": 614,
+        "covered_front": 3195,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2221,
+          "Race number • 1": 2179,
+          "Radio • whip": 825,
+          "Radio • ferrule": 149
+        },
+        "crossed_faces": 170,
+        "nearest_mm": 0.0108,
+        "furthest_mm": 41.9947
+      },
+      "121": {
+        "texels": 151975,
+        "solid": 3203,
+        "printed_above_solid": 0,
+        "wrapped": 2249,
+        "backside": 614,
+        "covered_front": 3203,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2228,
+          "Race number • 1": 2205,
+          "Radio • whip": 826,
+          "Radio • ferrule": 149
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0107,
+        "furthest_mm": 41.9887
+      },
+      "122": {
+        "texels": 151975,
+        "solid": 3217,
+        "printed_above_solid": 0,
+        "wrapped": 2267,
+        "backside": 614,
+        "covered_front": 3217,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2243,
+          "Race number • 1": 2224,
+          "Radio • whip": 827,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0107,
+        "furthest_mm": 42.0497
+      },
+      "123": {
+        "texels": 151975,
+        "solid": 3218,
+        "printed_above_solid": 0,
+        "wrapped": 2280,
+        "backside": 614,
+        "covered_front": 3218,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2246,
+          "Race number • 1": 2238,
+          "Radio • whip": 825,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 171,
+        "nearest_mm": 0.0106,
+        "furthest_mm": 42.1397
+      },
+      "124": {
+        "texels": 151975,
+        "solid": 3231,
+        "printed_above_solid": 0,
+        "wrapped": 2315,
+        "backside": 614,
+        "covered_front": 3231,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2258,
+          "Race number • 1": 2266,
+          "Radio • whip": 826,
+          "Radio • ferrule": 147
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0106,
+        "furthest_mm": 42.1836
+      },
+      "125": {
+        "texels": 151975,
+        "solid": 3235,
+        "printed_above_solid": 0,
+        "wrapped": 2347,
+        "backside": 614,
+        "covered_front": 3235,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2261,
+          "Race number • 1": 2293,
+          "Radio • whip": 826,
+          "Radio • ferrule": 148
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0105,
+        "furthest_mm": 42.1789
+      },
+      "126": {
+        "texels": 151975,
+        "solid": 3250,
+        "printed_above_solid": 0,
+        "wrapped": 2372,
+        "backside": 614,
+        "covered_front": 3250,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2272,
+          "Race number • 1": 2318,
+          "Radio • whip": 826,
+          "Radio • ferrule": 152
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0105,
+        "furthest_mm": 42.1624
+      },
+      "127": {
+        "texels": 151975,
+        "solid": 3250,
+        "printed_above_solid": 0,
+        "wrapped": 2396,
+        "backside": 614,
+        "covered_front": 3250,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2276,
+          "Race number • 1": 2343,
+          "Radio • whip": 825,
+          "Radio • ferrule": 149
+        },
+        "crossed_faces": 170,
+        "nearest_mm": 0.0104,
+        "furthest_mm": 42.1479
+      },
+      "128": {
+        "texels": 151975,
+        "solid": 3278,
+        "printed_above_solid": 0,
+        "wrapped": 2424,
+        "backside": 614,
+        "covered_front": 3278,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2292,
+          "Race number • 1": 2371,
+          "Radio • whip": 843,
+          "Radio • ferrule": 143
+        },
+        "crossed_faces": 166,
+        "nearest_mm": 0.0104,
+        "furthest_mm": 42.1356
+      },
+      "129": {
+        "texels": 151975,
+        "solid": 3288,
+        "printed_above_solid": 0,
+        "wrapped": 2451,
+        "backside": 614,
+        "covered_front": 3288,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2308,
+          "Race number • 1": 2396,
+          "Radio • whip": 829,
+          "Radio • ferrule": 151
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0103,
+        "furthest_mm": 42.1328
+      },
+      "130": {
+        "texels": 151975,
+        "solid": 3280,
+        "printed_above_solid": 0,
+        "wrapped": 2478,
+        "backside": 614,
+        "covered_front": 3280,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2309,
+          "Race number • 1": 2425,
+          "Radio • whip": 821,
+          "Radio • ferrule": 150
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0103,
+        "furthest_mm": 42.1411
+      },
+      "131": {
+        "texels": 151975,
+        "solid": 3287,
+        "printed_above_solid": 0,
+        "wrapped": 2507,
+        "backside": 614,
+        "covered_front": 3287,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2318,
+          "Race number • 1": 2455,
+          "Radio • whip": 819,
+          "Radio • ferrule": 150
+        },
+        "crossed_faces": 168,
+        "nearest_mm": 0.0102,
+        "furthest_mm": 42.0718
+      },
+      "132": {
+        "texels": 151975,
+        "solid": 3291,
+        "printed_above_solid": 0,
+        "wrapped": 2537,
+        "backside": 614,
+        "covered_front": 3291,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2328,
+          "Race number • 1": 2486,
+          "Radio • whip": 812,
+          "Radio • ferrule": 151
+        },
+        "crossed_faces": 168,
+        "nearest_mm": 0.0102,
+        "furthest_mm": 41.9292
+      },
+      "133": {
+        "texels": 151975,
+        "solid": 3294,
+        "printed_above_solid": 0,
+        "wrapped": 2564,
+        "backside": 614,
+        "covered_front": 3294,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2333,
+          "Race number • 1": 2515,
+          "Radio • whip": 808,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 170,
+        "nearest_mm": 0.0101,
+        "furthest_mm": 41.7379
+      },
+      "134": {
+        "texels": 151975,
+        "solid": 3297,
+        "printed_above_solid": 0,
+        "wrapped": 2597,
+        "backside": 614,
+        "covered_front": 3297,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2342,
+          "Race number • 1": 2549,
+          "Radio • whip": 802,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 171,
+        "nearest_mm": 0.0101,
+        "furthest_mm": 41.4662
+      },
+      "135": {
+        "texels": 151975,
+        "solid": 3301,
+        "printed_above_solid": 0,
+        "wrapped": 2630,
+        "backside": 614,
+        "covered_front": 3301,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2354,
+          "Race number • 1": 2582,
+          "Radio • whip": 791,
+          "Radio • ferrule": 156
+        },
+        "crossed_faces": 169,
+        "nearest_mm": 0.01,
+        "furthest_mm": 41.1719
+      },
+      "136": {
+        "texels": 151975,
+        "solid": 3300,
+        "printed_above_solid": 0,
+        "wrapped": 2652,
+        "backside": 614,
+        "covered_front": 3300,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2358,
+          "Race number • 1": 2605,
+          "Radio • whip": 785,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.01,
+        "furthest_mm": 40.8826
+      },
+      "137": {
+        "texels": 151975,
+        "solid": 3302,
+        "printed_above_solid": 0,
+        "wrapped": 2672,
+        "backside": 614,
+        "covered_front": 3302,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2374,
+          "Race number • 1": 2625,
+          "Radio • whip": 776,
+          "Radio • ferrule": 152
+        },
+        "crossed_faces": 170,
+        "nearest_mm": 0.01,
+        "furthest_mm": 40.6148
+      },
+      "138": {
+        "texels": 151975,
+        "solid": 3308,
+        "printed_above_solid": 0,
+        "wrapped": 2713,
+        "backside": 614,
+        "covered_front": 3308,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2380,
+          "Race number • 1": 2655,
+          "Radio • whip": 771,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0099,
+        "furthest_mm": 40.3473
+      },
+      "139": {
+        "texels": 151975,
+        "solid": 3303,
+        "printed_above_solid": 0,
+        "wrapped": 2744,
+        "backside": 614,
+        "covered_front": 3303,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2391,
+          "Race number • 1": 2685,
+          "Radio • whip": 759,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0099,
+        "furthest_mm": 40.0733
+      },
+      "140": {
+        "texels": 151975,
+        "solid": 3301,
+        "printed_above_solid": 0,
+        "wrapped": 2772,
+        "backside": 614,
+        "covered_front": 3301,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2399,
+          "Race number • 1": 2714,
+          "Radio • whip": 745,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0098,
+        "furthest_mm": 39.8048
+      },
+      "141": {
+        "texels": 151975,
+        "solid": 3304,
+        "printed_above_solid": 0,
+        "wrapped": 2801,
+        "backside": 614,
+        "covered_front": 3304,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2411,
+          "Race number • 1": 2744,
+          "Radio • whip": 738,
+          "Radio • ferrule": 155
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0098,
+        "furthest_mm": 39.5485
+      },
+      "142": {
+        "texels": 151975,
+        "solid": 3306,
+        "printed_above_solid": 0,
+        "wrapped": 2830,
+        "backside": 614,
+        "covered_front": 3306,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2424,
+          "Race number • 1": 2773,
+          "Radio • whip": 729,
+          "Radio • ferrule": 153
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0097,
+        "furthest_mm": 39.31
+      },
+      "143": {
+        "texels": 151975,
+        "solid": 3310,
+        "printed_above_solid": 0,
+        "wrapped": 2862,
+        "backside": 614,
+        "covered_front": 3310,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2435,
+          "Race number • 1": 2803,
+          "Radio • whip": 718,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0097,
+        "furthest_mm": 39.0588
+      },
+      "144": {
+        "texels": 151975,
+        "solid": 3304,
+        "printed_above_solid": 0,
+        "wrapped": 2892,
+        "backside": 614,
+        "covered_front": 3304,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2442,
+          "Race number • 1": 2835,
+          "Radio • whip": 707,
+          "Radio • ferrule": 155
+        },
+        "crossed_faces": 178,
+        "nearest_mm": 0.0097,
+        "furthest_mm": 38.8121
+      },
+      "145": {
+        "texels": 151975,
+        "solid": 3303,
+        "printed_above_solid": 0,
+        "wrapped": 2921,
+        "backside": 614,
+        "covered_front": 3303,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2450,
+          "Race number • 1": 2865,
+          "Radio • whip": 695,
+          "Radio • ferrule": 158
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0096,
+        "furthest_mm": 38.571
+      },
+      "146": {
+        "texels": 151975,
+        "solid": 3302,
+        "printed_above_solid": 0,
+        "wrapped": 2954,
+        "backside": 614,
+        "covered_front": 3302,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2455,
+          "Race number • 1": 2900,
+          "Radio • whip": 685,
+          "Radio • ferrule": 162
+        },
+        "crossed_faces": 176,
+        "nearest_mm": 0.0096,
+        "furthest_mm": 38.3355
+      },
+      "147": {
+        "texels": 151975,
+        "solid": 3306,
+        "printed_above_solid": 0,
+        "wrapped": 2984,
+        "backside": 614,
+        "covered_front": 3306,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2471,
+          "Race number • 1": 2931,
+          "Radio • whip": 676,
+          "Radio • ferrule": 159
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0095,
+        "furthest_mm": 38.1057
+      },
+      "148": {
+        "texels": 151975,
+        "solid": 3310,
+        "printed_above_solid": 0,
+        "wrapped": 3020,
+        "backside": 614,
+        "covered_front": 3310,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2482,
+          "Race number • 1": 2968,
+          "Radio • whip": 669,
+          "Radio • ferrule": 159
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0095,
+        "furthest_mm": 37.8833
+      },
+      "149": {
+        "texels": 151975,
+        "solid": 3311,
+        "printed_above_solid": 0,
+        "wrapped": 3043,
+        "backside": 614,
+        "covered_front": 3311,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2496,
+          "Race number • 1": 2991,
+          "Radio • whip": 658,
+          "Radio • ferrule": 157
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0095,
+        "furthest_mm": 37.671
+      },
+      "150": {
+        "texels": 151975,
+        "solid": 3313,
+        "printed_above_solid": 0,
+        "wrapped": 3076,
+        "backside": 614,
+        "covered_front": 3313,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2499,
+          "Race number • 1": 3020,
+          "Radio • whip": 652,
+          "Radio • ferrule": 162
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0094,
+        "furthest_mm": 37.4626
+      },
+      "151": {
+        "texels": 151975,
+        "solid": 3310,
+        "printed_above_solid": 0,
+        "wrapped": 3115,
+        "backside": 614,
+        "covered_front": 3310,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2508,
+          "Race number • 1": 3049,
+          "Radio • whip": 641,
+          "Radio • ferrule": 161
+        },
+        "crossed_faces": 177,
+        "nearest_mm": 0.0094,
+        "furthest_mm": 37.2579
+      },
+      "152": {
+        "texels": 151975,
+        "solid": 3313,
+        "printed_above_solid": 0,
+        "wrapped": 3145,
+        "backside": 614,
+        "covered_front": 3313,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2519,
+          "Race number • 1": 3080,
+          "Radio • whip": 633,
+          "Radio • ferrule": 161
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0094,
+        "furthest_mm": 37.057
+      },
+      "153": {
+        "texels": 151975,
+        "solid": 3319,
+        "printed_above_solid": 0,
+        "wrapped": 3174,
+        "backside": 614,
+        "covered_front": 3319,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2533,
+          "Race number • 1": 3111,
+          "Radio • whip": 624,
+          "Radio • ferrule": 162
+        },
+        "crossed_faces": 176,
+        "nearest_mm": 0.0093,
+        "furthest_mm": 36.8599
+      },
+      "154": {
+        "texels": 151975,
+        "solid": 3325,
+        "printed_above_solid": 0,
+        "wrapped": 3202,
+        "backside": 614,
+        "covered_front": 3325,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2550,
+          "Race number • 1": 3140,
+          "Radio • whip": 610,
+          "Radio • ferrule": 165
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0093,
+        "furthest_mm": 36.6665
+      },
+      "155": {
+        "texels": 151975,
+        "solid": 3329,
+        "printed_above_solid": 0,
+        "wrapped": 3232,
+        "backside": 614,
+        "covered_front": 3329,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2559,
+          "Race number • 1": 3171,
+          "Radio • whip": 603,
+          "Radio • ferrule": 167
+        },
+        "crossed_faces": 169,
+        "nearest_mm": 0.0093,
+        "furthest_mm": 36.4768
+      },
+      "156": {
+        "texels": 151975,
+        "solid": 3343,
+        "printed_above_solid": 0,
+        "wrapped": 3260,
+        "backside": 614,
+        "covered_front": 3343,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2584,
+          "Race number • 1": 3199,
+          "Radio • whip": 595,
+          "Radio • ferrule": 164
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0092,
+        "furthest_mm": 36.2925
+      },
+      "157": {
+        "texels": 151975,
+        "solid": 3341,
+        "printed_above_solid": 0,
+        "wrapped": 3291,
+        "backside": 614,
+        "covered_front": 3341,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2590,
+          "Race number • 1": 3229,
+          "Radio • whip": 585,
+          "Radio • ferrule": 166
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0092,
+        "furthest_mm": 36.1191
+      },
+      "158": {
+        "texels": 151975,
+        "solid": 3356,
+        "printed_above_solid": 0,
+        "wrapped": 3320,
+        "backside": 614,
+        "covered_front": 3356,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2610,
+          "Race number • 1": 3260,
+          "Radio • whip": 580,
+          "Radio • ferrule": 166
+        },
+        "crossed_faces": 176,
+        "nearest_mm": 0.0092,
+        "furthest_mm": 35.9512
+      },
+      "159": {
+        "texels": 151975,
+        "solid": 3363,
+        "printed_above_solid": 0,
+        "wrapped": 3350,
+        "backside": 614,
+        "covered_front": 3363,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2629,
+          "Race number • 1": 3291,
+          "Radio • whip": 568,
+          "Radio • ferrule": 166
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0092,
+        "furthest_mm": 35.7889
+      },
+      "160": {
+        "texels": 151975,
+        "solid": 3373,
+        "printed_above_solid": 0,
+        "wrapped": 3379,
+        "backside": 614,
+        "covered_front": 3373,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2644,
+          "Race number • 1": 3320,
+          "Radio • whip": 564,
+          "Radio • ferrule": 165
+        },
+        "crossed_faces": 173,
+        "nearest_mm": 0.0091,
+        "furthest_mm": 35.6322
+      },
+      "161": {
+        "texels": 151975,
+        "solid": 3384,
+        "printed_above_solid": 0,
+        "wrapped": 3411,
+        "backside": 614,
+        "covered_front": 3384,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2665,
+          "Race number • 1": 3353,
+          "Radio • whip": 552,
+          "Radio • ferrule": 167
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0091,
+        "furthest_mm": 35.4811
+      },
+      "162": {
+        "texels": 151975,
+        "solid": 3388,
+        "printed_above_solid": 0,
+        "wrapped": 3433,
+        "backside": 614,
+        "covered_front": 3388,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2679,
+          "Race number • 1": 3376,
+          "Radio • whip": 542,
+          "Radio • ferrule": 167
+        },
+        "crossed_faces": 170,
+        "nearest_mm": 0.0091,
+        "furthest_mm": 35.3213
+      },
+      "163": {
+        "texels": 151975,
+        "solid": 3401,
+        "printed_above_solid": 0,
+        "wrapped": 3472,
+        "backside": 614,
+        "covered_front": 3401,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2700,
+          "Race number • 1": 3410,
+          "Radio • whip": 536,
+          "Radio • ferrule": 165
+        },
+        "crossed_faces": 177,
+        "nearest_mm": 0.0091,
+        "furthest_mm": 35.1702
+      },
+      "164": {
+        "texels": 151975,
+        "solid": 3415,
+        "printed_above_solid": 0,
+        "wrapped": 3506,
+        "backside": 614,
+        "covered_front": 3415,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2718,
+          "Race number • 1": 3438,
+          "Radio • whip": 527,
+          "Radio • ferrule": 170
+        },
+        "crossed_faces": 177,
+        "nearest_mm": 0.009,
+        "furthest_mm": 35.0344
+      },
+      "165": {
+        "texels": 151975,
+        "solid": 3423,
+        "printed_above_solid": 0,
+        "wrapped": 3532,
+        "backside": 614,
+        "covered_front": 3423,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2731,
+          "Race number • 1": 3464,
+          "Radio • whip": 522,
+          "Radio • ferrule": 170
+        },
+        "crossed_faces": 178,
+        "nearest_mm": 0.009,
+        "furthest_mm": 34.9034
+      },
+      "166": {
+        "texels": 151975,
+        "solid": 3433,
+        "printed_above_solid": 0,
+        "wrapped": 3559,
+        "backside": 614,
+        "covered_front": 3433,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2750,
+          "Race number • 1": 3494,
+          "Radio • whip": 511,
+          "Radio • ferrule": 172
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.009,
+        "furthest_mm": 34.7634
+      },
+      "167": {
+        "texels": 151975,
+        "solid": 3445,
+        "printed_above_solid": 0,
+        "wrapped": 3583,
+        "backside": 614,
+        "covered_front": 3445,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2767,
+          "Race number • 1": 3518,
+          "Radio • whip": 507,
+          "Radio • ferrule": 171
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.009,
+        "furthest_mm": 34.6342
+      },
+      "168": {
+        "texels": 151975,
+        "solid": 3449,
+        "printed_above_solid": 0,
+        "wrapped": 3608,
+        "backside": 614,
+        "covered_front": 3449,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2782,
+          "Race number • 1": 3543,
+          "Radio • whip": 498,
+          "Radio • ferrule": 169
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.009,
+        "furthest_mm": 34.5218
+      },
+      "169": {
+        "texels": 151975,
+        "solid": 3459,
+        "printed_above_solid": 0,
+        "wrapped": 3631,
+        "backside": 614,
+        "covered_front": 3459,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2802,
+          "Race number • 1": 3567,
+          "Radio • whip": 489,
+          "Radio • ferrule": 168
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0089,
+        "furthest_mm": 34.4055
+      },
+      "170": {
+        "texels": 151975,
+        "solid": 3464,
+        "printed_above_solid": 0,
+        "wrapped": 3654,
+        "backside": 614,
+        "covered_front": 3464,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2809,
+          "Race number • 1": 3590,
+          "Radio • whip": 486,
+          "Radio • ferrule": 169
+        },
+        "crossed_faces": 171,
+        "nearest_mm": 0.0089,
+        "furthest_mm": 34.2919
+      },
+      "171": {
+        "texels": 151975,
+        "solid": 3478,
+        "printed_above_solid": 0,
+        "wrapped": 3677,
+        "backside": 614,
+        "covered_front": 3478,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2831,
+          "Race number • 1": 3614,
+          "Radio • whip": 476,
+          "Radio • ferrule": 171
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0089,
+        "furthest_mm": 34.1927
+      },
+      "172": {
+        "texels": 151975,
+        "solid": 3487,
+        "printed_above_solid": 0,
+        "wrapped": 3702,
+        "backside": 614,
+        "covered_front": 3487,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2841,
+          "Race number • 1": 3638,
+          "Radio • whip": 470,
+          "Radio • ferrule": 176
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0089,
+        "furthest_mm": 34.0681
+      },
+      "173": {
+        "texels": 151975,
+        "solid": 3493,
+        "printed_above_solid": 0,
+        "wrapped": 3730,
+        "backside": 614,
+        "covered_front": 3493,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2859,
+          "Race number • 1": 3667,
+          "Radio • whip": 462,
+          "Radio • ferrule": 172
+        },
+        "crossed_faces": 177,
+        "nearest_mm": 0.0089,
+        "furthest_mm": 33.9653
+      },
+      "174": {
+        "texels": 151975,
+        "solid": 3497,
+        "printed_above_solid": 0,
+        "wrapped": 3758,
+        "backside": 614,
+        "covered_front": 3497,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2868,
+          "Race number • 1": 3696,
+          "Radio • whip": 455,
+          "Radio • ferrule": 174
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0088,
+        "furthest_mm": 33.8461
+      },
+      "175": {
+        "texels": 151975,
+        "solid": 3513,
+        "printed_above_solid": 0,
+        "wrapped": 3777,
+        "backside": 614,
+        "covered_front": 3513,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2893,
+          "Race number • 1": 3716,
+          "Radio • whip": 448,
+          "Radio • ferrule": 172
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0088,
+        "furthest_mm": 33.7679
+      },
+      "176": {
+        "texels": 151975,
+        "solid": 3518,
+        "printed_above_solid": 0,
+        "wrapped": 3790,
+        "backside": 614,
+        "covered_front": 3518,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2898,
+          "Race number • 1": 3729,
+          "Radio • whip": 445,
+          "Radio • ferrule": 175
+        },
+        "crossed_faces": 169,
+        "nearest_mm": 0.0088,
+        "furthest_mm": 33.7019
+      },
+      "177": {
+        "texels": 151975,
+        "solid": 3518,
+        "printed_above_solid": 0,
+        "wrapped": 3795,
+        "backside": 614,
+        "covered_front": 3518,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2900,
+          "Race number • 1": 3735,
+          "Radio • whip": 443,
+          "Radio • ferrule": 175
+        },
+        "crossed_faces": 175,
+        "nearest_mm": 0.0088,
+        "furthest_mm": 33.6735
+      },
+      "178": {
+        "texels": 151975,
+        "solid": 3521,
+        "printed_above_solid": 0,
+        "wrapped": 3803,
+        "backside": 614,
+        "covered_front": 3521,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2907,
+          "Race number • 1": 3744,
+          "Radio • whip": 440,
+          "Radio • ferrule": 174
+        },
+        "crossed_faces": 174,
+        "nearest_mm": 0.0088,
+        "furthest_mm": 33.6195
+      },
+      "179": {
+        "texels": 151975,
+        "solid": 3541,
+        "printed_above_solid": 0,
+        "wrapped": 3854,
+        "backside": 614,
+        "covered_front": 3541,
+        "film_only": 0,
+        "front": {
+          "Pitot and aerials.001": 2936,
+          "Race number • 1": 3789,
+          "Radio • whip": 428,
+          "Radio • ferrule": 177
+        },
+        "crossed_faces": 172,
+        "nearest_mm": 0.0088,
+        "furthest_mm": 33.4791
+      }
+    }
+  },
+  "method": "float64 camera-centre to material texel centres, all evaluated camera-visible mesh objects including folded same print, opaque solids and alpha0.5 bilinear, no DOF or motion blur",
+  "seconds": 25.51
+}

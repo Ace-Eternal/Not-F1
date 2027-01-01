@@ -1,0 +1,1191 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0e10">
+<meta name="color-scheme" content="dark">
+<title>MCL40 · 一号　|　主片、赛道、仪表与摄影</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff8700' d='M5 11 14 2h10v28h-7V7l-12 12Z'/%3E%3C/svg%3E">
+<link rel="preload" href="renders/film/Poster.jpg" as="image" fetchpriority="high">
+<style>
+/* 2026-12-27 · Codex。沿用本车展厅颜色与编号，播放器和图片均直接读取同级目录。 */
+:root {
+  color-scheme:dark;
+  --bg:#0c0e10; --dim:#a7adb4; --fg:#f6f6f5; --orange:#ff8708; --line:#ffffff24;
+  --margin:clamp(18px,3.6vw,86px); --gap:clamp(16px,1.75vw,36px);
+  --mono:"SFMono-Regular","Cascadia Mono","Consolas",monospace;
+  --latin:"Helvetica Neue",Arial,sans-serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  --rapid:160ms ease;
+  font:15px/1.55 var(--sans);
+  color:var(--fg); background:var(--bg);
+}
+* { box-sizing:border-box }
+html { scroll-behavior:smooth; scroll-padding-top:14px }
+body,h1,h2,p { margin:0 }
+body { min-width:280px }
+[hidden] { display:none!important }
+button,a,input { font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:transparent }
+button,a { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:none; border:none; padding:0; white-space:nowrap; text-decoration:none; touch-action:manipulation; transition:color var(--rapid),background var(--rapid),opacity var(--rapid) }
+button:disabled { opacity:.3; cursor:default }
+:focus-visible { outline:2px solid var(--orange); outline-offset:3px }
+a:hover,button:enabled:hover { color:var(--orange) }
+svg { flex:none; width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; pointer-events:none }
+.symbols { position:absolute; width:0; height:0; overflow:hidden }
+.icon { flex:none; width:44px; height:44px; border-radius:50% }
+.icon:enabled:hover { background:#ffffff16; color:white }
+.flex { display:flex; align-items:center }
+.row { width:min(100%,2400px); margin-inline:auto; padding-inline:var(--margin) }
+.visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); border:0 }
+.mast { justify-content:space-between; height:clamp(62px,7.7vh,82px); gap:14px }
+.identity { gap:14px; user-select:none }
+.one { width:22px; height:35px; fill:var(--orange); stroke:none; transform:skewX(-10deg) }
+.identity b { display:block; font:750 13px/1.2 var(--latin); letter-spacing:.1em }
+.identity small { display:block; font:11px/1.2 var(--latin); color:var(--dim); letter-spacing:.14em; margin-top:4px }
+.mast nav { height:100%; gap:clamp(18px,2.35vw,46px); font-size:14px; white-space:nowrap }
+.mast nav a { height:100%; color:#c9cdd2; position:relative }
+.mast nav a:hover,.mast nav a[aria-current] { color:white }
+.mast nav a[aria-current]::after { content:""; position:absolute; height:2px; inset:auto 0 0; background:var(--orange) }
+.mast nav .separator { height:18px; width:1px; background:var(--line) }
+.mast nav .master { font:13px var(--mono); gap:5px }
+.master svg { width:17px; height:17px }
+.mast nav .master:hover { color:var(--orange) }
+
+/* 海报不覆盖主车轮廓。开始播放后撤去片名和大按钮。 */
+#cinema { --ratio:2.4; position:relative; isolation:isolate; width:100%; aspect-ratio:var(--ratio); max-width:2400px; max-height:78vh; max-height:78svh; margin:auto; background:#040506; overflow:hidden; color:white; user-select:none; outline-offset:-3px }
+#movie { display:block; width:100%; height:100%; object-fit:contain; background:#040506; cursor:pointer; touch-action:manipulation }
+#cinema::after { position:absolute; inset:0; content:""; background:linear-gradient(0deg,#000b,transparent 25%); opacity:1; pointer-events:none; transition:opacity var(--rapid) }
+#cinema:not(.cover)::after { background:linear-gradient(0deg,#000d,transparent max(24%,100px)) }
+#cinema:not(.cover) .launch,.cover .bar .running,.cover #loudness { display:none }
+#cinema:not(.js) .launch,#cinema:not(.js) .bar,#cinema:not(.js)::after { display:none }
+.launch,.bar { z-index:2; position:absolute; bottom:clamp(26px,3.1vw,76px) }
+.launch { left:var(--margin); gap:clamp(15px,1.5vw,30px) }
+#launch { background:var(--orange); color:#0e1113; height:clamp(60px,5.1vw,94px); aspect-ratio:1; border-radius:50%; transition:transform .28s ease,background var(--rapid) }
+#launch svg { width:43%; height:43%; translate:3% 0 }
+#launch:hover,.launch:has(h1:hover) #launch { background:white; transform:scale(1.055); color:#0e1113 }
+.launch h1 { font-size:clamp(24px,2.35vw,46px); line-height:1.12; letter-spacing:.025em; cursor:pointer; font-weight:600 }
+.launch h1 i { display:inline-block; font:900 1.12em/1 var(--latin); transform:skewX(-11deg); letter-spacing:-.048em; padding-right:.12em }
+.launch h1 span { display:inline-block; width:.11em; height:.11em; background:var(--orange); margin:0 .38em; vertical-align:.35em; border-radius:50% }
+.launch p { color:white; font-size:13px; line-height:1.3; margin-top:8px; letter-spacing:.12em; cursor:pointer }
+.launch time { font:13px var(--mono); letter-spacing:.025em; margin-left:14px }
+.bar { left:calc(var(--margin) - 9px); right:calc(var(--margin) - 9px); gap:clamp(10px,1.1vw,21px); bottom:clamp(9px,1.3vw,30px); transition:opacity .2s }
+.cover .bar { left:auto; bottom:clamp(26px,3.1vw,76px); gap:18px }
+.bar .read { min-width:5ch; font:13px/1 var(--mono); color:white; font-variant-numeric:tabular-nums; text-align:center }
+#play svg { width:24px; height:24px }
+.transport { flex:none; gap:1px }
+.transport .nudge svg { width:19px; height:19px }
+#prevFrame svg { transform:scaleX(-1) }
+.elapsed { display:grid; gap:4px; min-width:5ch; justify-items:center; font-family:var(--mono) }
+#sourceFrame { color:var(--orange); font:11px/1 var(--mono); font-variant-numeric:tabular-nums; letter-spacing:.04em }
+#sourceFrame:hover,#sourceFrame:focus-visible { text-decoration:underline; text-underline-offset:3px }
+#rate { flex:none; height:44px; min-width:47px; font:600 13px/1 var(--mono) }
+#rate.slow { color:var(--orange) }
+.audio { height:44px; gap:9px; font-size:13px; white-space:nowrap }
+.audio svg { width:22px; height:22px }
+.bar input { min-width:0; padding:0; margin:0; height:36px; accent-color:var(--orange); -webkit-appearance:none; appearance:none; background:none; color:white; touch-action:none }
+.bar input::-webkit-slider-runnable-track { height:3px; border-radius:4px; background:linear-gradient(to right,var(--bar) 0 var(--value),#ffffff57 var(--value) 100%) }
+.bar input::-moz-range-track { height:3px; border-radius:4px; background:linear-gradient(to right,var(--bar) 0 var(--value),#ffffff57 var(--value) 100%) }
+.bar input::-webkit-slider-thumb { -webkit-appearance:none; border-radius:50%; width:13px; height:13px; margin-top:-5px; background:var(--bar); box-shadow:0 1px 4px #0006 }
+.bar input::-moz-range-thumb { border:0; border-radius:50%; width:13px; height:13px; background:var(--bar); box-shadow:0 1px 4px #0006 }
+#seek { --bar:var(--orange); --value:0%; flex:1; width:1px }
+#loudness { --bar:#fff; --value:100%; width:clamp(62px,6vw,116px) }
+#cinema.idle:not(:focus-within) .bar,
+#cinema.idle .bar:not(:has(:focus-visible)),#cinema.idle::after { opacity:0; pointer-events:none }
+#cinema.idle { cursor:none }
+#cinema.idle video { cursor:none }
+#cinema:fullscreen,#cinema.expanded { width:100%; height:100%; max-width:none; max-height:none; background:black }
+#cinema.expanded { position:fixed; inset:0; z-index:20; height:100dvh }
+html:has(#cinema.expanded),html:has(dialog[open]) { overflow:hidden }
+#notice { position:absolute; bottom:2%; z-index:3; margin-left:var(--margin); font-size:13px; padding:8px 10px; background:#08090be8 }
+#notice a { text-decoration:underline; text-underline-offset:3px }
+#timeline { position:relative; gap:5px; border-bottom:1px solid var(--line); padding-inline:calc(var(--margin) - 8px) }
+#chapters { flex:1; display:flex; height:80px; overflow-x:auto; overflow-y:hidden; overscroll-behavior-x:contain; scrollbar-width:none; scroll-snap-type:x proximity }
+#chapters::-webkit-scrollbar { display:none }
+#chapters button { position:relative; flex:1 0 auto; align-items:flex-start; flex-direction:column; text-align:left; gap:4px; font-size:13px; padding:0 clamp(9px,1vw,21px); min-width:76px; color:#c1c7ce; scroll-snap-align:start; outline-offset:-2px }
+#chapters button::before { content:""; position:absolute; inset:0 9px auto; height:2px; background:var(--orange); transform:scaleX(0); transform-origin:0; transition:transform .23s }
+#chapters button:hover { color:white; background:#ffffff06 }
+#chapters button[aria-current] { color:white }
+#chapters button[aria-current]::before { transform:scaleX(1) }
+#chapters time { font:11px/1.4 var(--mono); color:#9fa6af; letter-spacing:.035em }
+#chapters button[aria-current] time { color:var(--orange) }
+#timeline .icon { width:34px; height:44px }
+#timeline .icon svg { width:18px; height:18px }
+
+
+/* 每行按各自宽高比分配宽度，保留原片完整构图。 */
+#photographs { padding-top:clamp(55px,5.1vw,122px) }
+.album { margin-bottom:clamp(22px,2.3vw,50px); justify-content:space-between; align-items:baseline; gap:18px; flex-wrap:wrap }
+.album h2 { font-size:clamp(26px,2.5vw,50px); line-height:1.3; font-weight:650; letter-spacing:.015em }
+.album sup { font:500 .43em/1 var(--mono); color:var(--orange); margin-left:.7em; vertical-align:top; position:relative; top:.35em }
+#filters { gap:clamp(18px,2vw,38px); max-width:100%; min-height:40px; overflow:auto; scrollbar-width:none }
+#filters button { position:relative; height:42px; min-width:2em; flex:none; color:var(--dim); font-size:14px; font-weight:500; line-height:1 }
+#filters button[aria-pressed=true] { color:white }
+#filters button[aria-pressed=true]::after { content:""; position:absolute; bottom:0; inset-inline:0; height:2px; background:var(--orange) }
+#filters button:focus-visible { outline-offset:-2px }
+#filters button:hover { color:var(--orange) }
+#gallery { display:grid; gap:clamp(32px,3.35vw,76px) }
+.strip { display:flex; gap:var(--gap); align-items:flex-start }
+.print { display:block; text-align:left; flex:var(--ratio) 1 0; min-width:0; cursor:zoom-in }
+.mat { background:#15191e; display:block; position:relative; width:100%; overflow:hidden; aspect-ratio:var(--ratio); isolation:isolate }
+.mat img { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:contain; transition:filter .32s }
+.print:hover .mat img { filter:brightness(1.06) }
+.caption { margin-top:13px; gap:13px; font-size:15px; line-height:1.35; letter-spacing:.02em; min-width:0 }
+.caption small { font:12px var(--mono); color:#9ba2aa; letter-spacing:.02em }
+.caption svg { margin-left:auto; width:18px; height:18px; color:#9ba2aa }
+.print:hover .caption svg { color:var(--orange) }
+footer { margin-top:clamp(60px,6vw,138px); border-top:1px solid var(--line) }
+.credits { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:20px 42px; padding-block:34px max(32px,env(safe-area-inset-bottom)) }
+.credits p { color:var(--dim); font-size:12px; line-height:2; text-wrap:pretty }
+.credits a:not(.icon) { color:#e5e8eb; text-decoration:underline; text-underline-offset:4px; text-decoration-color:#ffffff54 }
+.credits a:not(.icon):hover { color:var(--orange) }
+.credits .flex { gap:18px }
+.credits .flex a { font-size:13px }
+.credits .flex a svg { width:17px; height:17px }
+
+/* 原片以可见区域为准缩放，控制条和标题都不遮盖画面。 */
+dialog { color:white; background:#090a0c; padding:0; border:none; margin:0; width:100%; height:100%; height:100dvh; max-height:100dvh; max-width:none; overflow:hidden; overscroll-behavior:contain }
+dialog[open] { display:grid; grid-template-rows:auto minmax(0,1fr) auto auto }
+dialog::backdrop { background:#090a0c }
+.frame-head,.frame-base { padding:10px calc(var(--margin) - 6px); min-height:68px; color:var(--fg); gap:20px }
+.frame-head { padding-top:max(10px,env(safe-area-inset-top)); border-bottom:1px solid var(--line) }
+.frame-head h2 { font:600 clamp(15px,1.2vw,20px)/1.5 var(--sans); text-overflow:ellipsis; min-width:0; overflow:hidden; white-space:nowrap }
+#serial { font:13px/1 var(--mono); color:var(--orange); white-space:nowrap }
+.frame-head .actions { margin-left:auto; gap:22px; font-size:13px }
+.actions a { min-height:44px }
+#captionToggle { min-height:40px; min-width:28px; font-size:13px }
+#captionToggle[aria-expanded="true"] { color:var(--orange) }
+#plateNote { padding:13px var(--margin); line-height:1.8; font-size:14px; background:#101215; color:#d7dade; border-top:1px solid var(--line); max-height:24svh; overflow-y:auto }
+#plateNote span { display:block; max-width:61em; margin-inline:auto; text-wrap:pretty }
+@media (max-width:760px) {
+  #plateNote { font-size:13px; line-height:1.65; padding-block:10px }
+  #captionToggle svg { width:18px; height:18px }
+}
+@media (max-width:475px) {
+  #viewer .frame-head { display:grid; grid-template-columns:minmax(0,1fr) auto; grid-template-rows:auto auto; gap:0 8px; padding-block:7px }
+  #viewer .frame-head .actions { grid-row:1 / 3; grid-column:2 }
+  #viewer #serial { font-size:10px; align-self:end; margin-bottom:3px }
+  #viewer #plateTitle { font-size:14px; align-self:start }
+}
+.actions a svg { width:18px; height:18px }
+#modelAngle { font:700 14px/1 var(--latin); color:var(--orange); min-width:30px }
+#modelAngle:hover { color:#fff }
+.credits .related { margin-top:6px }
+#dismiss { border:1px solid var(--line); width:38px; height:38px }
+#loupe { position:relative; overflow:hidden; touch-action:none; user-select:none; cursor:zoom-in; isolation:isolate; background:black; outline-offset:-2px }
+#loupe.zoomed { cursor:grab }
+#loupe.zoomed:active { cursor:grabbing }
+#loupe img { position:absolute; left:50%; top:50%; pointer-events:none; max-height:none; max-width:none; -webkit-user-drag:none }
+#pictureStatus { position:absolute; bottom:10px; left:50%; transform:translateX(-50%); border-radius:4px; background:#08090bd9; color:white; padding:5px 12px; white-space:nowrap; font-size:12px; pointer-events:none }
+.frame-base { display:grid; grid-template-columns:1fr auto 1fr; justify-content:space-between; padding-bottom:max(10px,env(safe-area-inset-bottom)); border-top:1px solid var(--line); font-size:13px }
+.frame-base .zoom { gap:6px }
+#zoomRatio { font:13px/1 var(--mono); font-variant-numeric:tabular-nums; min-width:5ch; height:40px }
+#forward,#backward { width:fit-content; height:44px; padding-inline:6px }
+#forward { justify-self:end }
+#zoomFit { margin-left:10px; font-size:12px; min-height:40px; min-width:48px }
+#zoomFit svg { width:17px; height:17px }
+@media (max-width:1100px) {
+  #chapters { height:74px }
+  #timeline { padding-inline:10px }
+  .caption { font-size:14px; margin-top:11px; gap:10px }
+  .caption small { font-size:11px }
+  .bar { gap:9px }
+}
+@media (max-width:760px) {
+  .mast { height:62px }
+  .identity { gap:10px }
+  .one { width:19px; height:29px }
+  .identity b { font-size:11px; letter-spacing:.065em }
+  .identity small { font-size:9px; letter-spacing:.1em; margin-top:3px }
+  .mast nav { gap:18px; font-size:13px }
+  .mast nav .master { font-size:12px; gap:3px }
+  .mast nav .master svg { width:15px; height:15px }
+  .wide,.audio span,#loudness,#zoomFit span { display:none }
+  #cinema { max-height:90svh }
+  .launch { bottom:18px; gap:13px }
+  .launch h1 { font-size:21px }
+  .launch p { font-size:11px; margin-top:5px }
+  .launch time { font-size:11px; margin-left:8px }
+  #launch { height:50px }
+  .cover .bar { bottom:18px; gap:4px }
+  .bar { gap:6px; bottom:4px; left:8px; right:8px }
+  .bar .read { font-size:11px }
+  #cinema .bar .icon,#cinema .bar .audio { width:38px; height:42px; min-width:38px }
+  .audio svg,#cinema .bar .icon svg { width:20px; height:20px }
+  #cinema::after { background:linear-gradient(0deg,#000b,transparent 38%) }
+  #cinema:not(.cover)::after { background:linear-gradient(0deg,#000e,transparent 70px) }
+  #chapters { height:64px }
+  #chapters button { font-size:12px; min-width:76px; gap:3px; padding-inline:8px }
+  #timeline { gap:0; padding-inline:3px }
+  #timeline .icon { width:32px }
+  #photographs { padding-top:36px }
+  .album { display:block; margin-bottom:19px }
+  .album h2 { font-size:25px; margin-bottom:7px }
+  #filters { gap:clamp(17px,4.8vw,28px) }
+  #filters button { font-size:13px }
+  .strip { gap:14px }
+  #gallery { gap:27px }
+  .caption { font-size:13px; gap:9px; margin-top:9px }
+  .caption svg { width:16px; height:16px }
+  .credits { grid-template-columns:1fr; padding-top:25px; gap:14px }
+  .credits .flex { justify-content:space-between }
+  .frame-head,.frame-base { gap:12px; padding-inline:14px; min-height:58px }
+  .frame-head .actions { gap:12px }
+  #modelAngle svg { display:none }
+  .actions a { width:32px }
+  .actions a svg { width:20px; height:20px }
+  .frame-base .zoom { gap:2px }
+  #serial { font-size:11px }
+  #zoomFit { min-width:35px; margin-left:4px }
+  #zoomFit svg { width:20px; height:20px }
+  #forward,#backward { width:38px; padding:0 }
+}
+@media (max-width:620px) {
+  .strip { display:grid; gap:26px; grid-template-columns:minmax(0,1fr) }
+  .print { width:100% }
+  .mat { max-height:82svh }
+  .mast nav .separator { display:none }
+  .mast nav { gap:15px }
+}
+@media (max-width:475px) {
+  .mast nav { font-size:12px; gap:14px }
+  .launch { bottom:11px; gap:11px }
+  .cover .bar { bottom:10px; gap:1px; right:8px }
+  #launch { height:43px }
+  .launch h1 { font-size:18px }
+  .launch p,.launch time { font-size:10px }
+  #cinema:not(.cover)::after { background:linear-gradient(0deg,#000e,transparent 58px) }
+  .bar { left:4px; right:4px; gap:4px; bottom:0 }
+  .frame-head .actions { gap:7px }
+  .frame-base .icon { width:37px; height:42px }
+  #filters { gap:14px; justify-content:space-between }
+  #filters button { font-size:12px }
+}
+@media (max-width:404px) {
+  .mast nav { gap:10px }
+  .mast { gap:8px }
+}
+@media (max-width:359px) {
+  .mast nav { gap:9px }
+  .mast { gap:7px }
+  .identity { gap:8px }
+  .identity b { font-size:10px }
+  .mast nav .master { font-size:0; gap:0; width:18px }
+  .mast nav .master svg { width:16px }
+  #cinema .bar .icon,#cinema .bar .audio { width:33px; min-width:33px }
+  .frame-head,.frame-base { gap:5px; padding-inline:8px }
+  #filters { gap:12px }
+}
+@media (max-height:480px) and (orientation:landscape) {
+  .mast { height:46px }
+  .frame-head,.frame-base { min-height:44px; padding-block:2px }
+  .launch { bottom:12px }
+  .cover .bar { bottom:12px }
+  #cinema { max-height:76svh }
+  #cinema:fullscreen,#cinema.expanded { max-height:none }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  *,*::before,*::after { transition:none!important; animation:none!important }
+}
+/* 竖屏把操作放到画面外，保持鼻翼和轮胎轮廓完整。全屏播放仍然使用叠加控制。 */
+@media (max-width:760px) and (min-height:481px), (max-width:760px) and (orientation:portrait) {
+  #cinema.js:not(:fullscreen):not(.expanded) {
+    height:auto; max-height:none; aspect-ratio:auto; padding-bottom:67px;
+    background:#101214; border-bottom:1px solid var(--line)
+  }
+  #cinema.js:not(:fullscreen):not(.expanded) #movie { height:auto; aspect-ratio:var(--ratio) }
+  #cinema.js:not(:fullscreen):not(.expanded)::after { content:none }
+  #cinema.js:not(:fullscreen):not(.expanded) .bar {
+    opacity:1; pointer-events:auto; height:46px; bottom:10px; right:9px
+  }
+  #cinema.js:not(:fullscreen):not(.expanded) .launch { height:50px; bottom:8px }
+  #cinema.js:not(:fullscreen):not(.expanded).replay::before { bottom:67px }
+}
+/* 窄屏将进度轨铺在按键上方，暂停检查时保留完整画面。 */
+@media (max-width:570px) {
+  #cinema.js:not(.cover) .bar.flex {
+    justify-content:space-between; height:42px; bottom:2px; left:8px; right:8px; gap:1px
+  }
+  #cinema.js:not(.cover) #seek { position:absolute; bottom:44px; left:1%; width:98%; height:21px }
+  #cinema.js:not(.cover) #end { display:none }
+  .transport { gap:0 }
+  .elapsed { min-width:37px }
+  #sourceFrame { font-size:10px }
+  #rate { min-width:42px; font-size:12px }
+}
+@media (max-width:315px) {
+  #cinema.js:not(.cover) .bar.flex { left:4px; right:4px }
+  #rate { min-width:39px }
+}
+@media (min-width:761px) and (min-height:481px) {
+  #cinema:not(:fullscreen):not(.expanded) { max-width:min(2400px,calc(78svh * var(--ratio))) }
+}
+#cinema.replay::before {
+  position:absolute; content:""; inset:0; pointer-events:none;
+  background:#040506 var(--still) center / contain no-repeat
+}
+#timeline:has(#later:not([hidden]):enabled) #chapters {
+  mask-image:linear-gradient(90deg,#000 0%,#000 calc(100% - 22px),transparent)
+}
+/* 机构短片采用独立静帧索引，切换页面时释放主播放器。 */
+#studies { padding-top:clamp(55px,5.1vw,122px) }
+#studies .album p { font-size:13px; color:var(--dim) }
+.studies { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap) }
+.study { display:block; min-width:0 }
+.study .mat { --ratio:16/9 }
+.study .caption { justify-content:space-between; gap:6px 12px; flex-wrap:wrap }
+.study b { font-weight:600; display:flex; align-items:center; gap:10px }
+.study b svg { width:11px; height:11px; color:var(--orange); margin:0 }
+.study:hover img { filter:brightness(1.09) }
+.study:hover b { color:var(--orange) }
+@media(max-width:840px){
+  #studies { padding-top:36px }
+  .studies { grid-template-columns:1fr; gap:14px }
+  .study { display:grid; position:relative; grid-template-columns:min(39%,200px) auto; justify-content:start; align-items:center; gap:14px }
+  .study::after { content:""; position:absolute; right:6px; width:7px; height:7px; border-top:1px solid currentColor; border-right:1px solid currentColor; transform:rotate(45deg); color:var(--dim) }
+  .study .caption { margin-top:0; display:grid; justify-content:start; font-size:14px }
+  .study .caption small { font-size:11px; padding-left:20px }
+  .study b { gap:9px }
+  #studies .album { margin-bottom:16px }
+  #studies .album p { font-size:12px }
+}
+@media(min-width:841px) and (max-width:1150px){.studies{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){
+  .study { gap:11px }
+  .study .caption { font-size:13px }
+  .study .caption small { font-size:10px }
+}
+</style>
+</head>
+
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="playShape" viewBox="0 0 24 24"><path d="M5 4.1c0-1.2 1-1.6 2-.96l13.3 7.98a1 1 0 0 1 0 1.76L7 20.86c-1 .64-2 .24-2-.96Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="pauseShape" viewBox="0 0 24 24"><path d="M7.5 5v14m9-14v14" stroke-width="4"/></symbol>
+  <symbol id="tickShape" viewBox="0 0 24 24"><path d="M18 5v14M5.5 5.5v13L14 12Z"/></symbol>
+  <symbol id="soundShape" viewBox="0 0 24 24"><path d="M3 9h4l5-4.5v15L7 15H3zm13-.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13"/></symbol>
+  <symbol id="muteShape" viewBox="0 0 24 24"><path d="M3 9h4l5-4.5v15L7 15H3zm13 1 5 5m0-5-5 5"/></symbol>
+  <symbol id="fullShape" viewBox="0 0 24 24"><path d="M3 9V4h6m6 0h6v5m0 6v5h-6M9 20H3v-5"/></symbol>
+  <symbol id="reduceShape" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/></symbol>
+  <symbol id="openShape" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+  <symbol id="saveShape" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="backShape" viewBox="0 0 24 24"><path d="m15.5 5-7 7 7 7"/></symbol>
+  <symbol id="nextShape" viewBox="0 0 24 24"><path d="m8.5 5 7 7-7 7"/></symbol>
+  <symbol id="plusShape" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="minusShape" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="closeShape" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+  <symbol id="topShape" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></symbol>
+  <symbol id="zoomShape" viewBox="0 0 24 24"><path d="M8 10h7m-3.5-3.5v7M17 17l4 4"/><circle cx="11.5" cy="10.5" r="8.5"/></symbol>
+</svg>
+
+<header id="track" class="row flex mast">
+  <div class="identity flex">
+    <svg class="one" aria-label="1 号" role="img" viewBox="0 0 21 34"><path d="M1 10 10.5.5h9.8v33H14V5.6l-13 13Z"/></svg>
+    <div><b>LANDO NORRIS</b><small>McLAREN &nbsp;/&nbsp; 2026</small></div>
+  </div>
+  <nav class="flex" aria-label="作品">
+    <a href="#top" id="filmLink" aria-current="location" aria-label="一号主片，48 秒">主片</a>
+    <a href="#track" id="trackLink" aria-label="赛道跟拍，10 秒">赛道</a>
+    <a href="#instruments" id="displayLink" aria-label="仪表演示，8 秒">仪表</a>
+    <a href="#photographs" id="photoLink">摄影</a>
+    <span aria-hidden="true" class="separator"></span>
+    <a class="master" href="renders/film/MCL40.mp4" target="_blank" rel="noopener" aria-label="在新标签页打开 MP4 原片" title="打开 MP4 原片">
+      MP4 <svg aria-hidden="true"><use href="#openShape"/></svg>
+    </a>
+  </nav>
+</header>
+<main>
+  <section id="film" aria-label="MCL40 · 一号　影片">
+    <div id="cinema" class="cover" role="group" aria-label="播放器" tabindex="0">
+      <video id="movie" playsinline controls preload="metadata" poster="renders/film/Poster.jpg" src="renders/film/MCL40.mp4" aria-label="MCL40 一号，三维赛车与机械细节短片" aria-describedby="synopsis">
+        <a href="renders/film/MCL40.mp4">打开 MP4 原片</a>
+      </video>
+      <p class="visually-hidden" id="synopsis">摄影机从鼻锥掠过前翼、制动器和动力总成，转向座舱与仪表，再到后翼、排气口和整车。声音为创作的机械拟音，无对白。</p>
+      <div class="launch flex">
+        <button id="launch" title="播放影片" aria-label="播放 MCL40 一号">
+          <svg aria-hidden="true"><use href="#playShape"/></svg>
+        </button>
+        <div id="lead">
+          <h1><i>MCL40</i><span aria-hidden="true"></span>一号</h1>
+          <p>播放影片<time id="runtime" datetime="PT48S">00:48</time></p>
+        </div>
+      </div>
+      <div class="bar flex" role="group" aria-label="播放控制">
+        <div class="transport flex running" role="group" aria-label="播放和逐帧查看">
+          <button class="icon nudge" id="prevFrame" title="上一帧 (,)" aria-label="上一帧" aria-keyshortcuts=",">
+            <svg aria-hidden="true"><use href="#tickShape"/></svg>
+          </button>
+          <button class="icon" id="play" title="播放 (K)" aria-label="播放" aria-keyshortcuts="K">
+            <svg aria-hidden="true"><use href="#playShape"/></svg>
+          </button>
+          <button class="icon nudge" id="nextFrame" title="下一帧 (.)" aria-label="下一帧" aria-keyshortcuts=".">
+            <svg aria-hidden="true"><use href="#tickShape"/></svg>
+          </button>
+        </div>
+        <span class="elapsed running">
+          <span id="time" class="read">00:00</span>
+          <a id="sourceFrame" hidden></a>
+        </span>
+        <input class="running" type="range" min="0" max="48" step="0.01" value="0" id="seek" aria-label="影片进度">
+        <span id="end" class="read running">00:48</span>
+        <button id="rate" class="running" title="慢放 (S)" aria-label="切换播放速度" aria-keyshortcuts="S">1×</button>
+        <button id="audio" class="audio flex" title="静音 (M)" aria-label="静音" aria-keyshortcuts="M">
+          <svg aria-hidden="true"><use href="#soundShape"/></svg><span>原声</span>
+        </button>
+        <input type="range" min="0" max="1" step="0.01" value="1" id="loudness" aria-label="音量">
+        <button id="full" class="icon" title="全屏 (F)" aria-label="全屏" aria-keyshortcuts="F">
+          <svg aria-hidden="true"><use href="#fullShape"/></svg>
+        </button>
+      </div>
+      <p id="notice" hidden role="status">浏览器无法播放，<a href="renders/film/MCL40.mp4" download="MCL40.mp4">下载 MP4 原片</a></p>
+    </div>
+    <nav id="timeline" class="row flex" aria-label="按镜头跳转">
+      <button id="earlier" class="icon" aria-label="查看较早的片段" hidden><svg aria-hidden="true"><use href="#backShape"/></svg></button>
+      <div id="chapters"></div>
+      <button id="later" class="icon" aria-label="查看较晚的片段" hidden><svg aria-hidden="true"><use href="#nextShape"/></svg></button>
+    </nav>
+  </section>
+
+  <section id="studies" class="row" aria-labelledby="studiesTitle">
+    <div class="album flex">
+      <h2 id="studiesTitle">技术短片<sup>02</sup></h2>
+      <p>无声短片　/　逐帧查看</p>
+    </div>
+    <div class="studies">
+      <a class="study" href="comparison.html#AeroFrontLink/Sync">
+        <span class="mat"><img loading="lazy" decoding="async" src="renders/film/AeroSync.jpg" width="1024" height="576" alt=""></span>
+        <span class="caption flex"><b><svg aria-hidden="true"><use href="#playShape"/></svg>前后翼同步</b><small>00:05　4K · 25 fps</small></span>
+      </a>
+      <a class="study" href="comparison.html#AeroFront/Details">
+        <span class="mat"><img loading="lazy" decoding="async" src="renders/film/AeroDetail.jpg" width="1024" height="576" alt=""></span>
+        <span class="caption flex"><b><svg aria-hidden="true"><use href="#playShape"/></svg>四机位分镜</b><small>00:20　HD · 25 fps</small></span>
+      </a>
+    </div>
+  </section>
+  <section id="photographs" class="row" aria-labelledby="albumTitle">
+    <div class="album flex">
+      <h2 id="albumTitle">静帧摄影<sup id="count" aria-live="polite"></sup></h2>
+      <div class="flex" id="filters" role="group" aria-label="按题材筛选"></div>
+    </div>
+    <div id="gallery"></div>
+    <noscript>请启用 JavaScript 查看图集和片段列表。</noscript>
+  </section>
+</main>
+
+<footer>
+  <div class="row credits">
+    <div>
+      <p>Not-F1　/　Codex · 2026　　Blender 三维创作与机械拟音</p>
+      <p class="related"><a href="index.html">整车展厅</a>　<a href="comparison.html">实车对照</a>　<a href="comparison.html#AeroFrontLink">主动翼慢放</a>　<a href="brake.html#Open">制动剖视</a>　<a href="CREDITS.md">署名与改动</a></p>
+      <p>原模型 <a href="https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7" target="_blank" rel="noreferrer">2026 McLaren MCL40</a> 由 Dave Love SketchFab 制作，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a> 改编。本作调整了涂装，重制了座舱和机械细节。部分内部结构与机械动作根据可见资料推定。</p>
+    </div>
+    <div class="flex">
+      <a id="downloadFilm" href="renders/film/MCL40.mp4" download="MCL40.mp4"><svg aria-hidden="true"><use href="#saveShape"/></svg>下载影片 MP4</a>
+      <a class="icon" id="toFilm" href="#top" title="回到顶部" aria-label="回到顶部"><svg aria-hidden="true"><use href="#topShape"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-labelledby="plateTitle">
+  <div class="flex frame-head">
+    <span id="serial"></span>
+    <h2 id="plateTitle" aria-live="polite"></h2>
+    <div class="actions flex">
+      <button id="captionToggle" title="收起说明 (I)" aria-label="收起说明" aria-controls="plateNote" aria-expanded="true" aria-keyshortcuts="I">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 11h1v5h1M12 7.5v.3"/></svg><span class="wide">说明</span>
+      </button>
+      <a id="modelAngle" target="_blank" rel="noopener" aria-label="打开对应 3D 机位" title="在展厅查看这个部位">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 10 9-5m-9 5L3 7m9 5v10"/></svg>3D
+      </a>
+      <a id="original" target="_blank" rel="noopener" aria-label="在新标签页打开原图" title="打开原图">
+        <svg aria-hidden="true"><use href="#openShape"/></svg><span class="wide">原图</span>
+      </a>
+      <a id="save" download aria-label="下载 PNG 原图" title="下载 PNG 原图">
+        <svg aria-hidden="true"><use href="#saveShape"/></svg><span class="wide">下载 PNG</span>
+      </a>
+      <button id="dismiss" class="icon" aria-label="关闭原图" title="关闭 (Esc)" autofocus><svg aria-hidden="true"><use href="#closeShape"/></svg></button>
+    </div>
+  </div>
+  <div id="loupe" tabindex="0" aria-label="点击放大，拖动平移，左右滑动换图" role="group">
+    <img id="photo" draggable="false" alt="">
+    <p id="pictureStatus" hidden role="status"></p>
+  </div>
+  <div id="plateNote"><span></span></div>
+  <div class="frame-base">
+    <button id="backward" aria-label="上一张" aria-keyshortcuts="ArrowLeft" title="上一张 (←)"><svg aria-hidden="true"><use href="#backShape"/></svg><span class="wide">上一张</span></button>
+    <div class="zoom flex" role="group" aria-label="原图缩放">
+      <button class="icon" id="minus" aria-label="缩小" title="缩小 (−)"><svg aria-hidden="true"><use href="#minusShape"/></svg></button>
+      <button id="zoomRatio" aria-label="切换适合窗口与原始像素" title="适合窗口或原始像素 (1)">100%</button>
+      <button class="icon" id="plus" aria-label="放大" title="放大 (+)"><svg aria-hidden="true"><use href="#plusShape"/></svg></button>
+      <button id="zoomFit" aria-label="适合窗口" title="适合窗口 (0)"><svg aria-hidden="true"><use href="#reduceShape"/></svg><span>适合窗口</span></button>
+    </div>
+    <button id="forward" aria-label="下一张" aria-keyshortcuts="ArrowRight" title="下一张 (→)"><span class="wide">下一张</span><svg aria-hidden="true"><use href="#nextShape"/></svg></button>
+  </div>
+</dialog>
+
+<script>
+'use strict'
+// 影片按原始秒数跳转，保留半秒的剪辑点。
+const studioShots = [
+  [0, '正面亮相'], [4, '鼻锥与 1 号'], [7.5, '前翼展开'], [11, '拆轮'],
+  [14.5, '制动'], [17.5, '动力单元'], [21, '驾驶舱'], [24.5, '仪表'],
+  [28.5, '拨片'], [31, '后翼展开'], [34, '排气与点火'], [37, '侧面'], [41, '全景收束']
+]
+// 宽高比用于图片解码之前的排版。原图和预览图均以文件自身的比例展示。
+const series = [
+  ['赛道', [
+    [['Apex','弯心',16/9], ['Afterglow','夜幕下的赛道',16/9]]
+  ]],
+  ['棚拍', [
+    [['Hero','左前全景',2.05], ['RearQuarter','后侧视角',2.2]],
+    [['Vertical','高位俯瞰',9/16], ['Obsidian','低角度前视',2.4]],
+    [['Profile','侧面轮廓',2.4], ['Service','四轮拆解',1.851], ['Underfloor','底板仰视',2.38]]
+  ]],
+  ['车身与翼面', [
+    [['Nose','鼻锥与 1 号',1.638], ['Inlet','侧箱进气口',1.878]],
+    [['FrontWing','前翼',1.969], ['RearWing','后翼',1.869]],
+    [['FrontActuator','前翼执行器',1.649], ['Suspension','前悬架',1.77]]
+  ]],
+  ['驾驶舱', [
+    [['Cockpit','座舱全景',1.55], ['Halo','Halo 与座舱边沿',1.838]],
+    [['WheelFace','方向盘与仪表',1.626], ['Buckle','安全带锁扣',1.368], ['Pedals','踏板组',1.2]]
+  ]],
+  ['机械', [
+    [['Brake','前轮制动器',1.58], ['Lock','中央锁母',1.51]],
+    [['Shield','前轮双导流罩',1.64], ['RearBrake','后盘透气窗与散热针',1.62], ['Rotor','碳碳盘径向通风孔',1.72]],
+    [['PowerUnit','动力单元',1.991], ['Cooling','侧箱散热器',1.774], ['UpperCooler','中央冷却器',1.691]],
+    [['Headers','排气歧管',1.626], ['Exhaust','排气口',1.799]]
+  ]]
+]
+
+const $ = id => document.getElementById(id)
+const two = n => String(n).padStart(2, '0')
+const clamp = (n, min, max) => Math.max(min, Math.min(max, n))
+function stamp(t) {
+  return two(Math.floor(t/60)) + ':' + two(Math.floor(t%60))
+}
+function buttonState(button, shape, label, key) {
+  button.querySelector('use').setAttribute('href', '#' + shape)
+  button.setAttribute('aria-label', label)
+  button.title = label + ' (' + key + ')'
+}
+const movie = $('movie'), cinema = $('cinema'), viewer = $('viewer')
+const rail = $('chapters'), seek = $('seek'), volume = $('loudness')
+let active = -1, hideTimer, ticker
+// 两部片共用同一原生播放器。切片时保留音量和静音，按目标画幅复位海报和章节。
+const primary = {
+  file:'MCL40.mp4', title:'一号', length:48, ratio:2.4, poster:'Poster.jpg',
+  label:movie.getAttribute('aria-label'), text:$('synopsis').textContent, shots:studioShots
+}
+const circuit = {
+  file:'MCL40-Circuit.mp4', title:'赛道', length:10, ratio:16/9, poster:'Circuit.jpg',
+  label:'MCL40 赛道，弯道与雨后维修区三维跟拍',
+  text:'晴天追随车身驶入弯道，镜头移向侧箱。入夜在雨后的维修通道从前轮转至尾灯。四段均为三维渲染与机械拟音，无对白。',
+  shots:[[0,'弯心跟拍'], [2.5,'掠过侧箱'], [5,'雨后出站'], [7.5,'尾灯追视']]
+}
+const instruments = {
+  file:'MCL40-Instruments.mp4', title:'仪表', length:8, ratio:16/9, poster:'Instruments.jpg',
+  label:'MCL40 方向盘，电机释放、松油和制动回收演示',
+  text:'横条向右表示释放，向左表示回收。松油滑行时横条消失，右侧竖条保留剩余电量。挡位、车速与功率为演示数据，声音为机械拟音。',
+  shots:[[0,'升挡出弯'], [2.5,'直道释放'], [5,'制动回收'], [6.5,'降挡入弯']]
+}
+let program = primary, shots = program.shots
+function selectFilm(next) {
+  if (program === next) return
+  movie.pause()
+  program = next
+  shots = next.shots
+  cinema.classList.add('cover')
+  cinema.classList.remove('idle','replay')
+  cinema.style.setProperty('--ratio', next.ratio)
+  $('lead').querySelector('h1').lastChild.textContent = next.title
+  $('lead').querySelector('p').firstChild.textContent = '播放影片'
+  $('launch').setAttribute('aria-label','播放 MCL40 ' + next.title)
+  $('synopsis').textContent = next.text
+  $('notice').hidden = true
+  $('toFilm').href = next === primary ? '#top' : next === instruments ? '#instruments' : '#track'
+  movie.setAttribute('aria-label',next.label)
+  movie.poster = 'renders/film/' + next.poster
+  for (const link of document.querySelectorAll('.master,#movie a,#notice a,#downloadFilm')) {
+    link.href = 'renders/film/' + next.file
+    if (link.hasAttribute('download')) link.download = next.file
+  }
+  active = -1
+  rail.replaceChildren()
+  chapters()
+  rail.scrollLeft = 0
+  movie.src = 'renders/film/' + next.file
+  movie.load()
+  updateTime()
+}
+const duration = () => Number.isFinite(movie.duration) && movie.duration > 0 ? movie.duration : program.length
+const expanded = () => document.fullscreenElement === cinema || cinema.classList.contains('expanded')
+// F、A、B、D 对应四个 Blender 文件。显示帧从 1 开始，维修区分镜从 1 重新编号。
+const fps = 24
+const frameAt = t => clamp(Math.floor(t*fps + 1e-5), 0, program.length*fps-1)
+function frameLabel(t) {
+  const readout = $('sourceFrame')
+  readout.hidden = !movie.paused || cinema.classList.contains('cover')
+  if (readout.hidden) return
+  const index = frameAt(t)
+  const project = program === primary ? 'Film' : program === instruments ? 'Instruments'
+    : index < 120 ? 'Apex' : 'Afterglow'
+  const number = (program === circuit ? index % 120 : index) + 1
+  const prefix = {Film:'F', Apex:'A', Afterglow:'B', Instruments:'D'}[project]
+  readout.textContent = prefix + String(number).padStart(4,'0')
+  readout.href = '#' + readout.textContent
+  readout.title = 'MCL40-' + project + '.blend · 第 ' + number + ' 帧 · 点击定位，可复制本帧链接'
+  readout.setAttribute('aria-label', readout.title)
+}
+function stopAtFrame(index) {
+  movie.pause()
+  cinema.classList.remove('cover','replay')
+  // 停到目标帧的展示区间内，避开 1/24 秒的浮点边界和下一镜头。
+  jump((index + .25) / fps)
+}
+function nudge(amount) {
+  stopAtFrame(clamp(frameAt(movie.currentTime) + amount, 0, program.length*fps-1))
+}
+function syncRate() {
+  const button = $('rate')
+  button.textContent = movie.playbackRate + '×'
+  button.classList.toggle('slow', movie.playbackRate !== 1)
+  const label = '当前 ' + button.textContent + '，切换 1×、0.5×、0.25×'
+  button.title = label + ' (S)'
+  button.setAttribute('aria-label', label)
+}
+function slowMotion() {
+  const rate = movie.playbackRate === 1 ? .5 : movie.playbackRate === .5 ? .25 : 1
+  movie.defaultPlaybackRate = movie.playbackRate = rate
+  syncRate()
+  reveal()
+}
+
+function syncVolume() {
+  const quiet = movie.muted || !movie.volume
+  buttonState($('audio'), quiet ? 'muteShape' : 'soundShape', quiet ? '打开声音' : '静音', 'M')
+  $('audio').querySelector('span').textContent = quiet ? '静音' : '原声'
+  volume.value = quiet ? 0 : movie.volume
+  volume.style.setProperty('--value', volume.value * 100 + '%')
+}
+function mute() {
+  if (movie.volume === 0) {
+    movie.volume = .7
+    movie.muted = false
+  } else {
+    movie.muted = !movie.muted
+  }
+  syncVolume()
+  reveal()
+}
+function reveal() {
+  clearTimeout(hideTimer)
+  cinema.classList.remove('idle')
+  if (!movie.paused && !movie.ended) {
+    hideTimer = setTimeout(() => {
+      if (!movie.paused && !movie.ended && !$('seek').matches(':active') && !volume.matches(':active')) {
+        cinema.classList.add('idle')
+      }
+    }, 2300)
+  }
+}
+function syncFull() {
+  const isFull = expanded()
+  buttonState($('full'), isFull ? 'reduceShape' : 'fullShape', isFull ? '退出全屏' : '全屏', 'F')
+  reveal()
+}
+async function full() {
+  if (document.fullscreenElement === cinema) {
+    await document.exitFullscreen()
+  } else if (cinema.classList.contains('expanded')) {
+    cinema.classList.remove('expanded')
+  } else {
+    try {
+      if (cinema.requestFullscreen) await cinema.requestFullscreen()
+      else if (movie.webkitEnterFullscreen) movie.webkitEnterFullscreen()
+      else cinema.classList.add('expanded')
+    } catch {
+      cinema.classList.add('expanded')
+    }
+  }
+  syncFull()
+}
+function railButtons() {
+  const max = rail.scrollWidth - rail.clientWidth
+  $('earlier').disabled = rail.scrollLeft < 1
+  $('later').disabled = rail.scrollLeft >= max - 1
+}
+function keepInSight(item) {
+  if (!item) return
+  const box = rail.getBoundingClientRect()
+  const bounds = item.getBoundingClientRect()
+  if (bounds.left < box.left) rail.scrollLeft += bounds.left - box.left
+  else if (bounds.right > box.right) rail.scrollLeft += bounds.right - box.right
+}
+function sizeRail() {
+  $('earlier').hidden = $('later').hidden = true
+  const overflow = rail.scrollWidth > rail.clientWidth + 1
+  $('earlier').hidden = $('later').hidden = !overflow
+  railButtons()
+  keepInSight(rail.children[active])
+}
+function progress() {
+  const now = movie.currentTime, total = duration()
+  $('time').textContent = stamp(now)
+  frameLabel(now)
+  seek.value = now
+  seek.setAttribute('aria-valuetext', stamp(now) + ' / ' + stamp(total))
+  seek.style.setProperty('--value', clamp(100*now/total, 0, 100) + '%')
+  const next = shots.reduce((n, shot, index) => now + .001 >= shot[0] ? index : n, 0)
+  if (next === active) return
+  rail.children[active]?.removeAttribute('aria-current')
+  active = next
+  const here = rail.children[active]
+  here.setAttribute('aria-current', 'step')
+  if (!cinema.classList.contains('cover') && !expanded()) keepInSight(here)
+}
+function updateTime() {
+  const total = duration()
+  seek.max = total
+  $('end').textContent = $('runtime').textContent = stamp(Math.round(total))
+  $('runtime').dateTime = 'PT' + total + 'S'
+  if (movie.videoHeight) cinema.style.setProperty('--ratio', movie.videoWidth/movie.videoHeight)
+  progress()
+}
+function jump(t) {
+  movie.currentTime = clamp(t, 0, duration())
+  progress()
+  reveal()
+}
+function playFrom(t) {
+  if (Number.isFinite(t)) jump(t)
+  else if (movie.ended) jump(0)
+  $('notice').hidden = true
+  movie.play().catch(err => {
+    if (err.name !== 'AbortError') $('notice').hidden = false
+  })
+}
+function toggle() {
+  if (movie.paused || movie.ended) playFrom()
+  else movie.pause()
+}
+function playState() {
+  const stopped = movie.paused || movie.ended
+  if (!stopped) {
+    cinema.classList.remove('cover','replay')
+    if (document.activeElement === $('launch')) cinema.focus({preventScroll:true})
+  }
+  buttonState($('play'), stopped ? 'playShape' : 'pauseShape', stopped ? '播放' : '暂停', 'K')
+  clearInterval(ticker)
+  // 隐藏的控制条仍由原生视频事件保持进度，不为影片额外绘制画面。
+  if (!stopped) ticker = setInterval(() => {
+    if (!cinema.classList.contains('idle')) progress()
+  }, 80)
+  progress()
+  reveal()
+}
+function chapters() {
+  for (const [seconds, name] of shots) {
+    const button = document.createElement('button')
+    const time = document.createElement('time')
+    time.textContent = stamp(seconds) + (seconds % 1 ? '.5' : '')
+    time.dateTime = 'PT' + seconds + 'S'
+    button.dataset.start = seconds
+    button.append(time, document.createTextNode(name))
+    button.addEventListener('click', () => playFrom(seconds))
+    rail.append(button)
+  }
+  sizeRail()
+}
+$('earlier').addEventListener('click', () => { rail.scrollLeft -= rail.clientWidth * .81 })
+$('later').addEventListener('click', () => { rail.scrollLeft += rail.clientWidth * .81 })
+rail.addEventListener('scroll', railButtons, {passive:true})
+window.addEventListener('resize', sizeRail)
+chapters()
+$('launch').addEventListener('click', toggle)
+$('lead').addEventListener('click', toggle)
+$('play').addEventListener('click', toggle)
+$('prevFrame').addEventListener('click', () => nudge(-1))
+$('nextFrame').addEventListener('click', () => nudge(1))
+$('rate').addEventListener('click', slowMotion)
+movie.addEventListener('ratechange', syncRate)
+syncRate()
+$('audio').addEventListener('click', mute)
+$('full').addEventListener('click', full)
+document.addEventListener('fullscreenchange', syncFull)
+movie.addEventListener('click', e => {
+  if (e.pointerType === 'touch' && cinema.classList.contains('idle')) reveal()
+  else toggle()
+})
+movie.addEventListener('play', playState)
+movie.addEventListener('pause', playState)
+movie.addEventListener('ended', () => {
+  playState()
+  cinema.style.setProperty('--still','url("' + movie.poster + '")')
+  cinema.classList.add('cover','replay')
+  $('lead').querySelector('p').firstChild.textContent = '重新播放'
+  $('launch').setAttribute('aria-label', '重新播放 MCL40 ' + program.title)
+})
+movie.addEventListener('timeupdate', progress)
+movie.addEventListener('loadedmetadata', updateTime)
+movie.addEventListener('durationchange', updateTime)
+movie.addEventListener('volumechange', syncVolume)
+movie.addEventListener('error', () => { $('notice').hidden = false })
+for (const type of ['pointermove','focusin','pointerup','keydown']) {
+  cinema.addEventListener(type, e => {
+    if (e.target === movie && e.pointerType === 'touch') return
+    reveal()
+  })
+}
+seek.addEventListener('input', () => jump(Number(seek.value)))
+volume.addEventListener('input', () => {
+  movie.muted = Number(volume.value) === 0
+  movie.volume = Number(volume.value)
+  syncVolume()
+})
+$('photoLink').addEventListener('click', () => movie.pause())
+// 本地链接使用工程代号和四位帧号。只在寻址时定位，手动播放和拖动不会污染浏览历史。
+function linkedFrame(hash) {
+  const match = /^#([FABD])(\d{4})$/.exec(hash)
+  if (!match) return null
+  const [, letter, digits] = match
+  const index = Number(digits) - 1
+  const target = {F:'filmLink',A:'trackLink',B:'trackLink',D:'displayLink'}[letter]
+  const length = letter === 'F' ? primary.length : letter === 'D' ? instruments.length : circuit.length / 2
+  if (index < 0 || index >= length*fps) return null
+  return {target, index:index + (letter === 'B' ? length*fps : 0)}
+}
+function section() {
+  const frame = linkedFrame(location.hash)
+  const routes = {'#photographs':'photoLink', '#studies':'photoLink', '#track':'trackLink', '#instruments':'displayLink'}
+  const target = frame?.target || routes[location.hash] || 'filmLink'
+  for (const id of ['filmLink','trackLink','displayLink','photoLink']) $(id).removeAttribute('aria-current')
+  $(target).setAttribute('aria-current','location')
+  if (target === 'photoLink') return movie.pause()
+  selectFilm({filmLink:primary, trackLink:circuit, displayLink:instruments}[target])
+  if (frame || target === 'displayLink') window.scrollTo({top:0,behavior:'instant'})
+  if (frame) stopAtFrame(frame.index)
+}
+window.addEventListener('hashchange', section)
+cinema.classList.add('js')
+movie.controls = false
+section()
+syncVolume()
+updateTime()
+
+
+// 只把轻量 JPEG 放入列表，放大时按需取单张 PNG。筛选不重建图像。
+const images = [], rows = []
+let visible = images, current
+function printTile(item) {
+  const btn = document.createElement('button')
+  btn.className = 'print'
+  btn.dataset.id = item.id
+  btn.style.setProperty('--ratio', item.ratio)
+  btn.setAttribute('aria-label', '放大查看' + item.label)
+  const mat = document.createElement('span')
+  mat.className = 'mat'
+  const img = new Image()
+  img.loading = 'lazy'
+  img.decoding = 'async'
+  img.draggable = false
+  img.alt = item.label
+  img.addEventListener('load', () => {
+    item.ratio = img.naturalWidth/img.naturalHeight
+    btn.style.setProperty('--ratio', item.ratio)
+  })
+  img.addEventListener('error', () => { img.src = item.file }, {once:true})
+  img.src = item.preview
+  mat.append(img)
+  const caption = document.createElement('span')
+  caption.className = 'flex caption'
+  caption.innerHTML = '<small>' + two(images.length) + '</small>' + item.label +
+    '<svg aria-hidden="true"><use href="#zoomShape"/></svg>'
+  btn.append(mat, caption)
+  btn.addEventListener('click', () => showPlate(item))
+  return btn
+}
+// 赛道与摄影棚使用不同的布光。五个电影机位选取对应的整车视角，其余直接打开同名相机。
+const angles = {Apex:'Hero', Afterglow:'Tail', Profile:'Side', Vertical:'Spine', Obsidian:'Low'}
+// 标注可以量取的模型细节和照片无法证实的结构，说明位于画面之外。
+const notes = {
+  Apex:'弯道半径设为 76 米。拍摄这张静帧时，车速为每小时 170.3 公里，快门为 1/84 秒。车轮和路肩的拖影来自同一次三维曝光。',
+  Afterglow:'沿维修通道低位跟拍，快门为 1/62 秒。地面的湿膜和细小起伏把工位灯拉成长条反光。车库与灯光是为镜头搭建的场景。',
+  Hero:'从左前方看鼻尖、前翼和进气口。用上海站排位照片校准车号与木瓜橙分界，摄影棚里的车轮保持静止。',
+  RearQuarter:'从侧箱向车尾看，热空气出口、后悬架和扩散器分层展开。后翼端板保持固定，上方两层襟翼在展厅中可以联动。',
+  Vertical:'从车头上方俯拍，焦点落在前轴附近。进气道两侧先前的灰斑来自重叠表面，清理后能看到连续的高光。',
+  Obsidian:'用长条灯勾出鼻锥、侧箱肩线和外侧胎壁。这组光线也用于主片末段的环绕镜头。',
+  Profile:'侧面视角把前后轴、座舱开口与底板放在同一条视线上。两轴相距约 3.258 米，数值取自模型。',
+  Service:'四轮沿轮轴向外移出，制动盘、卡钳和转向节留在车上。打开 3D 机位后可在操作台调节车轮拆出距离。',
+  Underfloor:'撤去地台，从正下方沿车身纵轴观察中央滑板和后扩散器。磨损颜色与痕迹由材质表现。',
+  Nose:'把 1 号贴到鼻锥曲面上，三块检修盖沿原来的槽壁分开。细长的测压管和紧固头是独立结构。',
+  Inlet:'黑色进气唇边、橙色肩部和后视镜支杆在这里交汇。左右侧箱的字标分别按承印曲面校准，右侧另有逐像素检查。',
+  FrontWing:'前翼处于直道演示位置。两片活动面绕各自的后掠轴转动，双圆图样跟随襟翼，端板上的 ARROW 留在原位。',
+  RearWing:'直道演示位置下，两层活动面带动字标一起旋转。模型设置的最大转角为 27°，实际车队标定未知。',
+  FrontActuator:'沿推杆看向销轴，可以分辨伸缩杆和套筒。模型在 101 个位置检查了套合长度，具体行程由装配空间推定。',
+  Suspension:'近看前轮上、下叉臂与转向连杆。沿不同方向铺开的碳布会在同一盏棚灯下出现不同的反光。',
+  Cockpit:'空舱里保留了桶椅、松开的带组、膝垫和转向柱。上海车载画面用于核对驾驶舱上沿，遮挡处的内衬与连接件按可用空间补做。',
+  Halo:'沿 Halo 的碳纤维弧面观察镜座、驾驶员姓名和舱口收边。内侧白色跃豹另有专用近摄，可在对照页拖动比较修正前后。',
+  WheelFace:'保留原盘壳、握把、滚轮和实体按钮。按 2026 年照片重排键帽与背部姓名，仪表和 15 颗换挡灯可独立变化。车速、功率等为演示数据。',
+  Buckle:'六段织带共有 36 条折返缝线。锁扣按织带平面倾斜，中央释放翼为独立几何。锁体内构和织带厚度为视觉推定。',
+  Pedals:'左右踏板分开动作。八个固定头落在沉孔内，踏臂止于面板背后。防滑条、孔距和回位机构按脚舱空间布置。',
+  Brake:'拆下左前轮并移开两层导流罩后，可看到摩擦盘、盘帽和卡钳。轮轴转动时卡钳保持固定，活塞数量与安装角为模型设定。',
+  Lock:'从轮圈外侧观察中央锁母、轴端与紧固结构。外观按原件细化，隐藏连接和表面处理保留推定。',
+  Shield:'上海站维修区照片中，盘体和卡钳各有独立导流罩。下方黑色罩的两个通口通向钳体。进入 3D 可把罩件移开，查看固定的卡钳和旋转的盘体。',
+  RearBrake:'从左后方看卡钳底部的散热针和侧面透气窗。照片能证实这两种结构。每侧 97 根针、8 扇窗是本模型的布置，浅色织物只表现外观。',
+  Rotor:'微距工程按整车孔轴重建了 860 个前盘孔，增加孔口圆角和环形磨痕。整车和 3D 版每片前盘 860 孔、后盘 770 孔。孔数与尺寸为建模参数。',
+  PowerUnit:'移开车身覆盖件，保留单体壳、进气箱和动力总成。公开拆罩照片用于比对主要部件的位置，遮挡处的线束与内部连接为推定。',
+  Cooling:'沿侧箱看向散热芯和端箱。卷边、密封条、金属接头与隔热套分开建模，未公开的回水路径按现有空间衔接。',
+  UpperCooler:'上方换热器已从左右散热组分离。九片导流片沿用下载模型的数量和外形，补上背面、折边与固定件。内部流道未作实车测绘。',
+  Headers:'移开左右散热器，观察六根排气歧管。弯管依据原件的 54 个截面重建，焊道、管壁厚度和受热色为外观推定。',
+  Exhaust:'从尾部看排气口与雨灯。管口有连续的内壁和卷边，内侧热色按视觉效果处理，灯组可在展厅独立调节。',
+}
+for (const [group, strips] of series) {
+  for (const line of strips) {
+    const strip = document.createElement('div')
+    strip.className = 'strip'
+    strip.dataset.group = group
+    for (const [id, label, ratio] of line) {
+      const folder = group === '赛道' ? 'circuit' : 'plates'
+      const item = {id, label, group, ratio,
+        file:'renders/' + folder + '/' + id + '.png', preview:'renders/thumbs/' + id + '.jpg'}
+      images.push(item)
+      strip.append(printTile(item))
+    }
+    $('gallery').append(strip)
+    rows.push(strip)
+  }
+}
+function filter(name) {
+  const show = group => name === '全部' || name === group
+  for (const row of rows) row.hidden = !show(row.dataset.group)
+  visible = images.filter(item => show(item.group))
+  $('count').textContent = two(visible.length)
+  for (const button of $('filters').children) {
+    button.setAttribute('aria-pressed', String(button.textContent === name))
+  }
+}
+for (const group of ['全部', ...series.map(([name]) => name)]) {
+  const button = document.createElement('button')
+  button.textContent = group
+  button.addEventListener('click', () => filter(group))
+  $('filters').append(button)
+}
+filter('全部')
+
+const loupe = $('loupe'), photo = $('photo'), statusText = $('pictureStatus')
+let generation = 0, statusTimer, pending
+let w = 1, h = 1, scale = 1, dx = 0, dy = 0
+const nativeScale = () => current?.pixels && w > 0 ? Math.max(1, current.pixels[0]/w) : 2.25
+const ownScale = () => Math.max(6, 1.3*nativeScale())
+const contacts = new Map()
+let drag, pinch
+
+// 沿用原图集的指针锚点，在实际目标宽度重采样，方便辨读涂装小字。
+function zoom(to, x=0, y=0) {
+  const value = clamp(to, 1, ownScale())
+  const limX = Math.max(0, (w*value-loupe.clientWidth)*.5)
+  const limY = Math.max(0, (h*value-loupe.clientHeight)*.5)
+  dx = clamp(x-(x-dx)*value/scale, -limX, limX)
+  dy = clamp(y-(y-dy)*value/scale, -limY, limY)
+  scale = value
+  photo.style.width = w * scale + 'px'
+  photo.style.height = h * scale + 'px'
+  photo.style.transform = 'translate3d(calc(-50% + ' + dx + 'px),calc(-50% + ' + dy + 'px),0)'
+  loupe.classList.toggle('zoomed', scale > 1.001)
+  $('minus').disabled = scale <= 1.001
+  $('plus').disabled = scale >= ownScale() - .001
+  $('zoomRatio').textContent = current.pixels ? Math.round(scale / nativeScale() * 100) + '%' : '适合'
+}
+function fit(reset=false) {
+  if (!current || !viewer.open) return
+  w = Math.min(loupe.clientWidth, loupe.clientHeight * current.ratio, current.pixels?.[0] || Infinity)
+  if (w < 1) return
+  h = w / current.ratio
+  zoom(reset ? 1 : scale)
+}
+function clearGesture() {
+  contacts.clear()
+  drag = pinch = null
+}
+function oneToOne() {
+  zoom(Math.abs(scale-nativeScale()) < .01 ? 1 : nativeScale())
+}
+function showPlate(item) {
+  movie.pause()
+  clearGesture()
+  clearTimeout(statusTimer)
+  const serial = ++generation
+  current = item
+  $('serial').textContent = two(visible.indexOf(item)+1) + ' / ' + two(visible.length)
+  $('plateTitle').textContent = item.label
+  $('plateNote').firstElementChild.textContent = notes[item.id]
+  $('plateNote').scrollTop = 0
+  $('modelAngle').href = 'index.html#3d/' + (angles[item.id] || item.id)
+  $('modelAngle').setAttribute('aria-label', '在 3D 展厅查看' + item.label)
+  $('original').href = $('save').href = item.file
+  $('save').download = 'MCL40-' + item.id + '.png'
+  photo.alt = 'McLaren MCL40 一号 · ' + item.label
+  photo.src = item.preview
+  statusText.hidden = true
+  if (!viewer.open) viewer.showModal()
+  fit(true)
+  statusTimer = setTimeout(() => {
+    statusText.textContent = '读取原图'
+    statusText.hidden = false
+  }, 340)
+  // 快速跳转或关闭时，旧图片的延迟解码不应覆盖当前照片。
+  if (pending) pending.removeAttribute('src')
+  const image = pending = new Image()
+  image.decoding = 'async'
+  image.src = item.file
+  image.decode().then(() => {
+    if (serial !== generation) return
+    clearTimeout(statusTimer)
+    pending = null
+    item.pixels = [image.naturalWidth, image.naturalHeight]
+    item.ratio = image.naturalWidth / image.naturalHeight
+    photo.src = item.file
+    fit()
+    statusText.hidden = true
+  }).catch(() => {
+    if (serial !== generation) return
+    pending = null
+    clearTimeout(statusTimer)
+    statusText.hidden = false
+    statusText.textContent = '暂时无法解码 PNG 原图'
+  })
+}
+function step(n) {
+  const count = visible.length
+  showPlate(visible[(visible.indexOf(current) + count + n) % count])
+}
+$('backward').addEventListener('click', () => step(-1))
+$('forward').addEventListener('click', () => step(1))
+$('dismiss').addEventListener('click', () => viewer.close())
+$('captionToggle').addEventListener('click', () => {
+  const closed = $('plateNote').hidden = !$('plateNote').hidden
+  const hint = closed ? '展开说明' : '收起说明'
+  const control = $('captionToggle')
+  control.setAttribute('aria-expanded',String(!closed))
+  control.setAttribute('aria-label', hint)
+  control.title = hint + ' (I)'
+})
+$('minus').addEventListener('click', () => zoom(scale/1.4))
+$('plus').addEventListener('click', () => zoom(scale*1.4))
+$('zoomFit').addEventListener('click', () => fit(true))
+$('zoomRatio').addEventListener('click', oneToOne)
+viewer.addEventListener('close', () => {
+  generation++
+  clearTimeout(statusTimer)
+  clearGesture()
+  if (pending) pending.removeAttribute('src')
+  pending = null
+  photo.removeAttribute('src')
+  current = null
+})
+new ResizeObserver(() => fit()).observe(loupe)
+
+function point(e) {
+  const bounds = loupe.getBoundingClientRect()
+  return [e.clientX-bounds.left-bounds.width*.5, e.clientY-bounds.top-bounds.height*.5]
+}
+function spread() {
+  const [a,b] = contacts.values()
+  return [Math.max(1, Math.hypot(a[0]-b[0], a[1]-b[1])), (a[0]+b[0])*.5, (a[1]+b[1])*.5]
+}
+loupe.addEventListener('pointerdown', e => {
+  if (e.button || contacts.size > 1) return
+  loupe.setPointerCapture(e.pointerId)
+  const p = point(e)
+  contacts.set(e.pointerId, p)
+  if (contacts.size === 1) {
+    drag = {x:p[0], y:p[1], dx, dy}
+  } else {
+    const [distance, midX, midY] = spread()
+    pinch = {distance, scale, x:(midX-dx)/scale, y:(midY-dy)/scale}
+    drag = null
+  }
+})
+loupe.addEventListener('pointermove', e => {
+  if (!contacts.has(e.pointerId)) return
+  const [x,y] = point(e)
+  contacts.set(e.pointerId, [x,y])
+  if (contacts.size === 2 && pinch) {
+    const [distance, midX, midY] = spread()
+    scale = clamp(pinch.scale * distance / pinch.distance, 1, ownScale())
+    dx = midX - pinch.x * scale
+    dy = midY - pinch.y * scale
+    zoom(scale)
+  } else if (scale > 1 && drag) {
+    dx = drag.dx + x - drag.x
+    dy = drag.dy + y - drag.y
+    zoom(scale)
+  }
+})
+loupe.addEventListener('pointerup', e => {
+  if (!contacts.delete(e.pointerId)) return
+  if (pinch && contacts.size === 1) {
+    const [x,y] = contacts.values().next().value
+    drag = {x, y, dx, dy, pinched:true}
+    pinch = null
+    return
+  }
+  if (drag && !drag.pinched) {
+    const [x,y] = point(e)
+    const tx = x-drag.x, ty = y-drag.y
+    if (Math.hypot(tx,ty) < 7) zoom(scale === 1 ? 2.25 : 1, x, y)
+    else if (scale === 1 && Math.abs(tx)>48 && Math.abs(tx)>1.35*Math.abs(ty)) step(-Math.sign(tx))
+  }
+  drag = pinch = null
+})
+loupe.addEventListener('pointercancel', clearGesture)
+loupe.addEventListener('wheel', e => {
+  e.preventDefault()
+  const delta = e.deltaY * (e.deltaMode ? 16 : 1)
+  zoom(scale * Math.exp(-delta*.002), ...point(e))
+}, {passive:false})
+
+// 对话框关闭时保留浏览器原本的按钮和输入框键盘操作。
+document.addEventListener('keydown', e => {
+  if (e.altKey || e.metaKey || e.ctrlKey || e.defaultPrevented) return
+  const key = e.key.toLowerCase()
+  if (viewer.open) {
+    if (key === 'arrowleft') step(-1)
+    else if (key === 'arrowright') step(1)
+    else if (key === 'i') $('captionToggle').click()
+    else if (key === 'home') showPlate(visible[0])
+    else if (key === 'end') showPlate(visible.at(-1))
+    else if (key === '+' || key === '=') zoom(scale * 1.4)
+    else if (key === '-') zoom(scale / 1.4)
+    else if (key === '0') fit(true)
+    else if (key === '1') oneToOne()
+    else if (e.target === loupe && ['enter',' '].includes(key)) zoom(scale === 1 ? 2.25 : 1)
+    else return
+  } else {
+    if (key === 'escape' && cinema.classList.contains('expanded')) {
+      cinema.classList.remove('expanded')
+      syncFull()
+      return
+    }
+    if (!expanded() && cinema.getBoundingClientRect().bottom < 16) return
+    if (key === 'f') full()
+    else if (key === 'm') mute()
+    else if (key === 'k') toggle()
+    else if (key === 's' && !e.repeat) slowMotion()
+    else if (key === ',' || key === '，') nudge(-1)
+    else if (key === '.' || key === '。') nudge(1)
+    else if (key === ' ' && !e.target.closest('button,input,a')) toggle()
+    else if (e.target === volume) return
+    else if (key === 'arrowleft' || key === 'arrowright') {
+      const amount = (e.shiftKey ? 5 : 2) * (key === 'arrowleft' ? -1 : 1)
+      cinema.classList.remove('cover','replay')
+      jump(movie.currentTime + amount)
+    } else return
+  }
+  e.preventDefault()
+})
+</script>
+</body>
+</html>

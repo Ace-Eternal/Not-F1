@@ -1,0 +1,32 @@
+{
+  "日期": "2026-12-26",
+  "执行者": "Codex",
+  "文档": [
+    "PROMPT.md",
+    "AUDIT.md",
+    "../README.md",
+    "../SF26/HANDOFF.md",
+    "../W17/HANDOFF.md",
+    "../R26/README.md"
+  ],
+  "示例": [
+    "../W17/source/parts.py、calibrate.py、stage.py",
+    "../SF26/source/build.py、shell.py、wheels.py",
+    "../R26/source/BUILD.md 及 showroom"
+  ],
+  "现状": "1 网格 27 材质 28 图像，局部 X +90°，源图低模方向盘有实体但未做实时分离。",
+  "依赖": "Blender 5.3.1、Python 3.12 + NumPy/SciPy/Pillow、Three.js、glTF Validator、Playwright",
+  "验证": "几何血缘与归属、GLB 复导、贴图、离线交互、摄影机投影、Cycles 对照",
+  "疑问": [
+    "高：原件翼片拓扑和轮组轴位",
+    "高：同场照片中的 1 号字形、车身分色与方向盘细节",
+    "中：主销转角下干涉及低光材质辨识度"
+  ],
+  "检查": {
+    "坐标": "X 右 Y 上 Z 后，米；Blender 转换 x,-z,y",
+    "输入输出": "原件只读，子目录输出",
+    "依赖确认": true,
+    "风险": "多会话 GPU 争用、拓扑缝、贴花层级、未公开结构",
+    "本地测试": true
+  }
+}

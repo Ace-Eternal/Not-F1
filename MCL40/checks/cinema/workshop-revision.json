@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-29T16:22:08.414540+00:00",
+  "by": "Codex",
+  "previous": "c151d5e8f85a9bbb820b8fa1316e9e5b62cd95821548a5349d714405eacf1e6f",
+  "source": "08df869534ea98b91785991cb6e3c784589fa66aea30fcd723a28a4b2dd8a361",
+  "moved_with": "Airbox • throat and deflectors",
+  "changed_visibility": "Cell • lower airbox stay",
+  "frames": [
+    {
+      "frame": 1,
+      "stay_hidden": false,
+      "changed": false,
+      "reused_exterior": true
+    },
+    {
+      "frame": 2,
+      "stay_hidden": true,
+      "changed": true,
+      "reused_exterior": false
+    },
+    {
+      "frame": 3,
+      "stay_hidden": true,
+      "changed": true,
+      "reused_exterior": false
+    },
+    {
+      "frame": 4,
+      "stay_hidden": false,
+      "changed": false,
+      "reused_exterior": true
+    },
+    {
+      "frame": 5,
+      "stay_hidden": true,
+      "changed": true,
+      "reused_exterior": false
+    },
+    {
+      "frame": 6,
+      "stay_hidden": true,
+      "changed": true,
+      "reused_exterior": false
+    }
+  ],
+  "current": "1cfde86fb25741e0f0b90649db321ccdcd10f79186f01aa075ad701aa4249df3",
+  "reused_images": {
+    "L-Body.png": "0268ec270096fbb2d9792045c6f7e9360302b3ea26343b22b8bf3982c83b9526",
+    "R-Body.png": "77d9c605cc5fd6782d5ba517868d5e0285ffdbee8c0f5990915fa9774e5f5be4"
+  },
+  "mesh_digests_match": true,
+  "original_camera_matrices_equal": true,
+  "same_probe_coordinates": true,
+  "promoted_utc": "2026-12-29T16:23:42+00:00",
+  "passed": true
+}

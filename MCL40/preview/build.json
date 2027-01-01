@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-27",
+  "author": "Codex",
+  "source_sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+  "shaded_sha256": "50181d600b3012ae5254f84d3b21e2048716fbaffedbafdfb42340d99e4b302c",
+  "script_sha256": "046475192342853b5105c7720392652ea791938f4e664c4646e4cdfed3380876",
+  "engine_sha256": "0ce5e6fa879dbd86e5d1e19ff38d153f054f43b492f0f1279a2e256580802cf6",
+  "index_sha256": "59c6a7931a5b6135b595e8b48c8fa2dbe3c98f58b33d964e36a3311ddf51abc4",
+  "axes_sha256": "5e510bcd99ecf971bd8aa1a4dfc6412565b880d2fad950a6a489006f1afd1b83",
+  "cameras_sha256": "56ad0e4711492fb4308ab54808b41513c800ede14e81dd0a24d85b2b902c9ae1",
+  "original_binary_prefix_identical": true,
+  "triangulated_primitives": 2943,
+  "occlusion_rays": 48,
+  "card_rays": 24,
+  "lights_sha256": "691c666c7e6059aba1348cabd85341d7736de8861c4bb8cb2d4542693213a9de",
+  "service_vertices": {
+    "_MCLBENCH": 108372,
+    "_MCLHEADERS": 86493
+  },
+  "source_bytes": 91961920,
+  "shaded_bytes": 99547576,
+  "script_bytes": 89337383,
+  "photos": [
+    {
+      "id": "Side",
+      "section": "整车",
+      "img": "renders/Side.png?v=025b1d989f43",
+      "size": [
+        3584,
+        1438
+      ],
+      "photo_sha256": "025b1d989f4340960f69ccafd2a716f9fb2bfeeaf158c0d7633331de9ec94168"
+    },
+    {
+      "id": "Front",
+      "section": "整车",
+      "img": "renders/Front.png?v=5d19e0a92259",
+      "size": [
+        3072,
+        1647
+      ],
+      "photo_sha256": "5d19e0a9225982e051ebb6a679f2aa8eed9ab8565efacffeaa6e4b0b3ef2298c"
+    },
+    {
+      "id": "Rear",
+      "section": "整车",
+      "img": "renders/Rear.png?v=4f9bd3dc9afa",
+      "size": [
+        3072,
+        1556
+      ],
+      "photo_sha256": "4f9bd3dc9afad31d66569105225e3b7aa3515a23813b0d048b3febdceffc0306"
+    },
+    {
+      "id": "Top",
+      "section": "整车",
+      "img": "renders/Top.png?v=4c5c12afde0e",
+      "size": [
+        3456,
+        1422
+      ],
+      "photo_sha256": "4c5c12afde0e225d11811247e246d4a392a8aee11599e766d3c66e86b7542917"
+    },
+    {
+      "id": "Driver",
+      "section": "驾驶舱",
+      "img": "renders/Driver.png?v=0c5f98be9b49",
+      "size": [
+        3200,
+        1708
+      ],
+      "photo_sha256": "0c5f98be9b49a4ced8711824b26912fca47d6585fe684a837c7788532c6dedea"
+    },
+    {
+      "id": "WheelFront",
+      "section": "驾驶舱",
+      "img": "renders/WheelFront.png?v=4d5b74aa8f33",
+      "size": [
+        3328,
+        2070
+      ],
+      "photo_sha256": "4d5b74aa8f33a645e3291d19bddc6b08abf084ed416029c19eea479d728263ee"
+    },
+    {
+      "id": "WheelBack",
+      "section": "驾驶舱",
+      "img": "renders/WheelBack.png?v=b80ba5f0e780",
+      "size": [
+        3328,
+        2106
+      ],
+      "photo_sha256": "b80ba5f0e780a44cb4396a451947da7166a50de54b5cb161f6e8e2c965306ce7"
+    }
+  ],
+  "views": [
+    {
+      "id": "Hero",
+      "section": "整车"
+    },
+    {
+      "id": "Low",
+      "section": "整车"
+    },
+    {
+      "id": "Front",
+      "section": "整车"
+    },
+    {
+      "id": "Side",
+      "section": "整车"
+    },
+    {
+      "id": "Right",
+      "section": "整车"
+    },
+    {
+      "id": "Tail",
+      "section": "整车"
+    },
+    {
+      "id": "Rear",
+      "section": "整车"
+    },
+    {
+      "id": "Top",
+      "section": "整车"
+    },
+    {
+      "id": "Underfloor",
+      "section": "整车"
+    },
+    {
+      "id": "Spine",
+      "section": "整车"
+    },
+    {
+      "id": "RearQuarter",
+      "section": "整车"
+    },
+    {
+      "id": "Cockpit",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Driver",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Onboard",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "WheelFront",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "WheelBack",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "WheelFace",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "ColumnDetail",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Pedals",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "CockpitTop",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "CockpitRear",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Backrest",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Buckle",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Harness",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Halo",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "HaloProof",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Crown",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Mirror",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "Tcam",
+      "section": "驾驶舱"
+    },
+    {
+      "id": "FrontWing",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "FrontActuator",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "FrontDetail",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Nose",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Pitot",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Sidepod",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "ClubProof",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Inlet",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Airbox",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Rake",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "RearWing",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "RearActuator",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Diffuser",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Exhaust",
+      "section": "车身与翼面"
+    },
+    {
+      "id": "Suspension",
+      "section": "机械"
+    },
+    {
+      "id": "Rim",
+      "section": "机械"
+    },
+    {
+      "id": "Lock",
+      "section": "机械"
+    },
+    {
+      "id": "Brake",
+      "section": "机械"
+    },
+    {
+      "id": "Shield",
+      "section": "机械",
+      "disc": true
+    },
+    {
+      "id": "Rotor",
+      "section": "机械",
+      "disc": true
+    },
+    {
+      "id": "RearBrake",
+      "section": "机械",
+      "disc": true
+    },
+    {
+      "id": "Service",
+      "section": "机械"
+    },
+    {
+      "id": "PowerUnit",
+      "section": "机械",
+      "power": true
+    },
+    {
+      "id": "Cooling",
+      "section": "机械",
+      "power": true
+    },
+    {
+      "id": "UpperCooler",
+      "section": "机械",
+      "power": true
+    },
+    {
+      "id": "Headers",
+      "section": "机械",
+      "power": true
+    }
+  ]
+}

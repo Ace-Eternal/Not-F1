@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-27",
+  "by": "Codex",
+  "cameras": {
+    "Hero": {
+      "distance_m": 0.0,
+      "look_delta": 1.4600096599955427e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Low": {
+      "distance_m": 0.0,
+      "look_delta": 9.010275172030794e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Front": {
+      "distance_m": 0.0,
+      "look_delta": 1.5845639760809807e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Side": {
+      "distance_m": 0.0,
+      "look_delta": 2.241278859618031e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Right": {
+      "distance_m": 0.0,
+      "look_delta": 2.241278859618031e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Rear": {
+      "distance_m": 0.0,
+      "look_delta": 1.4901161193847656e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Tail": {
+      "distance_m": 0.0,
+      "look_delta": 2.2351741790771484e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Top": {
+      "distance_m": 0.0,
+      "look_delta": 5.960464477539063e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Spine": {
+      "distance_m": 0.0,
+      "look_delta": 1.7881393432617188e-07,
+      "focal_delta_mm": 0.0
+    },
+    "FrontWing": {
+      "distance_m": 0.0,
+      "look_delta": 7.450580596923828e-08,
+      "focal_delta_mm": 0.0
+    },
+    "FrontActuator": {
+      "distance_m": 0.0,
+      "look_delta": 1.5503653918716917e-07,
+      "focal_delta_mm": 0.0
+    },
+    "RearActuator": {
+      "distance_m": 0.0,
+      "look_delta": 1.4600096599955427e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Nose": {
+      "distance_m": 0.0,
+      "look_delta": 1.0323827311807139e-07,
+      "focal_delta_mm": 0.0
+    },
+    "RearWing": {
+      "distance_m": 0.0,
+      "look_delta": 3.1680303253932744e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Diffuser": {
+      "distance_m": 0.0,
+      "look_delta": 7.543712854385376e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Exhaust": {
+      "distance_m": 0.0,
+      "look_delta": 4.2146848510894035e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Sidepod": {
+      "distance_m": 0.0,
+      "look_delta": 1.9082797281243946e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Suspension": {
+      "distance_m": 0.0,
+      "look_delta": 8.429369702178807e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Rim": {
+      "distance_m": 0.0,
+      "look_delta": 1.3328003749250113e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Lock": {
+      "distance_m": 0.0,
+      "look_delta": 2.9876735293512675e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Brake": {
+      "distance_m": 0.0,
+      "look_delta": 2.7637536810325694e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Shield": {
+      "distance_m": 0.0,
+      "look_delta": 2.7028258364226004e-07,
+      "focal_delta_mm": 7.690429697504442e-07
+    },
+    "RearBrake": {
+      "distance_m": 0.0,
+      "look_delta": 1.0848209096909341e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Rotor": {
+      "distance_m": 0.0,
+      "look_delta": 1.7120130796843852e-07,
+      "focal_delta_mm": 0.0
+    },
+    "ClubProof": {
+      "distance_m": 0.0,
+      "look_delta": 2.497889789080651e-07,
+      "focal_delta_mm": 0.0
+    },
+    "HaloProof": {
+      "distance_m": 0.0,
+      "look_delta": 2.8115454709698567e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Cockpit": {
+      "distance_m": 0.0,
+      "look_delta": 8.940696716308594e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Driver": {
+      "distance_m": 0.0,
+      "look_delta": 5.960464477539063e-08,
+      "focal_delta_mm": 3.8146972691777137e-07
+    },
+    "Onboard": {
+      "distance_m": 0.0,
+      "look_delta": 8.462232866585662e-08,
+      "focal_delta_mm": 3.8146972691777137e-07
+    },
+    "Crown": {
+      "distance_m": 0.0,
+      "look_delta": 2.9802322387695312e-08,
+      "focal_delta_mm": 0.0
+    },
+    "FrontDetail": {
+      "distance_m": 0.0,
+      "look_delta": 1.228781230931777e-07,
+      "focal_delta_mm": 0.0
+    },
+    "CockpitRear": {
+      "distance_m": 0.0,
+      "look_delta": 8.429369702178807e-08,
+      "focal_delta_mm": 0.0
+    },
+    "ColumnDetail": {
+      "distance_m": 0.0,
+      "look_delta": 1.8189185285171422e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Backrest": {
+      "distance_m": 0.0,
+      "look_delta": 1.8863363416749483e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Buckle": {
+      "distance_m": 0.0,
+      "look_delta": 2.9540401103495075e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Pedals": {
+      "distance_m": 0.0,
+      "look_delta": 1.0149279777575491e-07,
+      "focal_delta_mm": 3.8146972691777137e-07
+    },
+    "WheelFront": {
+      "distance_m": 0.0,
+      "look_delta": 1.3662219659158773e-07,
+      "focal_delta_mm": 0.0
+    },
+    "WheelBack": {
+      "distance_m": 0.0,
+      "look_delta": 9.424321830774485e-08,
+      "focal_delta_mm": 0.0
+    },
+    "WheelFace": {
+      "distance_m": 0.0,
+      "look_delta": 9.424321830774485e-08,
+      "focal_delta_mm": 0.0
+    },
+    "CockpitTop": {
+      "distance_m": 0.0,
+      "look_delta": 0.0,
+      "focal_delta_mm": 0.0
+    },
+    "Halo": {
+      "distance_m": 0.0,
+      "look_delta": 1.7881393432617188e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Inlet": {
+      "distance_m": 0.0,
+      "look_delta": 2.385349660155493e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Tcam": {
+      "distance_m": 0.0,
+      "look_delta": 1.7881393432617188e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Pitot": {
+      "distance_m": 0.0,
+      "look_delta": 1.6924465733171325e-07,
+      "focal_delta_mm": 0.0
+    },
+    "RearQuarter": {
+      "distance_m": 0.0,
+      "look_delta": 3.264680847556389e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Harness": {
+      "distance_m": 0.0,
+      "look_delta": 8.971687092477304e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Mirror": {
+      "distance_m": 0.0,
+      "look_delta": 1.228781230931777e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Airbox": {
+      "distance_m": 0.0,
+      "look_delta": 1.737759081973225e-07,
+      "focal_delta_mm": 0.0
+    },
+    "PowerUnit": {
+      "distance_m": 0.0,
+      "look_delta": 8.940696716308594e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Headers": {
+      "distance_m": 0.0,
+      "look_delta": 6.664001874625056e-08,
+      "focal_delta_mm": 0.0
+    },
+    "Cooling": {
+      "distance_m": 0.0,
+      "look_delta": 2.1490760299348766e-07,
+      "focal_delta_mm": 7.629394502828291e-07
+    },
+    "UpperCooler": {
+      "distance_m": 0.0,
+      "look_delta": 2.086162567138672e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Rake": {
+      "distance_m": 0.0,
+      "look_delta": 3.4240261593687705e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Service": {
+      "distance_m": 0.0,
+      "look_delta": 1.3328003749250113e-07,
+      "focal_delta_mm": 0.0
+    },
+    "Underfloor": {
+      "distance_m": 0.0,
+      "look_delta": 1.058085797062758e-07,
+      "focal_delta_mm": 0.0
+    },
+    "PhotoFP1": {
+      "distance_m": 0.0,
+      "look_delta": 2.200445447209829e-07,
+      "focal_delta_mm": 1.834216504903452e-06
+    },
+    "PhotoQ": {
+      "distance_m": 0.0,
+      "look_delta": 2.3513635751693695e-07,
+      "focal_delta_mm": 8.24277833544329e-06
+    },
+    "PhotoRear": {
+      "distance_m": 0.0,
+      "look_delta": 3.323615030906066e-07,
+      "focal_delta_mm": 7.683180854201055e-06
+    }
+  }
+}

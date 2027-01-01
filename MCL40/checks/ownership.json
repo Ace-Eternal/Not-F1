@@ -1,0 +1,171 @@
+{
+  "primitives": {
+    "0": {
+      "source": 23939,
+      "checked": 23939,
+      "objects": 15,
+      "preserved": 23019
+    },
+    "1": {
+      "source": 28245,
+      "checked": 28245,
+      "objects": 53,
+      "preserved": 28245
+    },
+    "2": {
+      "source": 11686,
+      "checked": 11686,
+      "objects": 14,
+      "preserved": 6758
+    },
+    "3": {
+      "source": 92103,
+      "checked": 92103,
+      "objects": 75,
+      "preserved": 91047
+    },
+    "4": {
+      "source": 7521,
+      "checked": 7521,
+      "objects": 23,
+      "preserved": 6602
+    },
+    "5": {
+      "source": 5320,
+      "checked": 5320,
+      "objects": 0,
+      "preserved": 0
+    },
+    "6": {
+      "source": 13720,
+      "checked": 13720,
+      "objects": 0,
+      "preserved": 0
+    },
+    "7": {
+      "source": 48,
+      "checked": 48,
+      "objects": 0,
+      "preserved": 0
+    },
+    "8": {
+      "source": 32428,
+      "checked": 32428,
+      "objects": 26,
+      "preserved": 31340
+    },
+    "9": {
+      "source": 376,
+      "checked": 376,
+      "objects": 5,
+      "preserved": 376
+    },
+    "10": {
+      "source": 12746,
+      "checked": 12746,
+      "objects": 6,
+      "preserved": 11794
+    },
+    "11": {
+      "source": 5004,
+      "checked": 5004,
+      "objects": 3,
+      "preserved": 2406
+    },
+    "12": {
+      "source": 12238,
+      "checked": 12238,
+      "objects": 87,
+      "preserved": 10494
+    },
+    "13": {
+      "source": 940,
+      "checked": 940,
+      "objects": 1,
+      "preserved": 940
+    },
+    "14": {
+      "source": 76,
+      "checked": 76,
+      "objects": 2,
+      "preserved": 76
+    },
+    "15": {
+      "source": 766,
+      "checked": 766,
+      "objects": 3,
+      "preserved": 690
+    },
+    "16": {
+      "source": 276,
+      "checked": 276,
+      "objects": 1,
+      "preserved": 276
+    },
+    "17": {
+      "source": 100,
+      "checked": 100,
+      "objects": 1,
+      "preserved": 50
+    },
+    "18": {
+      "source": 48,
+      "checked": 48,
+      "objects": 2,
+      "preserved": 24
+    },
+    "19": {
+      "source": 2903,
+      "checked": 2903,
+      "objects": 0,
+      "preserved": 0
+    },
+    "20": {
+      "source": 16453,
+      "checked": 16453,
+      "objects": 56,
+      "preserved": 14030
+    },
+    "21": {
+      "source": 192,
+      "checked": 192,
+      "objects": 0,
+      "preserved": 0
+    },
+    "22": {
+      "source": 6639,
+      "checked": 6639,
+      "objects": 2,
+      "preserved": 5290
+    },
+    "23": {
+      "source": 2919,
+      "checked": 2919,
+      "objects": 22,
+      "preserved": 2279
+    },
+    "24": {
+      "source": 32,
+      "checked": 32,
+      "objects": 0,
+      "preserved": 0
+    },
+    "25": {
+      "source": 56,
+      "checked": 56,
+      "objects": 0,
+      "preserved": 0
+    },
+    "26": {
+      "source": 96,
+      "checked": 96,
+      "objects": 0,
+      "preserved": 0
+    }
+  },
+  "triangles": 276870,
+  "preserved": 235736,
+  "objects": 2688,
+  "groups": 111,
+  "model": "MCL40"
+}

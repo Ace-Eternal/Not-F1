@@ -1,0 +1,46 @@
+{
+  "日期": "2026-12-27",
+  "执行者": "Codex",
+  "输入": [
+    "MCL40.blend",
+    "MCL40.glb",
+    "source/stage.py",
+    "source/render.py",
+    "source/controls_art.py",
+    "checks/axes.json",
+    "preview/assemble.cjs",
+    "source/verify_livery.py",
+    "source/film_check.py",
+    "source/comparison_test.cjs",
+    "MCL40-Section.blend",
+    "MCL40-Ink.blend",
+    "MCL40-Workshop.blend",
+    "checks/cinema/workshop-native.json",
+    "checks/cinema/workshop-rays.json"
+  ],
+  "依赖": [
+    "Blender 5.3.1",
+    "FFmpeg 9.1",
+    "Python 3.12",
+    "Three.js r180",
+    "Playwright"
+  ],
+  "问题": [
+    "高  核对原生与导出件贴花覆盖，限定最终版本",
+    "高  正式机位和网页测试需避让正在进行的 GPU 工作",
+    "高  以可读照片交叉核实制动、冷却和动力单元",
+    "中  真实三维镜头在 2.40:1 下的装配可见度、运动方向、曝光与降噪一致性",
+    "中  在现有 circuit_stills.py、foley.py 和 film.html 上增加 16:9 的赛道片，核对运动轨迹、印记连续性、车速与视听同步",
+    "高  将真实部件外形证据与盘芯几何、罩壳拆分、测量行程等模型推定区分开。",
+    "高  在运动摄影中检查两处标记的全部有效纹素，另检查时间轴、移动高光和压片后画面的局部对比。",
+    "中  解码器在视频尾帧重复定位和快速切镜头时的实际显示帧，须用回调时间复核。",
+    "高  机舱的层次变化要对应实物部件。左右侧按各自相机取首个表面交点，逐级检查可见性、图像位置与恢复链接。"
+  ],
+  "检查": {
+    "输入输出": "原生工程驱动机械与光照，分轨图像、音效及视频仅在本车目录制作",
+    "技术": "原生 Cycles + 实际几何、相机运动和装配控制器 + 本机 FFmpeg 混流",
+    "风险": "多个项目共用显存、内存，优先串行，先阅读旧资料",
+    "验收": "本机复查 3 部有声影片、4 部无声技术片、4 个离线页面、逐帧数据、照片和打包副本。主动翼两部视频共用 196 幅独立姿态，不重复计为渲染工作量。"
+  },
+  "更新": "2026-12-29"
+}

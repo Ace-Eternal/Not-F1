@@ -1,0 +1,146 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "filename": "MCL40.glb",
+  "sha256": "c40ad2e899b3463b3b242f156e17c2a4ced5c1a84ffcb14654168ae3d894e91e",
+  "samples": 1325526,
+  "missed": 0,
+  "layers": {
+    "Allwyn • Shanghai nose": {
+      "material": "ShanghaiAllwyn",
+      "triangles": 26,
+      "pixels": 25549,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Club Avolta • Shanghai L": {
+      "material": "ShanghaiSide",
+      "triangles": 125,
+      "pixels": 50779,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0,
+      "bleed8": {
+        "pixels": 99076,
+        "missed": 0,
+        "repeated": 0,
+        "coverage_pct": 100.0
+      }
+    },
+    "Club Avolta • Shanghai R": {
+      "material": "ShanghaiSide",
+      "triangles": 125,
+      "pixels": 50779,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0,
+      "bleed8": {
+        "pixels": 99076,
+        "missed": 0,
+        "repeated": 0,
+        "coverage_pct": 100.0
+      }
+    },
+    "Endplate • inside ARROW L": {
+      "material": "ShanghaiArrow",
+      "triangles": 50,
+      "pixels": 48132,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Endplate • inside ARROW R": {
+      "material": "ShanghaiArrow",
+      "triangles": 50,
+      "pixels": 48132,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Halo • Shanghai Cat": {
+      "material": "HaloCat",
+      "triangles": 22,
+      "pixels": 13045,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0,
+      "bleed8": {
+        "pixels": 23085,
+        "missed": 0,
+        "repeated": 0,
+        "coverage_pct": 100.0
+      }
+    },
+    "Halo • Shanghai Club": {
+      "material": "HaloClub",
+      "triangles": 24,
+      "pixels": 96559,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0,
+      "bleed8": {
+        "pixels": 166737,
+        "missed": 0,
+        "repeated": 0,
+        "coverage_pct": 100.0
+      }
+    },
+    "Halo • Shanghai Work": {
+      "material": "HaloWork",
+      "triangles": 22,
+      "pixels": 15520,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Mastercard • Shanghai L": {
+      "material": "ShanghaiCard",
+      "triangles": 107,
+      "pixels": 190940,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Mastercard • Shanghai R": {
+      "material": "ShanghaiCard",
+      "triangles": 107,
+      "pixels": 190940,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Nose • Shanghai L": {
+      "material": "ShanghaiNose",
+      "triangles": 37,
+      "pixels": 184491,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Nose • Shanghai R": {
+      "material": "ShanghaiNose",
+      "triangles": 37,
+      "pixels": 184491,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Race number • 1": {
+      "material": "LN1",
+      "triangles": 640,
+      "pixels": 151975,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    },
+    "Active rear • DELL Shanghai": {
+      "material": "ShanghaiWing",
+      "triangles": 126,
+      "pixels": 74194,
+      "missed": 0,
+      "repeated": 0,
+      "coverage_pct": 100.0
+    }
+  }
+}

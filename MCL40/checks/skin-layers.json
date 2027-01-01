@@ -1,0 +1,103 @@
+{
+  "author": "Codex",
+  "date": "2026-12-27",
+  "primitive": 0,
+  "keep_before": 23019,
+  "groups": {
+    "0": {
+      "high_faces": 1026,
+      "low_faces": 129,
+      "high_start": 21993,
+      "low_start": 23810,
+      "lower_area_ratio": 0.9611474275588989,
+      "bbox_delta_mm": 2.079904079437256,
+      "max_vertex_distance_mm": 1.1780771892517805,
+      "vertices": 177,
+      "same_position_5um": 95,
+      "centroid_distance_mm": [
+        0.6114952848292887,
+        2.1672843955457215,
+        3.2542134262621403,
+        3.5362020134925842
+      ],
+      "nearest_normal_agreement": 127,
+      "oriented_within_6mm": 129
+    },
+    "1": {
+      "high_faces": 2290,
+      "low_faces": 566,
+      "high_start": 19677,
+      "low_start": 23019,
+      "lower_area_ratio": 0.9829695820808411,
+      "bbox_delta_mm": 2.856016159057617,
+      "max_vertex_distance_mm": 1.2920789886265993,
+      "vertices": 435,
+      "same_position_5um": 332,
+      "centroid_distance_mm": [
+        0.4746848571812734,
+        1.0234673973172903,
+        1.6610503080300987,
+        1.8655047751963139
+      ],
+      "nearest_normal_agreement": 566,
+      "oriented_within_6mm": 566
+    },
+    "5": {
+      "high_faces": 330,
+      "low_faces": 213,
+      "high_start": 19347,
+      "low_start": 23597,
+      "lower_area_ratio": 0.9993101358413696,
+      "bbox_delta_mm": 0.2549886703491211,
+      "max_vertex_distance_mm": 1.020316150970757,
+      "vertices": 160,
+      "same_position_5um": 133,
+      "centroid_distance_mm": [
+        0.01347448142041685,
+        1.3488311553373933,
+        2.5081776641309252,
+        2.70535028539598
+      ],
+      "nearest_normal_agreement": 213,
+      "oriented_within_6mm": 213
+    },
+    "23": {
+      "high_faces": 13,
+      "low_faces": 6,
+      "high_start": 20822,
+      "low_start": 23301,
+      "lower_area_ratio": 0.927884578704834,
+      "bbox_delta_mm": 1.6649961471557617,
+      "max_vertex_distance_mm": 0.42390148155391216,
+      "vertices": 18,
+      "same_position_5um": 16,
+      "centroid_distance_mm": [
+        0.7790652161929756,
+        1.0976076882798225,
+        1.2803490768419579,
+        1.300653675571084
+      ],
+      "nearest_normal_agreement": 6,
+      "oriented_within_6mm": 6
+    },
+    "24": {
+      "high_faces": 13,
+      "low_faces": 6,
+      "high_start": 21980,
+      "low_start": 23591,
+      "lower_area_ratio": 0.9278853535652161,
+      "bbox_delta_mm": 1.6649961471557617,
+      "max_vertex_distance_mm": 0.42390148155391216,
+      "vertices": 12,
+      "same_position_5um": 10,
+      "centroid_distance_mm": [
+        0.7791208918206394,
+        1.0975993645843118,
+        1.280324356048368,
+        1.3006271328777075
+      ],
+      "nearest_normal_agreement": 6,
+      "oriented_within_6mm": 6
+    }
+  }
+}
