@@ -1,0 +1,338 @@
+[
+  {
+    "station_m": 4029,
+    "camera": "Drive 04029  /  Aremberg",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Driver-04029.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 85.38,
+    "sha256": "6bd03c62ab7d1b954046871b23ba85f2fd4140488269c174995e6e835e77137a",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        0.33756846,
+        0.16084062,
+        -0.92745775,
+        -2887.10742188
+      ],
+      [
+        -0.94049078,
+        0.01675872,
+        -0.33940583,
+        555.65722656
+      ],
+      [
+        -0.03904722,
+        0.9868381,
+        0.15692632,
+        44.08502197
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 4772,
+    "camera": "Drive 04772  /  Fuchsröhre",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Driver-04772.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 149.44,
+    "sha256": "57000356e6d934370da52c734d9c656abb13089402ca3fc4d578c89617d77318",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        0.76724362,
+        0.04556268,
+        -0.63973534,
+        -2289.67358398
+      ],
+      [
+        -0.64037168,
+        0.10965767,
+        -0.76019698,
+        972.859375
+      ],
+      [
+        0.03551535,
+        0.99292469,
+        0.11331117,
+        -28.51104736
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 7884,
+    "camera": "Drive 07884  /  Breidscheid",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Driver-07884.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 67.16,
+    "sha256": "87b45642dfefc1ae3be298844cd80ea22b05645da7f05f74b1b6c00fab0e191c",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        0.13778879,
+        0.12694725,
+        -0.98229247,
+        -886.98553467
+      ],
+      [
+        -0.98828137,
+        -0.04814607,
+        -0.144851,
+        2527.60083008
+      ],
+      [
+        -0.06568202,
+        0.99074024,
+        0.11882567,
+        -132.73034668
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 10211,
+    "camera": "Drive 10211  /  Kesselchen",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Driver-10211.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 107.18,
+    "sha256": "a9e93d7e2c738d0b31dcad01d7e6518972f11f4def0bf19fa56187e3691102a9",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        -0.14439602,
+        -0.02840133,
+        -0.98911232,
+        694.33270264
+      ],
+      [
+        -0.98947251,
+        -0.0056431,
+        0.14461066,
+        2228.80639648
+      ],
+      [
+        -0.00968881,
+        0.99958068,
+        -0.02728748,
+        -58.42855072
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 14516,
+    "camera": "Drive 14516  /  Brünnchen",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Driver-14516.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 80.56,
+    "sha256": "b94940f1859a9ab6385dadbc00a5d92d20cffcc7d272e500e7c7f7bc0de2ce4c",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        -0.69075048,
+        -0.01861467,
+        0.72285372,
+        3151.50634766
+      ],
+      [
+        0.72063184,
+        0.06469274,
+        0.69029319,
+        1548.61730957
+      ],
+      [
+        -0.05961299,
+        0.99773163,
+        -0.03127229,
+        64.20484161
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 19252,
+    "camera": "Drive 19252  /  Antoniusbuche",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Driver-19252.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 42.97,
+    "sha256": "13009bbfa7b1c08a9b87f414f3a08b81d316ff7a11d70e1c92ae76e4cff4863c",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        0.06032064,
+        0.00112819,
+        0.99817854,
+        367.21206665
+      ],
+      [
+        0.99817646,
+        -0.00239956,
+        -0.06031796,
+        -876.30133057
+      ],
+      [
+        0.00232699,
+        0.99999666,
+        -0.00127102,
+        87.88343811
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 20818,
+    "camera": "Drive 20818  /  T13",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Driver-20818.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 42.69,
+    "sha256": "f0bf5ca0bcb95b4c66ba6a8ee6c7f9b9c780bd02088db4da04d9d270f689eaea",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        0.79069161,
+        -0.01363557,
+        0.61206281,
+        -818.23065186
+      ],
+      [
+        0.6122061,
+        0.02290219,
+        -0.79036665,
+        -1808.1072998
+      ],
+      [
+        -0.00324055,
+        0.99964482,
+        0.02645632,
+        140.73303223
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  }
+]

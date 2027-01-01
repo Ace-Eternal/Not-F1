@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import bpy
 import numpy as np
 from blender_road import KAR, LAP, SHIFT, M, group, log, unit
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from mathutils.bvhtree import BVHTree
 
 # Import the actual vehicle rig and tread-placement code without loading K's
@@ -19,6 +19,55 @@ spec.loader.exec_module(car)
 def smooth(a, b, x):
     v = np.clip((x - a) / (b - a), 0.0, 1.0)
     return v * v * (3 - 2 * v)
+
+
+# 只有指定的回看机位转头，余下视线按车辆正向。在相机属性内记录实际向右转角。
+GLANCES = {31: 29, 105: -23, 7786: 19, 7884: -24, 19252: 34, 19341: 26, 20818: 20}
+
+
+def driver_views(scene, r, stations):
+    """在指定里程创建可复用的驾驶视线。取 SF-26 眼高，避开任何车辆遮挡。"""
+    eyes = {o["Driver station m"]: o for o in scene.objects if "Driver station m" in o}
+    label = "20   /   Nordschleife  ·  driver views"
+    where = scene.collection.children.get(label) or group(scene.collection, label)
+    for s in stations:
+        if not 0 <= s < LAP:
+            raise ValueError(f"车手视线里程不在环内 {s}")
+        if s in eyes:
+            continue
+        # 取横坡法线，在入弯处将目光稍微转向下一段，减弱头部跟随车身的横滚。
+        mid = r.middle(s)
+        ground = r.pose(s, mid)
+        fore = r.pose(s + 1.6, r.middle(s + 1.6)) - r.pose(s - 1.6, r.middle(s - 1.6))
+        across = r.pose(s, mid + 0.86) - r.pose(s, mid - 0.86)
+        up = across.cross(fore).normalized()
+        assert up.z > 0.70
+        eye = ground + 0.846 * up
+        aim = fore.normalized().lerp((r.pose(s + 16, r.middle(s + 16)) - ground).normalized(), 0.54)
+        aim = (aim - 0.054 * up).normalized()
+        right = aim.cross(up.lerp(Vector((0, 0, 1)), 0.36)).normalized()
+        ceiling = right.cross(aim).normalized()
+        if s in GLANCES:
+            angle = np.deg2rad(GLANCES[s])
+            aim = (aim * np.cos(angle) + right * np.sin(angle)).normalized()
+            right = aim.cross(ceiling).normalized()
+        name = f"Drive {s:05d}  /  {r.title(s)}"
+        data = bpy.data.cameras.new(name)
+        data.sensor_width, data.lens = 36, 21.5
+        data.clip_start, data.clip_end = 0.035, 12000
+        data.dof.use_dof = True
+        data.dof.focus_distance, data.dof.aperture_fstop = 13.0, 9.0
+        ob = bpy.data.objects.new(name, data)
+        where.objects.link(ob)
+        ob.location = eye
+        ob.rotation_mode = "QUATERNION"
+        ob.rotation_quaternion = Matrix((right, ceiling, -aim)).transposed().to_quaternion()
+        ob["Driver station m"] = s
+        ob["Look right degrees"] = GLANCES.get(s, 0)
+        ob["Eye above pavement m"] = 0.846
+        ob["Lap sector"] = r.title(s)
+        eyes[s] = ob
+    return {s: eyes[s] for s in stations}
 
 
 class WheelWindow:

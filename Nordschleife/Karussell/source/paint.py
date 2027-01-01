@@ -25,14 +25,20 @@ RATE = 64
 S0, S1 = 154, 396
 D0, D1 = -8, 12
 W, H = (S1 - S0) * RATE, (D1 - D0) * RATE
-ROAD = np.load("work/pavement.npz")
-S = ROAD["s"]
-JOINTS = ROAD["joints"]
-# Swath-corrected slab signatures from paving_data.py, shared with the finish
-# shader. They determine the distribution of weathering, not road height.
-RETURNS = np.load("work/finish.npz")["slabs"]
-assert len(RETURNS) + 1 == len(JOINTS)
-AGE = np.clip((1730 - RETURNS) / 220, 0, 1)
+
+
+def load_site():
+    """只有重建回旋弯遮罩时才需要原始测量缓存，全圈可以单独复用笔画。"""
+    global ROAD, S, JOINTS, RETURNS, AGE
+    with np.load("work/pavement.npz") as data:
+        ROAD = dict(data)
+    S = ROAD["s"]
+    JOINTS = ROAD["joints"]
+    # 扫描反射强度控制板材风化，不移动道路顶点。
+    with np.load("work/finish.npz") as data:
+        RETURNS = data["slabs"]
+    assert len(RETURNS) + 1 == len(JOINTS)
+    AGE = np.clip((1730 - RETURNS) / 220, 0, 1)
 
 
 def lane(s, field):
@@ -76,7 +82,7 @@ def poly(mask, points, tone, width=None, *, aa=2, add=False):
     xy = pixels(np.asarray(points))
     pad = 3 + ((width or 0) * RATE)
     x, y = np.maximum(0, np.floor(xy.min(axis=0) - pad)).astype(int)
-    x1, y1 = np.minimum([W, H], np.ceil(xy.max(axis=0) + pad)).astype(int)
+    x1, y1 = np.minimum(mask.shape[::-1], np.ceil(xy.max(axis=0) + pad)).astype(int)
     if x1 <= x or y1 <= y or tone < 1:
         return
     q = ((xy - [x, y] + 0.5) * aa - 0.5).round().astype("i")
@@ -840,6 +846,7 @@ def weather(white, yellow, rubber, seams, repairs, light):
 
 
 def render(out):
+    load_site()
     white, yellow, rubber, seams, repairs, light = [plane() for _ in range(6)]
     reflectance(repairs, light)
     fans(white, yellow)

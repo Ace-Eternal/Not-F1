@@ -157,7 +157,7 @@ def terrain(where, mat):
     return ob
 
 
-def specimen(where, model, points, scales, angles, colors, limit, rng, view_fraction, canopy=False):
+def specimen(where, model, points, scales, angles, colors, limit, rng, view_fraction, canopy=False, taper=0):
     if not len(points):
         return
     name = "Eifel / " + model.name[9:] + " • " + format(len(points), ",")
@@ -226,6 +226,25 @@ def specimen(where, model, points, scales, angles, colors, limit, rng, view_frac
         connect(distance.outputs["Value"], compare.inputs["A"])
         compare.inputs["B"].default_value = limit
         select = compare.outputs[0]
+        if taper:
+            # 仅对很小的地被细节收拢尺寸，避免在前进时看到整圈草丛突然出现。
+            fade = node("ShaderNodeMapRange", -599, 429)
+            fade.interpolation_type = "SMOOTHERSTEP"
+            fade.inputs["From Min"].default_value = max(0, limit - taper)
+            fade.inputs["From Max"].default_value = limit
+            fade.inputs["To Min"].default_value = 1
+            fade.inputs["To Max"].default_value = 0
+            connect(distance.outputs["Value"], fade.inputs[0])
+            amount = node("GeometryNodeSwitch", -316, 449)
+            amount.input_type = "FLOAT"
+            amount.inputs["True"].default_value = 1
+            connect(view.outputs[0], amount.inputs["Switch"])
+            connect(fade.outputs[0], amount.inputs["False"])
+            size = node("ShaderNodeVectorMath", -18, -249)
+            size.operation = "SCALE"
+            connect(emit.inputs["Scale"].links[0].from_socket, size.inputs[0])
+            connect(amount.outputs[0], size.inputs["Scale"])
+            connect(size.outputs[0], emit.inputs["Scale"])
         if canopy:
             # The orthographic circuit overview is kilometres above the
             # render distance. Only trees are needed at this ground scale.

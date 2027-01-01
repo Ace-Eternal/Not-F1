@@ -27,9 +27,19 @@ build 默认打开机位 100，可用 --start 指定其他标记。自定义道�
 render 的 --frames 接受单帧、逗号分隔的列表、100-290 这样的整十帧区间和 all。
 10–90 为保留的回旋弯机位，100–290 沿驾驶方向排列，300 为正射总览，310、320 为航拍。
 默认画幅 3:2，正射总览固定 5:4。--device AUTO 优先使用可用的图形设备，也可指定 CPU 或 METAL。
-正式成图使用 16 位 PNG。--preview 关闭快门模糊并降低反弹次数，仅用于低采样构图检查。
---persistent 可在多张照片间保留渲染数据，会增加内存占用。--skip-existing 按分辨率和位深
-跳过完整文件，调整场景或采样后请使用新的输出目录。
+正式成图使用 16 位 PNG。--preview 关闭快门模糊、降低反弹次数，用于巡看、对照和构图检查。
+--persistent 可在多张照片间保留渲染数据，会增加内存占用。--skip-existing 核对源工程时间、
+拍摄参数和 PNG 的 SHA-256。中断后请使用相同的分组和输出目录。
+
+干燥路面版（Codex，2026-12-29）：先用外部 Python 在 Ring 下运行 source/wear.py --ink
+和 source/wear.py --rubber。用原版 work/studio/edge.blend 执行 finish，输出 Eifel.blend。
+render --road-cameras 启用 020、160、240 和 250 号副机位。
+scenery 增加 100、110、140、150、180、190、210、270、280、290 号路面与地标镜头。
+album 打包相同的副机位画面时也传 --road-cameras，时间线仍保留主机位。
+render --drivers 0,4000,8000,18100 使用指定全圈里程的驾驶视点，可传 --height 指定画幅。
+驾驶视点默认取 0.846 米眼高和 21.5 mm 中央视野，按实测横坡和前方道路对准，不显示座舱。
+scenery 以已完成 finish 的工程为输入，增加林缘、驾驶视线可见的建筑和常用驾驶机位。
+album --drivers 会把同一目录内与机位匹配的 Driver-xxxxx.png 也嵌入工程。
 
 album 将 --lead 和 --detail 对应的 Frame-XXX.png 内嵌至两个独立工作区。
 --extra 可选，其余成图可从图像编辑器选取。--file 须与输入工程不同。
@@ -71,6 +81,12 @@ def arguments():
     )
     b.add_argument("--omit", choices=["grove", "furniture"], action="append", default=[])
     b.add_argument("--start", type=int, default=100)
+    f = sub.add_parser("finish")
+    f.add_argument("--file", type=path, default=STUDIO / "Eifel.blend")
+    f.add_argument("--ribbon", type=path, default=WORK / "edge.npz")
+    c = sub.add_parser("scenery")
+    c.add_argument("--file", type=path, default=STUDIO / "Eifel-Track.blend")
+    c.add_argument("--ribbon", type=path, default=WORK / "edge.npz")
     v = sub.add_parser("verify")
     v.add_argument("--ribbon", type=path, default=path(os.getenv("RING_ROAD", "work/ribbon.npz")))
     v.add_argument("--report", type=path, default=STUDIO / "verification.json")
@@ -86,12 +102,18 @@ def arguments():
     d.add_argument("--preview", action="store_true")
     d.add_argument("--persistent", action="store_true")
     d.add_argument("--skip-existing", action="store_true")
+    views = d.add_mutually_exclusive_group()
+    views.add_argument("--road-cameras", action="store_true", help="切换到路面摄影副机位")
+    views.add_argument("--drivers", help="驾驶视线的整数米里程，逗号分隔，取代帧号")
+    d.add_argument("--ribbon", type=path, default=WORK / "edge.npz")
     a = sub.add_parser("album")
     a.add_argument("--file", type=path, default=STUDIO / "Nordschleife.blend")
     a.add_argument("--plates", type=path, default=STUDIO / "photos")
     a.add_argument("--lead", type=int, default=100)
     a.add_argument("--detail", type=int, default=260)
     a.add_argument("--extra", default="")
+    a.add_argument("--road-cameras", action="store_true", help="标注由路面副机位生成的图集")
+    a.add_argument("--drivers", action="store_true", help="同时打包同目录的车手视线成图")
     return p.parse_args(sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else [])
 
 
@@ -122,6 +144,48 @@ def write_guide(scene):
         "镜头 300 通过正射投影展示全圈，镜头 310 和 320 显示发车区及山谷。近景显示对应位置的乔木、灌木和草丛。\n"
     )
     note.write("材料和道路细节沿用 Karussell 摄影工程。橡胶、剥落、植被外观、标牌和车辆速度包含视觉估计。\n")
+    if "Road finish" in scene:
+        note.write("2026-12-30 · Codex · 北环实景摄影。内嵌图像按 Home 适配窗口。F12 重新渲染场景，原图作为参考保留。\n")
+        note.write("干燥路面版 · 近景涂鸦按航片密度与可见大轮廓手绘，文字、附加胎痕与补缝为艺术复原。\n")
+        note.write("15 号集合为路面摄影副机位，先切到同编号帧再选择相机。原有时间线机位保留。\n")
+        note.write("Rubber marbles 集合控制附加橡胶粒，Mown kerb edges 集合控制路肩草。选择渲染预览或 F12 查看材质与光照。\n")
+        if "Driver stations" in scene:
+            if "Driver timeline" in scene:
+                note.write("打开「驾驶图集」看内嵌成图。在「三维场景」中通过右上角场景菜单选择「驾驶视线」，用左右箭头逐帧选机位并按 F12。\n")
+                note.write("场景「路面摄影」可用原时间线帧号直接重渲副机位。所有场景都共享材质、地形和建筑，修改会同步。\n")
+            note.write("驾驶视线位于 20 号集合，按赛道里程索引。在原场景也可以先切换到无车的 020 帧，再选择 Drive 相机。\n")
+            note.write("驾驶图片按 0.846 米眼高和 21.5 mm 镜头拍摄，16:9 画幅，不含车身。侧视机位记录转头角度。\n")
+            note.write("19 号集合是修剪草带、野花及林下的蕨、落叶和越橘，按原有地表坡度散布。\n")
+            note.write("18 号集合含路边地标特写。100、180、270、290 分别由路上原眼位取餐厅、村庄、城堡、游客闸口的长焦或中焦画面。\n")
+            note.write("140、210 靠近路面拍摄漆膜、石料和橡胶。副机位独立取景，相同帧号的主机位有时位于另一段赛道。\n")
+            note.write("21 号集合包含林缘补植，22 至 24 号集合为驾驶视角能看到的建筑和设施。\n")
+            note.write("25 号集合按围网可用间距布置 31 处弯名牌和 20 块公里牌。\n")
+            note.write("26、26B 和 26C 对应 Brünnchen 观众区、游客入口草带、T13 接口草坡与侧网。\n")
+            note.write("27 号集合为四处缓冲区的近景碎石。细砾与耙痕另在 Ring verge 材质内随里程分布。\n")
+            note.write("21 号集合中的 Eifel skyline 补足远处山脊和林冠。相机低空背景已避让测绘地形，日照和反射不受影响。\n")
+            note.write("https://www.falkentyre.com/de/presse/article/falken-ab-2025-offizieller-sponsor-der-streckenabschnittsschilder-an-der-nordschleife\n")
+            note.write("草丛、树梢和低灌丛使用活动相机距离控制可见度，编辑视口会稀疏显示。用 Cycles 渲染观察密度。\n")
+            note.write("林木与地被含 Tevy 的 CC0 植物。原始标高、树位、屋顶和占地取自工程测绘，枝叶、立面细部和栏杆为视觉复原。\n")
+            note.write("https://tevy.dev/models/european-beech   https://tevy.dev/models/norway-spruce\n")
+        if "Album cameras" in scene:
+            import json
+
+            note.write("\n内嵌摄影图与机位对照。进入三维场景，切到对应帧，在大纲中选中以下相机，")
+            note.write("按 Ctrl + 小键盘 0 切换到选中相机。不要重设时间线标记。\n")
+            for number, camera in json.loads(scene["Album cameras"]).items():
+                note.write(f"{int(number):03d}  /  {camera}\n")
+            if "Driver photographs" in scene:
+                photos = json.loads(scene["Driver photographs"])
+                eyes = {o["Driver station m"]: o for o in scene.objects if "Driver station m" in o}
+                note.write("\n驾驶视线时间线按里程逐帧排列。标有 Driver 的照片可在图像编辑器中搜索。\n")
+                note.write("转头角以行车方向为基准。无标注的机位沿道路看向弯心或前方。\n")
+                for frame, s in enumerate(scene["Driver stations"], 1):
+                    cam = eyes[s]
+                    turn = cam["Look right degrees"]
+                    glance = f"  {'向右' if turn > 0 else '向左'} {abs(turn):g}°" if turn else ""
+                    view = photos.get(str(s), cam["Lap sector"])
+                    note.write(f"{frame:03d} 帧  /  {s:05d} m  /  {view}{glance}\n")
+            note.write("\n")
     note.write("\n帧号    拍摄区域    相机里程    车辆\n")
     for frame, c in markers(scene).items():
         place = f"{c['Camera station m'] / 1000:.3f} km" if "Camera station m" in c else "全场"
@@ -317,12 +381,27 @@ if __name__ == "__main__":
     scene = bpy.context.scene
     if args.mode == "build":
         build(scene, args)
+    elif args.mode == "finish":
+        from blender_finish import apply
+
+        apply(scene, args.ribbon)
+        save(scene, args.file)
+    elif args.mode == "scenery":
+        from blender_finish import apply_scenery
+
+        apply_scenery(scene, args.ribbon)
+        save(scene, args.file)
     elif args.mode == "verify":
         from blender_checks import verify
 
         verify(scene, args)
     elif args.mode == "render":
         from blender_render import render
+
+        if args.road_cameras:
+            from blender_finish import select_details
+
+            select_details(scene)
 
         render(scene, args)
     elif args.mode == "album":

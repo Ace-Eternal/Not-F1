@@ -1,0 +1,74 @@
+[
+  {
+    "frame": 300,
+    "camera": "300   /   Nordschleife  ·  survey plan",
+    "width": 960,
+    "height": 768,
+    "device": "CPU",
+    "samples": 4,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 13.97,
+    "path": "Frame-300.png"
+  },
+  {
+    "frame": 160,
+    "camera": "160   /   Fuchsröhre  ·  descent",
+    "width": 960,
+    "height": 640,
+    "device": "CPU",
+    "samples": 4,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 20.57,
+    "path": "Frame-160.png"
+  },
+  {
+    "frame": 240,
+    "camera": "240   /   Brünnchen  ·  spectator bend",
+    "width": 960,
+    "height": 640,
+    "device": "CPU",
+    "samples": 4,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 14.27,
+    "path": "Frame-240.png"
+  },
+  {
+    "frame": 120,
+    "camera": "120   /   Hatzenbach  ·  linking bends",
+    "width": 960,
+    "height": 640,
+    "device": "CPU",
+    "samples": 4,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 17.55,
+    "path": "Frame-120.png"
+  },
+  {
+    "frame": 260,
+    "camera": "260   /   Kleines Karussell  ·  concrete",
+    "width": 960,
+    "height": 640,
+    "device": "CPU",
+    "samples": 4,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 13.95,
+    "path": "Frame-260.png"
+  },
+  {
+    "frame": 310,
+    "camera": "310   /   T13  ·  aerial",
+    "width": 960,
+    "height": 640,
+    "device": "CPU",
+    "samples": 4,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 17.98,
+    "path": "Frame-310.png"
+  }
+]
