@@ -1,0 +1,9 @@
+{
+  tests: 50,
+  delays: 32,
+  towSeconds: 4581,
+  drsSeconds: 516,
+  passes: 55,
+  attempts: 764,
+  lockSeconds: 4.19
+}

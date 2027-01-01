@@ -28,6 +28,13 @@ async function withGame({width=1440,height=810,modify,hash='#cockpit',init,entry
    if(modify){
      file=path.join(dir,'index.html');
      fs.writeFileSync(file,modify(pageSource()));
+     // The current garage resolves its optional models relative to the page.
+     // Keep instrumented copies offline without duplicating the model files.
+     const data=path.join(root,'Garage/data');
+     if(fs.existsSync(data)){
+       fs.mkdirSync(path.join(dir,'Garage'));
+       fs.symlinkSync(data,path.join(dir,'Garage/data'),'junction')
+     }
    }
    await page.goto(pathToFileURL(file).href+hash,{timeout:90000});
    await page.waitForFunction(()=>document.getElementById('vd97')||window.vdTool,undefined,{timeout:60000});

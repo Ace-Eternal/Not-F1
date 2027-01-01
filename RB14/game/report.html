@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RB14　/　实机检查 · Vale Dourado</title>
+<link rel="stylesheet" href="../exhibit.css">
+<link rel="stylesheet" href="report.css">
+<script defer src="records.js"></script>
+<script defer src="report.js"></script>
+</head>
+<body>
+<header>
+  <a class="wordmark" href="../../Garage/index.html">1996<span>UNO</span></a>
+  <nav><a href="../index.html">赛车图集</a><a href="../compare.html">实车对照</a><a href="../crew/index.html">驾驶舱</a><a href="../sources.html">来源</a></nav>
+</header>
+<main>
+<section class="intro">
+  <div><div class="meta">VALE DOURADO　/　2018　/　FINE</div>
+  <h1>RB14<span>实机检查</span></h1><p id="driver"></p></div>
+  <div class="seg" id="cars" role="group" aria-label="选择涂装">
+    <button data-car="rb14d">03　银石迷彩</button><button data-car="rb14">33　赛季涂装</button>
+  </div>
+</section>
+<section class="split" id="drive" aria-label="驾驶与车辆细节">
+  <figure>
+    <a id="lightbox" title="打开原图"><img id="preview" fetchpriority="high" alt=""></a>
+    <figcaption><span id="counter" class="meta"></span>
+      <span><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></span>
+    </figcaption>
+  </figure>
+  <div class="copy">
+    <nav id="tabs" class="tabs" aria-label="选择截图类别"></nav>
+    <div><h2 id="shotName" aria-live="polite"></h2><p id="caption"></p></div>
+    <div id="shots" class="thumbs"></div>
+    <div class="links"><a class="cta" id="go">进入驾驶舱　↗</a><a id="rawDrive">驾驶记录</a></div>
+  </div>
+</section>
+<dl id="stats">
+  <div><dt>静止加速至 100 km/h</dt><dd id="sprint"></dd></div>
+  <div><dt>静止加速至 200 km/h</dt><dd id="run"></dd></div>
+  <div><dt>200 km/h 制动至停车</dt><dd id="stop"></dd></div>
+  <div><dt>自动驾驶最快时速</dt><dd id="peak"></dd></div>
+</dl>
+<div class="footnote">
+  <p>两车采用同一套参数，在 120 Hz 物理测试中取得相同结果。直线加速使用全油门、DRS 和电机助推。最高时速来自这条赛道的自动驾驶单圈。所有数值均为游戏计算结果。</p>
+  <a href="../checks/game/physics.json">读取物理数据　↗</a>
+</div>
+<section class="block split reverse" id="wing">
+  <div class="copy">
+    <div><span class="meta">MECHANICS　/　DRS</span><h2>后翼与作动杆</h2></div>
+    <p>拖动分界线，比较同一机位的两张游戏截图。后翼上层翼片绕横轴旋转约 35.8°，作动杆随连接点改变长度。驾驶员用右手食指操作方向盘背面的拨片。</p>
+    <div class="gap"><span>关闭<strong>11.65 <small>mm</small></strong></span><span>开启<strong>64.34 <small>mm</small></strong></span></div>
+    <p>数据来自模型翼片截面。驾驶时，在符合条件的高速直道按住 <kbd>Shift</kbd> 开启 DRS，制动或转弯可关闭后翼。</p>
+    <div class="links"><a class="cta" id="goTail">查看后翼　↗</a><a id="goBrake">拆卸左前轮</a></div>
+  </div>
+  <div id="compare">
+    <img id="closed" alt="后翼关闭">
+    <img id="open" alt="后翼开启">
+    <span class="mark">关闭</span><span class="mark right">开启</span>
+    <div id="bar" aria-hidden="true"><span>↔</span></div>
+    <input id="position" type="range" min="0" max="100" value="48" aria-label="后翼开闭对照分界线">
+  </div>
+</section>
+<section class="block split" id="race">
+  <figure>
+    <a id="raceImage" title="打开原图"><img id="event" alt="两辆 RB14 同场起步" loading="lazy"></a>
+    <figcaption><span id="raceCaption"></span><a href="../checks/game/race.json">比赛记录　↗</a></figcaption>
+  </figure>
+  <div class="copy">
+    <div><span class="meta">GRAND PRIX　/　01 LAP</span><h2>两辆 RB14 同场比赛</h2></div>
+    <p>五辆赛车完成暖胎圈、发车与一圈正赛。选择截图查看驾驶员视角，或跟随转播机位观看比赛。</p>
+    <div id="events" class="tabs"></div>
+    <div id="finish" class="score"></div>
+    <div class="links"><a class="cta" id="goRace">双车正赛　↗</a><a id="goTV">双车观战　↗</a></div>
+  </div>
+</section>
+<section class="block" id="timing" hidden>
+  <div class="heading">
+    <div><span class="meta">FRAME TIMES　/　FINE</span><h2>实测帧率</h2></div>
+    <nav class="tabs" id="traces" aria-label="选择帧率测试"></nav>
+  </div>
+  <p id="machine"></p>
+  <dl id="rates">
+    <div><dt>全程平均帧率</dt><dd id="average"></dd></div>
+    <div><dt>最低一秒帧率</dt><dd id="lowest"></dd></div>
+    <div><dt>最长单帧时间</dt><dd id="stall"></dd></div>
+    <div><dt>低于 60 FPS 的时间窗</dt><dd id="below"></dd></div>
+  </dl>
+  <div id="chart">
+    <svg id="curve" role="img" aria-label="帧率与 60 FPS 目标线"></svg>
+    <input id="cursor" type="range" min="0" aria-label="拖动查看帧率或使用方向键移动">
+  </div>
+  <output id="sample" for="cursor"></output>
+  <div class="footnote">
+    <p id="analysis"></p>
+    <button id="worst">查看最低点　↗</button>
+  </div>
+  <details>
+    <summary>测试方法与逐帧日志</summary>
+    <p>浏览器在离线环境中运行游戏。测试保留实际绘制节奏、FINE 画质和动态分辨率。每次绘制记录一帧，以覆盖最近一秒所需的完整帧间隔计算帧率。时间窗互相重叠，低于目标的窗口比例不能直接换算为卡顿秒数。</p>
+    <p>曲线在每 0.3 秒内保留最高点和最低点，橙色标记表示低于 60 FPS 的采样点。指针显示对应时刻的实际场景分辨率、车手和绘制次数。下方资源表按单车统计，逐帧日志包含赛道、车辆、后视镜等完整场景。</p>
+    <p id="load"></p>
+    <div class="links"><a id="log">逐帧记录　↗</a><a id="host">测试环境　↗</a></div>
+  </details>
+</section>
+<section class="block" id="assets">
+  <div class="heading"><div><span class="meta">WEBGL　/　LOD</span><h2>车模与离线文件</h2></div>
+    <a href="../checks/game/data.json">资源核验　↗</a></div>
+  <div class="split metrics">
+    <table>
+      <thead><tr><th scope="col">游戏资源</th><th scope="col">03　银石迷彩</th><th scope="col">33　赛季涂装</th></tr></thead>
+      <tbody id="counts"></tbody>
+    </table>
+    <div class="copy">
+      <p id="lod"></p><p id="memory"></p><p id="startup"></p>
+      <div class="links">
+        <a href="../../Play/RB14D.html">03　单文件</a><a href="../../Play/RB14.html">33　单文件</a><a id="bundle" href="../../Play/RB14.zip" hidden>完整离线包</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>1996uno　/　Vale Dourado</span><nav><a href="../../Garage/index.html">车库</a><a href="../../Hall/index.html">赛车展厅</a><a href="../checks/game/pit.json">进站记录</a><a href="../checks/game/single-browser.json">离线测试</a><a href="README.md">技术说明</a></nav></footer>
+</body>
+</html>

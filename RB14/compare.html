@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RB14　/　实车与模型</title><link rel="stylesheet" href="exhibit.css"><style>
+h1{font-size:clamp(36px,5vw,69px)}#angles{display:flex;flex-wrap:wrap;gap:4px;padding-bottom:18px}#angles button{border-bottom:2px solid transparent;color:var(--muted)}#angles [aria-pressed=true]{border-bottom-color:var(--accent);color:var(--accent)}
+#proof{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:relative;--pos:50%;background:#060913}#proof img{width:100%;height:auto;display:block}figure{position:relative;margin:0}figcaption{position:absolute;top:8px;left:8px;font-size:12px;letter-spacing:1px;background:#070c17cc;color:#fff;border-radius:3px;padding:4px 9px}
+#proof.slide{display:block;max-width:calc(78vh * var(--ratio));margin:auto}
+.slide figure+figure{position:absolute;inset:0;clip-path:inset(0 0 0 var(--pos))}.slide figure+figure figcaption{left:auto;right:8px}.slide:after{content:"";position:absolute;left:var(--pos);width:2px;background:white;top:0;bottom:0;pointer-events:none}#range{position:absolute;inset:0;opacity:0;cursor:ew-resize;width:100%;height:100%;margin:0;z-index:3}#proof:focus-within{outline:1px solid var(--accent)}#handle{position:absolute;left:var(--pos);top:50%;transform:translate(-50%,-50%);background:#fff;border-radius:50%;padding:6px;color:#141b29;z-index:1;pointer-events:none}#notes{max-width:780px}#links{font-size:14px;padding:24px 0;border-top:1px solid var(--edge)}#links a{color:var(--accent)}
+@media(max-width:900px){#proof{grid-template-columns:1fr}.intro{gap:12px}#angles button{padding:8px 9px}.actions{gap:10px}#proof.slide{max-width:none}}
+</style></head><body><header><a class="wordmark" href="../Garage/index.html">1996<span>UNO</span></a><nav><a href="index.html" id="model">模型图集</a><a href="livery/index.html">区域检查</a><a href="../Hall/index.html">赛车展厅</a></nav></header>
+<main><section class="intro"><div><div class="meta">RB14　 /　 CAMERA STUDY</div><h1>2018<span>实车与模型</span></h1></div><div class="seg"><button id="split" aria-pressed="true">并排查看</button><button id="slide" aria-pressed="false">拖动对照</button></div></section>
+<div id="angles"></div>
+<div id="proof"><figure><img id="photo" alt="实车照片"><figcaption>实车照片</figcaption></figure><figure><img id="render" alt="同机位渲染"><figcaption>模型渲染</figcaption></figure><input id="range" hidden aria-label="实车画面所占比例" type="range" min="0" max="100" value="50"><span id="handle" hidden>↔</span></div>
+<section class="actions"><div><h2 id="title"></h2><p id="notes"></p></div><div class="links"><a id="full">查看大图　↗</a><a class="cta" id="drive">进入游戏　↗</a></div></section>
+<div id="links">照片来源　<a id="credit"></a><p>用轮心、翼端、后视镜和进气口等可见位置估计相机姿态与焦距。照片保留拍摄时的动态姿态，模型按中立姿态在摄影棚渲染。两者的光照、轮胎受力和车辆转向角度会有差异。</p></div></main>
+<script>
+const $=s=>document.querySelector(s)
+const url='https://media.formula1.com/image/upload/content/dam/fom-website/manual/Misc/2018_cars/'
+const data={
+ Port:['左侧','银石　/　左侧','观察公牛下沿、3 号数字和侧箱字样之间的深蓝色图案。','https://www.f1mania.net/wp-content/uploads/2018/02/AP-1UTN4924H2111_news.jpg','Red Bull Racing　·　F1Mania'],
+ Starboard:['右侧','银石　/　右侧','左右两侧分别描绘。可沿着进气口下方的色块检查右侧图案。',url+'AP-1UTKZFZP12111_hires_jpeg_24bit_rgb_news.jpg'],
+ Silverstone:['左前方','银石　/　首次驶上赛道','比较鼻锥上方的白色 3 号、前翼图案和侧箱入口。实车使用雨胎在湿地转弯，模型使用发布照片中的白标光头胎。',url+'AP-1UTM89KT91W11_hires_jpeg_24bit_rgb.jpg'],
+ Wake:['后方','银石　/　车尾','比较尾翼、排气口和雨灯。照片中的水雾遮住了扩散器下缘。',url+'AP-1UTKZGHM12111_hires_jpeg_24bit_rgb.jpg'],
+ Garage:['棚拍斜前方','发布日　/　车身与前翼','从外侧端板沿翼片向内查看白色字样，观察前轮内侧的悬挂连接位置。',url+'AP-1UTJ7SW1H1W11_hires_jpeg_24bit_rgb.jpg'],
+ Crown:['高机位','发布日　/　驾驶舱和侧箱','核对前翼上表面、侧箱肩部和驾驶舱外围。棚拍和银石赛道使用的轮胎不同。',url+'RB14%20B.jpg'],
+ Launch:['发布照片','发布日　/　正前方','模型使用发布照片中的白标光头胎，驾驶舱保留银石首跑时的车手。',url+'AP-1UTJ7T1VD1W11_hires_jpeg_24bit_rgb%20(1).jpg'],
+ Spielberg:['33 号常规版','奥地利　/　赛季涂装','观察黄色鼻锥、红色车号和软胎标识。头盔按 Verstappen 赛季常用样式绘制，照片中为奥地利站特别涂装。','https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2018_Nr._33_Verstappen.jpg','Lukas Raich　·　CC BY-SA 4.0　·　裁切']
+}
+$('#angles').innerHTML=Object.entries(data).map(([k,v])=>'<button data-cam="'+k+'">'+v[0]+'</button>').join('')
+for(const el of document.querySelectorAll('[data-cam]'))el.onclick=()=>location.hash=el.dataset.cam
+function render(){
+ const key=Object.hasOwn(data,location.hash.slice(1))?location.hash.slice(1):'Port'
+ const [_,title,text,link,author]=data[key],car=key==='Spielberg'?'rb14':'rb14d'
+ document.body.classList.toggle('race',car==='rb14')
+ for(const e of document.querySelectorAll('[data-cam]'))e.setAttribute('aria-pressed',e.dataset.cam===key)
+ const path='checks/matched/'+key
+ $('#photo').onload=()=>$('#proof').style.setProperty('--ratio',$('#photo').naturalWidth/$('#photo').naturalHeight)
+ $('#photo').src=path+'-photo.jpg';$('#render').src=path+'-car.jpg';$('#full').href=path+'.jpg'
+ $('#drive').href='../index.html#'+car+'-studio';$('#model').href='index.html#'+car
+ $('#title').textContent=title;$('#notes').textContent=text;$('#credit').href=link;$('#credit').textContent=author||'Red Bull Racing　·　Formula 1'
+}
+function slide(on){
+ $('#proof').classList.toggle('slide',on);$('#range').hidden=$('#handle').hidden=!on
+ $('#slide').setAttribute('aria-pressed',on);$('#split').setAttribute('aria-pressed',!on)
+}
+$('#range').oninput=e=>$('#proof').style.setProperty('--pos',e.target.value+'%')
+$('#slide').onclick=()=>slide(true);$('#split').onclick=()=>slide(false);window.onhashchange=render;render()
+</script></body></html>

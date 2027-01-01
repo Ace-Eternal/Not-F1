@@ -1,0 +1,40 @@
+{
+  "metres_per_unit": 1.0,
+  "previous": "Karussell.blend",
+  "current": "Karussell-HD.blend",
+  "geometry": {
+    "Karussell  /  surveyed road • stations 10–516 m": {
+      "vertex_count": 330378,
+      "vertices_sha256": "c188ef18dae4cb8bed302a5c283e67957c9b825b89114e02eca4abce48d682aa",
+      "indices_sha256": "e84303f4d603bcc3e464865448405cf52a7ab63763949c32f55e403ec4862b1c",
+      "Station m": "27532c8a8945c3798bc7edbaf51dbe2aa83d67c6bba91c3f9678812e20842aab",
+      "Offset m": "416b7307e7653d61da2abc045989c713cf83a30114831ea678bcb34d92690460",
+      "Slab index": "c5560d77f57c2604108dd05814cace2942976c40b5cd5f511d7bd5ed3e78c127"
+    },
+    "Surface  /  Eifel hills and spectator clearing": {
+      "vertex_count": 153053,
+      "vertices_sha256": "177e6aebda3b8089cc0a6f0ec8f87bf3c7082e97e1cab0852d7a5ab2436c8b97",
+      "indices_sha256": "0d33a593c26253cc4c9102722095383d5760a214e4b97d69f40c83aac72195b3"
+    }
+  },
+  "matched_cameras": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "same_road_vertices_and_topology": true,
+  "same_local_terrain_vertices_and_topology": true,
+  "same_station_offset_and_slab_indices": true,
+  "new_cameras": [
+    "09  •  Section 17/18   |   bitumen & aggregate",
+    "10  •  Steel   |   folded profiles",
+    "11  •  Asphalt   |   approach & chalk",
+    "12  •  Apex   |   from the high side"
+  ],
+  "note": "Original local terrain only. Surface material labels, texture coordinates, verge objects, background terrain and lighting are not part of geometry equality."
+}

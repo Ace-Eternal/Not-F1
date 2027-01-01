@@ -295,8 +295,18 @@ function makePaddock(){
    }
  });
  spectatorPrint.anisotropy=4;
- const focus={value:new T.Vector3()};
+ const focus={value:new T.Vector3()},spectatorShapes=[];
  function person(pose,low,variant=0){
+   // All stands use the same three near shapes and one distant shape
+   // for each pose. Only the per-instance attributes belong to a stand.
+   const key=pose*4+(low?3:variant);
+   const base=spectatorShapes[key]??=buildPerson(pose,low,variant);
+   const g=new T.BufferGeometry();
+   g.attributes={...base.attributes};g.setIndex(base.index);
+   g.boundingSphere=base.boundingSphere;
+   return g
+ }
+ function buildPerson(pose,low,variant){
    const p=[], tris=[], masks=[], mov=[],tiles=[];
    const V=(x,y,z)=>new T.Vector3(x,y,z);
    function limb(a,b,r,s,mask,arm=0,sy=1,n=5){
@@ -413,7 +423,7 @@ function makePaddock(){
    geom.setAttribute('color',new T.Float32BufferAttribute(masks,3));
    geom.setAttribute('uv',new T.Float32BufferAttribute(tiles,2));
    geom.setAttribute('wave',new T.Float32BufferAttribute(mov,1));
-   geom.setIndex(tris);geom.computeVertexNormals();
+   geom.setIndex(tris);geom.computeVertexNormals();geom.computeBoundingSphere();
    return geom;
  }
  function people(points,pose,center,terrace){
@@ -619,21 +629,29 @@ function makePaddock(){
    parent.add(mesh);
  }
  pools.clear();
- const visitors=[];
+ const visitors=[],nearCrowd=[];
  let go=null;
  function animate(time,started,camera){
+   nearCrowd.length=0;
    if(camera){
      const {x,z}=camera.position, distance=Math.hypot(x,Math.max(0,Math.abs(z+32)-80));
+     // Rear-view mirrors, the lake and the wet road never resolve individual
+     // faces. Keep all instances, colours and gestures in those passes.
+     const separate=started&&!options.inspect&&camera.isPerspectiveCamera;
+     function crowdDetail(s,close){
+       if(close&&separate)nearCrowd.push(s);
+       s.mesh.geometry=close&&!separate?s.geom:s.far
+     }
      for(const s of visitors){
        const d2=s.origin.distanceToSquared(camera.position);
        s.mesh.visible=d2<310*310;
-       s.mesh.geometry=d2<53*53?s.geom:s.far;
+       crowdDetail(s,d2<53*53);
      }
      group.visible=distance<625;fine.visible=distance<275;crowd.visible=distance<182;
      if(crowd.visible)for(const s of sections){
        const d2=(x+15)*(x+15)+(s.center-z)*(s.center-z);
        s.mesh.visible=d2<40000;
-       s.mesh.geometry=d2<1340?s.geom:s.far;
+       crowdDetail(s,d2<1340);
      }
    }
    focus.value.set(state.x,state.y+.62,state.z);
@@ -648,6 +666,7 @@ function makePaddock(){
    });
    litGreen.emissiveIntensity=grandPrix?(grandPrix.phase==='formation'&&grandPrix.age<4?2.7:0):started&&time-go<6?2.7:0;
  }
+ animate.primary=()=>{for(const s of nearCrowd)s.mesh.geometry=s.geom};
  animate.layout=()=>[...sections,...visitors];
  animate.terrace=(parent,a)=>a.forEach((points,pose)=>people(points,pose,0,parent));
  animate.flag=flagMat;animate.flagGeometry=flagPlane;animate.group=group;

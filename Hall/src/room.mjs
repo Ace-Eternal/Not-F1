@@ -50,6 +50,11 @@ void main(){
     float zone=r<18.1?0.:r<27.62?1.:2.;
     vec2 offset=zone<.5?p.xz+vec2(0,8.75):zone<1.5?arcLight(az,16.,22.65,r,0.):arcLight(az,13.6,32.75,r,.5);
     float w=length(offset),rad=zone<.5?3.52:zone<1.5?3.014:3.307;
+    // Paired 2018 exhibits on the entrance floor. Select the nearest light pool.
+    vec2 pairCenter=vec2((p.x<0.?-1.:1.)*6.399509,-9.854379);
+    vec2 pairOffset=p.xz-pairCenter;
+    bool sidePad=zone<.5&&length(pairOffset)<w;
+    if(sidePad){offset=pairOffset;w=length(offset);rad=2.90;}
     float activePad=1.-smoothstep(40.,44.,abs(a));
     if(zone<.5)activePad=1.;
     float light=exp(-.057*dot(offset,offset))*.81*activePad;
@@ -64,6 +69,7 @@ void main(){
     vec2 q=rr.xz/max(.08,rr.y);
     vec2 top=p.xz+q*3.8;
     vec2 strip=zone<.5?top+vec2(0,8.75):arcLight(atan(top.x,-top.y),zone<1.5?16.:13.6,zone<1.5?22.65:32.75,length(top),zone<1.5?0.:.5);
+    if(sidePad)strip=top-pairCenter;
     float near=1.-smoothstep(12.,25.,length(q));
     vec2 d=strip+vec2(mottling*4.);
     vec3 highlights=vec3(.21,.2,.19)*gauss((abs(d.x)-2.4)*.93)*gauss(d.y*.3)*near;

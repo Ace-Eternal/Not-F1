@@ -223,15 +223,11 @@ function makeNature() {
   // The mirror feeds are only 256 pixels wide. Their trees use the baked
   // multiview atlas even at close range. Road reflections use real branches.
   // The sun still sees all surrounding casters, including those behind the car.
-  camera.layers.enable(4);camera.layers.enable(5);camera.layers.enable(6);mirrorCamera.layers.enable(5);
+  camera.layers.enable(4);mirrorCamera.layers.enable(5);
   const grass=treeMaterial('blade','',1);
   const onPass=(renderer,scene,eye)=>{
     mainEye.value=eye===camera?1:0
   };
-  function usePrefix(renderer,scene,eye){
-    onPass(renderer,scene,eye);
-    this.count=eye===camera?this.userData.primary:this.userData.reflected
-  }
   function restore(){this.count=this.userData.total}
   function tier(level){
     return plants.map(({name,bark,kind,levels},model)=>{
@@ -244,12 +240,8 @@ function makeNature() {
       // Opaque cars and track furniture reject covered leaf fragments before
       // their alpha tests. Draw distant crowns after the nearer branches.
       inst.renderOrder=level?12:11;
-      if(level===0){
-        inst.layers.set(4);inst.castShadow=false;inst.onBeforeRender=onPass
-      }else{
-        inst.layers.set(5);inst.onBeforeRender=usePrefix;inst.onAfterRender=restore;
-        inst.customDepthMaterial=depthMaterial(type)
-      }
+      inst.layers.set(4);inst.castShadow=false;inst.onBeforeRender=onPass;
+      if(level)inst.customDepthMaterial=depthMaterial(type);
       return inst
     })
   }
@@ -262,12 +254,7 @@ function makeNature() {
     tree.name=model.name+' / sun';
     tree.instanceColor=model.instanceColor;
     tree.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-    model.castShadow=false;
     tree.layers.set(6);tree.frustumCulled=false;tree.castShadow=true;
-    // The main lens also selects the light's layers. Only the shadow pass
-    // can draw these instances. The colour pass uses the visible tree list.
-    tree.onBeforeRender=function(){this.count=0};
-    tree.onAfterRender=restore;
     tree.customDepthMaterial=model.customDepthMaterial;
     tree.count=0;tree.visible=false;scene.add(tree);
     return tree
@@ -809,22 +796,20 @@ function makeNature() {
   // The local orthographic light moves with the car. Test in light space,
   // so trees behind the driver are retained when their shadows reach the
   // road. The stationary valley shadow map still includes every tree.
-  const shadowFocus=V(0,0,0);
-  const bounds=plants.map(p=>{
-    const g=p.levels[1];g.computeBoundingBox();
-    const {min,max}=g.boundingBox;
-    return {base:(min.y+max.y)*.5,extent:(max.y-min.y)*.5,
-      width:Math.hypot(Math.max(-min.x,max.x),Math.max(-min.z,max.z))}
-  });
+  const shadowFocus=V(0,0,0),shadowGate=new THREE.Box3();
+  const sunBounds=new Float32Array((woods.length+understory.length)*6);
+  function moveShadowGate(){
+    shadowFocus.copy(sun.target.position);
+    const {left,right,top,bottom,near,far}=sun.shadow.camera;
+    const u=shadowFocus.dot(lightEast),v=shadowFocus.dot(lightNorth),d=sun.position.dot(sunDir);
+    // The light can move two metres before the next streaming update.
+    const pad=2.05;
+    shadowGate.min.set(u+left-pad,v+bottom-pad,d-far-pad);
+    shadowGate.max.set(u+right+pad,v+top+pad,d-near+pad)
+  }
   function reachesSun(p){
-    const shape=bounds[p.model],m=p.m.elements;
-    const dx=p.x-shadowFocus.x,dz=p.z-shadowFocus.z;
-    const radius=shape.width*Math.hypot(m[0],m[2]);
-    const edge=sun.shadow.camera;
-    if(Math.abs(dx*lightEast.x+dz*lightEast.z)>edge.right+radius+3)return false;
-    const dy=m[13]+m[5]*shape.base-shadowFocus.y;
-    return Math.abs(dx*lightNorth.x+dy*lightNorth.y+dz*lightNorth.z)<
-      edge.top+radius+shape.extent*m[5]+3
+    const i=p.sunOffset,b=sunBounds,{min,max}=shadowGate;
+    return b[i]<=max.x&&b[i+3]>=min.x&&b[i+1]<=max.y&&b[i+4]>=min.y&&b[i+2]<=max.z&&b[i+5]>=min.z
   }
   function cast(p){
     const b=sunTrees[p.model];
@@ -836,6 +821,107 @@ function makeNature() {
     if(i>=b.instanceMatrix.count)throw Error('Instance capacity: '+b.name);
     if(enter!==undefined)b.geometry.attributes.lodDistance.setXYZ(i,enter,leave,item.model);
     b.setMatrixAt(i,m);b.setColorAt(i,item.colour);b.count++;
+  }
+  function upload(b){
+    b.userData.total=b.count;b.visible=b.count>0;
+    if(!b.visible)return;
+    const radius=b.geometry.attributes.lodDistance;
+    if(radius){radius.clearUpdateRanges();radius.addUpdateRange(0,b.count*3);radius.needsUpdate=true}
+    b.instanceMatrix.clearUpdateRanges();b.instanceMatrix.addUpdateRange(0,b.count*16);
+    b.instanceMatrix.needsUpdate=true;
+    b.instanceColor.clearUpdateRanges();b.instanceColor.addUpdateRange(0,b.count*3);
+    b.instanceColor.needsUpdate=true
+  }
+  // Retain broad-phase candidates between stream updates. The colour and
+  // reflected views share the same bounds but see different subsets.
+  const primary=new Map(),reflected=new Map(),shared=[];
+  const frustum=new THREE.Frustum(),vp=new THREE.Matrix4();
+  for(const b of buffers){
+    if(!b.layers.isEnabled(4)){shared.push(b);continue}
+    b.geometry.computeBoundingBox();
+    const box=b.geometry.boundingBox.clone(),h=Math.max(0,box.max.y);
+    if(b.geometry.attributes.lodDistance){
+      // Bound both gust harmonics and canopy flutter in local space.
+      // XZ scale is uniform; the steepest fern bed tilts by <27 degrees.
+      const sway=1.2*(1.32*.014*Math.max(0,h-.064)**2+.00157);
+      box.expandByVector(V(sway,.0018,sway))
+    }else if(b!==wayside&&b!==fall){
+      // The blade shader bends in XZ and sinks fading grass to y=-.055.
+      box.expandByVector(V(h*1.33*.186,0,h*1.33*.069));
+      box.min.y=Math.min(box.min.y,-.055)
+    }
+    primary.set(b,{box,rows:[],count:0})
+  }
+  // The sun translates but never rotates. Project each wind-expanded
+  // shadow model once, retaining the actual tilt and nonuniform scale.
+  {
+    const light=new THREE.Matrix4().makeBasis(lightEast,lightNorth,sunDir).transpose();
+    const transform=new THREE.Matrix4(),box=new THREE.Box3();
+    let i=0;
+    for(const list of [woods,understory])for(const p of list){
+      box.copy(primary.get(middle[p.model]).box).applyMatrix4(transform.multiplyMatrices(light,p.m));
+      p.sunOffset=i;
+      box.min.toArray(sunBounds,i);box.max.toArray(sunBounds,i+3);i+=6
+    }
+  }
+  // The reflected eye is below the road and tilted in the other direction.
+  // Share immutable vertex/index data and the shader. Each eye needs its own
+  // instance transforms, tints and fade distances, in the original order.
+  for(const b of middle){
+    const g=new THREE.BufferGeometry();
+    g.attributes={...b.geometry.attributes};g.setIndex(b.geometry.index);
+    g.groups=b.geometry.groups;
+    const copy=batch(g,b.material,b.instanceMatrix.count,false,true,true);
+    copy.name=b.name+' / reflection';copy.renderOrder=b.renderOrder;
+    copy.matrixAutoUpdate=copy.matrixWorldAutoUpdate=false;copy.matrixWorld=b.matrixWorld;
+    copy.layers.set(5);copy.onBeforeRender=onPass;copy.visible=false;
+    reflected.set(copy,primary.get(b))
+  }
+  const mirrorTrees=[...reflected.keys()];
+  function candidate(b,item,m,leave,enter=-20){
+    const batch=primary.get(b),i=batch.count++;
+    const row=batch.rows[i]??={box:new THREE.Box3()};
+    // A slot can move or change its fade band even if the old and new
+    // instances are both visible. Invalidate each lens independently.
+    if(row.m!==m||row.leave!==leave||row.enter!==enter)row.visible=row.reflected=undefined;
+    if(row.m!==m){
+      row.item=item;row.m=m;
+      row.box.copy(batch.box).applyMatrix4(m).expandByScalar(.04)
+    }
+    row.leave=leave;row.enter=enter
+  }
+  function selectInstances(eye,groups=primary){
+    const mirror=groups===reflected,key=mirror?'reflected':'visible';
+    const cull=eye.isPerspectiveCamera&&state.started&&!options.inspect&&!woodlandTrip;
+    if(cull)frustum.setFromProjectionMatrix(vp.multiplyMatrices(eye.projectionMatrix,eye.matrixWorldInverse));
+    const {x,z}=eye.position;
+    for(const [b,batch] of groups){
+      const count=mirror?batch.count:batch.mainCount??batch.count;
+      let changed=false,n=0;
+      for(let i=0;i<count;i++){
+        const row=batch.rows[i],p=row.item;
+        let visible=!cull||frustum.intersectsBox(row.box);
+        if(visible&&cull&&row.leave!==undefined){
+          // The reflected shader suppresses the entering fade. Keep a
+          // tenth of a metre beyond both 3.8 m dither boundaries.
+          const d2=(x-p.x)**2+(z-p.z)**2;
+          visible=d2<(row.leave+3.9)**2&&(mirror||row.enter<=3.9||d2>(row.enter-3.9)**2)
+        }
+        if(visible)n++;
+        if(visible!==row[key]){row[key]=visible;changed=true}
+      }
+      if(!changed&&n===b.userData.total)continue;
+      b.count=0;
+      for(let i=0;i<count;i++){
+        const row=batch.rows[i];
+        if(row[key])push(b,row.item,row.m,row.leave===undefined?undefined:row.enter,row.leave)
+      }
+      upload(b)
+    }
+  }
+  function prepareReflection(eye){
+    if(!eye.layers.isEnabled(5))return;
+    selectInstances(eye,reflected)
   }
   // Stream only the neighbourhood surrounding the active camera, including
   // the sun-facing forest behind it so the shadow and mirror passes agree.
@@ -859,8 +945,8 @@ function makeNature() {
     if(prevQ===quality&&Math.abs(previousBranch-branchRange)<1&&Math.abs(previousUnder-underRange)<1&&
         (x-prevX)**2+(z-prevZ)**2<4&&(fx-lastFX)**2+(fz-lastFZ)**2<.0036&&
         Math.abs(lastFov-camera.fov)<.52&&Math.abs(lastAspect-camera.aspect)<.012&&Math.abs(pitch-lastPitch)<.026&&
-        sun.target.position.distanceToSquared(shadowFocus)<4)return;
-    shadowFocus.copy(sun.target.position);
+        sun.target.position.distanceToSquared(shadowFocus)<4)return selectInstances(camera);
+    moveShadowGate();
     lastFov=camera.fov;lastAspect=camera.aspect;lastPitch=pitch;
     lastFX=fx;lastFZ=fz;
     // Project the top and bottom corners of the camera frustum into XZ.
@@ -870,14 +956,15 @@ function makeNature() {
     const axial=Math.sqrt(Math.max(0,1-pitch*pitch))-slope*pitch;
     const cone=useCull&&axial>.02?Math.cos(Math.atan2(slope*camera.aspect,axial)+.154):-1;
     prevX=x;prevZ=z;prevQ=quality;
-    for(const b of buffers)b.count=0;
+    for(const b of shared)b.count=0;
+    for(const batch of primary.values())batch.count=0;
     for(const b of sunTrees)b.count=0;
     const near=previousBranch=branchRange,range=[423,692,979][quality],close=previousUnder=underRange;
     grassReach.value=close;forestReach.value=range;
     const detail=useCull?[12,18,26][quality]:0;
     const reflTail=closeTrees,mirrorTail=reflections;
     reflTail.length=mirrorTail.length=0;
-    // The main lens and planar reflection consume different prefixes.
+    // Near trees have a separate full-detail mesh in the main view only.
     for(const cell of woodCells(x,z,range,fx,fz,cone))for(const p of cell.items){
       const dx=p.x-x,dz=p.z-z,d2=dx*dx+dz*dz;
       const small=p.id===5;
@@ -890,8 +977,8 @@ function makeNature() {
       else if(d<173)mirrorTail.push(p);
       if(d>span+6)continue;
       if(toward){
-        if(d<full+6&&useCull)push(trunkMeshes[p.model],p,p.m,-20,full);
-        if(d>full-6||!useCull)push(middle[p.model],p,p.m,full,span);
+        if(d<full+6&&useCull)candidate(trunkMeshes[p.model],p,p.m,full);
+        if(d>full-6||!useCull)candidate(middle[p.model],p,p.m,span,full);
         else reflTail.push(p)
       }
       if((toward||!small||d<32)&&reachesSun(p))cast(p)
@@ -901,13 +988,12 @@ function makeNature() {
       if(d2>close*close)continue;
       if(dx*fx+dz*fz+3.7<cone*Math.sqrt(d2))continue;
       if(reachesSun(p))cast(p);
-      if(d2<(full+6)**2&&useCull)push(trunkMeshes[p.model],p,p.m,-20,full);
-      if(d2>(full-6)**2||!useCull)push(middle[p.model],p,p.m,full,close-6);
+      if(d2<(full+6)**2&&useCull)candidate(trunkMeshes[p.model],p,p.m,full);
+      if(d2>(full-6)**2||!useCull)candidate(middle[p.model],p,p.m,close-6,full);
       else reflTail.push(p)
     }
-    for(const b of middle)b.userData.primary=b.count;
-    for(const p of reflTail)push(middle[p.model],p,p.m,-20,180);
-    for(const b of middle)b.userData.reflected=b.count;
+    for(const batch of reflected.values())batch.mainCount=batch.count;
+    for(const p of reflTail)candidate(middle[p.model],p,p.m,180);
     for(const b of sunTrees){
       b.userData.total=b.count;
       b.visible=b.count>0;
@@ -923,35 +1009,28 @@ function makeNature() {
       // Patch radius, wind displacement and up to two metres of travel
       // between stream updates all fit inside this guard band.
       if(d2>close*close||(p.x-x)*fx+(p.z-z)*fz+4.5<cone*Math.sqrt(d2))continue;
-      if(p.slot===2){if(d2<34*34)push(wayside,p,p.m)}
+      if(p.slot===2){if(d2<34*34)candidate(wayside,p,p.m)}
       else {
-        push((d2<grassDetail?fineGrass:blades)[p.slot],p,p.m);
-        if(d2<(close-1)**2)push(tufts,p,p.tuftM)
+        candidate((d2<grassDetail?fineGrass:blades)[p.slot],p,p.m);
+        if(d2<(close-1)**2)candidate(tufts,p,p.tuftM)
       }
     }
     for(const cell of litterCells(x,z,38))for(const p of cell.items){
       const dx=p.x-x,dz=p.z-z,d2=dx*dx+dz*dz;
-      if(d2<38*38&&dx*fx+dz*fz+5>=cone*Math.sqrt(d2))push(fall,p,p.m)
+      if(d2<38*38&&dx*fx+dz*fz+5>=cone*Math.sqrt(d2))candidate(fall,p,p.m)
     }
     for(const cell of rockCells(x,z,225))for(const p of cell.items)
       if((x-p.x)**2+(z-p.z)**2<225*225)push(boulders,p,p.m);
-    for(const b of buffers){
-      b.userData.total=b.count;b.visible=b.count>0;
-      if(b.visible){
-        const radius=b.geometry.attributes.lodDistance;
-        if(radius){radius.clearUpdateRanges();radius.addUpdateRange(0,b.count*3);radius.needsUpdate=true}
-        b.instanceMatrix.clearUpdateRanges();b.instanceMatrix.addUpdateRange(0,b.count*16);
-        b.instanceMatrix.needsUpdate=true;
-        b.instanceColor.clearUpdateRanges();b.instanceColor.addUpdateRange(0,b.count*3);
-        b.instanceColor.needsUpdate=true;
-      }
-    }
+    for(const b of shared)upload(b);
+    selectInstances(camera)
   }
   // The grid has almost no close foliage. Prime each dormant material and
   // vertex layout in the real HDR pass, including its multisample variant.
   // An instance below the valley issues a draw but never covers a pixel.
   function warm(){
-    const missing=buffers.filter(b=>!b.visible);
+    // Colour and sun use distinct programs. Prepare the fern and stump
+    // depth variants before the moving light reaches the first forest.
+    const missing=allBuffers.filter(b=>!b.visible);
     const below=new THREE.Matrix4().makeTranslation(0,-20000,0);
     for(const b of missing){
       b.setMatrixAt(0,below);b.instanceMatrix.needsUpdate=true;
@@ -967,7 +1046,7 @@ function makeNature() {
   }
   update(0,{position:V(0,2,20)},2);
   const allBuffers=buffers.concat(sunTrees);
-  return Object.assign(update,{warm,layout:()=>({buffers:allBuffers,trunkMeshes,middle,plants,understory,fall,debris,tufts,woods,grasses,blades,fineGrass,wayside,rocks,boulders})});
+  return Object.assign(update,{warm,prepareReflection,layout:()=>({buffers:allBuffers,trunkMeshes,middle,mirrorTrees,plants,understory,fall,debris,tufts,woods,grasses,blades,fineGrass,wayside,rocks,boulders})});
 }
 
 

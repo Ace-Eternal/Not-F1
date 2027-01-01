@@ -72,12 +72,15 @@ function makeFilm(){
     vec3 c=readScene(tc+vec2(d.x,-d.y)),e=readScene(tc-d);
     vec4 grey=sqrt(max(vec4(.0001),vec4(luma(a),luma(b),luma(c),luma(e))));
     float contrast=max(max(grey.x,grey.y),max(grey.z,grey.w))-min(min(grey.x,grey.y),min(grey.z,grey.w));
-    vec2 gradient=vec2(dot(grey,vec4(1.,1.,-1.,-1.)),dot(grey,vec4(-1.,1.,-1.,1.)));
-    vec2 edge=gradient/(length(gradient)+.025)*texel*.68;
-    vec3 along=(readScene(tc+edge)+readScene(tc-edge))*.5;
     // Compensate for linear reconstruction without bright ringing on silhouettes.
     vec3 detail=clamp(center-(a+b+c+e)*.25,-center*.32,center*.32);
     center+=detail*((1.-sceneExtent.x)*1.4);
+    // A flat region has zero edge weight. Skip both directional HDR taps
+    // there, preserving the same reconstruction and silhouette response.
+    if(contrast<=.10)return center;
+    vec2 gradient=vec2(dot(grey,vec4(1.,1.,-1.,-1.)),dot(grey,vec4(-1.,1.,-1.,1.)));
+    vec2 edge=gradient/(length(gradient)+.025)*texel*.68;
+    vec3 along=(textureLod(src,sceneUV(tc+edge),0.).rgb+textureLod(src,sceneUV(tc-edge),0.).rgb)*.5;
     return mix(center,along,smoothstep(.10,.39,contrast)*.67);
   }
   float viewDist(vec2 uv){float k=nearClip/4600.;return nearClip/max(k,1.-texture2D(zBuffer,sceneUV(uv)).x*(1.-k));}

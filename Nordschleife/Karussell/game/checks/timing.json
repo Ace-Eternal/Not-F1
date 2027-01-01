@@ -1,0 +1,62 @@
+[
+  {
+    "model": "sf26",
+    "camera": 0,
+    "quality": 1,
+    "pixels": [
+      1687,
+      949
+    ],
+    "frames": 1124,
+    "fps": 59.8,
+    "p95_ms": 16.7,
+    "p99_ms": 16.8,
+    "max_ms": 83.4,
+    "errors": []
+  },
+  {
+    "model": "sf26",
+    "camera": 1,
+    "quality": 1,
+    "pixels": [
+      1687,
+      949
+    ],
+    "frames": 1125,
+    "fps": 59.8,
+    "p95_ms": 16.8,
+    "p99_ms": 16.8,
+    "max_ms": 66.7,
+    "errors": []
+  },
+  {
+    "model": "sf26",
+    "camera": 0,
+    "quality": 2,
+    "pixels": [
+      1920,
+      1080
+    ],
+    "frames": 1124,
+    "fps": 59.8,
+    "p95_ms": 16.7,
+    "p99_ms": 16.8,
+    "max_ms": 66.6,
+    "errors": []
+  },
+  {
+    "model": "w17",
+    "camera": 1,
+    "quality": 0,
+    "pixels": [
+      1280,
+      720
+    ],
+    "frames": 1105,
+    "fps": 59.8,
+    "p95_ms": 16.8,
+    "p99_ms": 16.8,
+    "max_ms": 66.7,
+    "errors": []
+  }
+]

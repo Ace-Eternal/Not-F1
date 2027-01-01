@@ -18,7 +18,7 @@ function makeMAC26(remote=false){
  const frontAxes=[-1,1].map(s=>new T.Vector3(.892842307,s*.174669416,s*.415118308).normalize());
  const buttonZ=rig.AeroButton.position.z;
  const wheels=['FL','FR','RL','RR'].map(t=>({t,front:t[0]==='F',pivot:rig['King'+t],spin:rig['Spin'+t]}));
- let mode=2,prev=-1,prior=0,gear=1,up=1,down=1,press=0;
+ let mode=2,prev=-1,prior=remote?Infinity:0,gear=1,up=1,down=1,press=0;
  const result={root,body,helmet,rig,get detailLevel(){return prev},opponent:()=>makeMAC26(true),eyeY:.822,eyeZ:-.175,ready:false,update,
   reflectionDetail(on){select(on?0:mode)}};
  const note=document.createElement('div');
@@ -31,16 +31,19 @@ function makeMAC26(remote=false){
  }
  function setup(asset){
    for(const {node,tag,mat,lod:source} of asset.parts){
-     let lod=source;
+     let lod=source,binding;
      const light=node.startsWith('Rev'),sleeve=node.startsWith('Sleeve');
      const material=mat.name==='Red diode'?mat.clone():tag==='LCD'?display.mat:light?mat.clone():mat;
      if(sleeve){
-       // 同车各精度共用可变属性，不同车手始终各自保存顶点与法线。
-       const pos=lod[2].attributes.position.clone(),norm=lod[2].attributes.normal.clone();
-       pos.setUsage(T.DynamicDrawUsage);norm.setUsage(T.DynamicDrawUsage);
+       // 静态顶点保持只读。每辆车的三个精度级别共用本车的动态位置和浮点法线。
+       const attrs=source[2].attributes,rest=attrs.position.array;
+       const normal=Float32Array.from(attrs.normal.array,v=>Math.max(-1,v/32767));
+       const position=attrs.position.clone().setUsage(T.DynamicDrawUsage);
+       const live=new T.BufferAttribute(normal.slice(),3).setUsage(T.DynamicDrawUsage);
+       binding={rest,normal,binding:bindSleeve(rest)};
        lod=source.map(src=>{
          const local=new T.BufferGeometry();
-         local.attributes={...src.attributes,position:pos,normal:norm};local.index=src.index;
+         local.attributes={...src.attributes,position,normal:live};local.index=src.index;
          local.boundingSphere=src.boundingSphere.clone();local.boundingSphere.radius+=.3;
          return local
        })
@@ -55,18 +58,14 @@ function makeMAC26(remote=false){
      }
      if(mat.name==='Red diode'&&!light){material.onBeforeCompile=mat.onBeforeCompile;material.customProgramCacheKey=mat.customProgramCacheKey;rain.push(material)}
      if(tag.startsWith('Mirror ')){m.name='MAC26Mirror'+(tag.endsWith('L')?-1:1);m.castShadow=false}
-     if(sleeve){
-       const attrs=m.geometry.attributes,rest=attrs.position.array.slice();
-       const normal=Float32Array.from(attrs.normal.array,v=>v/32767);
-       m.userData={rest,normal,binding:bindSleeve(rest)};
-     }
+     if(sleeve)m.userData=binding;
      rig[node].add(m);items.push({m,lod})
    }
    if(!remote)result.mirrors=mac26Mirrors(body,.5746867,.785095,-.4927268);
    result.ready=true;result.counts=asset.counts;note.remove();snap=dirty=true;
  }
  if(mac26Asset)setup(mac26Asset);else prepareMAC26().then(setup).catch(e=>{note.textContent='MAC26 · Missing Garage/data/cadillac_mac26_detail.js';console.error(e)});
- function update(dt,s,t){
+ function update(dt,s,t,showInterior=true){
     if(!result.ready){note.hidden=!root.parent;return}
     mac26Track.value=options.inspect&&options.studio?0:1;
     const viewing=!remote&&options.inspect,fp=!remote&&!viewing&&options.view===1;
@@ -83,7 +82,10 @@ function makeMAC26(remote=false){
       moveTyre(w,s,x,speed,dt);
     }
     rack.rotation.z=-1.4*Math.atan(6.57*steering);
-    if(Math.abs(rack.rotation.z-prior)>(remote?.014:.0005)){suit();prior=rack.rotation.z}
+    const interior=!remote||showInterior;
+    // 镜头重新看到驾驶舱的当帧，按当前转向重新计算袖口。
+    if(!interior)prior=Infinity;
+    else if(Math.abs(rack.rotation.z-prior)>(remote?.014:.0005)){suit();prior=rack.rotation.z}
     rig.FrontFlapL.setRotationFromAxisAngle(frontAxes[0],s.drs*.138754);
     rig.FrontFlapR.setRotationFromAxisAngle(frontAxes[1],s.drs*.138754);
     rig.RearFlap.rotation.x=s.drs*.18326;
@@ -103,7 +105,7 @@ function makeMAC26(remote=false){
     helmet.visible=rig.SuitTorso.visible=!fp;
     for(let i=0;i<15;i++)lamp[i].emissiveIntensity=s.rpm>9550+232*i?2.56:.018;
     for(const m of rain)m.emissiveIntensity=viewing?1.86:s.brake>.1?4.3:.52+.45*Math.cos(t*13);
-    if(!remote||prev===2)display.draw(s,t);
+    if(interior)display.draw(s,remote?Math.floor(t*4)/4:t);
     ao.visible=!s.pit?.service
  }
  return result

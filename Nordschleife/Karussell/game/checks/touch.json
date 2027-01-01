@@ -1,0 +1,47 @@
+[
+  {
+    "engine": "Chromium touch emulation",
+    "screen": [
+      844,
+      390
+    ],
+    "twoFingers": true,
+    "kmh": 24,
+    "brake": true,
+    "camera": true,
+    "pause": true,
+    "reset": true,
+    "carMenu": true,
+    "errors": []
+  },
+  {
+    "engine": "Chromium touch emulation",
+    "screen": [
+      390,
+      844
+    ],
+    "twoFingers": true,
+    "kmh": 23,
+    "brake": true,
+    "camera": true,
+    "pause": true,
+    "reset": true,
+    "carMenu": true,
+    "errors": []
+  },
+  {
+    "engine": "Chromium touch emulation",
+    "screen": [
+      667,
+      375
+    ],
+    "twoFingers": true,
+    "kmh": 24,
+    "brake": true,
+    "camera": true,
+    "pause": true,
+    "reset": true,
+    "carMenu": true,
+    "errors": []
+  }
+]

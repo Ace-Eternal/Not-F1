@@ -1,0 +1,196 @@
+{
+  "gallery": "RB14 crew",
+  "network": false,
+  "layouts": [
+    {
+      "width": 1512,
+      "height": 1010,
+      "document_width": 1512,
+      "marker_error_px": 0.023
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "document_width": 1280,
+      "marker_error_px": 0.014
+    },
+    {
+      "width": 932,
+      "height": 744,
+      "document_width": 932,
+      "marker_error_px": 0.015
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "document_width": 768,
+      "marker_error_px": 0.023
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "document_width": 393,
+      "marker_error_px": 0.021
+    },
+    {
+      "width": 320,
+      "height": 690,
+      "document_width": 320,
+      "marker_error_px": 0.023
+    }
+  ],
+  "errors": [],
+  "views": [
+    "RB14-Card.png",
+    "RB14-Clutch.png",
+    "RB14-Crown.png",
+    "RB14-Cutoff.png",
+    "RB14-Elevation.png",
+    "RB14-Empty.png",
+    "RB14-Eye.png",
+    "RB14-Frame.png",
+    "RB14-Gauntlet.png",
+    "RB14-Grip.png",
+    "RB14-Halo.png",
+    "RB14-Hands.png",
+    "RB14-Harness.png",
+    "RB14-Helmet.png",
+    "RB14-HelmetL.png",
+    "RB14-HelmetR.png",
+    "RB14-HelmetRear.png",
+    "RB14-LeftLock.png",
+    "RB14-Macro.png",
+    "RB14-Oblique.png",
+    "RB14-Portrait.png",
+    "RB14-Pull.png",
+    "RB14-Reach.png",
+    "RB14-Release.png",
+    "RB14-Reverse.png",
+    "RB14-RightLock.png",
+    "RB14-Seat.png",
+    "RB14-Top.png",
+    "RB14-Wheel.png",
+    "RB14D-Card.png",
+    "RB14D-Clutch.png",
+    "RB14D-Crown.png",
+    "RB14D-Cutoff.png",
+    "RB14D-Elevation.png",
+    "RB14D-Empty.png",
+    "RB14D-Eye.png",
+    "RB14D-Frame.png",
+    "RB14D-Gauntlet.png",
+    "RB14D-Grip.png",
+    "RB14D-Halo.png",
+    "RB14D-Hands.png",
+    "RB14D-Harness.png",
+    "RB14D-Helmet.png",
+    "RB14D-HelmetL.png",
+    "RB14D-HelmetR.png",
+    "RB14D-HelmetRear.png",
+    "RB14D-LeftLock.png",
+    "RB14D-Macro.png",
+    "RB14D-Oblique.png",
+    "RB14D-Portrait.png",
+    "RB14D-Pull.png",
+    "RB14D-Reach.png",
+    "RB14D-Release.png",
+    "RB14D-Reverse.png",
+    "RB14D-RightLock.png",
+    "RB14D-Seat.png",
+    "RB14D-Top.png",
+    "RB14D-Wheel.png"
+  ],
+  "annotations": [
+    {
+      "position": 1,
+      "caption": "左上方滚轮用于调整差速器。",
+      "markers": 1
+    },
+    {
+      "position": 2,
+      "caption": "绿色按键让变速箱进入空挡。",
+      "markers": 1
+    },
+    {
+      "position": 3,
+      "caption": "成对的白色按键用于向下或向上调整已选参数。",
+      "markers": 2
+    },
+    {
+      "position": 4,
+      "caption": "车手按下左侧红色按键与工程师通话。",
+      "markers": 1
+    },
+    {
+      "position": 5,
+      "caption": "左侧拇指滚轮调整前后轮制动力分配。",
+      "markers": 1
+    },
+    {
+      "position": 6,
+      "caption": "启动小型水泵，通过软管供水。",
+      "markers": 1
+    },
+    {
+      "position": 7,
+      "caption": "左右两枚浅蓝色按键也能调整制动力分配。",
+      "markers": 2
+    },
+    {
+      "position": 8,
+      "caption": "根据轮胎所处的使用阶段调整相关设定。",
+      "markers": 1
+    },
+    {
+      "position": 9,
+      "caption": "改变混动系统充电和放电的策略。",
+      "markers": 1
+    },
+    {
+      "position": 10,
+      "caption": "底部白色标记的旋钮用于选择燃油混合设定。",
+      "markers": 1
+    },
+    {
+      "position": 11,
+      "caption": "切换轮胎、燃油或制动等仪表页面。",
+      "markers": 1
+    },
+    {
+      "position": 12,
+      "caption": "右下方粉色标记的旋钮选择发动机工作模式。",
+      "markers": 1
+    },
+    {
+      "position": 13,
+      "caption": "实拍图可确认按键标记。其具体功能尚无足够公开证据。",
+      "markers": 1
+    },
+    {
+      "position": 14,
+      "caption": "右侧拇指滚轮调整弯道中段的差速器设定。",
+      "markers": 1
+    },
+    {
+      "position": 15,
+      "caption": "橙色按键用于启用保护设定。",
+      "markers": 1
+    },
+    {
+      "position": 16,
+      "caption": "右上方红色按键控制维修区限速器。",
+      "markers": 1
+    },
+    {
+      "position": 17,
+      "caption": "确认收到车队信息，省去一次语音回复。",
+      "markers": 1
+    },
+    {
+      "position": 18,
+      "caption": "右上方滚轮用于调整扭矩设定。",
+      "markers": 1
+    }
+  ],
+  "comparisons": 6
+}

@@ -49,14 +49,19 @@ function makeSF26(remote=false){
    for(const {node,tag,mat,lod:levels} of asset.parts){
      if(remote&&/^(Rev|Ankle|Pedal|Footwell)/.test(node))continue;
      const light=node.startsWith('Rev'),sleeve=node.startsWith('Sleeve');
-     // Only the two sleeve attributes deform on the CPU. Keep the bind
-     // pose immutable so every nearby driver can turn independently.
-     let lod=levels;
+     // Keep compressed normals on the static car. Live sleeves stream three
+     // floats per normal, sharing one set of writable attributes across LODs.
+     // The bind pose and all index buffers stay immutable and reusable.
+     let lod=levels,binding;
      if(sleeve){
-       const pos=levels[0].attributes.position.clone(),norm=levels[0].attributes.normal.clone();
+       const attrs=levels[0].attributes,rest=attrs.position.array;
+       const normal=Float32Array.from(attrs.normal.array,v=>Math.max(-1,v/32767));
+       const pos=attrs.position.clone().setUsage(T.DynamicDrawUsage);
+       const live=new T.BufferAttribute(normal.slice(),3).setUsage(T.DynamicDrawUsage);
+       binding={rest,normal,binding:bindSleeve(rest)};
        lod=levels.map(g=>{
          const mesh=new T.BufferGeometry();
-         mesh.attributes={...g.attributes,position:pos,normal:norm};
+         mesh.attributes={...g.attributes,position:pos,normal:live};
          mesh.setIndex(g.index);mesh.boundingSphere=g.boundingSphere;
          return mesh
        })
@@ -73,11 +78,7 @@ function makeSF26(remote=false){
      }
      if(mat.name==='Red diode'){material.onBeforeCompile=mat.onBeforeCompile;material.customProgramCacheKey=mat.customProgramCacheKey;rain.push(material)}
      if(tag.startsWith('Mirror ')){m.name='SF26Mirror'+(tag.endsWith('L')?-1:1);m.castShadow=false}
-     if(sleeve){
-       const attrs=m.geometry.attributes,rest=attrs.position.array.slice();
-       const normal=Float32Array.from(attrs.normal.array,v=>v/32767);
-       m.userData={rest,normal,binding:bindSleeve(rest)};
-     }
+     if(sleeve)m.userData=binding;
      rig[node].add(m);items.push({m,lod})
    }
    if(!remote)result.mirrors=sf26Mirrors(body,.610,.816,-.406);

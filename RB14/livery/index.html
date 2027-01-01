@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RB14 · Disruptobull 涂装校对</title>
+<link rel="stylesheet" href="../exhibit.css">
+<style>
+h1 {font-size:clamp(41px,5vw,78px);margin:6px 0 0}
+h1 span {font:600 clamp(17px,1.7vw,23px) system-ui;letter-spacing:.03em}
+.intro {align-items:center;padding:27px 0}
+.intro p {width:min(380px,42%);text-wrap:pretty;line-height:1.8}
+#views,#regions,.row,.key,.zoom,.pager,.legend {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.row {justify-content:space-between}
+#views {gap:12px;border-bottom:1px solid var(--edge)}
+#views button {border-bottom:2px solid transparent;font-size:15px;padding:12px 14px;color:var(--muted)}
+#views [aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+#views [aria-pressed=true] span {color:#93d2ff}
+#views span {font:13px ui-monospace,monospace;color:#68768d;margin-right:9px}
+#regions {gap:0;margin:18px 0}
+#regions button {padding:7px 14px;font-size:14px}
+.pager small,.zoom {font:13px ui-monospace,monospace;color:#bed7e9}
+.pager button {border:1px solid var(--edge);border-radius:3px;font-size:19px;padding:2px 13px}
+.pager small{min-width:55px;text-align:center}
+.region {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+figure {margin:0;background:#0d121e;border:1px solid #212c40;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+figcaption {padding:13px 15px 11px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:14px;border-bottom:1px solid #212c40;letter-spacing:.02em}
+figcaption span {font:11px ui-monospace,monospace;text-transform:uppercase;color:var(--muted);letter-spacing:.1em}
+#photoLabel {color:var(--accent)}
+.photo {display:flex;align-items:center;justify-content:center;flex:1;min-height:clamp(146px,16vw,220px)}
+.crop {position:relative;overflow:hidden;width:min(100%,calc(42vh * var(--ratio)));aspect-ratio:var(--ratio);cursor:crosshair}
+.matte {width:100%;height:100%;position:absolute;inset:0;transform:scale(var(--zoom,1));transform-origin:var(--x,50%) var(--y,50%)}
+.matte img {position:absolute;inset:0;display:block;width:100%;height:100%;user-select:none;pointer-events:none;max-width:none}
+.crop:after,.crop:before {opacity:0;content:'';position:absolute;z-index:2;background:#ffc48f;pointer-events:none}
+.crop:after {width:1px;height:100%;left:var(--x);top:0}
+.crop:before {height:1px;width:100%;top:var(--y);left:0}
+.inspect .crop:before,.inspect .crop:after {opacity:.8}
+#missing {max-width:90%;width:320px;line-height:1.85;text-align:center;font-size:13px}
+#missing a {color:var(--accent)}
+#toolrow {padding:14px 0;border-bottom:1px solid var(--edge)}
+.legend {gap:15px;color:var(--muted);font-size:13px}
+.key {gap:6px}
+.key i {width:10px;height:10px;border-radius:2px;background:var(--c)}
+.zoom input {accent-color:#8ac7ff;width:min(175px,27vw);margin:0}
+#zero {font:14px system-ui;color:var(--muted);padding:4px 8px}
+#factor {min-width:4ch}
+.info {display:grid;grid-template-columns:1fr 2fr;gap:32px;padding:21px 0 24px;border-bottom:1px solid var(--edge)}
+.values {display:flex;align-items:flex-start;gap:34px}
+.values dt,.values dd {margin:0;white-space:nowrap}
+.values dt {font-size:12px;color:#b8ccdc}
+.values dd {font:600 clamp(21px,2.1vw,34px)/1.4 ui-monospace,monospace;color:#dcedff}
+dl {display:block;margin:0;padding:0;border:0}
+#annotation{color:var(--ink);font-size:16px;line-height:1.7;margin-bottom:5px}
+.method{line-height:1.8}
+.method a,.sub a,footer a{color:var(--accent)}
+.sub {padding:28px 0 15px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sub h2 {font-size:21px}
+.sub .links {display:flex;flex-wrap:wrap;gap:18px}
+#pattern {width:100%;background:#161925;border:1px solid var(--edge);border-radius:5px;margin-bottom:12px;position:relative;overflow:hidden}
+#pattern img {position:absolute;max-width:none}
+select {padding:7px 11px;background:#101c2c;color:var(--ink);border:1px solid #324054;font:inherit;border-radius:4px}
+footer {margin:22px 0 16px;border-top:1px solid var(--edge);border-bottom:0;flex-wrap:wrap}
+@media(max-width:880px){
+ .intro{align-items:flex-start;flex-direction:column;gap:10px}
+ .intro p{width:100%}
+ #views{gap:0}
+ #views button{font-size:14px;padding:9px}
+ .info {grid-template-columns:1fr;gap:13px}
+ .photo{min-height:116px}
+ figcaption span {display:none}
+ #regions {margin:14px 0}
+ #regions button {padding:7px 9px}
+}
+@media(max-width:650px){
+ body{width:92%}
+ header{padding:15px 0}
+ nav{gap:12px;font-size:13px}
+ nav a:last-child{display:none}
+ h1 {font-size:clamp(31px,9.5vw,52px)}
+ h1 span{display:block;margin:6px 0 0}
+ #views button{padding:8px 11px 8px 0;font-size:13px}
+ #views span{margin-right:4px;font-size:10px}
+ #regions{max-width:100%;flex-wrap:wrap;justify-content:flex-start;margin-bottom:0}
+ #regions button {font-size:13px}
+ .pager{margin:0 0 9px auto}
+ .region{grid-template-columns:1fr;gap:8px}
+ .photo{min-height:84px}
+ figcaption{padding:7px 10px}
+ figcaption span{display:inline;font-size:10px}
+ .crop {width:min(100%,calc(30vh * var(--ratio)))}
+ .legend {font-size:12px;gap:10px}
+ .zoom{width:100%;justify-content:space-between}
+ .zoom input{flex:1}
+ .values{gap:25px;justify-content:space-between}
+ .intro{padding:17px 0}
+ .intro p{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header>
+<a class="wordmark" href="../../Garage/index.html">1996<span>UNO</span></a>
+<nav><a href="../index.html">RB14 展厅</a><a href="../compare.html">整车对照</a><a href="../sources.html">来源与许可</a></nav>
+</header>
+<main>
+<section class="intro">
+<div><div class="meta">SILVERSTONE &nbsp; / &nbsp; 19 FEB 2018 &nbsp; / &nbsp; RB14 · 3</div>
+<h1>DISRUPTOBULL<span>涂装校对</span></h1></div>
+<p>从左右侧面、正面和两个斜向机位检查 15 处图案。每张照片和模型使用同一裁切范围，移动指针可以同步查看细节。</p>
+</section>
+<div id="views" role="group" aria-label="参考机位"></div>
+<div class="row">
+<div id="regions" class="seg" role="group" aria-label="检查区域"></div>
+<div class="pager"><button id="prevMark" aria-label="上一处">←</button><small id="count"></small><button id="nextMark" aria-label="下一处">→</button></div>
+</div>
+<section class="region" id="triptych" aria-label="逐区比较">
+<figure>
+<figcaption>实车照片 <a id="photoLabel" target="_blank" rel="noopener">来源 ↗</a></figcaption>
+<div class="photo">
+<div class="crop" id="refCrop"><div class="matte"><img id="ref" alt="" draggable="false"></div></div>
+<p id="missing" hidden>本机缺少这张参考照。<a id="linkOut" target="_blank" rel="noopener">查看原图 ↗</a></p>
+</div>
+</figure>
+<figure>
+<figcaption>模型涂装<span>UV · 无光照</span></figcaption>
+<div class="photo"><div class="crop"><div class="matte"><img id="model" alt="" draggable="false"></div></div></div>
+</figure>
+<figure>
+<figcaption>轮廓差异<span id="area"></span></figcaption>
+<div class="photo"><div class="crop"><div class="matte"><img id="diff" alt="" draggable="false"></div></div></div>
+</figure>
+</section>
+<div class="row" id="toolrow">
+<div class="legend"><span class="key"><i style="--c:#e5edf7"></i>双方重合</span><span class="key"><i style="--c:#ffa564"></i>仅照片可见</span><span class="key"><i style="--c:#63ceff"></i>仅模型可见</span></div>
+<div class="zoom"><label for="scale">放大倍率</label><input id="scale" type="range" min="1" max="4" step=".25" value="1"><output id="factor" for="scale">1×</output><button id="zero">复位</button></div>
+</div>
+<section class="info">
+<div class="values" aria-live="polite"><dl><dt>轮廓交并比</dt><dd id="iou"></dd></dl><dl><dt>图案中心偏移 · 像素</dt><dd id="offset"></dd></dl></div>
+<div><p id="annotation"></p><p class="method" id="explanation"></p></div>
+</section>
+<section>
+<div class="sub"><div class="links"><h2>分区矢量图稿</h2><select id="sourceView" aria-label="查看矢量图区域"></select></div>
+<div class="links"><a href="artwork/Disruptobull.svg">车身 SVG ↗</a><a href="artwork/Wing_Print.svg">前翼字样 SVG ↗</a><a href="Disruptobull_Film.png">透明贴花 ↗</a></div>
+</div>
+<div id="pattern"><img id="atlas" src="artwork/Disruptobull.svg" alt="迷彩图案与标识的编辑源文件"></div>
+<p class="method">轮廓交并比等于照片和模型共同覆盖的像素数量除以两者覆盖的像素总数。角度、曝光、车身曲率和遮挡都会影响结果。仅用于检查这些照片中的可见区域。完整灯光与驾驶员效果见<a href="../compare.html">整车对照</a>。</p>
+</section>
+</main>
+<footer><span>摄影资料由 F1、Red Bull、F1Mania 发布，权利归原权利人。</span><div class="links"><a href="registration.json">测量数据</a><a href="README.md">制作记录</a></div></footer>
+<script src="registration.js"></script>
+<script src="inspect.js"></script>
+</body>
+</html>

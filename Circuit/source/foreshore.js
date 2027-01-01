@@ -3,7 +3,7 @@
 function lakeshore(kit,plots){
  const {site,pi,tau,al,iron,cement,metal,linen,green,blue,ochre,sand,red,damper,lamp,pane}=kit;
  const r=rng(293878),range=(a,b)=>a+(b-a)*r(),pick=a=>a[Math.floor(r()*a.length)];
- const shore=site('Orla / faixa de pedra',0,0,0,0,1475);
+ const shore=site('Orla / faixa de pedra',0,0,0,0,1475,124);
  const rock=new THREE.MeshStandardMaterial({vertexColors:true,map:scans.cliff,normalMap:scans.cliffN,roughness:.86});
  rock.name='Shore / alluvial stone';
  const stone=new THREE.IcosahedronGeometry(1,1);
@@ -126,7 +126,7 @@ function lakeshore(kit,plots){
 // the terrain, keep the hotel foundations clear and lay out the cross streets.
 function waterfrontDrive(kit,plots){
  const {whole,site,al,iron,linen,ochre,metal,pane,damper,cement,pi}=kit;
- const row=site('Orla / Avenida da Represa',0,0,0,0,1750);
+ const row=site('Orla / Avenida da Represa',0,0,0,0,1750,286);
  const {east,west}=avenue,macadam=0x4b5051,walk=0xc1bba5;
  const coords=[],tris=[],pigments=[],uv=[];
  const T=THREE,swatch=new T.Color(),r=rng(7311009);

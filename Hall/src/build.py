@@ -96,8 +96,8 @@ def camera(key,eye,aim,lens,focus=0,fstop=8):
     if focus:
         d.dof.use_dof=True;d.dof.focus_distance=focus;d.dof.aperture_fstop=fstop;d.dof.aperture_blades=9
     return o
-s.camera=camera('Hall',(0,0,3.62),(0,22,.72),20.4)
-camera('Arrival',(0,.37,1.77),(0,18.42,1.79),20.2)
+s.camera=camera('Hall',(0,-1.33,3.62),(0,22,.72),18.4)
+camera('Arrival',(0,-1.09,1.77),(0,18.42,1.79),17.75)
 camera('Balcony',(0,-1.3,6.51),(0,20.07,.83),20.58)
 camera('East',(6.62,6.55,2.16),(-4.15,12.54,1.71),20.4)
 camera('West',(-6.62,6.55,2.16),(4.15,12.54,1.71),20.4)

@@ -28,7 +28,7 @@ export class Plan {
   <text class="access" x="-22.8" y="-10.1">楼梯</text><text class="access" x="22.8" y="-10.1">楼梯</text>
   <text class="access" x="0" y="3.7">入口</text>
   ${positions.map((p,i)=>{
-    const name=['X-01','MP4-21','E20','W11','W14','RB20','W17','SF-26','R26','R26/27','RB22','MAC-26'][i]
+    const name=['X-01','MP4-21','E20','W11','W14','RB20','W17','SF-26','R26','R26/27','RB22','MAC-26','RB14/33','RB14/3'][i]
     return `<g class="carPin" tabindex="0" role="button" aria-label="${cars[i].team} ${name}" data-car-no="${i}" transform="translate(${p.x} ${p.z})">
     <circle r="${p.disc*.88}" fill="#090b10" stroke="#837461" stroke-width=".12"/>
     <g transform="rotate(${-p.yaw/rad}) scale(.87)" fill="#${cars[i].color}"><path d="M-.92 -2.18H.92V-1.69H.35L.74 .3 .32 .96 .2 1.77H.97V2.22H-.97V1.77H-.2L-.32 .96-.74 .3-.35-1.69H-.92Z"/><path fill="#adaca7" d="M-.95 -1.5h.4v.73h-.4zm1.5 0h.4v.73h-.4zm-1.5 2.34h.4v.68h-.4zm1.5 0h.4v.68h-.4z"/></g>

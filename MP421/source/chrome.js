@@ -20,7 +20,7 @@ function platedFinish(root,body,data,images){
  function weights(){
     for(let i=0;i<6;i++)freshness.value[i]=1-.9*smooth(3,32,spot.distanceTo(seen[i]));
  }
- function capture(state,force,period=[5,3,2][quality]){
+ function capture(state,force,period=[5,3,2][quality],defer=false){
    studioLevel.value=0;
    root.updateWorldMatrix(true,false);wingMirror?.update();
    worldToCar.value.copy(root.matrixWorld).invert();
@@ -28,7 +28,7 @@ function platedFinish(root,body,data,images){
    const probe=parked?stand:moving, {map,lens}=probe;
    spot.set(0,.79,-.29).applyMatrix4(root.matrixWorld);
    const reset=active!==probe||force||location.distanceToSquared(spot)>4900;
-   if(!reset&&(parked||frame%period)){weights();return}
+   if(!reset&&(parked||defer||frame%period)){weights();return}
    const saved=renderer.getRenderTarget(),shadow=renderer.shadowMap.needsUpdate;
    const face=renderer.getActiveCubeFace(),level=renderer.getActiveMipmapLevel();
    root.visible=false;renderer.shadowMap.needsUpdate=false;

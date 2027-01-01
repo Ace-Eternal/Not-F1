@@ -1,0 +1,420 @@
+{
+  "unit": "Raw LAS intensity, not a calibrated albedo",
+  "swaths": [
+    51,
+    52
+  ],
+  "offsets": [
+    -22.25,
+    22.25
+  ],
+  "plates": [
+    {
+      "plate": 1,
+      "start_m": 203.88,
+      "end_m": 207.96,
+      "points": 216,
+      "raw_medians": [
+        1693.0,
+        1736.0
+      ],
+      "normalized_median": 1714.5
+    },
+    {
+      "plate": 2,
+      "start_m": 207.96,
+      "end_m": 211.7,
+      "points": 210,
+      "raw_medians": [
+        1600.0,
+        1655.0
+      ],
+      "normalized_median": 1627.5
+    },
+    {
+      "plate": 3,
+      "start_m": 211.7,
+      "end_m": 215.44,
+      "points": 230,
+      "raw_medians": [
+        1706.0,
+        1781.0
+      ],
+      "normalized_median": 1743.5
+    },
+    {
+      "plate": 4,
+      "start_m": 215.44,
+      "end_m": 219.48,
+      "points": 220,
+      "raw_medians": [
+        1676.0,
+        1733.0
+      ],
+      "normalized_median": 1704.5
+    },
+    {
+      "plate": 5,
+      "start_m": 219.48,
+      "end_m": 223.48,
+      "points": 227,
+      "raw_medians": [
+        1661.0,
+        1727.5
+      ],
+      "normalized_median": 1694.25
+    },
+    {
+      "plate": 6,
+      "start_m": 223.48,
+      "end_m": 226.96,
+      "points": 190,
+      "raw_medians": [
+        1570.0,
+        1634.0
+      ],
+      "normalized_median": 1602.0
+    },
+    {
+      "plate": 7,
+      "start_m": 226.96,
+      "end_m": 230.69,
+      "points": 216,
+      "raw_medians": [
+        1512.0,
+        1568.0
+      ],
+      "normalized_median": 1540.0
+    },
+    {
+      "plate": 8,
+      "start_m": 230.69,
+      "end_m": 234.28,
+      "points": 201,
+      "raw_medians": [
+        1571.0,
+        1629.0
+      ],
+      "normalized_median": 1600.0
+    },
+    {
+      "plate": 9,
+      "start_m": 234.28,
+      "end_m": 238.47,
+      "points": 236,
+      "raw_medians": [
+        1505.0,
+        1560.0
+      ],
+      "normalized_median": 1532.5
+    },
+    {
+      "plate": 10,
+      "start_m": 238.47,
+      "end_m": 242.28,
+      "points": 225,
+      "raw_medians": [
+        1579.0,
+        1644.0
+      ],
+      "normalized_median": 1611.5
+    },
+    {
+      "plate": 11,
+      "start_m": 242.28,
+      "end_m": 246.1,
+      "points": 224,
+      "raw_medians": [
+        1711.0,
+        1768.0
+      ],
+      "normalized_median": 1739.5
+    },
+    {
+      "plate": 12,
+      "start_m": 246.1,
+      "end_m": 250.05,
+      "points": 229,
+      "raw_medians": [
+        1608.0,
+        1649.5
+      ],
+      "normalized_median": 1628.75
+    },
+    {
+      "plate": 13,
+      "start_m": 250.05,
+      "end_m": 253.71,
+      "points": 202,
+      "raw_medians": [
+        1662.0,
+        1717.0
+      ],
+      "normalized_median": 1689.5
+    },
+    {
+      "plate": 14,
+      "start_m": 253.71,
+      "end_m": 257.45,
+      "points": 207,
+      "raw_medians": [
+        1630.0,
+        1686.0
+      ],
+      "normalized_median": 1658.0
+    },
+    {
+      "plate": 15,
+      "start_m": 257.45,
+      "end_m": 261.2,
+      "points": 205,
+      "raw_medians": [
+        1641.0,
+        1687.0
+      ],
+      "normalized_median": 1664.0
+    },
+    {
+      "plate": 16,
+      "start_m": 261.2,
+      "end_m": 264.75,
+      "points": 198,
+      "raw_medians": [
+        1673.0,
+        1721.0
+      ],
+      "normalized_median": 1697.0
+    },
+    {
+      "plate": 17,
+      "start_m": 264.75,
+      "end_m": 268.93,
+      "points": 245,
+      "raw_medians": [
+        1512.0,
+        1558.0
+      ],
+      "normalized_median": 1535.0
+    },
+    {
+      "plate": 18,
+      "start_m": 268.93,
+      "end_m": 273.06,
+      "points": 251,
+      "raw_medians": [
+        1663.0,
+        1701.0
+      ],
+      "normalized_median": 1682.0
+    },
+    {
+      "plate": 19,
+      "start_m": 273.06,
+      "end_m": 276.96,
+      "points": 232,
+      "raw_medians": [
+        1718.0,
+        1743.5
+      ],
+      "normalized_median": 1730.75
+    },
+    {
+      "plate": 20,
+      "start_m": 276.96,
+      "end_m": 280.91,
+      "points": 232,
+      "raw_medians": [
+        1567.0,
+        1580.5
+      ],
+      "normalized_median": 1573.75
+    },
+    {
+      "plate": 21,
+      "start_m": 280.91,
+      "end_m": 284.49,
+      "points": 210,
+      "raw_medians": [
+        1697.0,
+        1723.0
+      ],
+      "normalized_median": 1710.0
+    },
+    {
+      "plate": 22,
+      "start_m": 284.49,
+      "end_m": 288.35,
+      "points": 223,
+      "raw_medians": [
+        1566.0,
+        1581.5
+      ],
+      "normalized_median": 1573.75
+    },
+    {
+      "plate": 23,
+      "start_m": 288.35,
+      "end_m": 292.04,
+      "points": 225,
+      "raw_medians": [
+        1506.0,
+        1531.0
+      ],
+      "normalized_median": 1518.5
+    },
+    {
+      "plate": 24,
+      "start_m": 292.04,
+      "end_m": 295.35,
+      "points": 186,
+      "raw_medians": [
+        1581.0,
+        1601.0
+      ],
+      "normalized_median": 1591.0
+    },
+    {
+      "plate": 25,
+      "start_m": 295.35,
+      "end_m": 299.31,
+      "points": 226,
+      "raw_medians": [
+        1501.0,
+        1525.0
+      ],
+      "normalized_median": 1513.0
+    },
+    {
+      "plate": 26,
+      "start_m": 299.31,
+      "end_m": 302.95,
+      "points": 198,
+      "raw_medians": [
+        1706.0,
+        1737.0
+      ],
+      "normalized_median": 1721.5
+    },
+    {
+      "plate": 27,
+      "start_m": 302.95,
+      "end_m": 306.88,
+      "points": 211,
+      "raw_medians": [
+        1481.0,
+        1500.5
+      ],
+      "normalized_median": 1490.75
+    },
+    {
+      "plate": 28,
+      "start_m": 306.88,
+      "end_m": 310.91,
+      "points": 204,
+      "raw_medians": [
+        1509.0,
+        1538.5
+      ],
+      "normalized_median": 1523.75
+    },
+    {
+      "plate": 29,
+      "start_m": 310.91,
+      "end_m": 314.79,
+      "points": 218,
+      "raw_medians": [
+        1591.0,
+        1625.0
+      ],
+      "normalized_median": 1608.0
+    },
+    {
+      "plate": 30,
+      "start_m": 314.79,
+      "end_m": 318.46,
+      "points": 211,
+      "raw_medians": [
+        1645.5,
+        1679.0
+      ],
+      "normalized_median": 1662.25
+    },
+    {
+      "plate": 31,
+      "start_m": 318.46,
+      "end_m": 321.99,
+      "points": 205,
+      "raw_medians": [
+        1699.0,
+        1721.5
+      ],
+      "normalized_median": 1710.25
+    },
+    {
+      "plate": 32,
+      "start_m": 321.99,
+      "end_m": 325.54,
+      "points": 196,
+      "raw_medians": [
+        1638.0,
+        1673.0
+      ],
+      "normalized_median": 1655.5
+    },
+    {
+      "plate": 33,
+      "start_m": 325.54,
+      "end_m": 329.31,
+      "points": 208,
+      "raw_medians": [
+        1612.5,
+        1658.0
+      ],
+      "normalized_median": 1635.25
+    },
+    {
+      "plate": 34,
+      "start_m": 329.31,
+      "end_m": 333.0,
+      "points": 211,
+      "raw_medians": [
+        1656.0,
+        1700.5
+      ],
+      "normalized_median": 1678.25
+    },
+    {
+      "plate": 35,
+      "start_m": 333.0,
+      "end_m": 336.95,
+      "points": 239,
+      "raw_medians": [
+        1701.0,
+        1744.0
+      ],
+      "normalized_median": 1722.5
+    },
+    {
+      "plate": 36,
+      "start_m": 336.95,
+      "end_m": 340.71,
+      "points": 232,
+      "raw_medians": [
+        1585.0,
+        1636.0
+      ],
+      "normalized_median": 1610.5
+    },
+    {
+      "plate": 37,
+      "start_m": 340.71,
+      "end_m": 344.52,
+      "points": 222,
+      "raw_medians": [
+        1693.0,
+        1748.0
+      ],
+      "normalized_median": 1720.5
+    }
+  ]
+}

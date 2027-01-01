@@ -112,7 +112,7 @@ async function pack(car,model,far){
        const spec={...meta.textures[i]},src=spec.source
        if(!images.has(src)){
          const primary=slot==='baseColorTexture'
-         const brand=/body|wccar|nose|marking|decal|sidewall|tyre|stick|number|paint|silver|deck|monocoque|flank|carbon1|ink|letter|liver|detail|rubber/i.test(name)
+         const brand=/disruptobull|racing blue|race transfers|body|wccar|nose|marking|decal|sidewall|tyre|stick|number|paint|silver|deck|monocoque|flank|carbon1|ink|letter|liver|detail|rubber/i.test(name)
          const size=far?(primary?(brand?640:320):128):(primary?(brand?3072:2048):1024)
          const input=img(src)
          const out=await sharp(input,{limitInputPixels:false}).resize({width:size,height:size,fit:'inside',withoutEnlargement:true}).webp({quality:far?86:96,effort:2,smartSubsample:true,alphaQuality:100}).toBuffer({resolveWithObject:true})

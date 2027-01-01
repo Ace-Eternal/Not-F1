@@ -1,6 +1,6 @@
 // Optional deep links leave the normal grid, car preference and lap records
 // untouched. Arrivals use the same inspection controls and pro-lap physics.
-const detailRequest=/^#(rb20|w11|mp421|x01|r26-27|r26)-(tyre|forest|grove)(?:-([0-9]{1,2}))?$/.exec(location.hash);
+const detailRequest=/^#(rb14d?|rb20|w11|mp421|x01|r26-27|r26)-(tyre|forest|grove)(?:-([0-9]{1,2}))?$/.exec(location.hash);
 let woodlandTrip=null;
 function detailCameras(views){
  const carDimensions={r26:[.804,.354,-1.70,.762,1.7],'r26-27':[.804,.354,-1.70,.762,1.7],x01:[.85554,.336,-1.55,.83614,1.49],w11:[.845,.335,-2,.795,1.726],

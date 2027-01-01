@@ -10,5 +10,7 @@
  {"key":"r26","team":"Audi","name":"R26","variant":"BERLIN","year":"2026","color":"f65933","file":"R26/R26.glb","angle":-6.8,"turn":32,"r":32.75,"z":3.33},
  {"key":"r26-27","team":"Audi","name":"R26","variant":"N° 27","year":"2026","color":"f65933","file":"R26/R26-27.glb","angle":6.8,"turn":-32,"r":32.75,"z":3.33},
  {"key":"rb22","team":"Red Bull","name":"RB22","variant":"RED BULL RACING","year":"2026","color":"539cff","file":"RB22/RB22.glb","angle":20.4,"turn":-39,"r":32.75,"z":3.33},
- {"key":"mac26","team":"Cadillac","name":"MAC-26 · 11","variant":"CADILLAC FORMULA 1","year":"2026","color":"eae5dd","file":"MAC26/MAC26.glb","angle":34,"turn":-39,"r":32.75,"z":3.33}
+ {"key":"mac26","team":"Cadillac","name":"MAC-26 · 11","variant":"CADILLAC FORMULA 1","year":"2026","color":"eae5dd","file":"MAC26/MAC26.glb","angle":34,"turn":-39,"r":32.75,"z":3.33},
+ {"key":"rb14","team":"Red Bull","name":"RB14 · 33","variant":"MAX VERSTAPPEN","year":"2018","color":"ffc333","file":"RB14/RB14.glb","angle":-33,"turn":68,"r":11.75,"z":0.17},
+ {"key":"rb14d","team":"Red Bull","name":"RB14 · 3","variant":"DISRUPTOBULL","year":"2018","color":"74bfff","file":"RB14/RB14D.glb","angle":33,"turn":-68,"r":11.75,"z":0.17}
 ]

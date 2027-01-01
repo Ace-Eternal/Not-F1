@@ -1,0 +1,63 @@
+"""Drive both directions between the production Vale and Karussell launchers while offline."""
+import json
+from fleet import page,browser,sync_playwright,ready,ROOT,WORK,GAME
+def check(b):
+    p,issues=page(b,1280,720)
+    def vale_ready():
+        p.wait_for_selector('#vd97 .broadcast .krEntry:visible',timeout=70000)
+        p.wait_for_function("!document.getElementById('vd-loading')",timeout=60000)
+        p.wait_for_timeout(300)
+    def at_karussell(fragment):
+        p.wait_for_url('**/Play/Karussell.html#'+fragment,timeout=45000)
+        ready(p)
+        p.wait_for_timeout(240)
+        print(p.url,p.locator('#carName').inner_text(),p.locator('#camName').inner_text(),flush=True)
+    p.goto((ROOT/'index.html').as_uri()+'#sf26-cockpit',wait_until='domcontentloaded',timeout=60000)
+    vale_ready()
+    p.screenshot(path=WORK/'vale-entry.png')
+    p.keyboard.press('j')
+    p.wait_for_selector('#gpPanel:visible')
+    p.keyboard.press('u')
+    assert p.locator('#gpPanel').is_visible()
+    p.keyboard.press('Escape')
+    p.wait_for_selector('#gpPanel',state='hidden')
+    p.locator('.broadcast .krEntry').click()
+    at_karussell('sf26-cockpit')
+    assert 'SF-26' in p.locator('#carName').inner_text() and p.locator('#camName').inner_text()=='驾驶舱'
+    p.keyboard.down('w')
+    p.wait_for_function("Number(document.querySelector('#speed').innerText)>22")
+    p.keyboard.up('w');p.keyboard.press('v')
+    p.locator('button[data-do="car:w17"]').click()
+    p.wait_for_function("document.getElementById('carName')?.innerText.includes('W17')",timeout=30000)
+    ready(p)
+    p.keyboard.press('Escape')
+    p.locator('a[href*="index.html#w17"]').click(timeout=60000)
+    vale_ready()
+    assert 'W17' in p.locator('#vd97 .vehicle').first.inner_text() if p.locator('#vd97 .vehicle').count() else 'W17' in p.locator('#vd97').inner_text()
+    p.keyboard.down('w');p.wait_for_timeout(1000);p.keyboard.up('w')
+    p.wait_for_selector('#vd97 .broadcast .krEntry',state='hidden')
+    p.keyboard.press('u')
+    assert '/Play/Karussell.html' not in p.url
+    p.keyboard.press('Escape')
+    p.wait_for_selector('.sheet .krEntry:visible')
+    p.screenshot(path=WORK/'vale-paused.png')
+    p.keyboard.press('u')
+    p.wait_for_url('**/Play/Karussell.html#*',timeout=45000)
+    ready(p)
+    assert 'W17' in p.locator('#carName').inner_text()
+    p.keyboard.press('Escape')
+    p.locator('a[href$="/Karussell/index.html"]').click()
+    p.wait_for_selector('a[href*="Play/Karussell.html"]')
+    p.locator('a[href*="Play/Karussell.html"]').click()
+    ready(p)
+    assert 'W17' in p.locator('#carName').inner_text()
+    assert not issues,issues
+    p.close()
+    return dict(gridButton=True,liveDriveKeyIgnored=True,pauseShortcut=True,grandPrixMenuProtected=True,initial='sf26-cockpit',returnCar='w17',galleryDrive=True,errors=issues)
+if __name__=='__main__':
+    with sync_playwright() as pw:
+        b=browser(pw)
+        data=check(b)
+        b.close()
+    print(data,flush=True)
+    (GAME/'checks/navigation.json').write_text(json.dumps(data,indent=2)+'\n')

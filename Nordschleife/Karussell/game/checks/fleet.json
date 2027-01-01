@@ -1,0 +1,110 @@
+[
+  {
+    "car": "sf26",
+    "errors": [],
+    "secondsToGrid": 4.45,
+    "name": "Ferrari · SF-26 · 44",
+    "speed": 15,
+    "paused": "0:01.575",
+    "reset": true
+  },
+  {
+    "car": "w17",
+    "errors": [],
+    "secondsToGrid": 4.02,
+    "name": "Mercedes · W17 · 63",
+    "speed": 16,
+    "paused": "0:01.442",
+    "reset": true
+  },
+  {
+    "car": "w14",
+    "errors": [],
+    "secondsToGrid": 3.47,
+    "name": "Mercedes · W14 · 44",
+    "speed": 17,
+    "paused": "0:01.325",
+    "reset": true
+  },
+  {
+    "car": "mac26",
+    "errors": [],
+    "secondsToGrid": 4.02,
+    "name": "Cadillac · MAC-26 · 11",
+    "speed": 17,
+    "paused": "0:01.383",
+    "reset": true
+  },
+  {
+    "car": "rb22",
+    "errors": [],
+    "secondsToGrid": 3.94,
+    "name": "Red Bull · RB22 · 03",
+    "speed": 17,
+    "paused": "0:01.408",
+    "reset": true
+  },
+  {
+    "car": "e20",
+    "errors": [],
+    "secondsToGrid": 2.45,
+    "name": "Lotus · E20",
+    "speed": 16,
+    "paused": "0:01.342",
+    "reset": true
+  },
+  {
+    "car": "w11",
+    "errors": [],
+    "secondsToGrid": 3.84,
+    "name": "Mercedes · W11",
+    "speed": 17,
+    "paused": "0:01.517",
+    "reset": true
+  },
+  {
+    "car": "mp421",
+    "errors": [],
+    "secondsToGrid": 5.15,
+    "name": "McLaren · MP4-21",
+    "speed": 16,
+    "paused": "0:01.400",
+    "reset": true
+  },
+  {
+    "car": "rb20",
+    "errors": [],
+    "secondsToGrid": 4.79,
+    "name": "Red Bull · RB20",
+    "speed": 16,
+    "paused": "0:01.692",
+    "reset": true
+  },
+  {
+    "car": "r26",
+    "errors": [],
+    "secondsToGrid": 4.47,
+    "name": "Audi · R26 柏林版",
+    "speed": 21,
+    "paused": "0:01.508",
+    "reset": true
+  },
+  {
+    "car": "r26-27",
+    "errors": [],
+    "secondsToGrid": 3.91,
+    "name": "Audi · R26 · 27",
+    "speed": 19,
+    "paused": "0:01.500",
+    "reset": true
+  },
+  {
+    "car": "x01",
+    "errors": [],
+    "secondsToGrid": 2.81,
+    "name": "UNO · X-01",
+    "speed": 23,
+    "paused": "0:01.350",
+    "reset": true
+  }
+]

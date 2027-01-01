@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1030" viewBox="0 0 1520 1030">
+<title>RB14 方向盘控制器位置测量</title>
+<rect width="1520" height="1030" fill="#080c15"/>
+<g font-family="Arial,PingFang SC,sans-serif" fill="#eff5ff">
+<text x="68" y="65" font-size="18" letter-spacing="4" fill="#8ac7ff">1996UNO   /   RB14   /   2018</text>
+<text x="68" y="121" font-size="40" font-weight="700">方向盘控制器位置测量</text>
+<circle cx="80" cy="169" r="9" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<text x="101" y="176" font-size="21">照片手工测点</text>
+<path d="M300 169h20 M310 159v20" stroke="#88d1ff" stroke-width="3"/>
+<text x="328" y="176" font-size="21">模型平面投影</text>
+<text x="1455" y="123" font-size="20" fill="#b8c1cf" text-anchor="end">710 × 534 px　 /　 F1i 方向盘特写</text>
+<text x="1455" y="170" font-size="26" font-weight="700" text-anchor="end">20 个测点　 /　 偏差中位数 4.4 px</text>
+<rect x="66" y="211" width="1388" height="705" rx="5" stroke="#293241" fill="#0e1522"/>
+<path d="M310.5 211V916" stroke="#1c293d"/>
+<path d="M486.0 211V916" stroke="#1c293d"/>
+<path d="M661.5 211V916" stroke="#1c293d"/>
+<path d="M837.0 211V916" stroke="#1c293d"/>
+<path d="M1012.5 211V916" stroke="#1c293d"/>
+<path d="M1188.0 211V916" stroke="#1c293d"/>
+<path d="M66 295.5H1454" stroke="#1c293d"/>
+<path d="M66 471.0H1454" stroke="#1c293d"/>
+<path d="M66 646.5H1454" stroke="#1c293d"/>
+<path d="M66 822.0H1454" stroke="#1c293d"/>
+<polygon points="528.12,284.97 937.03,330.60 961.60,551.73 561.46,506.10" fill="#0a101a" stroke="#546987" stroke-width="2"/>
+<g transform="translate(743 416) rotate(6)" text-anchor="middle"><text font-size="24" fill="#9eb0c9">LCD 四角校准</text><text y="33" font-size="18" fill="#7c8ea9">95 × 54 mm</text></g>
+<g><title>DIFF　/　15.78 px</title>
+<line x1="229.76999999999998" y1="274.44" x2="203.00625" y2="281.58285" stroke="#677d92" stroke-width="2"/>
+<circle cx="229.76999999999998" cy="274.44" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M195.00625 281.58285h16 M203.00625 273.58285v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="213.76999999999998" y="238.44" font-size="19" font-weight="700" text-anchor="middle">DIFF</text></g>
+<g><title>N　/　5.51 px</title>
+<line x1="326.29499999999996" y1="300.765" x2="318.8889" y2="294.56985" stroke="#677d92" stroke-width="2"/>
+<circle cx="326.29499999999996" cy="300.765" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M310.8889 294.56985h16 M318.8889 286.56985v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="326.29499999999996" y="268.765" font-size="19" font-weight="700" text-anchor="middle">N</text></g>
+<g><title>−10　/　3.37 px</title>
+<line x1="414.04499999999996" y1="353.41499999999996" x2="415.2384" y2="347.6235" stroke="#677d92" stroke-width="2"/>
+<circle cx="414.04499999999996" cy="353.41499999999996" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M407.2384 347.6235h16 M415.2384 339.6235v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="414.04499999999996" y="324.41499999999996" font-size="19" font-weight="700" text-anchor="middle">−10</text></g>
+<g><title>+1　/　10.47 px</title>
+<line x1="1086.21" y1="432.39" x2="1071.4855499999999" y2="421.42125" stroke="#677d92" stroke-width="2"/>
+<circle cx="1086.21" cy="432.39" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1063.4855499999999 421.42125h16 M1071.4855499999999 413.42125v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1086.21" y="393.39" font-size="19" font-weight="700" text-anchor="middle">+1</text></g>
+<g><title>RADIO　/　3.59 px</title>
+<line x1="475.46999999999997" y1="453.45" x2="474.29415" y2="459.64515" stroke="#677d92" stroke-width="2"/>
+<circle cx="475.46999999999997" cy="453.45" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M466.29415 459.64515h16 M474.29415 451.64515v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="463.46999999999997" y="424.45" font-size="19" font-weight="700" text-anchor="middle">RADIO</text></g>
+<g><title>BBAL　/　7.95 px</title>
+<line x1="417.555" y1="560.505" x2="430.7175" y2="565.12065" stroke="#677d92" stroke-width="2"/>
+<circle cx="417.555" cy="560.505" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M422.7175 565.12065h16 M430.7175 557.12065v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="420.555" y="528.505" font-size="19" font-weight="700" text-anchor="middle">BBAL</text></g>
+<g><title>DRINK　/　4.07 px</title>
+<line x1="529.875" y1="672.8249999999999" x2="535.491" y2="677.2475999999999" stroke="#677d92" stroke-width="2"/>
+<circle cx="529.875" cy="672.8249999999999" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M527.491 677.2475999999999h16 M535.491 669.2475999999999v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="512.875" y="714.8249999999999" font-size="19" font-weight="700" text-anchor="middle">DRINK</text></g>
+<g><title>BB−　/　3.22 px</title>
+<line x1="522.855" y1="602.625" x2="524.6802" y2="607.9602" stroke="#677d92" stroke-width="2"/>
+<circle cx="522.855" cy="602.625" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M516.6802 607.9602h16 M524.6802 599.9602v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="522.855" y="575.625" font-size="19" font-weight="700" text-anchor="middle">BB−</text></g>
+<g><title>BB+　/　1.15 px</title>
+<line x1="1028.295" y1="667.56" x2="1027.2069" y2="665.8752" stroke="#677d92" stroke-width="2"/>
+<circle cx="1028.295" cy="667.56" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1019.2068999999999 665.8752h16 M1027.2069 657.8752v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1008.2950000000001" y="637.56" font-size="19" font-weight="700" text-anchor="middle">BB+</text></g>
+<g><title>TYRE　/　4.10 px</title>
+<line x1="672.03" y1="676.3349999999999" x2="671.34555" y2="683.4953999999999" stroke="#677d92" stroke-width="2"/>
+<circle cx="672.03" cy="676.3349999999999" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M663.34555 683.4953999999999h16 M671.34555 675.4953999999999v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="672.03" y="642.3349999999999" font-size="19" font-weight="700" text-anchor="middle">TYRE</text></g>
+<g><title>CHARGE　/　5.67 px</title>
+<line x1="900.18" y1="700.905" x2="895.0202999999999" y2="709.41675" stroke="#677d92" stroke-width="2"/>
+<circle cx="900.18" cy="700.905" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M887.0202999999999 709.41675h16 M895.0202999999999 701.41675v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="904.18" y="666.905" font-size="19" font-weight="700" text-anchor="middle">CHARGE</text></g>
+<g><title>FUEL　/　1.47 px</title>
+<line x1="628.155" y1="820.245" x2="629.6994" y2="818.1741" stroke="#677d92" stroke-width="2"/>
+<circle cx="628.155" cy="820.245" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M621.6994 818.1741h16 M629.6994 810.1741v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="628.155" y="863.245" font-size="19" font-weight="700" text-anchor="middle">FUEL</text></g>
+<g><title>DISP　/　1.46 px</title>
+<line x1="796.635" y1="818.49" x2="798.8813999999999" y2="817.27905" stroke="#677d92" stroke-width="2"/>
+<circle cx="796.635" cy="818.49" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M790.8813999999999 817.27905h16 M798.8813999999999 809.27905v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="796.635" y="861.49" font-size="19" font-weight="700" text-anchor="middle">DISP</text></g>
+<g><title>MODE　/　4.49 px</title>
+<line x1="972.135" y1="865.875" x2="974.22345" y2="858.27585" stroke="#677d92" stroke-width="2"/>
+<circle cx="972.135" cy="865.875" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M966.22345 858.27585h16 M974.22345 850.27585v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="972.135" y="904.875" font-size="19" font-weight="700" text-anchor="middle">MODE</text></g>
+<g><title>REV　/　4.72 px</title>
+<line x1="1037.07" y1="743.025" x2="1034.52525" y2="735.1274999999999" stroke="#677d92" stroke-width="2"/>
+<circle cx="1037.07" cy="743.025" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1026.52525 735.1274999999999h16 M1034.52525 727.1274999999999v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1080.07" y="756.025" font-size="19" font-weight="700" text-anchor="middle">REV</text></g>
+<g><title>MID　/　4.21 px</title>
+<line x1="1119.5549999999998" y1="648.255" x2="1113.81615" y2="643.5867" stroke="#677d92" stroke-width="2"/>
+<circle cx="1119.5549999999998" cy="648.255" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1105.81615 643.5867h16 M1113.81615 635.5867v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1146.5549999999998" y="691.255" font-size="19" font-weight="700" text-anchor="middle">MID</text></g>
+<g><title>FAIL　/　0.40 px</title>
+<line x1="1040.58" y1="523.65" x2="1039.9306499999998" y2="523.9132500000001" stroke="#677d92" stroke-width="2"/>
+<circle cx="1040.58" cy="523.65" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1031.9306499999998 523.9132500000001h16 M1039.9306499999998 515.9132500000001v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1083.58" y="525.65" font-size="19" font-weight="700" text-anchor="middle">FAIL</text></g>
+<g><title>PIT　/　10.84 px</title>
+<line x1="1168.695" y1="404.31" x2="1158.0947999999999" y2="388.515" stroke="#677d92" stroke-width="2"/>
+<circle cx="1168.695" cy="404.31" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1150.0947999999999 388.515h16 M1158.0947999999999 380.515v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1168.695" y="366.31" font-size="19" font-weight="700" text-anchor="middle">PIT</text></g>
+<g><title>PC　/　14.13 px</title>
+<line x1="1277.5049999999999" y1="509.60999999999996" x2="1273.1877" y2="485.19795" stroke="#677d92" stroke-width="2"/>
+<circle cx="1277.5049999999999" cy="509.60999999999996" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1265.1877 485.19795h16 M1273.1877 477.19795v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1277.5049999999999" y="556.6099999999999" font-size="19" font-weight="700" text-anchor="middle">PC</text></g>
+<g><title>TORQ　/　14.59 px</title>
+<line x1="1302.0749999999998" y1="402.555" x2="1276.4870999999998" y2="401.7828" stroke="#677d92" stroke-width="2"/>
+<circle cx="1302.0749999999998" cy="402.555" r="10" stroke="#ffbd57" stroke-width="3" fill="none"/>
+<path d="M1268.4870999999998 401.7828h16 M1276.4870999999998 393.7828v16" fill="none" stroke="#88d1ff" stroke-width="3"/>
+<text x="1299.0749999999998" y="370.555" font-size="19" font-weight="700" text-anchor="middle">TORQ</text></g>
+<text x="68" y="965" fill="#bbc7da" font-size="19">根据屏幕四角校准透视。图中位置随照片裁切、观察角度、按键高度和手工标注而变化。</text>
+<text x="68" y="996" fill="#8095b5" font-size="16">照片坐标依据　Nicolas Carpentiers · F1i · 2018.10.31</text></g></svg>

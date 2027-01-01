@@ -1,0 +1,57 @@
+{
+  "CREDITS.md": {
+    "local": 16,
+    "missing": []
+  },
+  "README.md": {
+    "local": 42,
+    "missing": [
+      "../Play/RB14.zip"
+    ]
+  },
+  "compare.html": {
+    "local": 5,
+    "missing": []
+  },
+  "index.html": {
+    "local": 13,
+    "missing": []
+  },
+  "sources.html": {
+    "local": 5,
+    "missing": []
+  },
+  "study.html": {
+    "local": 5,
+    "missing": []
+  },
+  "livery/README.md": {
+    "local": 25,
+    "missing": []
+  },
+  "livery/index.html": {
+    "local": 14,
+    "missing": []
+  },
+  "crew/README.md": {
+    "local": 54,
+    "missing": []
+  },
+  "crew/index.html": {
+    "local": 11,
+    "missing": []
+  },
+  "game/README.md": {
+    "local": 36,
+    "missing": [
+      "../../Play/RB14.zip",
+      "../../Play/RB14.zip.sha256"
+    ]
+  },
+  "game/report.html": {
+    "local": 20,
+    "missing": [
+      "../../Play/RB14.zip"
+    ]
+  }
+}

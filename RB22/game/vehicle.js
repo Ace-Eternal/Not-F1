@@ -30,9 +30,26 @@ function makeRB22(remote=false){
     prev=n
  }
  function setup(asset){
-   for(const {node,tag,mat,lod} of asset.parts){
+   for(const {node,tag,mat,lod:levels} of asset.parts){
      if(remote&&/^(Sleeve|Hand|Rev|LCD|Paddle|Ankle|Pedal|Rack|DRSButton)/.test(node))continue;
      const light=node.startsWith('Rev'),sleeve=node.startsWith('Sleeve');
+     // Keep compressed normals on the static car. Live sleeves stream three
+     // floats per normal, sharing one set of writable attributes across LODs.
+     // The bind pose and all index buffers stay immutable and reusable.
+     let lod=levels,binding;
+     if(sleeve){
+       const attrs=levels[0].attributes,rest=attrs.position.array;
+       const normal=Float32Array.from(attrs.normal.array,v=>Math.max(-1,v/32767));
+       const pos=attrs.position.clone().setUsage(T.DynamicDrawUsage);
+       const live=new T.BufferAttribute(normal.slice(),3).setUsage(T.DynamicDrawUsage);
+       binding={rest,normal,binding:bindSleeve(rest)};
+       lod=levels.map(g=>{
+         const mesh=new T.BufferGeometry();
+         mesh.attributes={...g.attributes,position:pos,normal:live};
+         mesh.setIndex(g.index);mesh.boundingSphere=g.boundingSphere;
+         return mesh
+       })
+     }
      const material=mat.name==='Red diode'?mat.clone():tag==='LCD'?display.mat:light?mat.clone():mat;
      const m=new T.Mesh(lod[2],material);m.name=tag||node+' · '+mat.name;
      m.receiveShadow=true;m.castShadow=!mat.alphaTest&&!light&&tag!=='LCD';
@@ -44,11 +61,7 @@ function makeRB22(remote=false){
      }
      if(mat.name==='Red diode'){material.onBeforeCompile=mat.onBeforeCompile;material.customProgramCacheKey=mat.customProgramCacheKey;rain.push(material)}
      if(tag.startsWith('Mirror ')){m.name='RB22Mirror'+(tag.endsWith('L')?-1:1);m.castShadow=false}
-     if(sleeve){
-       const attrs=m.geometry.attributes,rest=attrs.position.array.slice();
-       const normal=Float32Array.from(attrs.normal.array,v=>v/32767);
-       m.userData={rest,normal,binding:bindSleeve(rest)};
-     }
+     if(sleeve)m.userData=binding;
      rig[node].add(m);items.push({m,lod})
    }
    if(!remote)result.mirrors=rb22Mirrors(body,.608,.768,-.667);

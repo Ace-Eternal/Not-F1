@@ -8,7 +8,9 @@ const additions=[
  ['rb22','rb22_03','RED BULL • RB22  3',2026,1.70,-1.70,1,.679,.613],
  ['r26','audi_r26','AUDI • R26 BERLIN',2026,1.7,-1.7,1,.635,.605],
  ['r26-27','audi_r26_27','AUDI • R26  27',2026,1.7,-1.7,1,.635,.645],
- ['amr26','aston_martin_amr26_14','ASTON MARTIN • AMR26  14',2026,1.479064,-1.919903,1,.45,.62496]
+ ['amr26','aston_martin_amr26_14','ASTON MARTIN • AMR26  14',2026,1.479064,-1.919903,1,.45,.62496],
+ ['rb14','rb14_33','RED BULL RB14 · 33',2018,1.775,-1.775,1,.679,.613],
+ ['rb14d','rb14_03','RED BULL RB14 DISRUPTOBULL · 3',2018,1.775,-1.775,1,.679,.613]
 ];
 const importsPending=new Map();
 window.__vdCarData=(key,data)=>importsPending.get(key)?.(data);
@@ -30,6 +32,7 @@ function importedCar(spec){
  if(spec[0]==='w17')return makeW17();
  if(spec[0]==='mac26'&&spec[1]==='cadillac_mac26_detail')return makeMAC26();
  if(spec[0]==='w14')return makeW14();
+ if(rb14Key(spec[0]))return makeRB14(spec[0]);
  if(spec[0]==='rb22')return makeRB22();
  if(audiKey(spec[0]))return makeAudi(spec);
  const [key,file,label,year,front,rear,scale,sw,sy]=spec,T=THREE;

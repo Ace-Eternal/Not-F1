@@ -411,6 +411,7 @@ function capturePlane(){
  c.lookAt(mirrorTarget);c.fov=camera.fov+3;c.near=.075;c.far=camera.far;c.aspect=camera.aspect;
  c.updateProjectionMatrix();c.updateMatrixWorld();
  mirrorMatrix.multiplyMatrices(c.projectionMatrix,c.matrixWorldInverse);
+ nature.prepareReflection?.(c);
  // A secondary lens must not consume the primary camera's sun update
  // while the terrain is hidden and the car uses its reflection mesh.
  const shadow=renderer.shadowMap.needsUpdate,old=renderer.getRenderTarget();

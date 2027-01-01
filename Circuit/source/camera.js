@@ -101,6 +101,7 @@ function makeCameras(){
    if(v.w14&&grandPrix)eye.z+=.052;
    // AMR26 镜面靠近眼位。正赛后移 9 cm，为两侧镜壳留出画幅，单人驾驶沿用模型眼位。
    if(v.amr26&&grandPrix)eye.z+=.09;
+   if(v.rb14&&grandPrix)eye.z+=.028;
    eye.x-=clamp(gSide*(v.formula?.0045:.012),-.019,.019);
    eye.x+=.047*Math.sin(look);
    eye.z+=.047*(1-Math.cos(look)*Math.cos(vertical));
@@ -113,20 +114,20 @@ function makeCameras(){
    eye.z+=clamp(gLong*.0039,-.014,.009);
    eye.y+=vibration+Math.min(gLong*.0018,0);
    car.body.updateWorldMatrix(true,false);eye.applyMatrix4(car.body.matrixWorld);
-   const tilt=v.amr26?.116:v.sf26?.118:v.mac26?(grandPrix?.151:.175):v.w14?(grandPrix?.148:.167):v.r26?.188:v.x01?.159:v.mp421?.165:v.hybrid?.169:v.formula?.126:driver.tilt;
+   const tilt=v.amr26?.116:v.rb14?(grandPrix?.145:.164):v.sf26?.118:v.mac26?(grandPrix?.151:.175):v.w14?(grandPrix?.148:.167):v.r26?.188:v.x01?.159:v.mp421?.165:v.hybrid?.169:v.formula?.126:driver.tilt;
    const headPitch=.72*v.slope+.28*grade+clamp(v.pitch,-.05,.05)*.64-tilt+gLong*.0022-.0022*thump+vertical;
    forward.set(Math.sin(v.yaw+glance+look),Math.tan(headPitch),-Math.cos(v.yaw+glance+look));
    target.copy(eye).addScaledVector(forward,12);
-   fov=Math.max(v.amr26?76:v.sf26?85:v.x01?69:v.mp421?70:v.hybrid?71:v.formula?66:driver.fov,2*Math.atan((v.hybrid?1.08:v.formula?.97:.93)/aspect)*180/Math.PI)+speed*4.3;
+   fov=Math.max(v.amr26?76:v.rb14?84:v.sf26?85:v.x01?69:v.mp421?70:v.hybrid?71:v.formula?66:driver.fov,2*Math.atan((v.hybrid?1.08:v.formula?.97:.93)/aspect)*180/Math.PI)+speed*4.3;
    // On a race grid keep both mirror faces inside the driver's field.
-   if(grandPrix)fov=Math.max(fov,2*Math.atan((v.amr26?2.03:v.sf26?1.678:v.mac26?1.82:v.w14?1.86:v.r26?1.64:v.rb20?1.78:v.w11?1.54:v.mp421?1.31:1.25)/aspect)*180/Math.PI);
+   if(grandPrix)fov=Math.max(fov,2*Math.atan((v.amr26?2.03:v.rb14?1.94:v.sf26?1.678:v.mac26?1.82:v.w14?1.86:v.r26?1.64:v.rb20?1.78:v.w11?1.54:v.mp421?1.31:1.25)/aspect)*180/Math.PI);
    // Hold Z to focus on the instruments. The articulated hand targets
    // follow the driver on steering lock, during a shift and with DAS.
    if(focus>.0002){
      const {hub,left,right}=dashTargets(car.root,v);
      const hand=detail>0?right:left,w=Math.abs(detail);
      hub.updateWorldMatrix(true,false);hand.updateWorldMatrix(true,false);
-     gaze.set(0,v.mac26?.012:v.w14?.023:v.mp421?.035:-.009,v.mp421?-.041:.022).applyMatrix4(hub.matrixWorld);
+     gaze.set(0,v.rb14?.01:v.mac26?.012:v.w14?.023:v.mp421?.035:-.009,v.mp421?-.041:.022).applyMatrix4(hub.matrixWorld);
      if(v.sf26)palm.set(detail>0?.121:-.121,.004,.047);
      else if(v.mac26)palm.set(detail>0?.121:-.121,.008,.041);
      else if(v.w14)palm.set(detail>0?.126:-.126,.016,.048);

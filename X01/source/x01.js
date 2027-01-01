@@ -118,6 +118,7 @@ function makeX01(remote=false){
    const line=new T.CatmullRomCurve3(pts,closed);
    return add(parent,m,new T.TubeGeometry(line,n,r,k,closed))
  }
+ const grids=new WeakMap(),reflected=[];
  function skin(parent,m,nu,nv,fn,w=1,h=1){
    if(remote){nu=Math.max(1,Math.round(nu*.54));nv=Math.max(1,Math.round(nv*.54))}
    const g=new T.BufferGeometry(),pos=[],uv=[],index=[];
@@ -128,7 +129,72 @@ function makeX01(remote=false){
    }
    g.setAttribute('position',new T.Float32BufferAttribute(pos,3));
    g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setIndex(index);g.computeVertexNormals();
+   if(!remote)grids.set(g,[nu,nv]);
    return add(parent,m,g)
+ }
+ // The wet road sees a smaller, roughness-filtered image. Make a second
+ // index buffer while the source grids are available. Keep every seam
+ // vertex, the original winding and all material/visibility attributes.
+ function roadMesh(mesh,parts){
+   const full=mesh.geometry,idx=full.index.array;
+   if(idx.length<2400||mesh.material.transparent||mesh.material.alphaTest)return;
+   const faces=new idx.constructor(idx.length);
+   let base=0,count=0;
+   for(const g of parts){
+     const params=g.parameters;
+     const grid=g.type==='TorusGeometry'?[params.tubularSegments,params.radialSegments]:
+       g.type==='TubeGeometry'?[params.radialSegments,params.tubularSegments]:grids.get(g);
+     const src=g.index.array,n=g.attributes.position.count;
+     if(!grid||Math.max(...grid)<12){
+       for(let i=0;i<src.length;i++)faces[count++]=base+src[i]
+     }else{
+       const [w,h]=grid,stride=w+1,remap=new Uint32Array(n);
+       // Avoid bridging sharp wheel cutouts and creases. If an omitted
+       // midpoint deviates by over 4 mm, keep its entire grid line.
+       const u=new Uint8Array(w+1),v=new Uint8Array(h+1),p=g.attributes.position.array;
+       if(w>=12)for(let i=3;i<w;i+=2)u[i]=1;
+       if(h>=12)for(let j=3;j<h;j+=2)v[j]=1;
+       function bent(k,step){
+         let d2=0;
+         for(let a=3*k;a<3*k+3;a++){
+           const error=p[a]-.5*(p[a-3*step]+p[a+3*step]);
+           d2+=error*error
+         }
+         return d2>.004*.004
+       }
+       const diagonal=g.type==='TubeGeometry'?stride-1:stride+1;
+       for(let j=1;j<h;j++)for(let i=1;i<w;i++){
+         const k=j*stride+i;
+         if(u[i]&&bent(k,1))u[i]=0;
+         if(v[j]&&(bent(k,stride)||u[i]&&bent(k,diagonal)))v[j]=0
+       }
+       for(let j=0,k=0;j<=h;j++)for(let i=0;i<=w;i++,k++){
+         const inside=i>0&&i<w&&j>0&&j<h;
+         remap[k]=base+k-(inside?u[i]+stride*v[j]:0)
+       }
+       for(let i=0;i<src.length;i+=3){
+         const a=remap[src[i]],b=remap[src[i+1]],c=remap[src[i+2]];
+         if(a===b||b===c||a===c)continue;
+         faces[count++]=a;faces[count++]=b;faces[count++]=c
+       }
+     }
+     base+=n
+   }
+   if(count>=idx.length*.96)return;
+   const low=new T.BufferGeometry();
+   low.attributes=full.attributes; // visibility() adds baked colours later
+   low.setIndex(new T.BufferAttribute(faces.slice(0,count),1));
+   full.computeBoundingSphere();low.boundingSphere=full.boundingSphere;
+   reflected.push({mesh,full,low})
+ }
+ let roadDetail=false;
+ function reflectionDetail(on,preserveCasters=false){
+   if(roadDetail===on)return;
+   roadDetail=on;
+   // In the overhead view the moving sun map is rendered by the same
+   // draw. Leave live casters, including the articulated flap, untouched.
+   for(const {mesh,low,full} of reflected)
+     mesh.geometry=on&&!(preserveCasters&&mesh.castShadow)?low:full
  }
  function bake(parent){
    const bins=new Map();
@@ -142,6 +208,7 @@ function makeX01(remote=false){
    for(const [mat,geos] of bins){
      const out=add(parent,mat,mergeGeometries(geos,false));
      out.name=parent.name+' / '+mat.color.getHexString();
+     if(!remote)roadMesh(out,geos);
      for(const g of geos)g.dispose()
    }
  }
@@ -640,7 +707,7 @@ function makeX01(remote=false){
  skin(shell,ink,24,4,(u,v)=>scoop(u,0).add(V(0,-.079*v,.014)));
  // Tail fascia, paired turbines and underfloor expansion channels.
  const fans=[],flap=group(body,'Servo flap',0,.974,1.914);
- const hubs=[];
+ const hubs=[],actuatorTip=V();
  for(const s of sides){
    const x=.247*s,y=.359;
    box(shell,carbon,s*.263,.377,1.885,.535,.458,.16,.073);
@@ -689,6 +756,9 @@ function makeX01(remote=false){
    const pivot=V(cx,.644,1.744),tip=V(cx,.014,.123);
    rod(shell,gun,pivot,V(cx,.857,1.93),.031,.028,16);
    const piston=rod(body,chrome,pivot,pivot.clone().add(V(0,.5,0)),.014,.014,16);
+   // The mesh itself changes length and orientation. Keep its live matrix
+   // and full cylinder silhouette even in the distant and reflection rigs.
+   piston.userData.independentTransform=true;
    hubs.push({pivot,tip,piston});
    for(const z of [1.809,1.914]){
      rod(shell,gun,V(cx-.04,.961,z),V(cx+.04,.961,z),.031,.031,16);
@@ -888,7 +958,7 @@ function makeX01(remote=false){
    body.position.y=clamp(p.heave,-.023,.029);
    flap.rotation.x=p.wing*.338;
    for(const {pivot,tip,piston} of hubs){
-     const a=tip.clone().applyQuaternion(flap.quaternion).add(flap.position);
+     const a=actuatorTip.copy(tip).applyQuaternion(flap.quaternion).add(flap.position);
      piston.position.lerpVectors(pivot,a,.5);
      const d=a.sub(pivot);piston.scale.y=d.length()/.5;
      piston.quaternion.setFromUnitVectors(up,d.normalize())
@@ -907,7 +977,8 @@ function makeX01(remote=false){
  }
  const reflect=remote?null:reflections();
  if(!remote)visibility();
- return {root,body,update,reflect,helmet:pilot.head,mirrors:pilot.mirrors,opponent:()=>makeX01(true)}
+ return {root,body,update,reflect,reflectionDetail:remote?null:reflectionDetail,
+   helmet:pilot.head,mirrors:pilot.mirrors,opponent:()=>makeX01(true)}
  // The base BRDF uses the circuit's irunoRadiance probes. A second, local
  // radiance field resolves individual branches, railings and sunlight in
  // the lacquer, glass and spun alloy without baking a view into the car.
@@ -1026,7 +1097,7 @@ function makeX01(remote=false){
      }
    }
    finish(red,1);finish(darkRed,1);finish(carbon,2);finish(glazing,3);finish(gold,4);finish(chrome,5);
-   return (state,force,period=[6,4,3][quality])=>{
+   return (state,force,period=[6,4,3][quality],defer=false)=>{
      amber.value=Number(options.inspect&&options.studio);
      const parked=options.inspect||!state.started;
      const n=parked?512:128;
@@ -1034,7 +1105,7 @@ function makeX01(remote=false){
      matrix.value.copy(body.matrixWorld).invert();
      centre.set(0,.924,-.37).applyMatrix4(body.matrixWorld);
      const reset=rt!==current||force||last.distanceToSquared(centre)>3025;
-     if(!reset&&(parked||frame%period))return;
+     if(!reset&&(parked||defer||frame%period))return;
      const prev=renderer.getRenderTarget(),shadows=renderer.shadowMap.needsUpdate;
      const face=renderer.getActiveCubeFace(),mip=renderer.getActiveMipmapLevel();
      // Pit spares share the alloy finish. Unbind the cube during its own capture.

@@ -1,0 +1,1601 @@
+[
+  {
+    "name": "start",
+    "phase": "ready",
+    "age": 0,
+    "time": 0,
+    "lights": 0,
+    "parked": 0,
+    "view": 1,
+    "spectator": false,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        2.57,
+        0,
+        20.560046657021562
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.57,
+          0,
+          16.0600119872829
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.57,
+          0,
+          25.060052299687055
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.57,
+          0,
+          29.56001418455309
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.57,
+          0,
+          34.060035645035825
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "lights",
+    "phase": "lights",
+    "age": 4.850000000000031,
+    "time": 0,
+    "lights": 5,
+    "parked": 5,
+    "view": 0,
+    "spectator": false,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        2.44960325540765,
+        0,
+        20.682989765169378
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.5694888550050763,
+          0,
+          16.160176536611225
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.570244124503076,
+          0,
+          25.15999316984023
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.568540111861767,
+          0,
+          29.66017213053978
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.570278653277249,
+          0,
+          34.16026064044744
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pair",
+    "phase": "race",
+    "age": 0.8583333333333327,
+    "time": 0.8583333333333327,
+    "lights": 0,
+    "parked": 0,
+    "view": 0,
+    "spectator": false,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        2.218412295979901,
+        0,
+        19.564562230739067
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.5696001776845296,
+          0,
+          14.843511961892197
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.5702819522157276,
+          0,
+          23.56008348483532
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.5685209307651387,
+          0,
+          28.593390938264427
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.5702351057337536,
+          0,
+          33.033192117602376
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "pair-cockpit",
+    "phase": "race",
+    "age": 1.4083333333333308,
+    "time": 1.4083333333333308,
+    "lights": 0,
+    "parked": 0,
+    "view": 1,
+    "spectator": false,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        1.5338681411591588,
+        0,
+        17.653162193097916
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.570357329459091,
+          0,
+          10.616727374802164
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.570819683030294,
+          0,
+          19.176716944527662
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.691204425456802,
+          0,
+          25.56921741095566
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.570589026401252,
+          0,
+          28.955660316255955
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "result",
+    "phase": "results",
+    "age": 11.416666666666659,
+    "time": 80.65000000001025,
+    "lights": 0,
+    "parked": 0,
+    "view": 1,
+    "spectator": false,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        -4.119234871763857,
+        0,
+        -0.32683684637131827
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.570357329459091,
+          0,
+          10.616727374802164
+        ],
+        "visible": false
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -3.227988001708552,
+          0,
+          -86.34216157837804
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          -3.091865569021073,
+          0,
+          -46.29483269324772
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -3.2517974553230364,
+          0,
+          -0.435827614523699
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14",
+        "tour": 1,
+        "best": 69.22884297356467,
+        "finish": 69.22884297356467
+      },
+      {
+        "id": "rb14d",
+        "tour": 1,
+        "best": 72.95428184642503,
+        "finish": 72.95428184642503
+      },
+      {
+        "id": "rb22",
+        "tour": 1,
+        "best": 79.01386304456148,
+        "finish": 79.01386304456148
+      },
+      {
+        "id": "sf26",
+        "tour": 1,
+        "best": 79.93492741157728,
+        "finish": 79.93492741157728
+      },
+      {
+        "id": "w11",
+        "tour": 1,
+        "best": 80.64426024661324,
+        "finish": 80.64426024661324
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "tv-grid",
+    "phase": "ready",
+    "age": 0,
+    "time": 0,
+    "lights": 0,
+    "parked": 0,
+    "view": 2,
+    "spectator": true,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        2.57,
+        0,
+        20.560046657021562
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.57,
+          0,
+          16.0600119872829
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.57,
+          0,
+          25.060052299687055
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.57,
+          0,
+          29.56001418455309
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.57,
+          0,
+          34.060035645035825
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "tv-disruptobull",
+    "phase": "formation",
+    "age": 1.9583333333333288,
+    "time": 0,
+    "lights": 0,
+    "parked": 0,
+    "view": 2,
+    "spectator": true,
+    "auto": false,
+    "id": "rb14d",
+    "car": {
+      "name": "RB14 Disruptobull · 3",
+      "camo": true,
+      "race": false,
+      "helmet": true,
+      "lcd": "RB14 · RIC 3 · LCD",
+      "position": [
+        -2.5458469863231623,
+        0,
+        -2.201065519573085
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · VER",
+        "camo": false,
+        "race": true,
+        "helmet": true,
+        "lcd": "RB14 · VER 33 · LCD",
+        "position": [
+          2.5261470211741366,
+          0,
+          12.830182376622467
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.5699834025592803,
+          0,
+          23.10014446289643
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.57,
+          0,
+          29.54295744903788
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.57,
+          0,
+          34.060035645035825
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "tv-regular",
+    "phase": "formation",
+    "age": 2.808333333333326,
+    "time": 0,
+    "lights": 0,
+    "parked": 0,
+    "view": 2,
+    "spectator": true,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        1.9049556058326527,
+        0,
+        -0.9953574743686424
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -1.943435651702572,
+          0,
+          -21.934435855229975
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.554209698820891,
+          0,
+          14.660310689630448
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.5681176891612116,
+          0,
+          26.890582777357725
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.57,
+          0,
+          33.94591119840998
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "air",
+    "phase": "race",
+    "age": 1.8083333333333294,
+    "time": 1.8083333333333294,
+    "lights": 0,
+    "parked": 0,
+    "view": 4,
+    "spectator": true,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        2.405178703578548,
+        0,
+        10.436263189633573
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.5741321604243375,
+          0,
+          5.679130589322457
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.574465061278201,
+          0,
+          14.266628357780391
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          2.547517158963868,
+          0,
+          21.475736348794065
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.5743026924578762,
+          0,
+          24.08859282622945
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "visor",
+    "phase": "race",
+    "age": 3.0083333333333253,
+    "time": 3.0083333333333253,
+    "lights": 0,
+    "parked": 0,
+    "view": 1,
+    "spectator": true,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        0.5947864494548802,
+        0,
+        -13.111529996335678
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -2.6874791015431714,
+          0,
+          -18.762000823179452
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.0795084150782857,
+          0,
+          -9.414874166934917
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          1.9972044930143904,
+          0,
+          2.314112489437663
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -1.1078164743857168,
+          0,
+          0.1189601355694834
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "following",
+    "phase": "race",
+    "age": 4.700000000000023,
+    "time": 4.700000000000023,
+    "lights": 0,
+    "parked": 0,
+    "view": 0,
+    "spectator": true,
+    "auto": false,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        -0.010728990201779053,
+        0,
+        -70.4745153466186
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          -3.372544037716406,
+          0,
+          -77.82098562106377
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          1.410283185424323,
+          0,
+          -57.60400810942209
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          1.548652256074475,
+          0,
+          -44.654626057492166
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -3.448724118552901,
+          0,
+          -48.67896192269232
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "tv-live",
+    "phase": "race",
+    "age": 8.000000000000187,
+    "time": 8.000000000000187,
+    "lights": 0,
+    "parked": 0,
+    "view": 0,
+    "spectator": true,
+    "auto": true,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        7.233107606620859,
+        2.0227996149494887,
+        -256.6787367475138
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          7.677100904856521,
+          2.75655867501561,
+          -271.852335819265
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -2.778745225962409,
+          -0.027668797651051288,
+          -189.91410704927682
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          -0.665522750919671,
+          -0.0276590420930968,
+          -176.9307027584734
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -4.780686041558796,
+          -0.03030972994353796,
+          -180.05820977797384
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb14",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "rb22",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "w11",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      },
+      {
+        "id": "sf26",
+        "tour": 0,
+        "best": 0,
+        "finish": 0
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      0,
+      0.6400000000000001
+    ]
+  },
+  {
+    "name": "tv-result",
+    "phase": "results",
+    "age": 0,
+    "time": 81.03333333334389,
+    "lights": 0,
+    "parked": 0,
+    "view": 0,
+    "spectator": true,
+    "auto": true,
+    "id": "rb14",
+    "car": {
+      "name": "RB14 · 33",
+      "camo": false,
+      "race": true,
+      "helmet": true,
+      "lcd": "RB14 · VER 33 · LCD",
+      "position": [
+        -3.3243934216419873,
+        0,
+        -113.6724934519466
+      ],
+      "visible": true
+    },
+    "opponents": [
+      {
+        "name": "GP · RIC",
+        "camo": true,
+        "race": false,
+        "helmet": true,
+        "lcd": "RB14 · RIC 3 · LCD",
+        "position": [
+          7.677100904856521,
+          2.75655867501561,
+          -271.852335819265
+        ],
+        "visible": false
+      },
+      {
+        "name": "GP · RAI",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -3.233547374873815,
+          0,
+          -87.62005273970044
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · MSC",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "lcd": "SF-26 • live LCD",
+        "position": [
+          -3.26348739539497,
+          0,
+          -0.15152744634234572
+        ],
+        "visible": true
+      },
+      {
+        "name": "GP · HAM",
+        "camo": false,
+        "race": false,
+        "helmet": false,
+        "position": [
+          -3.0985447250420783,
+          0,
+          -56.63395256258799
+        ],
+        "visible": true
+      }
+    ],
+    "field": [
+      "rb14d",
+      "rb14",
+      "rb22",
+      "sf26",
+      "w11"
+    ],
+    "finish": [
+      {
+        "id": "rb14d",
+        "tour": 1,
+        "best": 72.42499958187273,
+        "finish": 72.42499958187273
+      },
+      {
+        "id": "rb14",
+        "tour": 1,
+        "best": 78.33465059287283,
+        "finish": 78.33465059287283
+      },
+      {
+        "id": "rb22",
+        "tour": 1,
+        "best": 79.36692022624085,
+        "finish": 79.36692022624085
+      },
+      {
+        "id": "w11",
+        "tour": 1,
+        "best": 80.09023332598511,
+        "finish": 80.09023332598511
+      },
+      {
+        "id": "sf26",
+        "tour": 1,
+        "best": 81.03135522784991,
+        "finish": 81.03135522784991
+      }
+    ],
+    "drs": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  }
+]

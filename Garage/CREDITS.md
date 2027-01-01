@@ -17,3 +17,4 @@
 - [SF-26 · 44 号车](../SF26/CREDITS.md) · 保留原始车身与涂装，制作轮组、制动、主动翼机构、驾驶设备、车手和灯光。游戏数据为 `ferrari_sf26_44.js`。
 
 - [Aston Martin AMR26 · Fernando Alonso 14](https://sketchfab.com/3d-models/a50d1c7bc086455c9412470d93fc3fc7) · Dave Love / Tyler_Dave · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。2026-12-26，Codex。改编车身和涂装、轮组、方向盘、前后活动翼与连杆，适配三档游戏网格、实时仪表和既有游戏驾驶员。数据文件 `aston_martin_amr26_14.js`。[来源与修改说明](../AMR26/CREDITS.md)。
+- [2018 Redbull RB14](https://sketchfab.com/3d-models/2018-redbull-rb14-65e1f548c47247cd932d2c751c413601) · [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。1996uno 重制 33 号与 Disruptobull 3 号的轮组、悬挂、驾驶舱与驾驶员，按发布照片重绘迷彩。游戏使用 `rb14_shared.js`、`rb14_03.js`、`rb14_33.js`。详见 [RB14 授权说明](../RB14/CREDITS.md)。

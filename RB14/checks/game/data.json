@@ -1,0 +1,751 @@
+{
+  "models": {
+    "rb14_33": {
+      "key": "rb14_33",
+      "signature": "1597460d487577760bf9378c",
+      "streams": 176,
+      "payloadBytes": 9571166,
+      "packedBytes": 7178271,
+      "rawBytes": 9130376,
+      "sha256": "3a163b70190bda7d40b302f2174b7f588d5087c8653c85d444e9010c0e912f12",
+      "source": "96649ec01b065e6d1ab88fdcea5cb3c30167885b16ca2d0681df5861b623f202",
+      "triangles": [
+        110647,
+        309637,
+        761223
+      ],
+      "vertices": 549055,
+      "bounds": [
+        [
+          -1.0003999471664429,
+          0,
+          -2.9488046169281006
+        ],
+        [
+          1.0003999471664429,
+          1.1811809539794922,
+          2.43811297416687
+        ]
+      ],
+      "batches": 163,
+      "unmerged": 315,
+      "materials": 59,
+      "groups": 82,
+      "linkages": 27,
+      "images": 33,
+      "aoRays": 64,
+      "mipBytes": 358307149,
+      "inclSharedBytes": 21280420,
+      "sharedPositionBatches": 154,
+      "sharedImages": 20,
+      "verified": {
+        "triangles": [
+          110647,
+          309637,
+          761223
+        ],
+        "glbTriangles": 761223,
+        "vertices": 549055,
+        "carrierFaces": 213520,
+        "logoRGB": [
+          252.0,
+          213.0,
+          38.0
+        ],
+        "imageTable": [
+          {
+            "index": 0,
+            "name": "01",
+            "w": 128,
+            "h": 128,
+            "shared": true,
+            "sha256": "a58ec7f326148f5ed9a59e2d21a05551a6dd92eafc5434a114ec8b4c66f81dca"
+          },
+          {
+            "index": 1,
+            "name": "02",
+            "w": 128,
+            "h": 128,
+            "shared": true,
+            "sha256": "256a80f500352390ad74a889d6d66738e1b646dc8664bdf73a69a763a9120954"
+          },
+          {
+            "index": 2,
+            "name": "RB14-controls",
+            "w": 2048,
+            "h": 2048,
+            "shared": true,
+            "sha256": "6e286238da59d6454cf75adcbd8ed9f08edc173cd5e3021e08620bb018e8460b"
+          },
+          {
+            "index": 3,
+            "name": "05",
+            "w": 256,
+            "h": 256,
+            "shared": true,
+            "sha256": "87ba2ec42929a49fba9e2062c922de2581f82c3651b209bf4eeb78044afcab4b"
+          },
+          {
+            "index": 4,
+            "name": "Race4",
+            "w": 4096,
+            "h": 4096,
+            "shared": false,
+            "sha256": "7cfdf5910488b4afeaca7d8468916ae88edadeec58c9cd11e288c1ddfd1d34c7"
+          },
+          {
+            "index": 5,
+            "name": "13",
+            "w": 64,
+            "h": 64,
+            "shared": true,
+            "sha256": "a52eaf9facecf9e529cf0c90b177d917ba03c6da7de6b7b9d2b9db6bfd24f55f"
+          },
+          {
+            "index": 6,
+            "name": "Microfibre_N",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "c9c04eb666a6a8559f5547d1450538ea79c56e33388d99beedba145e69fa71ab"
+          },
+          {
+            "index": 7,
+            "name": "Microfibre",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "d78eb36ea9d31371afdfa38bb54f3380906ae86d456a68f813ee66eb7e2296b7"
+          },
+          {
+            "index": 8,
+            "name": "Microfibre_R",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "f6480459cca06d9d6507df3fb04910675709e703867caba4a5a4e59c42f14733"
+          },
+          {
+            "index": 9,
+            "name": "06",
+            "w": 1024,
+            "h": 1024,
+            "shared": true,
+            "sha256": "84921cbf4e274cb85cf8cf869eb417981191961b60fab42a2cdb454ad178cdb4"
+          },
+          {
+            "index": 10,
+            "name": "Carbon_N",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "04b93108b52907d430931d61f1746b33728a6b6585526095347030a3da63a228"
+          },
+          {
+            "index": 11,
+            "name": "Carbon",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "6faa21ae4e00e59dbd61a65383b92411a6fecfe7960257ed6dcb3ed6f2d22e3d"
+          },
+          {
+            "index": 12,
+            "name": "Carbon_R",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "cb0fb8f739d326a2fadbe9000125e47342bc6ecb231142b8163a2851460bdba5"
+          },
+          {
+            "index": 13,
+            "name": "Mobil",
+            "w": 2048,
+            "h": 1024,
+            "shared": false,
+            "sha256": "5f479ecf5d289b5103df4ae2d503984e4e86afbdb5268da5cd39a961334347a3"
+          },
+          {
+            "index": 14,
+            "name": "Fin",
+            "w": 384,
+            "h": 1792,
+            "shared": false,
+            "sha256": "326c7e74aa0b8ee0f8c3f88de2deed3373c446a2a71956d42ff9af321878f8b9"
+          },
+          {
+            "index": 15,
+            "name": "Race26",
+            "w": 512,
+            "h": 512,
+            "shared": false,
+            "sha256": "1405646e4bb6fd72c01701e9b88b49053fb841a47ffa046f72cb8ef181357ff4"
+          },
+          {
+            "index": 16,
+            "name": "Race25",
+            "w": 4096,
+            "h": 4096,
+            "shared": false,
+            "sha256": "ff69734a1440aef6e93519eca5b04e11f49c2ae1ea6404c4424d464d70b7a731"
+          },
+          {
+            "index": 17,
+            "name": "12",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "67154ad03bf302ad66a04c37b8cccaf1a5cfdf8a4330bfd90c1741bee09185ff"
+          },
+          {
+            "index": 18,
+            "name": "Arai-33",
+            "w": 2048,
+            "h": 1024,
+            "shared": false,
+            "sha256": "efe1ba2dcceb2a4d74fbd615923833b0ed434fe1050d1b8ddb9ed59b0c3cf98c"
+          },
+          {
+            "index": 19,
+            "name": "Suit-33_N",
+            "w": 1024,
+            "h": 1024,
+            "shared": false,
+            "sha256": "c4b6bb8eb13132637f1d0b23b86d4d113d64192c1c2266a37e72a85f9bf6bb06"
+          },
+          {
+            "index": 20,
+            "name": "Suit-33",
+            "w": 2048,
+            "h": 2048,
+            "shared": false,
+            "sha256": "6c20686aa7bf11d078d9e26f7da1a73fc6e9f2d99aea9de4e0675dc72586db58"
+          },
+          {
+            "index": 21,
+            "name": "Suit-33_R",
+            "w": 512,
+            "h": 512,
+            "shared": false,
+            "sha256": "e2b3fda0fcc7c09bd332a530f9bacd1e7bca9ff951d91d67d72a9aab99e51af4"
+          },
+          {
+            "index": 22,
+            "name": "Glove_N",
+            "w": 1024,
+            "h": 1024,
+            "shared": true,
+            "sha256": "2af504964cb7ff2eed329351d7af8a606127bd4a867d5c7a2da0124f5e2ac57a"
+          },
+          {
+            "index": 23,
+            "name": "Glove",
+            "w": 2048,
+            "h": 2048,
+            "shared": true,
+            "sha256": "d9c186806ad6c5aa0867b85d87d958675412bbcc24b94582829dd782261177cf"
+          },
+          {
+            "index": 24,
+            "name": "Glove_R",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "1c3c25240c5116cf5b5cebe38560264c673f3b30e559a6d0804e8ac229aec11b"
+          },
+          {
+            "index": 25,
+            "name": "lcd-33",
+            "w": 1024,
+            "h": 580,
+            "shared": false,
+            "sha256": "9e718c97227268d9d870be8d0edb6d78958195b83643cfa78542294eee0214a8"
+          },
+          {
+            "index": 26,
+            "name": "14",
+            "w": 1024,
+            "h": 1024,
+            "shared": true,
+            "sha256": "ccb81312261eed17499af1fd312a81b60128ac69c3402c3fb62cb6bb49d41ddc"
+          },
+          {
+            "index": 27,
+            "name": "Slick_N",
+            "w": 2048,
+            "h": 384,
+            "shared": true,
+            "sha256": "1eea186691656a53e932fa7ff1e84ef61bc510fded9f80258bfe2db59a85b933"
+          },
+          {
+            "index": 28,
+            "name": "Slick",
+            "w": 2048,
+            "h": 384,
+            "shared": true,
+            "sha256": "92f5a30ee31779aea00eccff9912af24bf6833502fc2ec4bea92b958fec87caa"
+          },
+          {
+            "index": 29,
+            "name": "Slick_R",
+            "w": 2048,
+            "h": 384,
+            "shared": true,
+            "sha256": "066c13e8652e149f04336ca996699147951ba71e98e0ec2806453186b743f7d5"
+          },
+          {
+            "index": 30,
+            "name": "Sidewall_N",
+            "w": 1024,
+            "h": 1024,
+            "shared": false,
+            "sha256": "92ed20a357e61d2ebd1bc9ad0456848144d7c452635ba4fc202e33c36de108ed"
+          },
+          {
+            "index": 31,
+            "name": "Sidewall",
+            "w": 2048,
+            "h": 2048,
+            "shared": false,
+            "sha256": "43f7d4dc629c8ed8903a7bbf654a47c226d6702a77c3d42fffdf4342514e90b7"
+          },
+          {
+            "index": 32,
+            "name": "Sidewall_R",
+            "w": 1024,
+            "h": 1024,
+            "shared": false,
+            "sha256": "e5141764f82a0bcb0c00db8b9e48d885314663dffd96ce7b7e880b0141ad8c71"
+          }
+        ],
+        "activeMaterials": [
+          "Aluminium",
+          "Black",
+          "Carbon",
+          "Ceramic twill",
+          "Dark lens",
+          "Duct",
+          "Enamel",
+          "Fittings",
+          "Forged",
+          "Glass",
+          "Glove1",
+          "Graphite",
+          "Harness webbing",
+          "Headrest",
+          "Helmet seals",
+          "Instruments",
+          "Leather",
+          "Microfibre",
+          "Mobil 1",
+          "Nomex",
+          "Nomex1",
+          "Oxblood",
+          "Puma fin",
+          "RB14 clear edge",
+          "RB14 controls",
+          "RB14 helmet",
+          "RB14 shield",
+          "RB14 · hardware",
+          "Race number",
+          "Race transfers",
+          "Racing blue",
+          "Rain",
+          "Rain array",
+          "Ruby",
+          "Satin",
+          "Shift 01",
+          "Shift 02",
+          "Shift 03",
+          "Shift 04",
+          "Shift 05",
+          "Shift 06",
+          "Shift 07",
+          "Shift 08",
+          "Shift 09",
+          "Shift 10",
+          "Shift 11",
+          "Shift 12",
+          "Shift 13",
+          "Shift 14",
+          "Shift 15",
+          "Sidewall",
+          "Signal",
+          "Slick",
+          "Steel",
+          "Telemetry",
+          "Ti oxide",
+          "Tub",
+          "Violet",
+          "Windscreen"
+        ]
+      }
+    },
+    "rb14_03": {
+      "key": "rb14_03",
+      "signature": "1597460d487577760bf9378c",
+      "streams": 158,
+      "payloadBytes": 10075850,
+      "packedBytes": 7556782,
+      "rawBytes": 9512580,
+      "sha256": "a65ad7fa227771f6c8f9c33ebca5954ea7bbacd94a88a2f86a7c2e44d9dd2c9a",
+      "source": "b2d6e43fe32e9918f7345774ec9ae07d83856a27c43d89ffe7d890ee7c45148e",
+      "triangles": [
+        110907,
+        308590,
+        761290
+      ],
+      "vertices": 551512,
+      "bounds": [
+        [
+          -1.0003999471664429,
+          0,
+          -2.9488046169281006
+        ],
+        [
+          1.0003999471664429,
+          1.1811809539794922,
+          2.43811297416687
+        ]
+      ],
+      "batches": 160,
+      "unmerged": 311,
+      "materials": 56,
+      "groups": 82,
+      "linkages": 27,
+      "images": 30,
+      "aoRays": 64,
+      "mipBytes": 353239032,
+      "inclSharedBytes": 21785104,
+      "sharedPositionBatches": 154,
+      "sharedImages": 20,
+      "verified": {
+        "triangles": [
+          110907,
+          308590,
+          761290
+        ],
+        "glbTriangles": 761290,
+        "vertices": 551512,
+        "carrierFaces": 213520,
+        "logoRGB": [
+          236.0,
+          236.0,
+          236.0
+        ],
+        "imageTable": [
+          {
+            "index": 0,
+            "name": "01",
+            "w": 128,
+            "h": 128,
+            "shared": true,
+            "sha256": "a58ec7f326148f5ed9a59e2d21a05551a6dd92eafc5434a114ec8b4c66f81dca"
+          },
+          {
+            "index": 1,
+            "name": "02",
+            "w": 128,
+            "h": 128,
+            "shared": true,
+            "sha256": "256a80f500352390ad74a889d6d66738e1b646dc8664bdf73a69a763a9120954"
+          },
+          {
+            "index": 2,
+            "name": "Disruptobull",
+            "w": 6144,
+            "h": 3072,
+            "shared": false,
+            "sha256": "2036ccaac9232431a2f2aff11bbfd5a4ab356c010d264f6acd552db5d09a9abe"
+          },
+          {
+            "index": 3,
+            "name": "Disruptobull_Film",
+            "w": 4096,
+            "h": 4096,
+            "shared": false,
+            "sha256": "90948c8754ad6e887eb9e61002cb556d72691a66ade821e8b9823898008dc70b"
+          },
+          {
+            "index": 4,
+            "name": "RB14-controls",
+            "w": 2048,
+            "h": 2048,
+            "shared": true,
+            "sha256": "6e286238da59d6454cf75adcbd8ed9f08edc173cd5e3021e08620bb018e8460b"
+          },
+          {
+            "index": 5,
+            "name": "05",
+            "w": 256,
+            "h": 256,
+            "shared": true,
+            "sha256": "87ba2ec42929a49fba9e2062c922de2581f82c3651b209bf4eeb78044afcab4b"
+          },
+          {
+            "index": 6,
+            "name": "13",
+            "w": 64,
+            "h": 64,
+            "shared": true,
+            "sha256": "a52eaf9facecf9e529cf0c90b177d917ba03c6da7de6b7b9d2b9db6bfd24f55f"
+          },
+          {
+            "index": 7,
+            "name": "Microfibre_N",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "c9c04eb666a6a8559f5547d1450538ea79c56e33388d99beedba145e69fa71ab"
+          },
+          {
+            "index": 8,
+            "name": "Microfibre",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "d78eb36ea9d31371afdfa38bb54f3380906ae86d456a68f813ee66eb7e2296b7"
+          },
+          {
+            "index": 9,
+            "name": "Microfibre_R",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "f6480459cca06d9d6507df3fb04910675709e703867caba4a5a4e59c42f14733"
+          },
+          {
+            "index": 10,
+            "name": "06",
+            "w": 1024,
+            "h": 1024,
+            "shared": true,
+            "sha256": "84921cbf4e274cb85cf8cf869eb417981191961b60fab42a2cdb454ad178cdb4"
+          },
+          {
+            "index": 11,
+            "name": "Carbon_N",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "04b93108b52907d430931d61f1746b33728a6b6585526095347030a3da63a228"
+          },
+          {
+            "index": 12,
+            "name": "Carbon",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "6faa21ae4e00e59dbd61a65383b92411a6fecfe7960257ed6dcb3ed6f2d22e3d"
+          },
+          {
+            "index": 13,
+            "name": "Carbon_R",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "cb0fb8f739d326a2fadbe9000125e47342bc6ecb231142b8163a2851460bdba5"
+          },
+          {
+            "index": 14,
+            "name": "12",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "67154ad03bf302ad66a04c37b8cccaf1a5cfdf8a4330bfd90c1741bee09185ff"
+          },
+          {
+            "index": 15,
+            "name": "Arai-03",
+            "w": 2048,
+            "h": 1024,
+            "shared": false,
+            "sha256": "b9c4a894ebf7b09fa13c4ea8d43d03f0347de55b86918b3a41f3f3d0885e300e"
+          },
+          {
+            "index": 16,
+            "name": "Suit-03_N",
+            "w": 1024,
+            "h": 1024,
+            "shared": false,
+            "sha256": "cbd906ab1701644d151334928f935d61546553d96f390a2281ec3d6abcdcba77"
+          },
+          {
+            "index": 17,
+            "name": "Suit-03",
+            "w": 2048,
+            "h": 2048,
+            "shared": false,
+            "sha256": "2106e603536b8cd00e04e0dbd8c5e831d0e12dfbe7588b8bb5a1fb142c4e71f0"
+          },
+          {
+            "index": 18,
+            "name": "Suit-03_R",
+            "w": 512,
+            "h": 512,
+            "shared": false,
+            "sha256": "c48269c3960fd5d797b45f26e6cd543fbb1c67900316f10a8a55ea13abfdc9ea"
+          },
+          {
+            "index": 19,
+            "name": "Glove_N",
+            "w": 1024,
+            "h": 1024,
+            "shared": true,
+            "sha256": "2af504964cb7ff2eed329351d7af8a606127bd4a867d5c7a2da0124f5e2ac57a"
+          },
+          {
+            "index": 20,
+            "name": "Glove",
+            "w": 2048,
+            "h": 2048,
+            "shared": true,
+            "sha256": "d9c186806ad6c5aa0867b85d87d958675412bbcc24b94582829dd782261177cf"
+          },
+          {
+            "index": 21,
+            "name": "Glove_R",
+            "w": 512,
+            "h": 512,
+            "shared": true,
+            "sha256": "1c3c25240c5116cf5b5cebe38560264c673f3b30e559a6d0804e8ac229aec11b"
+          },
+          {
+            "index": 22,
+            "name": "lcd-03",
+            "w": 1024,
+            "h": 580,
+            "shared": false,
+            "sha256": "6be31d9ea620c99386b5df12e7cff73b27363ffe111fc37ffedc134cd73126f7"
+          },
+          {
+            "index": 23,
+            "name": "14",
+            "w": 1024,
+            "h": 1024,
+            "shared": true,
+            "sha256": "ccb81312261eed17499af1fd312a81b60128ac69c3402c3fb62cb6bb49d41ddc"
+          },
+          {
+            "index": 24,
+            "name": "Slick_N",
+            "w": 2048,
+            "h": 384,
+            "shared": true,
+            "sha256": "1eea186691656a53e932fa7ff1e84ef61bc510fded9f80258bfe2db59a85b933"
+          },
+          {
+            "index": 25,
+            "name": "Slick",
+            "w": 2048,
+            "h": 384,
+            "shared": true,
+            "sha256": "92f5a30ee31779aea00eccff9912af24bf6833502fc2ec4bea92b958fec87caa"
+          },
+          {
+            "index": 26,
+            "name": "Slick_R",
+            "w": 2048,
+            "h": 384,
+            "shared": true,
+            "sha256": "066c13e8652e149f04336ca996699147951ba71e98e0ec2806453186b743f7d5"
+          },
+          {
+            "index": 27,
+            "name": "Sidewall_N",
+            "w": 1024,
+            "h": 1024,
+            "shared": false,
+            "sha256": "7cf3b755304112e2a0f8697a67b4b0aed4701b94cb962c9b384f6924ef758c86"
+          },
+          {
+            "index": 28,
+            "name": "Sidewall",
+            "w": 2048,
+            "h": 2048,
+            "shared": false,
+            "sha256": "7545a67ae85ad8f7336811d6b0788f2c3c1ae45cb20460f858f0d73685d761a0"
+          },
+          {
+            "index": 29,
+            "name": "Sidewall_R",
+            "w": 1024,
+            "h": 1024,
+            "shared": false,
+            "sha256": "36cae8cff8039ee25239795258e6f5ec301457e22faf2e1df8bdc9c7cc22b189"
+          }
+        ],
+        "activeMaterials": [
+          "Aluminium",
+          "Black",
+          "Carbon",
+          "Ceramic twill",
+          "Dark lens",
+          "Disruptobull  /  00",
+          "Disruptobull  /  01",
+          "Duct",
+          "Enamel",
+          "Fittings",
+          "Forged",
+          "Glass",
+          "Glove1",
+          "Graphite",
+          "Harness webbing",
+          "Headrest",
+          "Helmet seals",
+          "Instruments",
+          "Leather",
+          "Microfibre",
+          "Nomex",
+          "Nomex1",
+          "Oxblood",
+          "RB14 clear edge",
+          "RB14 controls",
+          "RB14 helmet",
+          "RB14 shield",
+          "RB14 · hardware",
+          "Rain",
+          "Rain array",
+          "Ruby",
+          "Satin",
+          "Shift 01",
+          "Shift 02",
+          "Shift 03",
+          "Shift 04",
+          "Shift 05",
+          "Shift 06",
+          "Shift 07",
+          "Shift 08",
+          "Shift 09",
+          "Shift 10",
+          "Shift 11",
+          "Shift 12",
+          "Shift 13",
+          "Shift 14",
+          "Shift 15",
+          "Sidewall",
+          "Signal",
+          "Slick",
+          "Steel",
+          "Telemetry",
+          "Ti oxide",
+          "Tub",
+          "Violet",
+          "Windscreen"
+        ]
+      }
+    }
+  },
+  "bundle": {
+    "key": "rb14_shared",
+    "signature": "1597460d487577760bf9378c",
+    "streams": 824,
+    "payloadBytes": 11709254,
+    "packedBytes": 8781832,
+    "rawBytes": 12476220,
+    "sha256": "3319aa1b91c260cb24b24d119dc48bff817dc479d66a277b5c7ce343cda66040"
+  },
+  "total": 31356270,
+  "jointTextureBytes": 625715872,
+  "uniqueTextures": 43
+}

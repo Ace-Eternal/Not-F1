@@ -36,6 +36,10 @@ async function run(){
    await page.waitForFunction(()=>!!window.vdTool);
    const snapshot=(op,n)=>page.evaluate(([op,n])=>vdTool(op,n),[op,n]);
    const key=k=>page.keyboard.press(k),click=s=>page.locator(s).click({timeout:5000});
+   const start=async()=>{
+     await click('.gpStart');
+     await page.locator('#gpPanel').waitFor({state:'hidden',timeout:90000})
+   };
    const select=(s,v)=>page.selectOption(s,String(v),{timeout:5000});
    const photo=async name=>{if(dir)await page.screenshot({path:path.join(dir,name+'.jpg'),quality:94})};
    const display=async(name,op,n)=>{
@@ -51,15 +55,16 @@ async function run(){
    await select('#gpCount',2);await click('[data-pos="0"] [data-do="position"]');
    await select('[data-pos="0"] [data-key="driver"]',5);
    await select('[data-pos="1"] [data-key="model"]','w11');
-   await select('#gpLaps',1);await click('.gpStart');
+   await select('#gpLaps',1);await start();
    const two=await snapshot();
    assert.deepEqual(two.slots,['w11','w11']);assert.equal(two.places[0][0],5);
    assert.equal(two.boxes.length,1);assert(two.boxes[0][2]>5);
    await key('j');await snapshot();await select('#gpCount',5);
    await click('[data-pos="2"] [data-do="position"]');
-   for(const [i,model] of ['rb20','mp421','w11','f97','w11'].entries())
+   const other=await page.locator('.gpModel option[value=f97]').count()?'f97':'x01';
+   for(const [i,model] of ['rb20','mp421','w11',other,'w11'].entries())
      await select('[data-pos="'+i+'"] [data-key="model"]',model);
-   await click('.gpStart');
+   await start();
    const grid=await display('grid');
    assert.equal(grid.stage,'ready');assert.equal(grid.view,1);assert.equal(grid.boxes.length,4);
    assert(grid.boxes.every(b=>b[0]>1.5&&b[1]>.8&&b[2]>4));
@@ -82,14 +87,14 @@ async function run(){
    const result=await display('results','results');assert.equal(result.stage,'results');
    assert(result.places.every((b,i)=>b[1]>0&&b[2]===1&&(!i||b[1]>=result.places[i-1][1])));
    assert.equal(await page.locator('.gpResult.mine').count(),1);
-   await click('.gpStart');assert.equal((await snapshot()).stage,'ready');
+   await start();assert.equal((await snapshot()).stage,'ready');
    await key('Escape');await snapshot();await click('.gpExit + .gpExit');
    const home=await snapshot();assert(!home.paused&&!home.started);
    await key('j');assert(await page.locator('#gpPanel').isVisible());
    await key('Escape');await snapshot();assert(await page.locator('.gpEntry').isVisible());
-   for(const car of ['rb20','mp421','f97']){
+   for(const car of ['rb20','mp421',other]){
      await key('j');await select('[data-pos="2"] [data-key="model"]',car);
-     await click('.gpStart');const game=await display('seat-'+car);assert.equal(game.car,car);
+     await start();const game=await display('seat-'+car);assert.equal(game.car,car);
      await key('Escape');await snapshot();await click('.gpExit + .gpExit');await snapshot()
    }
    console.log('Race setup, grid, cameras, manual lap, lights, pause, classification, rematch and solo return OK')

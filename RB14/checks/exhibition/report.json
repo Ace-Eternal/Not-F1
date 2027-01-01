@@ -1,0 +1,54 @@
+{
+  "states": [
+    {
+      "url": "#walk",
+      "mode": "walk",
+      "selected": "中央展台",
+      "gl": 0,
+      "hd": "x01"
+    },
+    {
+      "url": "#walk",
+      "mode": "walk",
+      "selected": "中央展台",
+      "gl": 0,
+      "hd": "rb14d"
+    },
+    {
+      "url": "#rb14d",
+      "mode": "focus",
+      "selected": "RB14 · 3",
+      "gl": 0,
+      "hd": "rb14d"
+    },
+    {
+      "url": "#rb14d",
+      "mode": "focus",
+      "selected": "RB14 · 3",
+      "gl": 0,
+      "hd": "rb14d"
+    },
+    {
+      "url": "#walk",
+      "mode": "walk",
+      "selected": "中央展台",
+      "gl": 0,
+      "hd": "rb14"
+    },
+    {
+      "url": "#rb14",
+      "mode": "focus",
+      "selected": "RB14 · 33",
+      "gl": 0,
+      "hd": "rb14"
+    },
+    {
+      "url": "#rb14",
+      "mode": "focus",
+      "selected": "RB14 · 33",
+      "gl": 0,
+      "hd": "rb14"
+    }
+  ],
+  "errors": []
+}

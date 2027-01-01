@@ -1,0 +1,22 @@
+[
+  {
+    "width": 1440,
+    "height": 940,
+    "views": 12,
+    "driving_views": 6,
+    "previous": true,
+    "comparison": true,
+    "pano": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "views": 12,
+    "driving_views": 6,
+    "previous": true,
+    "comparison": true,
+    "pano": true,
+    "errors": []
+  }
+]

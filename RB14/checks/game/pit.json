@@ -1,0 +1,538 @@
+{
+  "rb14d": [
+    {
+      "model": "rb14d",
+      "service": 0,
+      "stops": 0,
+      "station": -195,
+      "side": 3.200000000000001,
+      "practice": true,
+      "guide": false,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14d",
+      "service": 0,
+      "stops": 0,
+      "station": -55.954598811770666,
+      "side": 11.213523035971045,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14d",
+      "service": 0.7583333333333331,
+      "stops": 0,
+      "station": 31.724030570661398,
+      "side": 18.607331864551472,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0.053,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0.06408692861866937,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0.1177446462525979,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0.005324199026832866,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0.02985205058933279,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14d",
+      "service": 1.3666666666666643,
+      "stops": 0,
+      "station": 31.724030570661398,
+      "side": 18.607331864551472,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0.053,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 1.1575340453502376,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 1.2378197950848966,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 1.0204884491577022,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 1.0923818097878761,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14d",
+      "service": 1.3666666666666643,
+      "stops": 0,
+      "station": 31.724030570661398,
+      "side": 18.607331864551472,
+      "practice": true,
+      "guide": true,
+      "paused": true,
+      "lift": 0.053,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 1.1575340453502376,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 1.2378197950848966,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 1.0204884491577022,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 1.0923818097878761,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14d",
+      "service": 3.4,
+      "stops": 1,
+      "station": 31.724039460154017,
+      "side": 18.60733223017416,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14d",
+      "service": 0,
+      "stops": 1,
+      "station": 190.2277726726811,
+      "side": 2.212479125628119,
+      "practice": true,
+      "guide": false,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        }
+      ]
+    }
+  ],
+  "rb14": [
+    {
+      "model": "rb14",
+      "service": 0,
+      "stops": 0,
+      "station": -195,
+      "side": 3.200000000000001,
+      "practice": true,
+      "guide": false,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14",
+      "service": 0,
+      "stops": 0,
+      "station": -55.954598811770666,
+      "side": 11.213523035971045,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14",
+      "service": 0.7583333333333331,
+      "stops": 0,
+      "station": 31.724030570661398,
+      "side": 18.607331864551472,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0.053,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0.06408692861866937,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0.1177446462525979,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0.005324199026832866,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0.02985205058933279,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14",
+      "service": 1.3666666666666643,
+      "stops": 0,
+      "station": 31.724030570661398,
+      "side": 18.607331864551472,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0.053,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 1.1575340453502376,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 1.2378197950848966,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 1.0204884491577022,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 1.0923818097878761,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14",
+      "service": 1.3666666666666643,
+      "stops": 0,
+      "station": 31.724030570661398,
+      "side": 18.607331864551472,
+      "practice": true,
+      "guide": true,
+      "paused": true,
+      "lift": 0.053,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 1.1575340453502376,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 1.2378197950848966,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 1.0204884491577022,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 1.0923818097878761,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14",
+      "service": 3.4,
+      "stops": 1,
+      "station": 31.724039460154017,
+      "side": 18.60733223017416,
+      "practice": true,
+      "guide": true,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": true,
+          "brake": 2
+        }
+      ]
+    },
+    {
+      "model": "rb14",
+      "service": 0,
+      "stops": 1,
+      "station": 190.2277726726811,
+      "side": 2.212479125628119,
+      "practice": true,
+      "guide": false,
+      "paused": false,
+      "lift": 0,
+      "error": 0,
+      "wheels": [
+        {
+          "tag": "FL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "FR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RL",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        },
+        {
+          "tag": "RR",
+          "removed": 0,
+          "spare": false,
+          "brake": 2
+        }
+      ]
+    }
+  ]
+}

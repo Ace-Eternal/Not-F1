@@ -23,7 +23,7 @@ const snap=async(name,delay=140)=>{
 const key=k=>p.keyboard.press(k)
 const hold=async(k,ms)=>{await p.keyboard.down(k);await p.waitForTimeout(ms);await p.keyboard.up(k)}
 const isHD=k=>p.waitForFunction(k=>document.querySelector('canvas').dataset.hd===k,k,{timeout:48000})
-const ready=()=>p.waitForSelector('body.walk #world[data-exhibits="12"]',{timeout:60000})
+const ready=()=>p.waitForSelector('body.walk #world[data-exhibits="14"]',{timeout:60000})
 const locked=async on=>p.waitForFunction(on=>document.body.classList.contains('locked')===on,on,{timeout:6000})
 const load=async()=>{await p.goto(pathToFileURL(visitor+'index.html').href);await ready()}
 const route=async s=>{await p.waitForFunction(s=>location.hash===s,s,{timeout:12000})}
@@ -63,9 +63,9 @@ try{
    report.fullscreen=await p.evaluate(()=>!!document.fullscreenElement)
    if(report.fullscreen)await key('f')
    await key('m');await p.waitForSelector('dialog[open]');await snap('Catalogue')
-   assert.equal(await p.locator('[data-car]').count(),12);await key('Escape')
+   assert.equal(await p.locator('[data-car]').count(),14);await key('Escape')
    await key('g');await p.locator('#scheme').waitFor()
-   assert.equal(await p.locator('[data-car-no]').count(),12)
+   assert.equal(await p.locator('[data-car-no]').count(),14)
    await p.locator('[data-car-no="9"]').click();await isHD('r26-27');await p.locator('#scheme').waitFor({state:'hidden'})
    report.checks.push('floor plan')
    await key('1');await snap('Entry')
@@ -102,7 +102,7 @@ try{
  }
  if(['all','photo'].includes(mode)){
    await key('p');await route('#photo-Hall');await waitPhoto();await snap('Gallery')
-   assert.equal(await p.locator('#picks button').count(),12)
+   assert.equal(await p.locator('#picks button').count(),14)
    for(let i=2;i<=8;i++){
      const prev=p.url();await key(String(i));await p.waitForFunction(old=>location.href!==old,prev)
      await waitPhoto()
@@ -118,7 +118,7 @@ try{
      await key('1');await route('#photo-'+c.key+'-portrait')
      if(i===3)await snap('PrintView')
    }
-   assert.equal(new Set(visited).size,80)
+   assert.equal(new Set(visited).size,92)
    await key('Escape');await route('#photo-Hall');await key('Escape');await route('#walk')
    report.checks.push('print gallery','photo hotspots','magnification','decode')
  }

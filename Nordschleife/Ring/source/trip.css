@@ -1,0 +1,38 @@
+#minimap{width:clamp(135px,14.8vw,224px)}
+#toolbar{gap:5px}
+#timer{min-width:213px}
+#zone{letter-spacing:.045em}
+#vd-loading h1{font-size:clamp(28px,7vw,94px);letter-spacing:-.048em}
+#sheet[data-kind=sectors] .panel{width:min(833px,97vw);max-width:97vw}
+.routeLayout{display:grid;grid-template-columns:1fr 1.07fr;align-items:center;gap:32px}
+.routeSide svg{width:100%;max-height:min(34svh,277px);display:block}
+.routeSide #stopName{color:#e1fc87;font-weight:720;font-size:18px;line-height:1.22;margin:.52em 0 .3em}
+.routeHead,.sectorRows button{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.routeHead{font-size:11px;letter-spacing:.06em;color:#adb5af;margin:0 9px 9px}
+.sectorRows{overflow-y:auto;max-height:min(55svh,460px);padding:0 6px 0 0;scrollbar-width:thin;scrollbar-color:#818d7d #283127;overscroll-behavior:contain;position:relative}
+.sectorRows button{padding:12px 10px;font-size:13px;width:100%;border:none;border-top:1px solid #ffffff20;border-radius:0;text-align:left;background:transparent;min-height:43px}
+.sectorRows button span{font:600 14px/1.15 system-ui,sans-serif}
+.sectorRows button b{font:500 12px ui-monospace,Menlo,monospace;color:#b9c7bd}
+.sectorRows button:hover,.sectorRows button:focus-visible{background:#ffffff12;color:#e4fea2;outline-offset:-2px}
+.sectorRows button[aria-current=true]{color:#dbff78;background:#ddff6f12;border-radius:5px}
+.sectorRows button[aria-current=true] b{color:inherit}
+#panelBody .location{color:#dcff73;margin:0 0 15px}
+#panelBody .mini a{font:inherit;color:#e4eae6;text-decoration:underline;text-underline-offset:3px;padding:0;border:0}
+#panelBody .mini{display:flex;gap:6px;flex-wrap:wrap}
+@media(max-width:1050px){#toolbar button{padding:7px}#toolbar kbd{display:none}.track strong{font-size:17px}}
+@media(max-width:850px){#timer{min-width:153px}#toolbar{gap:3px}#toolbar button{min-width:39px;padding:6px}.track strong{font-size:15px}.track small{font-size:9px}}
+@media(max-width:685px){.routeLayout{gap:16px}.routeSide svg{max-height:110px}.routeSide p:not(#stopName){font-size:11px;line-height:1.45}#toolbar button{font-size:11px;min-width:36px}#toolbar button#spawns{padding:5px}}
+@media(max-width:570px) and (orientation:portrait){
+ .routeLayout{grid-template-columns:1fr;gap:12px}
+ .routeSide{display:grid;grid-template-columns:100px 1fr;align-items:center;gap:2px 16px}
+ .routeSide svg{grid-row:1/4;max-height:86px}
+ .routeSide #stopName,.routeSide small,.routeSide .actions{grid-column:2;margin:0}
+ .routeSide #stopName{font-size:14px}
+ .routeSide .actions{flex-wrap:nowrap;display:flex;gap:4px}
+ .routeSide .actions button{padding:8px;font-size:11px}
+ .routeSide p:not(#stopName){grid-column:1/-1;margin:9px 0 4px}
+ .sectorRows{max-height:47svh}
+}
+@media(max-width:480px){.track{top:13px}.track strong{font-size:13px}.track .tick{height:26px}.track small{font-size:8px}#timer{min-width:166px}#toolbar button{font-size:11px;min-width:32px}}
+@media(max-width:380px){.track small{display:none}.track strong{font-size:12px}.track{gap:3px}#toolbar button{padding:4px}}
+@media(max-height:500px) and (orientation:landscape){.routeSide p:not(#stopName),.routeSide small{display:none}.routeSide svg{height:100px}.routeSide #stopName{font-size:14px}.sectorRows button{min-height:36px;padding:8px}.routeLayout .actions{display:flex;gap:4px}.routeLayout .actions button{padding:8px}}

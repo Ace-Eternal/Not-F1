@@ -1,0 +1,122 @@
+{
+  "scene": "Karussell-Photo.blend",
+  "blender": "5.2.3 LTS",
+  "scale": 1.0,
+  "packed_images": 127,
+  "external_libraries": 0,
+  "opening_image": "010   /   迎面入弯  •  Cycles",
+  "car_meshes": 3107,
+  "road_vertices": 330378,
+  "road_faces": 327570,
+  "game_max_vertex_difference_m": 0.0,
+  "invariant_material_ids": true,
+  "frames": [
+    {
+      "frame": 10,
+      "camera": "010   /   Head on   •   138 mm",
+      "car_station_m": 234.0,
+      "lens_mm": 137.75,
+      "f_stop": 4.0,
+      "tyre_clearance_mm": [
+        0.0079,
+        0.0009,
+        0.0068,
+        0.0058
+      ]
+    },
+    {
+      "frame": 20,
+      "camera": "020   /   Same lens • HD 03   •   23 mm",
+      "car_station_m": null,
+      "lens_mm": 23.0,
+      "f_stop": 10.0,
+      "tyre_clearance_mm": []
+    },
+    {
+      "frame": 30,
+      "camera": "030   /   Curve   •   54 mm",
+      "car_station_m": 246.0,
+      "lens_mm": 53.59,
+      "f_stop": 6.3,
+      "tyre_clearance_mm": [
+        -0.0001,
+        -0.0003,
+        -0.0002,
+        0.0004
+      ]
+    },
+    {
+      "frame": 40,
+      "camera": "040   /   Low sun   •   157 mm",
+      "car_station_m": 222.0,
+      "lens_mm": 156.61,
+      "f_stop": 5.2,
+      "tyre_clearance_mm": [
+        0.0068,
+        -0.0075,
+        0.0001,
+        0.0001
+      ]
+    },
+    {
+      "frame": 50,
+      "camera": "050   /   Apex   •   47 mm",
+      "car_station_m": 260.0,
+      "lens_mm": 46.5,
+      "f_stop": 6.3,
+      "tyre_clearance_mm": [
+        0.0001,
+        -0.0001,
+        0.0151,
+        -0.0077
+      ]
+    },
+    {
+      "frame": 60,
+      "camera": "060   /   Light through leaves   •   102 mm",
+      "car_station_m": 265.0,
+      "lens_mm": 101.93,
+      "f_stop": 3.5,
+      "tyre_clearance_mm": [
+        0.0011,
+        0.013,
+        -0.0,
+        0.0087
+      ]
+    },
+    {
+      "frame": 70,
+      "camera": "070   /   Up the hill   •   61 mm",
+      "car_station_m": 320.0,
+      "lens_mm": 61.38,
+      "f_stop": 4.5,
+      "tyre_clearance_mm": [
+        -0.0142,
+        -0.0063,
+        0.0072,
+        0.0222
+      ]
+    },
+    {
+      "frame": 80,
+      "camera": "080   /   Tyre rubber   •   39 mm",
+      "car_station_m": null,
+      "lens_mm": 39.0,
+      "f_stop": 4.0,
+      "tyre_clearance_mm": []
+    },
+    {
+      "frame": 90,
+      "camera": "090   /   Sun trap   •   52 mm",
+      "car_station_m": 259.0,
+      "lens_mm": 52.39,
+      "f_stop": 5.6,
+      "tyre_clearance_mm": [
+        0.0077,
+        -0.0,
+        -0.0001,
+        0.0084
+      ]
+    }
+  ]
+}

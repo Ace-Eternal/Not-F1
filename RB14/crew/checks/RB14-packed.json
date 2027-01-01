@@ -1,0 +1,89 @@
+{
+  "car": "RB14",
+  "files": {
+    "Glove.png": {
+      "width": 2048,
+      "height": 2048,
+      "sha256": "b13ea99ace9f0d5dcc3a6bf18d70cbaff51768d397ba3e9f95895fd4e6016e4d"
+    },
+    "Glove_N.png": {
+      "width": 2048,
+      "height": 2048,
+      "sha256": "0dc4a56ed0ad54a6305f02dbf46bec01f2b8fc600dd1ed7b5ccfb97b107fc7ce"
+    },
+    "Glove_R.png": {
+      "width": 512,
+      "height": 512,
+      "sha256": "374fb74e2b08e20422960bf9d0adf99638a55fed74b5c518bd5e9e3d6d60e1e8"
+    },
+    "Arai-33.png": {
+      "width": 4096,
+      "height": 2048,
+      "sha256": "cf798415a98eefac24f503a622b0b8ff6577b9335a03936185b91ba5b396b99e"
+    },
+    "Suit-33.png": {
+      "width": 2048,
+      "height": 2048,
+      "sha256": "ac04cedbd3e981f6fb7129eee078762247ab657d4f538269dfbbdb56ed17848b"
+    },
+    "Suit-33_N.png": {
+      "width": 1024,
+      "height": 1024,
+      "sha256": "eaf10f95a5d953d2704893d0a53c852f9a8f50a8aa8261ddef1140974e55f2a1"
+    },
+    "Suit-33_R.png": {
+      "width": 512,
+      "height": 512,
+      "sha256": "b282b179a6621afbc32d489731be56382adda5f9b4f60cc235223bfb2826e860"
+    },
+    "RB14-controls.png": {
+      "width": 2048,
+      "height": 2048,
+      "sha256": "13c256f215c3d985af84488152f58392333b53d6697262aadd79406977531cac"
+    },
+    "lcd-33.png": {
+      "width": 1024,
+      "height": 580,
+      "sha256": "f039681695472cd0956bf42344a433985c15e525656d95968e6f7657ba9fc940"
+    }
+  },
+  "groups": {
+    "Rack": "SeatFrame",
+    "LCD": "Rack",
+    "Helmet": "Pilot",
+    "Pilot": "SeatFrame",
+    "HandL": "Gloves",
+    "HandR": "Gloves",
+    "SleeveL": "Pilot",
+    "SleeveR": "Pilot",
+    "PaddleL": "Rack",
+    "PaddleR": "Rack",
+    "ClutchL": "Rack",
+    "ClutchR": "Rack",
+    "DRSPaddleL": "Rack",
+    "DRSPaddleR": "Rack",
+    "PedalL": "SeatFrame",
+    "PedalR": "SeatFrame",
+    "AnkleL": "Pilot",
+    "AnkleR": "Pilot",
+    "Rev00": "Rack",
+    "Rev01": "Rack",
+    "Rev02": "Rack",
+    "Rev03": "Rack",
+    "Rev04": "Rack",
+    "Rev05": "Rack",
+    "Rev06": "Rack",
+    "Rev07": "Rack",
+    "Rev08": "Rack",
+    "Rev09": "Rack",
+    "Rev10": "Rack",
+    "Rev11": "Rack",
+    "Rev12": "Rack",
+    "Rev13": "Rack",
+    "Rev14": "Rack"
+  },
+  "drivers": 497,
+  "shape_keys": 486,
+  "triangles": 280770,
+  "meshes": 605
+}

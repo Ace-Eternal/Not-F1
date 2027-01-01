@@ -13,7 +13,7 @@ try{
    HTMLCanvasElement.prototype.getContext=function(name,...args){if(name==='webgl2')return null;return fn.call(this,name,...args)}
  })
  await p.goto(url);await p.waitForSelector('body.printing #picks button')
- assert.equal(await p.locator('#picks button').count(),12)
+ assert.equal(await p.locator('#picks button').count(),14)
  await p.locator('[data-index="9"]').click()
  await p.waitForFunction(()=>location.hash==='#photo-r26-27-portrait')
  await p.locator('#lenses button').last().click();await p.waitForFunction(()=>location.hash==='#photo-r26-27-wing')

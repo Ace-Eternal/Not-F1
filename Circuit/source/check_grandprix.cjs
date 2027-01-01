@@ -9,7 +9,8 @@ function circuit(){
    const a=source.indexOf(start),b=source.indexOf(end,a+start.length);
    assert(a>=0&&b>a);return source.slice(a,b)
  }
- const js=[cut('var VD_ENGINE=','</script>'),cut('const {THREE,RoundedBoxGeometry','const scene=new THREE.Scene()'),
+ const js=[cut('var VD_ENGINE=','</script>'),'const {THREE}=VD_ENGINE;',
+   cut('// VALE DOURADO | Serra circuit','const scene=new THREE.Scene()'),
    cut('let racingLine;','const signClearings=')].join('\n');
  return new Function('localStorage',js+';return {sample,trackLength,relative,gpRoute,makeGrandPrix,makeDriver}')({
    getItem(){assert.fail('Race consulted solo lap records')},setItem(){assert.fail('Race wrote solo lap records')}

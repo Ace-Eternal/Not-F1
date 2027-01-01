@@ -1,0 +1,452 @@
+{
+  "purpose": "Image-plane registration diagnostics on calibration photographs. Do not interpret as an overall fidelity score.",
+  "coverage": {
+    "source_triangles": 149629,
+    "page_counts": {
+      "-2": 1241,
+      "-1": 114004,
+      "0": 31422,
+      "1": 2962
+    },
+    "images": [
+      {
+        "path": "livery/Disruptobull.png",
+        "dimensions": [
+          8192,
+          4096
+        ],
+        "mode": "RGB",
+        "red_pixels": 12,
+        "yellow_pixels": 393,
+        "outside_warning_and_flag": 0,
+        "sha256": "6752fb984dbd2b2f8486c8bedb4eab4a8f62ee0ea90fb01d1aa70dfc28489235"
+      },
+      {
+        "path": "livery/Disruptobull_Film.png",
+        "dimensions": [
+          4096,
+          4096
+        ],
+        "mode": "RGBA",
+        "red_pixels": 27489,
+        "yellow_pixels": 4168,
+        "outside_warning_and_flag": 0,
+        "sha256": "41a35ef09b8b8f49c435ffa2a7cfdb810f1853c11adad50e48b2e4858179fc18"
+      }
+    ]
+  },
+  "registration": {
+    "L": {
+      "file": "AP-1UTN4924H2111_news.jpg",
+      "dimensions": [
+        2560,
+        1706
+      ],
+      "marks": [
+        {
+          "feature": "engine bull",
+          "box": [
+            1420,
+            1037,
+            1833,
+            1170
+          ],
+          "mask": "min RGB >= 136 in photo; > 186 in render",
+          "before_floor_exclusion": 0.9788,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 27439,
+          "union_px": 28034,
+          "iou": 0.9788,
+          "centroid_difference_xy_px": [
+            0.78,
+            0.22
+          ]
+        },
+        {
+          "feature": "sidepod word",
+          "box": [
+            1295,
+            1242,
+            1709,
+            1375
+          ],
+          "mask": "min RGB >= 123 in photo; > 186 in render",
+          "before_floor_exclusion": 0.9516,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 16916,
+          "union_px": 17776,
+          "iou": 0.9516,
+          "centroid_difference_xy_px": [
+            -4.78,
+            -0.17
+          ]
+        },
+        {
+          "feature": "number",
+          "box": [
+            1834,
+            1092,
+            1942,
+            1173
+          ],
+          "mask": "min RGB >= 135 in photo; > 186 in render",
+          "before_floor_exclusion": 0.9859,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 4482,
+          "union_px": 4546,
+          "iou": 0.9859,
+          "centroid_difference_xy_px": [
+            0.02,
+            0.04
+          ]
+        },
+        {
+          "feature": "upper sidepod cobalt",
+          "box": [
+            1373,
+            1184,
+            1687,
+            1273
+          ],
+          "mask": "blue minus red > 70 in photo; > 66 in render",
+          "before_floor_exclusion": 0.8493,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 11125,
+          "union_px": 13099,
+          "iou": 0.8493,
+          "centroid_difference_xy_px": [
+            -2.8,
+            -0.52
+          ]
+        }
+      ]
+    },
+    "R": {
+      "file": "AP-1UTKZFZP12111_hires_jpeg_24bit_rgb_news.jpg",
+      "dimensions": [
+        3054,
+        1718
+      ],
+      "marks": [
+        {
+          "feature": "engine bull",
+          "box": [
+            856,
+            310,
+            1308,
+            465
+          ],
+          "mask": "min RGB >= 127 in photo; > 186 in render",
+          "before_floor_exclusion": 0.9747,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 33639,
+          "union_px": 34512,
+          "iou": 0.9747,
+          "centroid_difference_xy_px": [
+            -1.04,
+            0.29
+          ]
+        },
+        {
+          "feature": "sidepod word",
+          "box": [
+            962,
+            548,
+            1400,
+            695
+          ],
+          "mask": "min RGB >= 113 in photo; > 186 in render",
+          "before_floor_exclusion": 0.9464,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 21862,
+          "union_px": 23099,
+          "iou": 0.9464,
+          "centroid_difference_xy_px": [
+            6.97,
+            -0.06
+          ]
+        },
+        {
+          "feature": "number",
+          "box": [
+            746,
+            385,
+            861,
+            469
+          ],
+          "mask": "min RGB >= 127 in photo; > 186 in render",
+          "before_floor_exclusion": 0.9917,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 5491,
+          "union_px": 5537,
+          "iou": 0.9917,
+          "centroid_difference_xy_px": [
+            -0.02,
+            -0.02
+          ]
+        },
+        {
+          "feature": "upper sidepod cobalt",
+          "box": [
+            918,
+            480,
+            1237,
+            562
+          ],
+          "mask": "blue minus red > 52 in photo; > 66 in render",
+          "before_floor_exclusion": 0.8247,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 10103,
+          "union_px": 12251,
+          "iou": 0.8247,
+          "centroid_difference_xy_px": [
+            0.0,
+            0.55
+          ]
+        }
+      ]
+    },
+    "F": {
+      "file": "AP-1UTJ7T1VD1W11_hires_jpeg_24bit_rgb (1).jpg",
+      "dimensions": [
+        3840,
+        2161
+      ],
+      "marks": [
+        {
+          "feature": "number",
+          "box": [
+            1788,
+            986,
+            1972,
+            1066
+          ],
+          "mask": "min RGB >= 139 in photo; > 186 in render",
+          "before_floor_exclusion": 0.8755,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 7832,
+          "union_px": 8946,
+          "iou": 0.8755,
+          "centroid_difference_xy_px": [
+            0.1,
+            0.84
+          ]
+        },
+        {
+          "feature": "nose cobalt",
+          "box": [
+            1779,
+            1181,
+            1960,
+            1514
+          ],
+          "mask": "blue minus red > 44 in photo; > 66 in render",
+          "before_floor_exclusion": 0.706,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 16394,
+          "union_px": 23221,
+          "iou": 0.706,
+          "centroid_difference_xy_px": [
+            3.94,
+            6.78
+          ]
+        }
+      ],
+      "landmarks": 23,
+      "rms_xy_px": [
+        5.909,
+        5.803
+      ]
+    },
+    "A": {
+      "file": "RB14 B.jpg",
+      "dimensions": [
+        3840,
+        1866
+      ],
+      "marks": [
+        {
+          "feature": "sidepod word",
+          "box": [
+            2110,
+            750,
+            2730,
+            1063
+          ],
+          "mask": "min RGB >= 125 in photo; > 186 in render",
+          "before_floor_exclusion": 0.5787,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 31178,
+          "union_px": 53874,
+          "iou": 0.5787,
+          "centroid_difference_xy_px": [
+            3.02,
+            3.95
+          ]
+        },
+        {
+          "feature": "number",
+          "box": [
+            2841,
+            382,
+            2999,
+            535
+          ],
+          "mask": "min RGB >= 126 in photo; > 186 in render",
+          "before_floor_exclusion": 0.8012,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 9035,
+          "union_px": 11277,
+          "iou": 0.8012,
+          "centroid_difference_xy_px": [
+            -6.2,
+            4.31
+          ]
+        },
+        {
+          "feature": "left inlet lip cobalt",
+          "box": [
+            1863,
+            755,
+            2112,
+            863
+          ],
+          "mask": "blue minus red > 40 in photo; > 66 in render",
+          "before_floor_exclusion": 0.7754,
+          "excluded_photo_floor_polygon": null,
+          "intersection_px": 7032,
+          "union_px": 9069,
+          "iou": 0.7754,
+          "centroid_difference_xy_px": [
+            10.63,
+            -2.11
+          ]
+        }
+      ],
+      "landmarks": 25,
+      "rms_xy_px": [
+        18.235,
+        12.942
+      ]
+    },
+    "Q": {
+      "file": "AP-1UTJ7SW1H1W11_hires_jpeg_24bit_rgb.jpg",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "marks": [
+        {
+          "feature": "number",
+          "box": [
+            1470,
+            705,
+            1798,
+            843
+          ],
+          "mask": "min RGB >= 135 in photo; > 186 in render",
+          "before_floor_exclusion": 0.4897,
+          "excluded_photo_floor_polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              142,
+              0
+            ],
+            [
+              69,
+              32
+            ],
+            [
+              0,
+              83
+            ]
+          ],
+          "intersection_px": 13631,
+          "union_px": 22756,
+          "iou": 0.599,
+          "centroid_difference_xy_px": [
+            -3.83,
+            8.91
+          ]
+        },
+        {
+          "feature": "nose bull",
+          "box": [
+            1133,
+            1096,
+            1520,
+            1413
+          ],
+          "mask": "min RGB >= 124 in photo; > 186 in render",
+          "before_floor_exclusion": 0.441,
+          "excluded_photo_floor_polygon": [
+            [
+              0,
+              316
+            ],
+            [
+              65,
+              275
+            ],
+            [
+              133,
+              235
+            ],
+            [
+              219,
+              188
+            ],
+            [
+              270,
+              160
+            ],
+            [
+              344,
+              135
+            ],
+            [
+              387,
+              117
+            ],
+            [
+              387,
+              317
+            ]
+          ],
+          "intersection_px": 33349,
+          "union_px": 50193,
+          "iou": 0.6644,
+          "centroid_difference_xy_px": [
+            -0.26,
+            -12.78
+          ]
+        }
+      ],
+      "landmarks": 23,
+      "rms_xy_px": [
+        22.36,
+        18.829
+      ]
+    }
+  },
+  "glb": {
+    "RB14D": {
+      "embedded_pngs": {
+        "Disruptobull": "6752fb984dbd2b2f8486c8bedb4eab4a8f62ee0ea90fb01d1aa70dfc28489235",
+        "Disruptobull_Film": "41a35ef09b8b8f49c435ffa2a7cfdb810f1853c11adad50e48b2e4858179fc18"
+      },
+      "other_livery_images": []
+    },
+    "RB14": {
+      "embedded_pngs": {
+        "Race4": "89f68445b114a0097bc4fb03be4e6251d963ff2d32ac810862510faf6a7269f7",
+        "Race26": "e0eced3a0193086bdff37f6c704b055c7ceb8d3b52fa02c47974f41fb94cb13d",
+        "Race25": "5d86c38087b01113cb7a16ba53f409cb4d4343d8f6c36991994b46b4166e947d"
+      },
+      "other_livery_images": []
+    }
+  }
+}

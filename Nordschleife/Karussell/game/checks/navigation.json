@@ -1,0 +1,10 @@
+{
+  "gridButton": true,
+  "liveDriveKeyIgnored": true,
+  "pauseShortcut": true,
+  "grandPrixMenuProtected": true,
+  "initial": "sf26-cockpit",
+  "returnCar": "w17",
+  "galleryDrive": true,
+  "errors": []
+}

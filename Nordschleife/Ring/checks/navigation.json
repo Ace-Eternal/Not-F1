@@ -1,0 +1,16 @@
+{
+  "gridScreenWidths": [
+    1280,
+    990,
+    844,
+    390,
+    1440
+  ],
+  "garageCars": 10,
+  "returnLink": true,
+  "selectedCamera": true,
+  "protectedRace": true,
+  "protectedDrive": true,
+  "practice": true,
+  "errors": []
+}

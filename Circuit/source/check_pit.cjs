@@ -8,11 +8,16 @@ function section(a,b){
  return code.slice(i,j)
 }
 const source=[section('var VD_ENGINE=','</script>'),
-  section('const {THREE,RoundedBoxGeometry','const scene=new THREE.Scene()'),
+  // Leave browser-only importers and URL launchers out of the physics VM.
+  'const {THREE}=VD_ENGINE;',
+  section('// VALE DOURADO | Serra circuit','const scene=new THREE.Scene()'),
   section('let racingLine;','const signClearings=')].join('\n');
 const {makePhysics,relative,sample,wrap,pitPath,PIT}=new Function('localStorage',source+
  ';return {makePhysics,relative,sample,wrap,pitPath,PIT}')({getItem(){return null},setItem(){assert.fail('Unexpected record write')}});
-const fleet={x01:[true,true,false,false,false,false,false,true],mp421:[true,true,false,false,false,true],rb20:[true,true,false,false,true],w11:[true,true,false,true],f97:[true,true],veloce:[true],serra:[]};
+const fleet={
+  rb14:[true,true,false,false,false,false,false,false,'rb14'],
+  rb14d:[true,true,false,false,false,false,false,false,'rb14d'],
+  x01:[true,true,false,false,false,false,false,true],mp421:[true,true,false,false,false,true],rb20:[true,true,false,false,true],w11:[true,true,false,true],f97:[true,true],veloce:[true],serra:[]};
 const h=1/120;
 const w=new Set(['KeyW']),s=new Set(['KeyS']),none=new Set();
 function run(d,keys,until,max=6000){

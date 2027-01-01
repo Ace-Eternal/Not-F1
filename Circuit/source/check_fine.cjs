@@ -11,6 +11,7 @@ const pit=env.VD_PIT==='1',laps=Number(env.VD_LAPS||1);
 function observe(){
  const gl=renderer.getContext(),ext=gl.getExtension('WEBGL_debug_renderer_info');
  window.vdTool={
+   ready:()=>typeof additions==='undefined'||!additions.some(([key])=>key===carKeys[selection])||car.ready===true,
    device:{renderer:ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER),
      browser:navigator.userAgent,css:[innerWidth,innerHeight],dpr:devicePixelRatio,length:trackLength},
    run({car,view,pit,laps}){
@@ -32,7 +33,8 @@ function observe(){
            if(frame!==previousFrame+1||document.hidden)return reject(Error('Interrupted animation loop'));
            const w=film.viewport?.z||canvas.width,h=film.viewport?.w||canvas.height;
            intervals.push([+(t-previous).toFixed(3),+state.s.toFixed(3),state.timing?state.lap:0,
-             w,h,typeof fineLoad==='number'?fineLoad:0]);
+             w,h,typeof fineLoad==='number'?fineLoad:0,
+             renderer.info.programs.length,renderer.info.memory.geometries,renderer.info.memory.textures]);
          }
          previous=t;previousFrame=frame;
          if(pit?state.pit.stops>0&&state.s>185&&state.s<500:state.lap>laps){
@@ -48,27 +50,10 @@ function observe(){
    }
  }
 }
-const rounded=value=>+value.toFixed(2);
-function stats(rows){
- const dt=rows.map(row=>row[0]).sort((a,b)=>a-b),n=dt.length;
- const span=dt.reduce((sum,t)=>sum+t,0);
- const at=q=>dt[Math.ceil(n*q)-1];
- let elapsed=0,first=0,min=Infinity,atMetre=null;
- // Shortest run of complete frame intervals ending at each frame that
- // covers a second. Retain the actual time, including stalls and overshoot.
- for(let i=0;i<n;i++){
-   elapsed+=rows[i][0];
-   while(elapsed-rows[first][0]>=1000)elapsed-=rows[first++][0];
-   if(elapsed<1000)continue;
-   const rate=1000*(i-first+1)/elapsed;
-   if(rate<min){min=rate;atMetre=rows[i][1]}
- }
- return {frames:n,fps:rounded(n*1000/span),low1s:n&&isFinite(min)?rounded(min):null,
-   endMetre:atMetre,p95ms:at(.95),p99ms:at(.99),maxMs:dt[n-1],over24ms:dt.filter(t=>t>24).length}
-}
+const {stats,rounded}=require('./frame_stats.cjs');
 async function run(){
  assert(views.every(v=>Number.isInteger(v)&&v>=0&&v<=3)&&Number.isInteger(laps)&&laps>0);
- assert(['f97','veloce','serra','w11','rb20','mp421'].includes(car));
+ assert(/^[a-z0-9-]+$/.test(car));
  assert(!views.includes(3)||['veloce','serra'].includes(car),'No bonnet camera on this car');
  const runs=[];
  await withGame({width,height,deviceScaleFactor:dpr,hash:'#'+car,
@@ -77,6 +62,7 @@ async function run(){
    modify:src=>edit(env.VD_GAME?fs.readFileSync(env.VD_GAME,'utf8'):src,'tick(0);',
      '('+observe.toString()+')();tick(0);')},async page=>{
    await page.waitForFunction(()=>window.vdTool?.run&&!document.getElementById('vd-loading'));
+   await page.waitForFunction(()=>vdTool.ready());
    const device=await page.evaluate(()=>vdTool.device);
    console.log(JSON.stringify(device));
    for(const view of views){
@@ -99,11 +85,11 @@ async function run(){
      console.log(JSON.stringify(report));
      runs.push({...report,intervals});
      if(env.VD_LOG)fs.writeFileSync(env.VD_LOG,JSON.stringify({device,
-       columns:['ms','station','lap','sceneWidth','sceneHeight','load'],runs}))
+       columns:['ms','station','lap','sceneWidth','sceneHeight','load','programs','geometries','textures'],runs}))
    }
  });
  if(env.VD_MIN_FPS)for(const r of runs){
-   assert(r.fromGrid.low1s>=Number(env.VD_MIN_FPS),r.car+' view '+r.view+' low '+r.fromGrid.low1s+' at '+r.fromGrid.endMetre+' m')
+   assert(r.fromGrid.low1s>=Number(env.VD_MIN_FPS)&&(Number(env.VD_MIN_FPS)!==60||!r.fromGrid.below60),r.car+' view '+r.view+' low '+r.fromGrid.low1s+' at '+r.fromGrid.endMetre+' m')
  }
 }
 run().catch(e=>{console.error(e);process.exitCode=1});

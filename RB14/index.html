@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RB14　/　2018 · Vale Dourado</title><link rel="stylesheet" href="exhibit.css"></head>
+<body>
+<header><a class="wordmark" href="../Garage/index.html">1996<span>UNO</span></a><nav><a href="../Hall/index.html">赛车展厅</a><a href="compare.html">实车对照</a><a href="crew/index.html">驾驶舱</a><a href="sources.html">来源</a></nav></header>
+<main>
+<section class="intro">
+<div><div class="meta">ASTON MARTIN RED BULL RACING　 /　 2018</div>
+<h1>RB14<span id="suffix"></span></h1><p id="driver"></p></div>
+<div class="seg" id="liveries"><button data-car="RB14D">03　银石迷彩</button><button data-car="RB14">33　赛季涂装</button></div>
+</section>
+<section class="hero" id="hero">
+<a id="zoom"><img id="frame" alt="RB14 车身全景"></a>
+<div id="stage" hidden><canvas aria-label="可旋转的 RB14 三维模型"></canvas><div id="loading" role="status"></div></div>
+<div class="toolbar"><span id="serial"></span><button id="orbit">360°　自由查看</button></div>
+<div class="orbitnav" hidden><button data-pose="hero">全车</button><button data-pose="front">前翼</button><button data-pose="tyre">轮组</button><button data-pose="driver">座舱</button><button data-pose="tail">车尾</button><button id="drs" aria-pressed="false">DRS</button><button id="service">拆卸左前轮</button></div>
+<button id="prev" class="arrow" aria-label="上一张">‹</button><button id="next" class="arrow" aria-label="下一张">›</button>
+</section>
+<section class="actions"><div><h2 id="caption"></h2><p id="detail"></p></div>
+<div class="links"><a id="compare" href="compare.html">对照实车</a><a id="cockpit">驾驶舱</a><a class="cta" id="drive">进入赛道　↗</a></div></section>
+<div id="strip"></div>
+<section id="racepanel">
+<div><span class="meta">VALE DOURADO　 /　 GRAND PRIX</span><h2>双车同场</h2><p>选择本页的赛车出发，或从转播机位观看比赛。</p><nav><a id="race" class="cta">双车正赛　↗</a><a id="tv">观战　↗</a><a href="game/report.html">实机检查</a></nav></div>
+<a href="previews/game/race-pair.jpg"><img loading="lazy" src="previews/game/race-pair.jpg" alt="3 号和 33 号在 Vale Dourado 发车"></a>
+</section>
+<dl><div><dt>轮毂直径</dt><dd>13″</dd></div><div><dt>轴距</dt><dd>3,550 <small>mm</small></dd></div><div><dt>质量 · 含驾驶员</dt><dd>733 <small>kg</small></dd></div><div><dt>动力单元</dt><dd>1.6 <small>L　V6 Turbo Hybrid</small></dd></div></dl>
+<footer><span>Dave Love SketchFab　 /　 CC BY 4.0　 ·　 1996uno adaptation</span><nav><a href="RB14-Workshop.zip">建模包</a><a href="study.html">对照 RB22</a><a id="blend">Blender 工程</a><a id="glb">GLB 模型</a><a href="README.md">制作说明</a></nav></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),shots=[
+['Hero','车身全景','拖动三维模型可环绕查看，滚轮可放大细节。'],
+['Left','左侧','从鼻锥沿车身看向尾翼，留意导流板、侧箱与底板之间的通道。'],
+['Right','右侧','从另一侧观察引擎盖上的公牛与车号。'],
+['HeadOn','正面','观察多层前翼、开孔鼻锥和前悬挂。'],
+['Back','正后方','单柱尾翼下方是排气管、两侧旁通管和中央雨灯。'],
+['Overhead','俯视','车身从侧箱向后收窄，在后轮内侧留出气流通道。'],
+['Tail','后侧','后翼上层翼片沿横向铰链旋转。'],
+['Halo','座舱与 Halo','从侧面观察后视镜和头部保护结构。'],
+['Driver','驾驶员视角','进入游戏后，方向盘显示实时速度、挡位、转速和能量。'],
+['Front','前翼','端板与层叠翼片共同引导前轮附近的气流。'],
+['Inlet','侧箱','观察冷却进气口和前方的竖向导流片。'],
+['Rim','轮组','13 英寸轮毂、中心锁紧机构和高胎壁。'],
+['Suspension','悬挂','前轮转向时，转向拉杆的外端随立柱移动。'],
+['Brake','制动器','左前轮移开后可见制动盘、卡钳和轮轴。'],
+['Rear','排气与尾翼','中央排气口两侧各有一根旁通管。'],
+['DRS','后翼开启','翼片开启角约 35.8°。前翼保持固定。']]
+let car=location.hash.toLowerCase()==='#rb14'?'RB14':'RB14D',at=0,active=false,lib
+function show(n){
+ at=(n+shots.length)%shots.length;const [id,title,note]=shots[at],src='previews/'+car+'/'+id+'.jpg'
+ $('#frame').src=src;$('#frame').alt=car+' · '+title;$('#zoom').href=src
+ $('#caption').textContent=active?'三维展示':title;$('#detail').textContent=active?'拖动环绕　·　滚轮或双指缩放　·　双击恢复全车':note
+ $('#serial').textContent=active?'3D　 /　 STUDIO':String(at+1).padStart(2,'0')+'　/　'+shots.length
+ document.querySelectorAll('#strip button').forEach((e,i)=>e.setAttribute('aria-pressed',i===at&&!active))
+}
+function select(model){
+ car=model;const camo=car==='RB14D',id=car.toLowerCase()
+ document.body.classList.toggle('race',!camo)
+ $('#suffix').textContent=camo?'DISRUPTOBULL':'GRAND PRIX'
+ $('#driver').textContent=camo?'Daniel Ricciardo　 /　 3 号　 ·　 银石首跑　2018.02.19':'Max Verstappen　 /　 33 号　 ·　 2018 赛季'
+ $('#drive').href='../index.html#'+id;$('#cockpit').href='../index.html#'+id+'-cockpit'
+ $('#race').href='../index.html#'+id+'-race';$('#tv').href='../index.html#'+id+'-spectate'
+ $('#compare').href='compare.html#'+(camo?'Port':'Spielberg')
+ $('#blend').href=car+'.blend';$('#glb').href=car+'.glb'
+ document.querySelectorAll('[data-car]').forEach(e=>e.setAttribute('aria-pressed',e.dataset.car===car))
+ $('#strip').innerHTML=shots.map(([id,name])=>'<button><img loading="lazy" src="previews/'+car+'/small/'+id+'.jpg" alt=""><span>'+name+'</span></button>').join('')
+ document.querySelectorAll('#strip button').forEach((e,i)=>e.onclick=()=>{if(active)toggle();show(i);$('#hero').scrollIntoView({block:'nearest'})})
+ show(at);if(active)load()
+}
+async function load(){
+ $('#loading').textContent='正在载入模型…'
+ try{await(lib??=new Promise((ok,no)=>{const s=document.createElement('script');s.src='studio.js';s.onload=ok;s.onerror=no;document.head.append(s)}));await window.studio.show(car.toLowerCase());$('#loading').textContent=''}
+ catch(e){$('#loading').textContent='三维资源加载失败，请检查 Garage/data 和 WebGL 2。';console.error(e)}
+}
+function toggle(){
+ active=!active;$('#zoom').hidden=active;$('#stage').hidden=!active;$('.orbitnav').hidden=!active
+ $('#prev').hidden=$('#next').hidden=active;$('#orbit').textContent=active?'返回图集':'360°　自由查看'
+ if(active)load();else window.studio?.hide();show(at)
+}
+$('#orbit').onclick=toggle
+$('#drs').onclick=()=>window.studio?.drs()
+$('#service').onclick=()=>window.studio?.service()
+document.querySelectorAll('[data-pose]').forEach(b=>b.onclick=()=>window.studio?.pose(b.dataset.pose))
+document.querySelectorAll('[data-car]').forEach(e=>e.onclick=()=>{location.hash=e.dataset.car.toLowerCase()})
+window.onhashchange=()=>select(location.hash==='#rb14'?'RB14':'RB14D')
+$('#prev').onclick=()=>show(at-1);$('#next').onclick=()=>show(at+1)
+document.addEventListener('keydown',e=>{if(active&&e.key==='Escape')toggle();else if(!active&&['ArrowLeft','ArrowRight'].includes(e.key))show(at+(e.key==='ArrowLeft'?-1:1))})
+select(car)
+</script></body></html>

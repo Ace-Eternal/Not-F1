@@ -196,7 +196,7 @@ function visit(){
 }
 function progress(n,total){
  $('progress').hidden=n>=total
- $('progress').querySelector('span').textContent=n===13?'正在准备灯光':'正在布置展厅　'+Math.floor(n/total*100)+'%'
+ $('progress').querySelector('span').textContent=n===total-1?'正在准备灯光':'正在布置展厅　'+Math.floor(n/total*100)+'%'
  $('progress').querySelector('i').style.transform='scaleX('+n/total+')'
 }
 function fallback(msg){
@@ -279,7 +279,9 @@ const notes=[
  '柏林发布版。观察银色侧箱与后部红色区域的分界，再与右侧的 27 号车比较车身标识、轮毂和座舱。',
  '27 号车。与左侧的柏林发布版并排陈列。切换到俯视机位，可以对照两辆车的鼻锥、侧箱和车尾。',
  '从黄色鼻锥沿深蓝色车身移向后轮，可以观察红牛图案跨过的曲面。切换到前翼机位查看翼片、端板和轮胎。',
- '黑白涂装在左右两侧呈现不同的明暗分布。绕过车头，从另一侧回看侧箱上的图案。'
+ '黑白涂装在左右两侧呈现不同的明暗分布。绕过车头，从另一侧回看侧箱上的图案。',
+ '2018 赛季，Max Verstappen 驾驶的 33 号赛车。沿着前翼向后看，留意侧箱前方的导流板和轮胎的黄色软胎标识。',
+ '2018 年 2 月 19 日，Daniel Ricciardo 在银石驾驶 3 号赛车首次出场。这辆展车使用发布照片中的白色标识 P ZERO 光头胎。'
 ]
 function modal(kicker,heading,body,small=true){
  leave();gallery?.stop()
@@ -289,7 +291,10 @@ function modal(kicker,heading,body,small=true){
  overlay.scrollTop=0
 }
 function catalog(){
-   modal('VALE DOURADO   /   XII','展车目录',`<div class="grid">${cars.map((c,i)=>`<button style="--accent:#${c.color}" data-car="${i}" aria-current="${i===selected}" aria-label="${displayName(i)}"><img alt="" src="plates/${c.key}-small.webp"><small>${c.team}<span>${c.year==='CONCEPT'?'概念车':c.year}</span></small><strong>${label(i)}</strong></button>`).join('')}</div><p class="fine">${mode==='walk'?'选择赛车后，你会站在对应的展台前。按 E 近看车身。':'选择赛车查看整车。方向键可以切换车型和机位。'}</p>`,false)
+   // Group the three ground-floor exhibits without changing model IDs or the tour order.
+   const order=cars.map((c,i)=>i).sort((i,j)=>positions[i].base-positions[j].base||i-j)
+
+   modal('VALE DOURADO   /   XIV','展车目录',`<div class="grid">${order.map(i=>`<button style="--accent:#${cars[i].color}" data-car="${i}" aria-current="${i===selected}" aria-label="${displayName(i)}"><img alt="" src="plates/${cars[i].key}-small.webp"><small>${cars[i].team}<span>${cars[i].year==='CONCEPT'?'概念车':cars[i].year}</span></small><strong>${label(i)}</strong></button>`).join('')}</div><p class="fine">${mode==='walk'?'选择赛车后，你会站在对应的展台前。按 E 近看车身。':'选择赛车查看整车。方向键可以切换车型和机位。'}</p>`,false)
    panel.querySelectorAll('[data-car]').forEach(el=>el.onclick=()=>{
       const i=+el.dataset.car
       if(mode==='walk')walk(i)
@@ -300,7 +305,7 @@ function catalog(){
 function details(){
   const i=selected>=0?selected:lastHit>=0?lastHit:nearest
   const c=cars[i],values=measures[c.key].span
-  modal(`${two(i+1)} / 12     ·     ${c.year}`,displayName(i),`<img class="feature" src="plates/${c.key}-small.webp" alt="${displayName(i)}">
+  modal(`${two(i+1)} / ${cars.length}     ·     ${c.year}`,displayName(i),`<img class="feature" src="plates/${c.key}-small.webp" alt="${displayName(i)}">
   <p>${notes[i]}</p><div class="spec">${[2,0,1].map((a,j)=>`<div>${['车长','车宽','车高'][j]}<b>${values[a].toFixed(3)} m</b></div>`).join('')}</div>
   <p class="fine">尺寸根据当前展车模型的外包范围测量。${i===0?'X-01 为原创概念赛车。':''}</p>
   <div id="more"></div>`)
@@ -316,7 +321,7 @@ function details(){
 }
 function help(){
  modal('1996UNO    /    GALLERY','参观指南',`<h3>步行参观</h3>
- <p>中央是 X-01，前方一层是 2006 至 2024 年的赛车，最上层陈列 2026 赛季的六辆车。两侧楼梯通往上层。按 M 可以选择展车。</p>
+ <p>中央的 X-01 两侧陈列着两辆 RB14，前方一层是 2006 至 2024 年的赛车，最上层陈列 2026 赛季的六辆车。两侧楼梯通往上层。按 M 可以选择展车。</p>
  <dl><dt>W A S D</dt><dd>前进、向左、后退、向右</dd>
  <dt>点击画面</dt><dd>使用鼠标自由转向，Esc 释放鼠标。也可以按住左键拖动。若浏览器无法锁定鼠标，移到窗口边缘可持续转向。</dd>
  <dt>Shift　/　C</dt><dd>按住快走，按 C 切换低视角</dd>
