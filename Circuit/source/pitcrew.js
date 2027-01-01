@@ -96,7 +96,7 @@ function wheelService(){
        const which=t<1.56?1:2;
        if(parked.set!==which){
          parked.set=which;
-         parked.position.set(PIT.stall+turn.x,v.w14?w14Wheels[spin.name.slice(-2)].center[1]:contactFor(v).r,-PIT.stop+turn.z);
+         parked.position.set(PIT.stall+turn.x,v.amr26&&front?amr26Contact.front.r:v.w14?w14Wheels[spin.name.slice(-2)].center[1]:contactFor(v).r,-PIT.stop+turn.z);
          parked.rotation.copy(spare.quaternion)
        }
        car.root.worldToLocal(d.copy(parked.position));
@@ -183,7 +183,8 @@ function makePitTeam(parent){
  function shadow(x,z,w,h){piece(ao,0xeeeeee,x,.016,z,w,h,1,-pi/2)}
  function mechanic(base,z,phase,front,side,carrier,clock,axle,rim,station){
    const ferrari=car?.modelKey==='sf26';
-   const [navy,blue,red,yellow,white]=ferrari?[0xba0b18,0xea1623,0xf2f2e9,0xfdd032,0x191a20]:[0x10213b,0x1c3458,0xd83823,0xfcc442,0xf4eee3];
+   const [navy,blue,red,yellow,white]=car?.modelKey==='amr26'?[0x00463d,0x006f62,0xb6ed36,0xc5f345,0xe3f5ec]:
+     ferrari?[0xba0b18,0xea1623,0xf2f2e9,0xfdd032,0x191a20]:[0x10213b,0x1c3458,0xd83823,0xfcc442,0xf4eee3];
    const driveReach=ferrari?(front?.369:.354):.242;
    const f=front?-1:1,handed=side*f,t=phase.work;
    const loading=carrier?smooth(.35,1.24,station)*(1-smooth(2.1,3.16,station)):t;
@@ -277,8 +278,9 @@ function makePitTeam(parent){
    const atX=mix(PIT.stall,v.x,aligned),atZ=mix(-PIT.stop,v.z,aligned),yaw=v.yaw*aligned;
    const radius=v.sf26?.35792:v.w14?.363:v.r26?.354:v.x01?.336:v.mp421?.33:v.rb20?.36:v.w11?.335:v.formula?.326:v.sport?.321:.294;
    for(const front of [true,false])for(const side of [-1,1]){
-     const axle=v.sf26?(front?.800125:.763569):v.w17?(front?.778849403:.736575983):v.mac26?(front?.772688:.734013):v.w14?(front?.836725:.8129088):v.rb22?(front?.791:.736):v.r26?(front?.804:.762):v.x01?(front?.85554:.83614):v.mp421?(front?.724:.7095):v.hybrid?(front?.845:v.rb20?.798:.795):v.formula?(front?.83:.795):v.sport?.783:.714;
-     const offset=v.sf26?(front?-1.521979:2.010998):v.w17?(front?-1.615315923:1.784913652):v.mac26?(front?-1.7000355:1.7000355):v.w14?(front?-1.9956338:1.5947785):v.r26?(front?-1.7:1.7):v.x01?(front?-1.55:1.49):v.mp421?(front?-1.68:1.48):v.rb20?(front?-1.9:1.7):v.w11?(front?-2:1.726):v.formula?(front?-1.6:1.36):(front?-1:1)*(v.sport?1.26:1.18);
+     const amr=v.amr26&&(front?amr26Contact.front:amr26Contact);
+     const axle=amr?amr.x:v.sf26?(front?.800125:.763569):v.w17?(front?.778849403:.736575983):v.mac26?(front?.772688:.734013):v.w14?(front?.836725:.8129088):v.rb22?(front?.791:.736):v.r26?(front?.804:.762):v.x01?(front?.85554:.83614):v.mp421?(front?.724:.7095):v.hybrid?(front?.845:v.rb20?.798:.795):v.formula?(front?.83:.795):v.sport?.783:.714;
+     const offset=amr?amr.z:v.sf26?(front?-1.521979:2.010998):v.w17?(front?-1.615315923:1.784913652):v.mac26?(front?-1.7000355:1.7000355):v.w14?(front?-1.9956338:1.5947785):v.r26?(front?-1.7:1.7):v.x01?(front?-1.55:1.49):v.mp421?(front?-1.68:1.48):v.rb20?(front?-1.9:1.7):v.w11?(front?-2:1.726):v.formula?(front?-1.6:1.36):(front?-1:1)*(v.sport?1.26:1.18);
      heading=-yaw+(side<0?pi:0);ux=Math.cos(heading);uz=-Math.sin(heading);vx=Math.sin(heading);vz=ux;
      X=atX-Math.sin(yaw)*offset;Z=atZ+Math.cos(yaw)*offset;
      const phase=servicedCorner(elapsed,front,side);
@@ -291,7 +293,7 @@ function makePitTeam(parent){
      const carry=side>0?2.69:2.82;
      // During an unassisted pass leave room for a missed stop.
      const clear=!a.done&&!elapsed&&Math.abs(v.z-Z)<5.5?clamp(1.9-side*(X+side*base-v.x),0,.91):0;
-     const high=radius+.053*r;
+     const high=(amr?amr.r:radius)+.053*r;
      mechanic(base+clear,-s*step*.46,phase,front,side,0,time,axle,high,elapsed);
      mechanic(carry+clear-.21*step,carrierZ,phase,front,side,1,time,axle,high,elapsed);
      if(ready){

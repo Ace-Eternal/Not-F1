@@ -1,11 +1,15 @@
+// AMR26 沿用原模型原点，游戏局部 +Z 指向车尾。胎面宽取自轮胎网格，单位米。
+const amr26Contact={x:.7367,z:1.919903,r:.3542,width:.401605,
+  front:{x:.777,z:-1.479064,r:.35415,width:.315245},offset:.016618};
 function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,mp421=false,race=false,x01=false,custom=''){
   const w17=custom==='w17';
   const mac26=custom==='mac26';
   const w14=custom==='w14'&&!rb20;
   const rb22=custom==='rb22';
+  const amr26=custom==='amr26';
   const sf26=custom==='sf26';
   // r26 is the shared 2026 power unit switch. sf26 identifies the Ferrari.
-  const r26=sf26||w17||rb22||mac26||custom==='r26'||custom==='r26-27';
+  const r26=amr26||sf26||w17||rb22||mac26||custom==='r26'||custom==='r26-27';
   const hybrid=w11||rb20||w14||r26;
   sport=sport||formula;
   const baseRPM=x01?3950:mp421?4350:formula?3800:940;
@@ -18,7 +22,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
       value.every((t,i)=>Number.isFinite(t)&&(!i||t>value[i-1]))) reference=value;
   } catch(e){}
   const p={
-    sport,formula,w11,rb20,mp421,hybrid,w14,x01,r26,mac26,rb22,w17,sf26,steeringMode:1,x:0,y:0,z:22.5,yaw:0,speed:0,lateral:0,yawRate:0,
+    sport,formula,w11,rb20,mp421,hybrid,w14,x01,r26,mac26,rb22,w17,sf26,amr26,steeringMode:1,x:0,y:0,z:22.5,yaw:0,speed:0,lateral:0,yawRate:0,
     rpm:baseRPM,gear:1,steer:0,brake:0,throttle:0,handbrake:0,shifting:0,
     pitch:0,roll:0,heave:0,slope:0,bank:0,
     slip:0,wheelspin:0,impact:0,s:L-22.5,d:0,wet:0,surface:'road',
@@ -104,6 +108,12 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
   };
   if(w17)Object.assign(chassis,{wheelbase:3.400229575,halfTrack:.757712693,front:1.615315923,halfLength:2.585,halfWidth:.849});
   if(mac26)Object.assign(chassis,{wheelbase:3.400071,halfTrack:.7533505,front:1.7000355,halfLength:2.613053,halfWidth:.855496});
+  // 圆角碰撞盒的包络以实测长宽为准，窄边和长边各扣掉一次圆角半径。
+  if(amr26)Object.assign(chassis,{
+    wheelbase:amr26Contact.z-amr26Contact.front.z,front:-amr26Contact.front.z,
+    halfTrack:(amr26Contact.x+amr26Contact.front.x)/2,wheelRadius:amr26Contact.r,
+    halfLength:2.715648-chassis.radius,halfWidth:.958187-chassis.radius
+  });
   const {mass,wheelbase,halfTrack,front,inertia,wheelRadius,halfLength,halfWidth,radius,
     finalDrive,limitRPM,ratios,torque,gripF,gripR,airDrag,brakeAccel}=chassis;
   const rear=wheelbase-front,g=9.81;
@@ -155,13 +165,13 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
         return
       }
       const f=formula?front:wheelbase*.5,r=formula?rear:f;
-      const ft=w17?.778849403:halfTrack,rt=w17?.736575983:halfTrack;
+      const ft=amr26?amr26Contact.front.x:w17?.778849403:halfTrack,rt=amr26?amr26Contact.x:w17?.736575983:halfTrack;
       const a=f*along,b=ft*along,c=f*across,e=ft*across;
       const fl=shoulder(p.s+a+e,p.d+c-b),fr=shoulder(p.s+a-e,p.d+c+b);
       const rl=shoulder(p.s-r*along+rt*across,p.d-r*across-rt*along),rr=shoulder(p.s-r*along-rt*across,p.d-r*across+rt*along);
       p.y+=(fl+fr+rl+rr)*.25;
       p.slope+=(fl+fr-rl-rr)/(2*wheelbase);
-      p.bank+=(fr+rr-fl-rl)/(4*halfTrack);
+      p.bank+=amr26?.25*((fr-fl)/ft+(rr-rl)/rt):(fr+rr-fl-rl)/(4*halfTrack);
     }
   }
   attitude(sample(p.s));
@@ -230,7 +240,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
   function hit(q,ns,nd,gap,dt){
     const nx=q.tx*ns+q.rx*nd,nz=q.tz*ns+q.rz*nd;
     const sn=Math.sin(p.yaw),cs=Math.cos(p.yaw),f=sn*nx-cs*nz,r=cs*nx+sn*nz;
-    const overlap=halfLength*Math.abs(f)+halfWidth*Math.abs(r)+radius-gap-(w14?.5155455*f:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256)*f:x01?.247*f:mp421?.323*f:rb20?.358*f:hybrid?.356*f:formula?.25*f:0);
+    const overlap=halfLength*Math.abs(f)+halfWidth*Math.abs(r)+radius-gap-(amr26?amr26Contact.offset*f:w14?.5155455*f:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256)*f:x01?.247*f:mp421?.323*f:rb20?.358*f:hybrid?.356*f:formula?.25*f:0);
     if(overlap<=0)return false;
     p.x+=nx*(overlap+.001);p.z+=nz*(overlap+.001);
     const approach=Math.max(0,-vx*nx-vz*nz);
@@ -254,7 +264,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     const fs=Math.cos(p.yaw),fd=Math.sin(p.yaw);
     const mid=(lo+hi)*.5,extent=(hi-lo)*.5,across=6;
     const a=t-mid,b=d-PIT.facade-across;
-    const offset=w14?.5155455:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256):x01?.247:mp421?.323:rb20?.358:hybrid?.356:formula?.25:0;
+    const offset=amr26?amr26Contact.offset:w14?.5155455:r26?(sf26?.025:mac26?.273429:w17?.169:rb22?.2395:custom==='r26'?.24:.256):x01?.247:mp421?.323:rb20?.358:hybrid?.356:formula?.25:0;
     let depth=Infinity,ns=0,nd=0,best=0;
     for(const [u,v] of [[1,0],[0,1],[fs,fd],[-fd,fs]]){
       const ax=fs*u+fd*v,side=fs*v-fd*u;
@@ -324,7 +334,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
         // and let live drivers check the rack travel before setting off.
         if(!driver){
           const input=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
-          const target=input*(sf26?Math.PI/10:w14?Math.PI/10:w17?Math.PI/10:formula?.474:.526);
+          const target=input*(amr26?17*Math.PI/180:sf26?Math.PI/10:w14?Math.PI/10:w17?Math.PI/10:formula?.474:.526);
           p.steer+=((mac26?input*Math.PI/10:target)-p.steer)*ease(input?4.85:8.55,h);
           if(!input&&Math.abs(p.steer)<.00002)p.steer=0
         }
@@ -373,7 +383,7 @@ function makePhysics(sport=false,formula=false,demo=false,w11=false,rb20=false,m
     const formulaGain=1+sensitivity*(sensitivity<0?.045:.135);
     const rackRange=formula?(.019+.455/(1+.0072*U*U))*(1+.25*high)*formulaGain*(hybrid?1+.225*smooth(8,24,U):1):
       Math.min(.61,lock*gain*(1+high*(.45+.14*sensitivity)));
-    const range=sf26?Math.min(Math.PI/10,rackRange):rackRange;
+    const range=amr26?Math.min(17*Math.PI/180,rackRange):sf26?Math.min(Math.PI/10,rackRange):rackRange;
     const opposite=cmd*p.steer<0;
     const attack=(19.6-6.4*fast)*(1+.32*sensitivity);
     const response=cmd===0?23-3*fast+9*high:opposite?34-4*fast+17*high:attack*(1+.88*high);

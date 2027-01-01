@@ -15,3 +15,5 @@
 - [RB22 · 03 改编说明](../RB22/CREDITS.md) · 重新制作轮组、刹车、驾驶舱与灯具，采用同源高清贴图，原始 GLB 另存。
 
 - [SF-26 · 44 号车](../SF26/CREDITS.md) · 保留原始车身与涂装，制作轮组、制动、主动翼机构、驾驶设备、车手和灯光。游戏数据为 `ferrari_sf26_44.js`。
+
+- [Aston Martin AMR26 · Fernando Alonso 14](https://sketchfab.com/3d-models/a50d1c7bc086455c9412470d93fc3fc7) · Dave Love / Tyler_Dave · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。2026-12-26，Codex。改编车身和涂装、轮组、方向盘、前后活动翼与连杆，适配三档游戏网格、实时仪表和既有游戏驾驶员。数据文件 `aston_martin_amr26_14.js`。[来源与修改说明](../AMR26/CREDITS.md)。

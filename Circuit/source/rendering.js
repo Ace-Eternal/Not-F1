@@ -12,7 +12,10 @@ function paint(dt,vehicle=state){
  alignCar(dt,state);
  if(grandPrix)raceCars.update(dt);
  if(options.inspect)inspection.orbit(state,dt);else placeCamera(state,options.view,dt,snap);
- if(state.w17&&options.inspect&&options.studio){
+ if(state.amr26&&options.inspect&&options.studio){
+   (amr26Studio??=makeW17Studio())();
+   lastReflection=false;lastShadow=-1;
+ }else if(state.w17&&options.inspect&&options.studio){
    (w17Studio??=makeW17Studio())();
    lastReflection=false;lastShadow=-1;
  }else if(state.mac26&&options.inspect&&options.studio){

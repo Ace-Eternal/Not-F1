@@ -240,6 +240,7 @@ const raceUI=(()=>{
      if(entries.some(e=>e.model==='w14'))await prepareW14();
      if(entries.some(e=>e.model==='sf26'))await prepareSF26();
      if(entries.some(e=>e.model==='rb22'))await prepareRB22();
+     if(entries.some(e=>e.model==='amr26'))await prepareAMR26();
      const gp=makeGrandPrix(entries,laps,Math.floor(Math.random()*0x7fffffff));
      if(spectator){
        gp.me=gp.field[first];gp.state=gp.me.p;
