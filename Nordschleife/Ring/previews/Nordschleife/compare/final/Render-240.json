@@ -1,0 +1,50 @@
+[
+  {
+    "frame": 240,
+    "camera": "240   /   Brünnchen  ·  spectator bend",
+    "width": 1440,
+    "height": 960,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "path": "Frame-240.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 112.87,
+    "sha256": "15198077069bee4158afe16714eec02ed64387683e1ba8020b528196bf5c2c6b",
+    "lens_mm": 45.4065,
+    "focus_m": 27.8746,
+    "f_stop": 8.0,
+    "world_matrix": [
+      [
+        0.78773659,
+        0.19645432,
+        -0.58384657,
+        3124.95605469
+      ],
+      [
+        -0.61601228,
+        0.2512193,
+        -0.74660432,
+        1520.69628906
+      ],
+      [
+        0.0,
+        0.94778419,
+        0.31891286,
+        74.21500397
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  }
+]

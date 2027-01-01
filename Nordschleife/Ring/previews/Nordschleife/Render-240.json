@@ -1,0 +1,50 @@
+[
+  {
+    "frame": 240,
+    "camera": "Road 240  /  Brünnchen",
+    "width": 2304,
+    "height": 1536,
+    "device": "CPU",
+    "samples": 64,
+    "bits_per_channel": 16,
+    "motion_blur": true,
+    "path": "Frame-240.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 862.54,
+    "sha256": "95804e8099dbe281bdca1ff8f687b85ce2486e584a8fcb222faa4c9a958d18e8",
+    "lens_mm": 32.0,
+    "focus_m": 9.5,
+    "f_stop": 10.0,
+    "world_matrix": [
+      [
+        0.8547734,
+        0.19221489,
+        -0.4820953,
+        3136.60644531
+      ],
+      [
+        -0.51900136,
+        0.31656989,
+        -0.79399061,
+        1531.12280273
+      ],
+      [
+        3e-08,
+        0.92889017,
+        0.37035531,
+        68.8319397
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  }
+]

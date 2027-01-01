@@ -1,0 +1,14 @@
+[
+  {
+    "frame": 240,
+    "camera": "240   /   Brünnchen  ·  spectator bend",
+    "width": 1440,
+    "height": 960,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 99.68,
+    "path": "Frame-240.png"
+  }
+]

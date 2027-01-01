@@ -1,0 +1,74 @@
+[
+  {
+    "frame": 240,
+    "camera": "Road 240  /  Brünnchen",
+    "width": 2160,
+    "height": 1440,
+    "device": "CPU",
+    "samples": 48,
+    "bits_per_channel": 16,
+    "motion_blur": true,
+    "seconds": 339.02,
+    "path": "Frame-240.png"
+  },
+  {
+    "frame": 250,
+    "camera": "Road 250  /  Pflanzgarten",
+    "width": 2160,
+    "height": 1440,
+    "device": "CPU",
+    "samples": 48,
+    "bits_per_channel": 16,
+    "motion_blur": true,
+    "seconds": 337.09,
+    "path": "Frame-250.png"
+  },
+  {
+    "frame": 160,
+    "camera": "Road 160  /  Fuchsröhre",
+    "width": 2160,
+    "height": 1440,
+    "device": "CPU",
+    "samples": 48,
+    "bits_per_channel": 16,
+    "motion_blur": true,
+    "seconds": 967.56,
+    "path": "Frame-160.png"
+  },
+  {
+    "frame": 20,
+    "camera": "Road 020  /  Karussell",
+    "width": 2160,
+    "height": 1440,
+    "device": "CPU",
+    "samples": 48,
+    "bits_per_channel": 16,
+    "motion_blur": true,
+    "seconds": 373.21,
+    "path": "Frame-020.png"
+  },
+  {
+    "frame": 170,
+    "camera": "170   /   Adenauer Forst  ·  change of direction",
+    "width": 2160,
+    "height": 1440,
+    "device": "CPU",
+    "samples": 48,
+    "bits_per_channel": 16,
+    "motion_blur": true,
+    "seconds": 433.57,
+    "path": "Frame-170.png"
+  },
+  {
+    "frame": 50,
+    "camera": "050   /   Apex   •   47 mm",
+    "width": 2160,
+    "height": 1440,
+    "device": "CPU",
+    "samples": 48,
+    "bits_per_channel": 16,
+    "motion_blur": true,
+    "seconds": 424.91,
+    "path": "Frame-050.png"
+  }
+]

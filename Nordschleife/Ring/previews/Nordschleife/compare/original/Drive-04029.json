@@ -1,0 +1,86 @@
+[
+  {
+    "station_m": 4029,
+    "camera": "Drive 04029  /  Aremberg",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 97.08,
+    "path": "Driver-04029.png"
+  },
+  {
+    "station_m": 4772,
+    "camera": "Drive 04772  /  Fuchsröhre",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 128.27,
+    "path": "Driver-04772.png"
+  },
+  {
+    "station_m": 7884,
+    "camera": "Drive 07884  /  Breidscheid",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 44.41,
+    "path": "Driver-07884.png"
+  },
+  {
+    "station_m": 10211,
+    "camera": "Drive 10211  /  Kesselchen",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 109.3,
+    "path": "Driver-10211.png"
+  },
+  {
+    "station_m": 14516,
+    "camera": "Drive 14516  /  Brünnchen",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 50.41,
+    "path": "Driver-14516.png"
+  },
+  {
+    "station_m": 19252,
+    "camera": "Drive 19252  /  Antoniusbuche",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 27.33,
+    "path": "Driver-19252.png"
+  },
+  {
+    "station_m": 20818,
+    "camera": "Drive 20818  /  T13",
+    "width": 1440,
+    "height": 810,
+    "device": "CPU",
+    "samples": 24,
+    "bits_per_channel": 8,
+    "motion_blur": false,
+    "seconds": 21.97,
+    "path": "Driver-20818.png"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "station_m": 4029,
+    "camera": "Drive 04029  /  Aremberg",
+    "width": 2304,
+    "height": 1296,
+    "device": "CPU",
+    "samples": 64,
+    "bits_per_channel": 16,
+    "motion_blur": false,
+    "path": "Driver-04029.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 641.46,
+    "sha256": "e021737a4091a58357f638616a45c350b9f80c0a6ff1046090b09febfc3c6b0a",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        0.33756846,
+        0.16084062,
+        -0.92745775,
+        -2887.10742188
+      ],
+      [
+        -0.94049078,
+        0.01675872,
+        -0.33940583,
+        555.65722656
+      ],
+      [
+        -0.03904722,
+        0.9868381,
+        0.15692632,
+        44.08502197
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 7884,
+    "camera": "Drive 07884  /  Breidscheid",
+    "width": 2304,
+    "height": 1296,
+    "device": "CPU",
+    "samples": 64,
+    "bits_per_channel": 16,
+    "motion_blur": false,
+    "path": "Driver-07884.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 503.02,
+    "sha256": "5a1e84bfacb5853e5d1c9a499ae88d9e4665d5be3211c616a87e6e72a15e7403",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        0.13778879,
+        0.12694725,
+        -0.98229247,
+        -886.98553467
+      ],
+      [
+        -0.98828137,
+        -0.04814607,
+        -0.144851,
+        2527.60083008
+      ],
+      [
+        -0.06568202,
+        0.99074024,
+        0.11882567,
+        -132.73034668
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "station_m": 10211,
+    "camera": "Drive 10211  /  Kesselchen",
+    "width": 2304,
+    "height": 1296,
+    "device": "CPU",
+    "samples": 64,
+    "bits_per_channel": 16,
+    "motion_blur": false,
+    "path": "Driver-10211.png",
+    "project": "Nordschleife-Studio.blend",
+    "saved_ns": 1798567051715691200,
+    "seconds": 842.8,
+    "sha256": "fa8b23f67d58fea59abcf20cd8922fbfb8d360a0d645c333bc6626f53d9966b4",
+    "lens_mm": 21.5,
+    "focus_m": 13.0,
+    "f_stop": 9.0,
+    "world_matrix": [
+      [
+        -0.14439602,
+        -0.02840133,
+        -0.98911232,
+        694.33270264
+      ],
+      [
+        -0.98947251,
+        -0.0056431,
+        0.14461066,
+        2228.80639648
+      ],
+      [
+        -0.00968881,
+        0.99958068,
+        -0.02728748,
+        -58.42855072
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shift_xy": [
+      0.0,
+      0.0
+    ]
+  }
+]
