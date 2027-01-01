@@ -1,0 +1,1 @@
+{"date":"2026-12-26","author":"Codex","question":"如何处理车手与车载参照？","evidence":["reference/README.md","interior/README.md","source/fit_driver.py","work/occlusion2.log"],"conclusion":"上海站同场次照片为主，方向盘补充两场资料。仅以本地灰模检查驾驶员姿态，成品排除未独立核权的资产。"}

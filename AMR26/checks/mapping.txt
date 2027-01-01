@@ -1,0 +1,604 @@
+0 Counter({np.str_('body'): 326})
+1 Counter({np.str_('body'): 17940})
+02.0006 [(np.str_('body'), 134), (np.str_('suspension'), 36)] 0.0202
+02.0007 [(np.str_('upright_fr'), 108)] 0.0148
+02.0008 [(np.str_('upright_fr'), 124)] 0.013
+02.0009 [(np.str_('suspension'), 454), (np.str_('upright_fr'), 146)] 0.0182
+02.0010 [(np.str_('upright_fr'), 132)] 0.0047
+02.0011 [(np.str_('upright_fr'), 120)] 0.004
+02.0012 [(np.str_('suspension'), 391), (np.str_('upright_fr'), 43)] 0.0146
+02.0013 [(np.str_('suspension'), 283), (np.str_('upright_fr'), 74)] 0.0156
+02.0014 [(np.str_('suspension'), 397), (np.str_('upright_fr'), 60)] 0.0075
+02.0016 [(np.str_('upright_fr'), 124)] 0.0098
+02.0017 [(np.str_('upright_fr'), 119)] 0.0085
+02.0018 [(np.str_('suspension'), 356), (np.str_('upright_fr'), 33)] 0.008
+02.0019 [(np.str_('upright_rr'), 119)] 0.0065
+02.0020 [(np.str_('upright_rr'), 110), (np.str_('suspension'), 6)] 0.0068
+02.0021 [(np.str_('upright_rr'), 90), (np.str_('suspension'), 26)] 0.0085
+02.0022 [(np.str_('upright_rr'), 56)] 0.0053
+02.0023 [(np.str_('upright_rr'), 52), (np.str_('suspension'), 50)] 0.0049
+02.0024 [(np.str_('suspension'), 661), (np.str_('upright_rr'), 5)] 0.0128
+02.0025 [(np.str_('suspension'), 494)] 0.0119
+02.0026 [(np.str_('suspension'), 205)] 0.0004
+02.0027 [(np.str_('suspension'), 412)] 0.0004
+02.0028 [(np.str_('front_flap'), 500)] 0.0395
+02.0029 [(np.str_('suspension'), 466), (np.str_('upright_fr'), 12)] 0.0004
+02.0030 [(np.str_('upright_rr'), 115), (np.str_('suspension'), 9)] 0.0058
+02.0031 [(np.str_('suspension'), 52)] 0.0017
+02.0033 [(np.str_('front_flap'), 500)] 0.0395
+02.0034 [(np.str_('suspension'), 661), (np.str_('upright_rl'), 5)] 0.0128
+02.0035 [(np.str_('suspension'), 494)] 0.0119
+02.0036 [(np.str_('suspension'), 205)] 0.0004
+02.0037 [(np.str_('suspension'), 412)] 0.0004
+02.0038 [(np.str_('suspension'), 52)] 0.0017
+02.0039 [(np.str_('suspension'), 465), (np.str_('upright_fl'), 13)] 0.0004
+02.0040 [(np.str_('suspension'), 356), (np.str_('upright_fl'), 33)] 0.0079
+02.0041 [(np.str_('suspension'), 391), (np.str_('upright_fl'), 43)] 0.0146
+02.0042 [(np.str_('suspension'), 401), (np.str_('upright_fl'), 56)] 0.0076
+02.0043 [(np.str_('suspension'), 283), (np.str_('upright_fl'), 74)] 0.0155
+02.0044 [(np.str_('body'), 129), (np.str_('suspension'), 41)] 0.0199
+02.0045 [(np.str_('suspension'), 454), (np.str_('upright_fl'), 146)] 0.0182
+02.0047 [(np.str_('upright_rl'), 105), (np.str_('suspension'), 19)] 0.0056
+02.0048 [(np.str_('upright_rl'), 119)] 0.0065
+02.0049 [(np.str_('suspension'), 56), (np.str_('upright_rl'), 46)] 0.0047
+02.0050 [(np.str_('upright_rl'), 56)] 0.0053
+02.0051 [(np.str_('upright_fl'), 119)] 0.0085
+02.0052 [(np.str_('upright_rl'), 91), (np.str_('suspension'), 25)] 0.0085
+02.0053 [(np.str_('upright_rl'), 109), (np.str_('suspension'), 7)] 0.0066
+02.0054 [(np.str_('upright_fl'), 124)] 0.0098
+02.0055 [(np.str_('upright_fl'), 120)] 0.0039
+02.0056 [(np.str_('upright_fl'), 132)] 0.0047
+02.0057 [(np.str_('upright_fl'), 124)] 0.0129
+02.0058 [(np.str_('upright_fl'), 108)] 0.0149
+2 Counter({np.str_('body'): 13187, np.str_('suspension'): 8620, np.str_('upright_fr'): 1095, np.str_('upright_fl'): 1092, np.str_('front_flap'): 1000, np.str_('upright_rr'): 547, np.str_('upright_rl'): 531})
+03.0024 [(np.str_('drs_flap'), 197)] 0.0189
+03.0025 [(np.str_('body'), 140), (np.str_('front_flap'), 3)] 0.0857
+03.0028 [(np.str_('drs_flap'), 140)] 0.0361
+03.0030 [(np.str_('drs_flap'), 161)] 0.0261
+03.0032 [(np.str_('upright_rr'), 54)] 0.0419
+03.0116 [(np.str_('body'), 207), (np.str_('front_flap'), 51)] 0.0618
+03.0118 [(np.str_('drs_flap'), 34)] 0.0412
+03.0133 [(np.str_('drs_flap'), 208)] 0.0234
+03.0137 [(np.str_('drs_flap'), 100)] 0.044
+03.0231 [(np.str_('upright_rl'), 54)] 0.0419
+03.0232 [(np.str_('body'), 140), (np.str_('front_flap'), 3)] 0.0857
+03.0235 [(np.str_('drs_flap'), 161)] 0.0261
+03.0236 [(np.str_('drs_flap'), 140)] 0.0361
+03.0237 [(np.str_('drs_flap'), 197)] 0.0189
+3 Counter({np.str_('body'): 10113, np.str_('drs_flap'): 1338, np.str_('front_flap'): 57, np.str_('upright_rr'): 54, np.str_('upright_rl'): 54})
+4 Counter({np.str_('body'): 122})
+5 Counter({np.str_('body'): 62})
+6 Counter({np.str_('body'): 10711})
+07.0005 [(np.str_('drs_flap'), 20)] 0.0247
+07.0006 [(np.str_('drs_flap'), 14), (np.str_('body'), 4)] 0.0394
+07.0009 [(np.str_('drs_flap'), 476)] 0.0217
+07.0010 [(np.str_('drs_flap'), 324)] 0.0172
+07.0014 [(np.str_('drs_flap'), 16)] 0.0245
+07.0015 [(np.str_('drs_flap'), 16)] 0.0152
+07.0016 [(np.str_('drs_flap'), 16)] 0.0201
+07.0017 [(np.str_('drs_flap'), 184)] 0.0162
+07.0021 [(np.str_('drs_flap'), 16)] 0.0223
+07.0023 [(np.str_('body'), 13), (np.str_('drs_flap'), 3)] 0.0407
+07.0024 [(np.str_('drs_flap'), 16)] 0.0201
+07.0025 [(np.str_('drs_flap'), 16)] 0.0172
+07.0026 [(np.str_('drs_flap'), 16)] 0.0169
+07.0028 [(np.str_('drs_flap'), 16)] 0.0203
+07.0029 [(np.str_('drs_flap'), 16)] 0.0418
+07.0030 [(np.str_('drs_flap'), 16)] 0.0221
+07.0035 [(np.str_('drs_flap'), 16)] 0.0221
+07.0036 [(np.str_('drs_flap'), 16)] 0.0418
+07.0037 [(np.str_('drs_flap'), 16)] 0.0203
+07.0039 [(np.str_('drs_flap'), 16)] 0.0169
+07.0040 [(np.str_('drs_flap'), 16)] 0.0172
+07.0041 [(np.str_('drs_flap'), 16)] 0.0201
+07.0042 [(np.str_('body'), 13), (np.str_('drs_flap'), 3)] 0.0407
+07.0044 [(np.str_('drs_flap'), 16)] 0.0223
+07.0049 [(np.str_('drs_flap'), 16)] 0.0201
+07.0050 [(np.str_('drs_flap'), 16)] 0.0152
+07.0051 [(np.str_('drs_flap'), 16)] 0.0245
+07.0057 [(np.str_('drs_flap'), 14), (np.str_('body'), 4)] 0.0394
+07.0058 [(np.str_('drs_flap'), 20)] 0.0247
+7 Counter({np.str_('body'): 23026, np.str_('drs_flap'): 1378})
+08.0001 [(np.str_('body'), 18682), (np.str_('suspension'), 12), (np.str_('upright_rl'), 1), (np.str_('upright_rr'), 1)] 0.0296
+08.0002 [(np.str_('upright_fr'), 3221)] 0.012
+08.0003 [(np.str_('upright_rr'), 3877), (np.str_('body'), 1)] 0.0083
+08.0004 [(np.str_('upright_fr'), 690)] 0.0213
+08.0007 [(np.str_('body'), 227), (np.str_('upright_fr'), 81)] 0.0604
+08.0009 [(np.str_('upright_fr'), 142)] 0.0085
+08.0010 [(np.str_('upright_fr'), 206)] 0.0078
+08.0011 [(np.str_('upright_fr'), 142)] 0.009
+08.0012 [(np.str_('upright_fr'), 110)] 0.0152
+08.0013 [(np.str_('upright_fr'), 197)] 0.0072
+08.0014 [(np.str_('upright_fr'), 788)] 0.0164
+08.0015 [(np.str_('upright_fr'), 110)] 0.0054
+08.0018 [(np.str_('drs_flap'), 1094)] 0.0142
+08.0019 [(np.str_('suspension'), 10)] 0.0088
+08.0020 [(np.str_('drs_flap'), 115), (np.str_('body'), 93)] 0.0077
+08.0023 [(np.str_('upright_rr'), 259)] 0.0109
+08.0024 [(np.str_('upright_rr'), 259)] 0.0098
+08.0025 [(np.str_('upright_rr'), 219)] 0.0071
+08.0026 [(np.str_('upright_rr'), 219)] 0.0071
+08.0027 [(np.str_('suspension'), 10)] 0.0064
+08.0029 [(np.str_('drs_flap'), 240)] 0.0209
+08.0030 [(np.str_('body'), 354), (np.str_('drs_flap'), 86)] 0.015
+08.0040 [(np.str_('suspension'), 10), (np.str_('body'), 2)] 0.0158
+08.0041 [(np.str_('suspension'), 10), (np.str_('body'), 3)] 0.0163
+08.0043 [(np.str_('body'), 8), (np.str_('suspension'), 4)] 0.0213
+08.0044 [(np.str_('body'), 7), (np.str_('suspension'), 5)] 0.022
+08.0045 [(np.str_('suspension'), 9), (np.str_('body'), 6)] 0.0196
+08.0046 [(np.str_('suspension'), 8), (np.str_('body'), 7)] 0.0193
+08.0047 [(np.str_('suspension'), 8), (np.str_('body'), 4)] 0.0078
+08.0049 [(np.str_('suspension'), 8), (np.str_('body'), 4)] 0.0078
+08.0050 [(np.str_('suspension'), 9), (np.str_('body'), 3)] 0.0109
+08.0051 [(np.str_('suspension'), 9), (np.str_('body'), 3)] 0.0113
+08.0053 [(np.str_('suspension'), 22), (np.str_('body'), 1)] 0.0004
+08.0054 [(np.str_('body'), 3246), (np.str_('suspension'), 72)] 0.0184
+08.0057 [(np.str_('body'), 14), (np.str_('suspension'), 2)] 0.0061
+08.0058 [(np.str_('body'), 193), (np.str_('suspension'), 24)] 0.0079
+08.0059 [(np.str_('suspension'), 8), (np.str_('body'), 2)] 0.0004
+08.0061 [(np.str_('body'), 197), (np.str_('suspension'), 22)] 0.0076
+08.0071 [(np.str_('body'), 186), (np.str_('suspension'), 31)] 0.0079
+08.0072 [(np.str_('body'), 197), (np.str_('suspension'), 22)] 0.0076
+08.0073 [(np.str_('suspension'), 10)] 0.0064
+08.0074 [(np.str_('body'), 14), (np.str_('suspension'), 2)] 0.0061
+08.0076 [(np.str_('suspension'), 7), (np.str_('body'), 3)] 0.0004
+08.0078 [(np.str_('suspension'), 10)] 0.0087
+08.0081 [(np.str_('suspension'), 22), (np.str_('body'), 1)] 0.0004
+08.0082 [(np.str_('suspension'), 9), (np.str_('body'), 3)] 0.0109
+08.0083 [(np.str_('suspension'), 9), (np.str_('body'), 3)] 0.0113
+08.0085 [(np.str_('suspension'), 8), (np.str_('body'), 4)] 0.0075
+08.0086 [(np.str_('suspension'), 8), (np.str_('body'), 4)] 0.0077
+08.0087 [(np.str_('suspension'), 8), (np.str_('body'), 7)] 0.0193
+08.0088 [(np.str_('suspension'), 9), (np.str_('body'), 6)] 0.0196
+08.0089 [(np.str_('body'), 7), (np.str_('suspension'), 5)] 0.0221
+08.0090 [(np.str_('body'), 8), (np.str_('suspension'), 4)] 0.0214
+08.0093 [(np.str_('suspension'), 8), (np.str_('body'), 5)] 0.0163
+08.0094 [(np.str_('suspension'), 8), (np.str_('body'), 4)] 0.0159
+08.0100 [(np.str_('upright_rl'), 219)] 0.0071
+08.0101 [(np.str_('upright_rl'), 259)] 0.0098
+08.0103 [(np.str_('upright_rl'), 219)] 0.0071
+08.0104 [(np.str_('upright_rl'), 259)] 0.0109
+08.0106 [(np.str_('upright_rl'), 3877), (np.str_('body'), 1)] 0.0083
+08.0107 [(np.str_('body'), 227), (np.str_('upright_fl'), 81)] 0.0604
+08.0109 [(np.str_('drs_flap'), 115), (np.str_('body'), 93)] 0.0077
+08.0110 [(np.str_('upright_fl'), 3289)] 0.0121
+08.0111 [(np.str_('upright_fl'), 690)] 0.0212
+08.0113 [(np.str_('upright_fl'), 142)] 0.0085
+08.0114 [(np.str_('upright_fl'), 142)] 0.009
+08.0116 [(np.str_('upright_fl'), 788)] 0.0164
+08.0117 [(np.str_('upright_fl'), 110)] 0.0055
+08.0118 [(np.str_('upright_fl'), 110)] 0.0127
+08.0119 [(np.str_('upright_fl'), 197)] 0.0072
+08.0120 [(np.str_('upright_fl'), 206)] 0.0073
+8 Counter({np.str_('body'): 51640, np.str_('upright_fl'): 5755, np.str_('upright_fr'): 5687, np.str_('upright_rl'): 4834, np.str_('upright_rr'): 4834, np.str_('drs_flap'): 1650, np.str_('suspension'): 442})
+9 Counter({np.str_('body'): 1004})
+10.0012 [(np.str_('front_flap'), 98)] 0.0658
+10.0014 [(np.str_('drs_flap'), 88)] 0.0217
+10.0015 [(np.str_('drs_flap'), 168)] 0.0274
+10.0016 [(np.str_('drs_flap'), 166)] 0.017
+10.0017 [(np.str_('drs_flap'), 226)] 0.0192
+10.0058 [(np.str_('front_flap'), 98)] 0.0658
+10 Counter({np.str_('body'): 6987, np.str_('drs_flap'): 648, np.str_('front_flap'): 196})
+11.0000 [(np.str_('wheel_fr'), 72)] 0.0058
+11.0001 [(np.str_('wheel_fr'), 10)] 0.0053
+11.0002 [(np.str_('wheel_rr'), 72)] 0.0064
+11.0003 [(np.str_('wheel_rr'), 10)] 0.0065
+11.0004 [(np.str_('wheel_rl'), 10)] 0.0065
+11.0005 [(np.str_('wheel_rl'), 72)] 0.0064
+11.0006 [(np.str_('wheel_fl'), 10)] 0.0052
+11.0007 [(np.str_('wheel_fl'), 72)] 0.0057
+11 Counter({np.str_('wheel_rl'): 82, np.str_('wheel_rr'): 82, np.str_('wheel_fr'): 82, np.str_('wheel_fl'): 82})
+12.0000 [(np.str_('wheel_fr'), 3963)] 0.0149
+12.0001 [(np.str_('wheel_fr'), 1752)] 0.0183
+12.0002 [(np.str_('wheel_fr'), 140)] 0.0123
+12.0003 [(np.str_('wheel_rr'), 4264)] 0.0064
+12.0004 [(np.str_('wheel_rr'), 1752)] 0.0064
+12.0005 [(np.str_('wheel_fr'), 36)] 0.0136
+12.0006 [(np.str_('wheel_fr'), 36)] 0.0107
+12.0007 [(np.str_('wheel_fr'), 78)] 0.0117
+12.0008 [(np.str_('wheel_fr'), 78)] 0.0128
+12.0009 [(np.str_('wheel_fr'), 36)] 0.0374
+12.0010 [(np.str_('wheel_rr'), 38)] 0.0259
+12.0011 [(np.str_('wheel_rr'), 38)] 0.0214
+12.0012 [(np.str_('wheel_rr'), 38)] 0.008
+12.0013 [(np.str_('wheel_rr'), 38)] 0.0064
+12.0014 [(np.str_('wheel_rr'), 38)] 0.0064
+12.0015 [(np.str_('wheel_rr'), 38)] 0.0064
+12.0016 [(np.str_('wheel_fr'), 36)] 0.0135
+12.0017 [(np.str_('wheel_fr'), 36)] 0.033
+12.0018 [(np.str_('wheel_fr'), 36)] 0.0185
+12.0019 [(np.str_('wheel_fr'), 420)] 0.0106
+12.0020 [(np.str_('wheel_fr'), 36)] 0.0106
+12.0021 [(np.str_('wheel_fr'), 36)] 0.0091
+12.0022 [(np.str_('wheel_fr'), 36)] 0.0092
+12.0023 [(np.str_('wheel_fr'), 36)] 0.0102
+12.0024 [(np.str_('wheel_fr'), 36)] 0.009
+12.0025 [(np.str_('wheel_fr'), 36)] 0.0112
+12.0026 [(np.str_('wheel_fr'), 36)] 0.0087
+12.0027 [(np.str_('wheel_fr'), 36)] 0.0084
+12.0028 [(np.str_('wheel_fr'), 36)] 0.0093
+12.0029 [(np.str_('wheel_fr'), 36)] 0.0093
+12.0030 [(np.str_('wheel_fr'), 36)] 0.0099
+12.0031 [(np.str_('wheel_fr'), 36)] 0.0108
+12.0032 [(np.str_('wheel_fr'), 36)] 0.0101
+12.0033 [(np.str_('wheel_fr'), 36)] 0.0103
+12.0034 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0035 [(np.str_('wheel_rr'), 140)] 0.0064
+12.0036 [(np.str_('wheel_rr'), 78)] 0.0064
+12.0037 [(np.str_('wheel_rr'), 78)] 0.0064
+12.0038 [(np.str_('wheel_rr'), 420)] 0.0064
+12.0039 [(np.str_('wheel_rr'), 36)] 0.008
+12.0040 [(np.str_('wheel_rr'), 36)] 0.0078
+12.0041 [(np.str_('wheel_rr'), 36)] 0.0075
+12.0042 [(np.str_('wheel_rr'), 36)] 0.0072
+12.0043 [(np.str_('wheel_rr'), 36)] 0.0068
+12.0044 [(np.str_('wheel_rr'), 36)] 0.0065
+12.0045 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0046 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0047 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0048 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0049 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0050 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0051 [(np.str_('wheel_rr'), 36)] 0.0064
+12.0052 [(np.str_('wheel_rr'), 298)] 0.0064
+12.0053 [(np.str_('wheel_rr'), 56)] 0.0064
+12.0054 [(np.str_('wheel_fr'), 298)] 0.0094
+12.0055 [(np.str_('wheel_rr'), 32)] 0.0261
+12.0056 [(np.str_('wheel_rr'), 32)] 0.0191
+12.0057 [(np.str_('wheel_rr'), 32)] 0.0191
+12.0058 [(np.str_('wheel_rr'), 32)] 0.0064
+12.0059 [(np.str_('wheel_rr'), 32)] 0.0064
+12.0060 [(np.str_('wheel_rr'), 32)] 0.0064
+12.0061 [(np.str_('wheel_rr'), 32)] 0.0064
+12.0062 [(np.str_('wheel_rr'), 32)] 0.0064
+12.0063 [(np.str_('wheel_fr'), 32)] 0.013
+12.0064 [(np.str_('wheel_fr'), 32)] 0.0269
+12.0065 [(np.str_('wheel_fr'), 32)] 0.0102
+12.0066 [(np.str_('wheel_fr'), 32)] 0.0353
+12.0067 [(np.str_('wheel_fr'), 32)] 0.0039
+12.0068 [(np.str_('wheel_fr'), 32)] 0.0253
+12.0069 [(np.str_('wheel_fr'), 32)] 0.0038
+12.0070 [(np.str_('wheel_fr'), 32)] 0.0066
+12.0071 [(np.str_('wheel_rl'), 4264)] 0.0064
+12.0072 [(np.str_('wheel_fl'), 3963)] 0.0149
+12.0073 [(np.str_('wheel_rl'), 140)] 0.0064
+12.0074 [(np.str_('wheel_fl'), 32)] 0.0065
+12.0075 [(np.str_('wheel_fl'), 32)] 0.0252
+12.0076 [(np.str_('wheel_fl'), 32)] 0.0038
+12.0077 [(np.str_('wheel_fl'), 32)] 0.0353
+12.0078 [(np.str_('wheel_fl'), 32)] 0.0038
+12.0079 [(np.str_('wheel_fl'), 32)] 0.027
+12.0080 [(np.str_('wheel_fl'), 32)] 0.0101
+12.0081 [(np.str_('wheel_fl'), 32)] 0.0129
+12.0082 [(np.str_('wheel_rl'), 32)] 0.0261
+12.0083 [(np.str_('wheel_rl'), 32)] 0.0191
+12.0084 [(np.str_('wheel_rl'), 32)] 0.0191
+12.0085 [(np.str_('wheel_rl'), 32)] 0.0064
+12.0086 [(np.str_('wheel_rl'), 32)] 0.0064
+12.0087 [(np.str_('wheel_rl'), 32)] 0.0064
+12.0088 [(np.str_('wheel_rl'), 32)] 0.0064
+12.0089 [(np.str_('wheel_rl'), 32)] 0.0064
+12.0090 [(np.str_('wheel_fl'), 298)] 0.0096
+12.0091 [(np.str_('wheel_fl'), 140)] 0.0122
+12.0092 [(np.str_('wheel_rl'), 298)] 0.0064
+12.0093 [(np.str_('wheel_rl'), 36)] 0.008
+12.0094 [(np.str_('wheel_rl'), 36)] 0.0078
+12.0095 [(np.str_('wheel_rl'), 36)] 0.0075
+12.0096 [(np.str_('wheel_rl'), 36)] 0.0072
+12.0097 [(np.str_('wheel_rl'), 36)] 0.0068
+12.0098 [(np.str_('wheel_rl'), 36)] 0.0065
+12.0099 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0100 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0101 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0102 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0103 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0104 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0105 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0106 [(np.str_('wheel_rl'), 420)] 0.0064
+12.0107 [(np.str_('wheel_rl'), 56)] 0.0064
+12.0108 [(np.str_('wheel_rl'), 78)] 0.0064
+12.0109 [(np.str_('wheel_rl'), 78)] 0.0064
+12.0110 [(np.str_('wheel_fl'), 36)] 0.0102
+12.0111 [(np.str_('wheel_fl'), 420)] 0.0106
+12.0112 [(np.str_('wheel_fl'), 36)] 0.0106
+12.0113 [(np.str_('wheel_fl'), 36)] 0.01
+12.0114 [(np.str_('wheel_fl'), 36)] 0.0097
+12.0115 [(np.str_('wheel_fl'), 36)] 0.0098
+12.0116 [(np.str_('wheel_fl'), 36)] 0.0084
+12.0117 [(np.str_('wheel_fl'), 36)] 0.0092
+12.0118 [(np.str_('wheel_fl'), 36)] 0.0111
+12.0119 [(np.str_('wheel_fl'), 36)] 0.0086
+12.0120 [(np.str_('wheel_fl'), 36)] 0.0102
+12.0121 [(np.str_('wheel_fl'), 36)] 0.009
+12.0122 [(np.str_('wheel_fl'), 36)] 0.0091
+12.0123 [(np.str_('wheel_fl'), 36)] 0.0089
+12.0124 [(np.str_('wheel_rl'), 36)] 0.0064
+12.0125 [(np.str_('wheel_fl'), 36)] 0.0105
+12.0126 [(np.str_('wheel_rl'), 38)] 0.0259
+12.0127 [(np.str_('wheel_rl'), 38)] 0.0214
+12.0128 [(np.str_('wheel_rl'), 38)] 0.008
+12.0129 [(np.str_('wheel_rl'), 38)] 0.0064
+12.0130 [(np.str_('wheel_rl'), 38)] 0.0064
+12.0131 [(np.str_('wheel_rl'), 38)] 0.0064
+12.0132 [(np.str_('wheel_fl'), 36)] 0.0196
+12.0133 [(np.str_('wheel_fl'), 78)] 0.0127
+12.0134 [(np.str_('wheel_fl'), 36)] 0.0157
+12.0135 [(np.str_('wheel_fl'), 78)] 0.0116
+12.0136 [(np.str_('wheel_fl'), 36)] 0.0383
+12.0137 [(np.str_('wheel_fl'), 1752)] 0.0183
+12.0138 [(np.str_('wheel_fl'), 36)] 0.0105
+12.0139 [(np.str_('wheel_fl'), 36)] 0.0309
+12.0140 [(np.str_('wheel_rl'), 1752)] 0.0064
+12.0141 [(np.str_('wheel_fl'), 36)] 0.0116
+12 Counter({np.str_('wheel_rl'): 8074, np.str_('wheel_rr'): 8074, np.str_('wheel_fr'): 7705, np.str_('wheel_fl'): 7705})
+13.0000 [(np.str_('wheel_fr'), 665)] 0.0225
+13.0001 [(np.str_('wheel_rr'), 665)] 0.0064
+13.0002 [(np.str_('wheel_fr'), 665)] 0.0241
+13.0003 [(np.str_('wheel_rr'), 665)] 0.0063
+13.0004 [(np.str_('wheel_rl'), 665)] 0.0063
+13.0005 [(np.str_('wheel_fl'), 665)] 0.0241
+13.0006 [(np.str_('wheel_fl'), 665)] 0.0224
+13.0007 [(np.str_('wheel_rl'), 665)] 0.0064
+13 Counter({np.str_('wheel_rl'): 1330, np.str_('wheel_rr'): 1330, np.str_('wheel_fr'): 1330, np.str_('wheel_fl'): 1330})
+14.0000 [(np.str_('wheel_fr'), 3430)] 0.0229
+14.0001 [(np.str_('wheel_rr'), 3430)] 0.0064
+14.0002 [(np.str_('wheel_rl'), 3430)] 0.0064
+14.0003 [(np.str_('wheel_fl'), 3430)] 0.0229
+14 Counter({np.str_('wheel_rl'): 3430, np.str_('wheel_rr'): 3430, np.str_('wheel_fr'): 3430, np.str_('wheel_fl'): 3430})
+15 Counter({np.str_('body'): 4998})
+16 Counter({np.str_('body'): 14241})
+17 Counter({np.str_('body'): 322})
+18.0000 [(np.str_('steering_wheel'), 9034)] 0.0004
+18.0001 [(np.str_('steering_wheel'), 760)] 0.0004
+18.0002 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0003 [(np.str_('steering_wheel'), 24)] 0.0004
+18.0004 [(np.str_('steering_wheel'), 790)] 0.0004
+18.0005 [(np.str_('steering_wheel'), 168)] 0.0004
+18.0006 [(np.str_('steering_wheel'), 162)] 0.0004
+18.0007 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0008 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0009 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0010 [(np.str_('steering_wheel'), 17)] 0.0004
+18.0011 [(np.str_('steering_wheel'), 15)] 0.0004
+18.0012 [(np.str_('steering_wheel'), 14)] 0.0004
+18.0013 [(np.str_('steering_wheel'), 163)] 0.0004
+18.0014 [(np.str_('steering_wheel'), 167)] 0.0004
+18.0015 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0016 [(np.str_('steering_wheel'), 13)] 0.0004
+18.0017 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0018 [(np.str_('steering_wheel'), 22)] 0.0004
+18.0019 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0020 [(np.str_('steering_wheel'), 16)] 0.0004
+18.0021 [(np.str_('steering_wheel'), 144)] 0.0004
+18.0022 [(np.str_('steering_wheel'), 12)] 0.0004
+18 Counter({np.str_('steering_wheel'): 12529})
+19.0000 [(np.str_('steering_wheel'), 910)] 0.0004
+19.0001 [(np.str_('steering_wheel'), 192)] 0.0004
+19.0002 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0003 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0004 [(np.str_('steering_wheel'), 704)] 0.0004
+19.0005 [(np.str_('steering_wheel'), 156)] 0.0004
+19.0006 [(np.str_('steering_wheel'), 17)] 0.0004
+19.0007 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0008 [(np.str_('steering_wheel'), 5)] 0.0004
+19.0009 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0010 [(np.str_('steering_wheel'), 5)] 0.0004
+19.0011 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0012 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0013 [(np.str_('steering_wheel'), 5)] 0.0004
+19.0014 [(np.str_('steering_wheel'), 188)] 0.0004
+19.0015 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0016 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0017 [(np.str_('steering_wheel'), 7)] 0.0004
+19.0018 [(np.str_('steering_wheel'), 79)] 0.0004
+19.0019 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0020 [(np.str_('steering_wheel'), 52)] 0.0004
+19.0021 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0022 [(np.str_('steering_wheel'), 78)] 0.0004
+19.0023 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0024 [(np.str_('steering_wheel'), 5)] 0.0004
+19.0025 [(np.str_('steering_wheel'), 12)] 0.0004
+19.0026 [(np.str_('steering_wheel'), 6)] 0.0004
+19.0027 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0028 [(np.str_('steering_wheel'), 12)] 0.0004
+19.0029 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0030 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0031 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0032 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0033 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0034 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0035 [(np.str_('steering_wheel'), 20)] 0.0004
+19.0036 [(np.str_('steering_wheel'), 144)] 0.0004
+19.0037 [(np.str_('steering_wheel'), 48)] 0.0004
+19.0038 [(np.str_('steering_wheel'), 5)] 0.0004
+19.0039 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0040 [(np.str_('steering_wheel'), 10)] 0.0004
+19.0041 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0042 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0043 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0044 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0045 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0046 [(np.str_('steering_wheel'), 24)] 0.0004
+19.0047 [(np.str_('steering_wheel'), 76)] 0.0004
+19.0048 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0049 [(np.str_('steering_wheel'), 6)] 0.0004
+19.0050 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0051 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0052 [(np.str_('steering_wheel'), 93)] 0.0004
+19.0053 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0054 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0055 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0056 [(np.str_('steering_wheel'), 182)] 0.0004
+19.0057 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0058 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0059 [(np.str_('steering_wheel'), 96)] 0.0004
+19.0060 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0061 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0062 [(np.str_('steering_wheel'), 1370)] 0.0004
+19.0063 [(np.str_('steering_wheel'), 48)] 0.0004
+19.0064 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0065 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0066 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0067 [(np.str_('steering_wheel'), 4)] 0.0004
+19.0068 [(np.str_('steering_wheel'), 351)] 0.0004
+19.0069 [(np.str_('steering_wheel'), 27)] 0.0004
+19.0070 [(np.str_('steering_wheel'), 124)] 0.0004
+19.0071 [(np.str_('steering_wheel'), 182)] 0.0004
+19.0072 [(np.str_('steering_wheel'), 94)] 0.0004
+19.0073 [(np.str_('steering_wheel'), 144)] 0.0004
+19.0074 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0075 [(np.str_('steering_wheel'), 108)] 0.0004
+19.0076 [(np.str_('steering_wheel'), 108)] 0.0004
+19.0077 [(np.str_('steering_wheel'), 25)] 0.0004
+19.0078 [(np.str_('steering_wheel'), 23)] 0.0004
+19.0079 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0080 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0081 [(np.str_('steering_wheel'), 106)] 0.0004
+19.0082 [(np.str_('steering_wheel'), 48)] 0.0004
+19.0083 [(np.str_('steering_wheel'), 14)] 0.0004
+19.0084 [(np.str_('steering_wheel'), 182)] 0.0004
+19.0085 [(np.str_('steering_wheel'), 90)] 0.0004
+19.0086 [(np.str_('steering_wheel'), 84)] 0.0004
+19.0087 [(np.str_('steering_wheel'), 48)] 0.0004
+19.0088 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0089 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0090 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0091 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0092 [(np.str_('steering_wheel'), 4)] 0.0004
+19.0093 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0094 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0095 [(np.str_('steering_wheel'), 51)] 0.0004
+19.0096 [(np.str_('steering_wheel'), 51)] 0.0004
+19.0097 [(np.str_('steering_wheel'), 91)] 0.0004
+19.0098 [(np.str_('steering_wheel'), 182)] 0.0004
+19.0099 [(np.str_('steering_wheel'), 27)] 0.0004
+19.0100 [(np.str_('steering_wheel'), 96)] 0.0004
+19.0101 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0102 [(np.str_('steering_wheel'), 48)] 0.0004
+19.0103 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0104 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0105 [(np.str_('steering_wheel'), 182)] 0.0004
+19.0106 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0107 [(np.str_('steering_wheel'), 4)] 0.0004
+19.0108 [(np.str_('steering_wheel'), 94)] 0.0004
+19.0109 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0110 [(np.str_('steering_wheel'), 704)] 0.0004
+19.0111 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0112 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0113 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0114 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0115 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0116 [(np.str_('steering_wheel'), 144)] 0.0004
+19.0117 [(np.str_('steering_wheel'), 48)] 0.0004
+19.0118 [(np.str_('steering_wheel'), 10)] 0.0004
+19.0119 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0120 [(np.str_('steering_wheel'), 24)] 0.0004
+19.0121 [(np.str_('steering_wheel'), 6)] 0.0004
+19.0122 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0123 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0124 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0125 [(np.str_('steering_wheel'), 18)] 0.0004
+19.0126 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0127 [(np.str_('steering_wheel'), 36)] 0.0004
+19.0128 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0129 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0130 [(np.str_('steering_wheel'), 20)] 0.0004
+19.0131 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0132 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0133 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0134 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0135 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0136 [(np.str_('steering_wheel'), 77)] 0.0004
+19.0137 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0138 [(np.str_('steering_wheel'), 6)] 0.0004
+19.0139 [(np.str_('steering_wheel'), 6)] 0.0004
+19.0140 [(np.str_('steering_wheel'), 7)] 0.0004
+19.0141 [(np.str_('steering_wheel'), 52)] 0.0004
+19.0142 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0143 [(np.str_('steering_wheel'), 6)] 0.0004
+19.0144 [(np.str_('steering_wheel'), 12)] 0.0004
+19.0145 [(np.str_('steering_wheel'), 1)] 0.0004
+19.0146 [(np.str_('steering_wheel'), 12)] 0.0004
+19.0147 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0148 [(np.str_('steering_wheel'), 78)] 0.0004
+19.0149 [(np.str_('steering_wheel'), 180)] 0.0004
+19.0150 [(np.str_('steering_wheel'), 908)] 0.0004
+19.0151 [(np.str_('steering_wheel'), 156)] 0.0004
+19.0152 [(np.str_('steering_wheel'), 17)] 0.0004
+19.0153 [(np.str_('steering_wheel'), 2)] 0.0004
+19.0154 [(np.str_('steering_wheel'), 78)] 0.0004
+19.0155 [(np.str_('steering_wheel'), 72)] 0.0004
+19.0156 [(np.str_('steering_wheel'), 5)] 0.0004
+19.0157 [(np.str_('steering_wheel'), 192)] 0.0004
+19.0158 [(np.str_('steering_wheel'), 16)] 0.0004
+19.0159 [(np.str_('steering_wheel'), 2)] 0.0004
+19 Counter({np.str_('steering_wheel'): 11740})
+20.0000 [(np.str_('steering_wheel'), 128)] 0.0004
+20 Counter({np.str_('steering_wheel'): 128})
+21.0000 [(np.str_('steering_wheel'), 24)] 0.0004
+21.0001 [(np.str_('steering_wheel'), 24)] 0.0004
+21.0002 [(np.str_('steering_wheel'), 24)] 0.0004
+21.0003 [(np.str_('steering_wheel'), 24)] 0.0004
+21.0004 [(np.str_('steering_wheel'), 24)] 0.0004
+21.0005 [(np.str_('steering_wheel'), 24)] 0.0004
+21 Counter({np.str_('steering_wheel'): 144})
+22.0000 [(np.str_('steering_wheel'), 48)] 0.0004
+22 Counter({np.str_('steering_wheel'): 48})
+23.0000 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0001 [(np.str_('steering_wheel'), 4)] 0.0004
+23.0002 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0003 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0004 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0005 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0006 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0007 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0008 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0009 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0010 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0011 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0012 [(np.str_('steering_wheel'), 4)] 0.0004
+23.0013 [(np.str_('steering_wheel'), 29)] 0.0004
+23.0014 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0015 [(np.str_('steering_wheel'), 197)] 0.0004
+23.0016 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0017 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0018 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0019 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0020 [(np.str_('steering_wheel'), 4)] 0.0004
+23.0021 [(np.str_('steering_wheel'), 90)] 0.0004
+23.0022 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0023 [(np.str_('steering_wheel'), 4)] 0.0004
+23.0024 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0025 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0026 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0027 [(np.str_('steering_wheel'), 4)] 0.0004
+23.0028 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0029 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0030 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0031 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0032 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0033 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0034 [(np.str_('steering_wheel'), 30)] 0.0004
+23.0035 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0036 [(np.str_('steering_wheel'), 8)] 0.0004
+23.0037 [(np.str_('steering_wheel'), 2)] 0.0004
+23.0038 [(np.str_('steering_wheel'), 8)] 0.0004
+23 Counter({np.str_('steering_wheel'): 778})
+24.0000 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0001 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0002 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0003 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0004 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0005 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0006 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0007 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0008 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0009 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0010 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0011 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0012 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0013 [(np.str_('steering_wheel'), 18)] 0.0004
+24.0014 [(np.str_('steering_wheel'), 18)] 0.0004
+24 Counter({np.str_('steering_wheel'): 270})
+25.0000 [(np.str_('steering_wheel'), 116)] 0.0004
+25 Counter({np.str_('steering_wheel'): 116})

@@ -1,0 +1,1 @@
+{"date":"2026-12-26","author":"Codex","source":"work/base.glb","baseline":"271170 triangles, 26 materials","reference":["../SF26/source/BUILD.md","../W17/source/studio.py","../R26/source/rig.py","Racecraft/car.json"],"stack":"Blender 5.3.1 Cycles, glTF, scipy, Three.js","questions":["高：原始轴向与轮轴、活动面分界","高：同场照片与14号纹理","中：驾驶员许可和遮挡"],"tests":"本地几何端点、渲染、浏览器和回读","risk":"并行制作显存有限，降采样预检"}

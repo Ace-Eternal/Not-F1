@@ -1,0 +1,46 @@
+;FFMETADATA1
+title=Aston Martin AMR26 · 14 · Fernando Alonso
+artist=Codex
+date=2026-12-26
+copyright=2026 Aston Martin AMR26 by Dave Love (Tyler_Dave), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+comment=Original car https://sketchfab.com/3d-models/a50d1c7bc086455c9412470d93fc3fc7 · Geometry, materials, rig, cameras and Cycles animation adapted by Codex. Simulated values.
+[CHAPTER]
+TIMEBASE=1/24
+START=0
+END=72
+title=整车
+[CHAPTER]
+TIMEBASE=1/24
+START=72
+END=132
+title=轮组与推杆
+[CHAPTER]
+TIMEBASE=1/24
+START=132
+END=192
+title=前翼
+[CHAPTER]
+TIMEBASE=1/24
+START=192
+END=246
+title=侧箱
+[CHAPTER]
+TIMEBASE=1/24
+START=246
+END=306
+title=尾翼
+[CHAPTER]
+TIMEBASE=1/24
+START=306
+END=348
+title=拨片与快拆
+[CHAPTER]
+TIMEBASE=1/24
+START=348
+END=414
+title=模拟升挡
+[CHAPTER]
+TIMEBASE=1/24
+START=414
+END=480
+title=车身收束

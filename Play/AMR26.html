@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aston Martin AMR26 · Fernando Alonso 14 · Vale Dourado</title>
+<style>html{color-scheme:dark;text-align:center;font:16px system-ui;background:#041b19;color:#e5efec;padding:9vh 1rem}a{color:#cef347}</style>
+</head>
+<body>
+<a href="../index.html#amr26-cockpit">进入阿隆索 14 号 AMR26 驾驶舱</a>
+<p>W 加速　A / D 转向　S 制动　C 切换视角</p>
+<script>
+const view=location.hash.slice(1)
+const suffix=view==='grid'?'':/^(inspect|pit|wing|tail|tyre|studio|controls|cockpit)$/.test(view)?'-'+view:'-cockpit'
+location.replace('../index.html#amr26'+suffix)
+</script>
+</body>
+</html>

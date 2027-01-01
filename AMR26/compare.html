@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMR26 · 上海站实车、主动翼与车漆对照</title>
+<style>
+
+:root{color-scheme:dark;background:#081511;color:#eeeeec;font:15px -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC",sans-serif;--line:#ffffff25;--red:#d3f548}*{box-sizing:border-box}body{margin:0}main{margin:auto;max-width:1800px;padding:0 4vw 28px}header,nav,aside,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid var(--line)}h1{font-size:24px;font-weight:500;letter-spacing:-.6px;margin:0 auto 0 0}h1 span{color:var(--red);margin:0 8px}a{font-size:14px;text-underline-offset:5px;color:#ebecec;text-decoration-color:#686b70}a:hover{color:white;text-decoration-color:var(--red)}
+nav{padding:17px 0;gap:4px}button,select{font:inherit;color:#d7d8db;background:none;border:1px solid transparent;cursor:pointer;padding:8px 15px;border-radius:24px}button:hover,select{border-color:#ffffff43}button.active{background:#f2f3f4;color:#121315}select{margin-left:auto;font-size:14px;background:#17181b}
+#stage{--x:50%;display:grid;position:relative;isolation:isolate;overflow:hidden;background:#030407;aspect-ratio:16/9;max-height:calc(100dvh - 285px);margin:auto;touch-action:none;cursor:ew-resize}
+figure{margin:0;min-width:0;display:grid;position:relative;grid-area:1/1}
+img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
+figcaption{position:absolute;top:16px;font-size:12px;letter-spacing:1px;background:#16171ad9;border:1px solid #fff2;border-radius:5px;padding:6px 11px;color:#eeeff0;white-space:nowrap}
+#real{background:#040405;clip-path:inset(0 calc(100% - var(--x)) 0 0)}#real figcaption{left:15px}#copy figcaption{right:15px}
+#blade{position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:#ffffffba;box-shadow:0 0 7px #000;z-index:4}
+#blade::after{content:'‹   ›';position:absolute;left:0;top:50%;transform:translate(-50%,-50%);border:1px solid #fff9;border-radius:50%;display:grid;place-items:center;background:#15161aca;width:38px;height:38px;font-size:20px}
+#stage.pair{max-height:none;aspect-ratio:32/9;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;cursor:auto;touch-action:auto}
+.pair #real{clip-path:none}.pair #real figcaption{left:14px}.pair #copy{grid-area:1/2}.pair #blade,.solo #blade,.solo #real,#stage.solo+aside,.pair+aside{display:none}#stage.solo{cursor:auto}
+aside{padding:15px 0;gap:15px;max-width:840px;margin:auto;font-size:13px}input{flex:1;min-width:100px;accent-color:var(--red);cursor:ew-resize}
+footer{padding-top:14px;border-top:1px solid var(--line);color:#a3a7b1;line-height:1.6;font-size:13px}footer p{flex:1;min-width:240px;margin:0}#network{color:#ffac96;text-align:center;font-size:14px}
+@media(max-width:690px){header{padding:16px 0}h1{width:100%;font-size:20px}nav{gap:1px}button,select{font-size:13px;padding:7px 9px}figcaption{font-size:10px;top:5px;padding:3px 6px}#stage.pair{aspect-ratio:8/9;grid-template-columns:1fr;grid-template-rows:1fr 1fr}.pair #copy{grid-area:2/1}#blade::after{width:30px;height:30px}}
+
+main{max-width:1700px}header b{font:bold italic 34px Arial;color:var(--red)}
+h1{font-weight:650}h1 small{font-size:.65em;letter-spacing:.04em;font-weight:400;color:#aec2b8}
+header a{color:#e6f0e6}button.active{background:#d3f548;color:#0a271e}button{white-space:nowrap}
+#stage{width:100%;max-height:none;background:#13251f}
+#stage:not(.pair){width:min(100%,calc((100dvh - 290px) * 1.77778));min-width:55%}
+figure,img{min-height:0;max-height:100%}figure{overflow:hidden}
+img{object-fit:cover}#blade{background:var(--red)}#blade::after{color:var(--red)}
+footer{gap:16px}footer p{line-height:1.85}#note{color:#d9e9e2}
+.gallery{margin-top:50px;border-top:1px solid var(--line)}
+.gallery>header{position:sticky;top:0;background:#081511ed;z-index:8;backdrop-filter:blur(12px)}
+.gallery h2{font-size:22px;margin:0 auto 0 0}.gallery a{text-decoration:none}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 14px;padding:22px 0}
+#grid img{aspect-ratio:16/9;height:auto;background:#14241e;border-radius:4px}
+#grid a:hover img{outline:1px solid var(--red)}
+#grid span{display:block;padding:10px 0 0;font-size:14px}#grid em{font:12px monospace;color:#a7b9b1;margin-right:12px}
+.credit{font-size:12px;line-height:1.65}.credit a{font-size:inherit}nav button[data-key="3"]{margin-left:10px}
+@media(max-width:890px){nav button[data-key="3"]{margin:0}button,select{font-size:13px;padding:7px 9px}}
+@media(max-width:760px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}header b{display:none}#stage:not(.pair){width:100%}footer a{font-size:12px}nav{gap:4px}select{margin-left:0}}
+@media(max-height:670px) and (min-width:761px){header{padding:11px 0}nav{padding:9px 0}#stage:not(.pair){width:calc((100dvh - 225px) * 1.77778);min-width:46%;max-width:100%}aside{padding:9px 0}}
+</style>
+<main>
+<header><b>14</b><h1>AMR26 <span>/</span> 上海站 <small>2026 · FERNANDO ALONSO</small></h1><a href="#gallery">精修图集 ↓</a><a href="index.html">离线三维展厅 ↗</a></header>
+<nav aria-label="机位"><button data-key="2">排位 · 日照</button><button data-key="1">一练 · 阴影</button><button data-key="0">车库 · 正面</button>
+<button data-key="3">前翼行程</button><button data-key="4">尾翼行程</button><button data-key="5">金属漆</button>
+<select id="layout" aria-label="对照方式"><option value="">滑动对照</option><option value="pair">并排查看</option><option value="solo">仅看模型</option></select></nav>
+<div id="stage">
+<figure id="copy"><img id="render" alt="AMR26 Blender 渲染"><figcaption>BLENDER　/　模型</figcaption></figure>
+<figure id="real"><img id="ref" alt="上海站阿隆索 14 号实车"><figcaption>上海站　/　实车</figcaption></figure>
+<div id="blade"></div>
+</div>
+<aside><span>模型</span><input id="ratio" type="range" value="50" min="0" max="100" aria-label="实车所占比例"><span>实车</span></aside>
+<p id="network" hidden>左侧图像加载失败，请检查 reference 和 renders 目录。</p>
+<footer><p><span id="note"></span><br><span class="credit" id="photo">摄影 <a href="#" id="outside">Liauzh · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，按画幅缩放。　</span><span class="credit">原作 <a href="https://sketchfab.com/3d-models/a50d1c7bc086455c9412470d93fc3fc7">Dave Love</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，Codex 改制与渲染。<a href="CREDITS.md">来源</a></span></p><a id="raw" target="_blank">实车原图 ↗</a><a id="full" target="_blank">渲染原图 ↗</a></footer>
+<section class="gallery" id="gallery">
+<header><h2>近看 14 号车</h2><a href="#">返回实车对照 ↑</a></header>
+<div id="grid"></div>
+</section>
+</main>
+<script>
+const sources=[
+'2026_Chinese_GP_-_Aston_Martin_-_AMR26.jpg',
+'2026_Chinese_GP_-_Aston_Martin_-_Fernando_Alonso_-_FP1.jpg',
+'2026_Chinese_GP_-_Aston_Martin_-_Fernando_Alonso_-_Qualifying.jpg']
+const notes=[
+'对照卸下前轮后的轴头、鼻锥下颏、前翼和推杆安装点。实车另有测流耙与蓝色封盖。',
+'检查侧箱下切和发动机盖收束。实车使用黄边胎，车尾有流场显示漆。模型统一保留排位红边胎。',
+'核对荧光线、鼻锥 14 号和侧箱入口。实车有车手和运动模糊。模型静止，按照片推测采用直道翼位。',
+'观察前翼上层襟翼、中央弧形连接件和固定销。两幅均为模型渲染，演示转角约 8.6°。',
+'观察上方双层翼面的姿态和连杆伸展。两幅均为模型渲染，演示转角约 14.3°。',
+'同一机位与车漆材质。比较日照和阴影中的绿色金属底漆、透明清漆高光及荧光膜。两幅均为模型渲染。']
+const pairs=[
+ ['Joint','Joint+Open','弯道','直道'],
+ ['Beam','Beam+Open','弯道','直道'],
+ ['Launch+Sun','Launch+Shade','日照','阴影']]
+
+const $=id=>document.getElementById(id),stage=$('stage'),buttons=[...document.querySelectorAll('[data-key]')],ratio=$('ratio')
+function set(n){
+ $('network').hidden=true
+ $('ref').onerror=()=>{stage.className='solo';$('network').hidden=false}
+ $('ref').onload=()=>{stage.className=$('layout').value;$('network').hidden=true}
+
+ const photo=n<3
+ const [a,b,left,right]=photo?['','shanghai'+n,'实车','模型']:pairs[n-3]
+ $('full').href=$('render').src='renders/'+b+'.png'
+ $('raw').href=$('ref').src=photo?'reference/shanghai'+n+'.jpg':'renders/'+a+'.png'
+ $('ref').alt=photo?'上海站实车照片':'AMR26 模型 · '+left
+ $('render').alt='AMR26 模型 · '+right
+ $('photo').hidden=!photo
+ if(photo)$('outside').href='https://commons.wikimedia.org/wiki/File:'+sources[n]
+ $('real').querySelector('figcaption').textContent=(photo?'上海站':'BLENDER')+'　/　'+left
+ $('copy').querySelector('figcaption').textContent='BLENDER　/　'+right
+ $('raw').textContent=left+'原图 ↗'
+ $('full').textContent=(photo?'渲染':right)+'原图 ↗'
+ $('layout').options[2].textContent='仅看'+right
+ ratio.previousElementSibling.textContent=right
+ ratio.nextElementSibling.textContent=left
+ ratio.setAttribute('aria-label',left+'所占比例')
+ $('note').textContent=notes[n]
+ for(let b of buttons){b.classList.toggle('active',b.dataset.key===n);b.setAttribute('aria-pressed',String(b.dataset.key===n))}
+}
+for(let b of buttons)b.onclick=()=>set(b.dataset.key)
+ratio.oninput=()=>stage.style.setProperty('--x',ratio.value+'%')
+function move(e){let r=stage.getBoundingClientRect();ratio.value=(e.clientX-r.left)*100/r.width;ratio.oninput()}
+stage.onpointerdown=e=>{if(stage.className)return;stage.setPointerCapture(e.pointerId);move(e)}
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))move(e)}
+$('layout').onchange=e=>stage.className=$('network').hidden?e.target.value:'solo'
+set('2')
+
+const list=[
+ ['Hero','左前 · 摄影棚'],['Beauty','右前 · 14 号'],['RearThreeQuarter','后侧 · 收腰与排气'],
+ ['Front','正面'],['Side','侧面'],['Rear','尾部'],['Top','俯视'],['Nose','鼻锥与荧光线'],['Pod','侧箱进气口'],
+ ['Shoulder','发动机盖与冷却出口'],['Pushrod','推杆与前叉臂'],['Rim','左前轮与轮锁'],
+ ['Service','卸轮与轴头'],['Fin','背鳍与尾翼端板'],['Diffuser','排气管、雨灯与扩散器'],
+ ['Wing','前翼 · 弯道'],['Wing+Open','前翼 · 直道'],['Joint','前翼连杆 · 弯道'],
+ ['Joint+Open','前翼连杆 · 直道'],['Tail','后翼 · 弯道'],['Tail+Open','后翼 · 直道'],
+ ['Beam','尾翼连杆 · 弯道'],['Beam+Open','尾翼连杆 · 直道'],['RearHinge','后翼支点'],
+ ['team3','后侧 · 车队照片参考机位'],
+ ['Cockpit','驾驶舱与 Halo'],['Seat','座椅和安全带'],['EyeWide','双镜广角'],
+ ['Eye+Left','左满舵'],['Eye','车手眼位'],['Eye+Right','右满舵'],
+ ['WheelFront','方向盘正面'],['WheelDetail','上沿、按键与旋钮'],['WheelBack','拨片与快拆接口'],
+ ['Launch+Sun','直射阳光'],['Launch+Shade','天空漫反射'],['Onboard','头盔上方视角'],
+ ['Onboard+Shade','维修区 · 车载'],['Eye+Shade','维修区 · 眼位'],
+ ['EyeWide+Sun','维修区 · 广角'],['Lens+Shade','维修区 · 机身镜头位置']]
+for(const [i,[name,label]] of list.entries()){
+ const a=document.createElement('a'), img=document.createElement('img')
+ a.href=img.src='renders/'+name+'.png'
+ a.target='_blank';img.alt=label;img.loading='lazy';a.append(img)
+ const span=document.createElement('span')
+ span.innerHTML='<em>'+String(i+1).padStart(2,'0')+'</em>'+label
+ a.append(span);$('grid').append(a)
+}
+</script></html>

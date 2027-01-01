@@ -1,0 +1,7 @@
+camera,width,height,points,median_error_px,max_error_px,max_reproduction_error_px
+shanghai1,950,534,12,6.9734,13.7124,0.04773
+shanghai2,950,534,12,9.4237,13.3578,0.04766
+shanghai0,950,534,11,3.1160,7.4619,0.04977
+team3,1440,600,9,2.9698,10.5868,0.04947
+Onboard,1350,759,15,12.0387,53.4874,0.00049
+Lens,1350,759,15,19.4454,67.7121,0.00050

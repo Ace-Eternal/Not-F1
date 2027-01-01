@@ -1,0 +1,1 @@
+{"date":"2026-12-26","author":"Codex","target":"AMR26/PROMPT.md","scope":"AMR26 only","deliver":["AMR26.blend","AMR26.glb","index.html","renders","CREDITS.md","HANDOFF.md"],"tests":["本地几何及贴图","Blender重新导入","动态节点","离线性能与照片比对"]}

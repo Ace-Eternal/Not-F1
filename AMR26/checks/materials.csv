@@ -1,0 +1,72 @@
+﻿材质,原图名称,底色,法线,粗糙度G与金属度B,清漆R,自发光,法线UV序号,透明模式,金属度因子,粗糙度因子,清漆权重因子,清漆粗糙度因子
+DLC • charcoal,,,,,,,,OPAQUE,0.81,0.292,0.0,0.0
+Graphite • deep,,,,,,,,OPAQUE,0.32,0.52,0.0,0.0
+Turned titanium,,,,,,,,OPAQUE,0.905,0.256,0.0,0.0
+chrome.008,AC_silver.dds,AC_silver.dds,,,,,,OPAQUE,0.96,0.19,0.0,0.16
+force_india_carbon1,ext_carbon_fiber_d.dds,Twill,TwillNormal,Resin,,,0,OPAQUE,1.0,1.0,0.32,0.205
+force_india_carbon2,carbon_fiber_1.dds,Twill,TwillNormal,Resin,,,0,OPAQUE,1.0,1.0,0.49,0.205
+force_india_carbon3,carbon_fiber_2.dds,Twill,TwillNormal,Resin,,,0,OPAQUE,1.0,1.0,0.22,0.205
+force_india_color,driver_color.dds,driver_color.dds,,,,,,OPAQUE,0.05,0.29,0.75,0.16
+force_india_decals,force_india_decal_da.tif,Shanghai,,,,,,BLEND,0.04,0.34,0.31,0.16
+force_india_detail,force_india_details_d.tif,force_india_details_d.tif,,,,,,OPAQUE,0.6,0.34,0.0,0.16
+force_india_number_14,force_india_driver_14.tif,Fernando,,,,Fernando,,BLEND,0.025,0.38,0.15,0.22
+force_india_paint,force_india_paint_d.tif,Silverstone,Mica,Lacquer,Lacquer,,1,OPAQUE,1.0,1.0,1,0.085
+generics2.002,generic_main2_d.tif.dds,generic_main2_d.tif.dds,,,,,,OPAQUE,0.65,0.36,0.0,0.16
+glass.003,glass_da.dds,glass_da.dds,,,,,,BLEND,0.04,0.1,0.62,0.16
+gp21_cinture.007,gp21_cinture.dds,gp21_cinture.dds,gp21_cinture_NM.dds,,,,0,OPAQUE,0,0.72,0.0,0.16
+rear_light_2.010,rear_light_2_d.tif.dds,rear_light_2_d.tif.dds,rear_light_2_n.tif.dds,,,rear_light_2_d.tif.dds,0,OPAQUE,0.12,0.22,0.8,0.16
+Tempered Inconel,,,,,,,,OPAQUE,0.858,0.303,0.0,0.0
+Hard anodized • graphite,,,,,,,,OPAQUE,0.83,0.32,0.0,0.16
+Hardware • Ti,,,,,,,,OPAQUE,0.88,0.29,0.0,0.16
+Seals • EPDM,,,,,,,,OPAQUE,0,0.68,0.0,0.16
+SW • microfibre,,grip,grip_n,,,,0,OPAQUE,0,0.82,0.0,0.16
+Lens • garnet,,,,,,,,OPAQUE,0.14,0.17,0.65,0.0
+Rain • ruby,,,,,,,,OPAQUE,0.035,0.19,0.65,0.0
+mirror_L,,,,,,,,OPAQUE,1.0,0.043,0.0,0.16
+mirror_R,,,,,,,,OPAQUE,1.0,0.043,0.0,0.16
+Thermal oxide,,,,,,,,OPAQUE,0.78,0.345,0.0,0.0
+Carbon • rotor,,,,,,,,OPAQUE,0.18,0.55,0.0,0.0
+Vulcanized shoulder,,,,,,,,OPAQUE,0.01,0.57,0.0,0.0
+discs.011,disc_d.dds,disc_d.dds,,,,,,OPAQUE,0.67,0.42,0.0,0.16
+force_india_wheel,force_india_wheel_d.tif,force_india_wheel_d.tif,,,,,,OPAQUE,0.69,0.32,0.24,0.16
+sidewall.010,S.dds,Soft,Normal.dds,,,,0,OPAQUE,0,0.62,0.0,0.1
+tread_medium.010,S.dds,Soft,Normal.dds,,,,0,OPAQUE,0,0.56,0.0,0.1
+LCD_14,,lcd14,,,,lcd14,,OPAQUE,0.08,0.25,0.12,0.16
+LED_01,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_02,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_03,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_04,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_05,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_06,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_07,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_08,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_09,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_10,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_11,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_12,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_13,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_14,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+LED_15,,,,,,,,OPAQUE,0.15,0.18,0.44,0.16
+SW • twill 2×2,,cfrp,cfrp_n,,,,0,OPAQUE,0.23,0.38,0.2,0.16
+Connector • PEEK,,,,,,,,OPAQUE,0.12,0.51,0.0,0.16
+FLAG_L1,,,,,,,,OPAQUE,0.22,0.18,0.31,0.16
+FLAG_L2,,,,,,,,OPAQUE,0.22,0.18,0.31,0.16
+FLAG_L3,,,,,,,,OPAQUE,0.22,0.18,0.31,0.16
+FLAG_R1,,,,,,,,OPAQUE,0.22,0.18,0.31,0.16
+FLAG_R2,,,,,,,,OPAQUE,0.22,0.18,0.31,0.16
+FLAG_R3,,,,,,,,OPAQUE,0.22,0.18,0.31,0.16
+Harness • contact gold,,,,,,,,OPAQUE,0.87,0.245,0.0,0.16
+force_india_sw_decals,force_india_steering_wheel_decals_da.tif,force_india_steering_wheel_decals_da.tif,,,,,,BLEND,0,0.42,0.14,0.16
+force_india_steeringwheel,force_india_steering_wheel_d.tif,force_india_steering_wheel_d.tif,,,,,,OPAQUE,0.23,0.4,0.0,0.16
+Push • 01,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 02,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 03,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 04,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 05,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 06,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 07,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 08,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 09,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 10,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 11,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16
+Push • 12,,,,,,,,OPAQUE,0.03,0.31,0.15,0.16

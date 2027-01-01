@@ -1,0 +1,1 @@
+{"date":"2026-12-26","author":"Codex","question":"如何把 Racecraft 拆分层级移到作者单网格？","evidence":["checks/islands.txt","checks/mapping.txt","source/inspect_asset.py","source/mapping.py","checks/blend.json"],"conclusion":"用材质、连通域、三角形UV质心与归一化位置识别；原件轮轴 +1.479064 / -1.919903，座舱区域 glTF Z 约减 0.2204，纵向非全局平移。"}

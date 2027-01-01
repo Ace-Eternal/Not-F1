@@ -1,0 +1,41 @@
+# 2026-12-26 Codex · AMR26
+- 09:00 UTC 工具目录没有 sequential-thinking、shrimp-task-manager、code-index、exa 或 TodoWrite。采用本地清单、PowerShell 读取及可用网络检索。检查 AUDIT、PROMPT、五张图、source-check、Racecraft 元数据、项目 README、三条车型制作流程。原件复制至 work/base.glb。
+- 09:01 任务分工为驾驶舱、照片与授权、预览。主流程依次执行原图检查和机械映射、外壳修形及材质、合并导出、渲染和回读验收。检查输入、单位、贴图、节点协议、显存与本地验证路径。
+- 09:01–09:03 functions.exec / PowerShell / .venv Python 执行 source/inspect_asset.py、mapping.py，解析 GLB、比对三角 UV 及连通域。Blender -b 运行 baseline.py，W17 机位揭示透明层和碳纹失效。view_image 检查 checks/maps.png、OriginalHero.jpg 和 OriginalRight.jpg。
+- 09:00–09:08 reference 并行核查。web.run、curl 读取 Commons、车队官网与 Racecraft 仓库。urllib 403 后用 curl 取 CC 参考，ffmpeg 预览。SciPy 最小二乘拟合四个机位，重投影和解码通过。证据见 reference/README.md 与 camera.json。
+- 09:03–09:07 apply_patch 写入 textures、finish、build、stage 和 render。Python 生成 PBR 图层，Blender 从原件副本导入，按材质和区域生成空节点、轮轴及独立贴花。第 1 轮 271170 面，对比 work/build.log。大部分命令用 Start-Process 隐藏窗口，stdout/stderr 均写 work。
+- 09:07–09:12 view_image 复核 A/B 轮渲染。压低条形灯反射，修整进气唇、下切、肩线、腰线；整车共享形变并变换法线。识别座椅两套安全带，保留低位未佩戴状态。B 轮隔离镜头不存在 parent_recursive，改用 children_recursive 集合，Brest 完成。
+- 09:00–09:15 interior 并行使用车载资料、Blender 探查、射线、实拍对色及 Cycles。方向盘叠面、按钮、仪表、灯具、镜面、快拆轴和握把处理见 interior/README.md。双面、遮挡与上沿机位均已核查。
+- 09:00–09:17 viewer 并行基于 R26 及 W17 的展厅代码构建，Three.js、esbuild、Playwright 离线测试。多版实机截图、帧率采样和投影见 viewer/checks。在最终版重新运行。
+- 09:12–09:16 apply_patch / Blender 新增 mechanics.py、rig.py 及轮组、排气、灯组、轴座、螺钉。试制 C 使用 OptiX，view_image 复核 C 组轮组、车尾及驾驶舱。读取车手形变遇 sparse accessor，已实现稀疏数据解码。
+- 09:16–09:19 本地 fit_driver.py、driver_probe.py 识别双握把为正负 90 度差分，修复首次幅度过大及视线起点问题。occlusion2 左右各遮挡 20/25 个 LCD 采样点。Blender / BVHTree 试扫前翼角度和后翼宽度，初版前主翼和尾翼端板相交，结果见 work/search.log。
+- 09:19–09:21 web.run 核对 Poly Haven 公共领域 HDRI。后台 curl 启动被环境拒绝，直接 curl 下载 Derelict Airfield 01 至 reference/airfield.hdr。前翼枢轴调整，后翼端部收窄，转向柱退让快拆接头，clearanceD 五档复核。D 轮灯光过暗，后续增加太阳直射。
+- 09:22–09:26 Blender bridges.py 识别机械吊耳，新增连杆与前悬端点形变。平台导出要求切线，启用 glTF tangent 后有两处零向量及一处内饰端面告警；BMesh 三角化、复用 W17/source/glb_finish.py 完成修复。F 轮和 lightcheck 七次相机棚灯测试，选用 6 号布光。
+- 09:27 build.py stage interior shape rig mechanics export final，保存自含贴图的 BLEND、GLB。Khronos 校验无错误、无警告。interior/check.py 因 Windows GBK 输出问题改 -X utf8 后五项通过。node viewer/bundle.cjs 及 viewer/browser.cjs --all 运行并通过全部验证。
+- 09:27–09:33 Blender 后台渲染 Hero 与 prod01。reimport.py 在 numpy.float32 序列化处失败，修正后读回主文件。test_asset.py 发现 glTF 导入后欧拉角写入不参与四元数求值，测试先切换 XYZ 并断言轮心实际移动。复测 BLEND 与 GLB 状态一致，6 项单元测试全部通过。
+- 09:31–09:34 基于 R26/compare.html 实现 source/compare.py。node source/compare-check.cjs --quick 在断网 Chrome 校验三对图、拖动、并排和窄屏，生成 Comparison.png。view_image 人眼位截图与实车排位对照复核。
+- 09:34–09:46 Start-Process / Blender，master、prod01/02、roadtest/2、roadFinal 三组原尺寸静帧和维修区光线初稿。node source/contact.cjs、view_image 对照日照与阴影，浏览器重跑 webFinal2，source/sweep.py 扫过四轮及翼面。旧图与旧日志仅作调试。首轮交接稿待并入下列改动。
+- 09:46–09:52 PowerShell、Node、NumPy、Blender 读取上海照片与作者图集，在 textures、livery、mechanics、rig 中修正背鳍鹿标、底板 Circle、端板暗印、高速翼位及拆轮留轴。trialG / renderG，车载上方视角明显偏低，转为按影像重拟合。
+- 09:52–09:57 Blender tcam.py、Python fit_tcam.py 对 15 点拟合，生成 reference/onboard.json。trialH/I、renderH/I、studioI 复核两组相机、维修区护栏和眼位，低于 5000 转切换空挡画面。clearanceI 检查活动面与轮组。
+- 09:57–10:03 Blender hinges、hinges2、trialJ/K/L 和 sweepJ/K/L，检查接片与活动件的接触和间隙。J 轮固定端最低零接触，修正中央接片形变，K/L 轮接触连续。近景 FrontHinge 的早期镜头受遮挡，调整后另选 Joint 和 Beam 作主展示。增加前后轴销、衬套与锁止圈。view_image 检查连杆开合特写及屏幕。
+- 10:03–10:05 Blender build.py 参数 stage interior shape rig mechanics export final，调用 W17/source/glb_finish.py、node source/validate.cjs，写出 AMR26.blend、AMR26.glb。回读两件及 21 档运动，Khronos 零错误零警告。node viewer/bundle.cjs、viewer/browser.cjs --all 及 Python source/test_asset.py 的 8 项检查通过。
+- 10:04–10:13 Blender render.py。masterL 4096×2304/48 样本，studioL1 19 张 1920×1080/32 样本。Start-Process 的标准输出和错误分写 work/*.log、*.err。只使用本车型生成路径与已记录的自有进程，nvidia-smi 只读取资源余量。
+- 10:08–10:11 PowerShell、Node 只读 Three.js 的 HDRLoader、GroundedSkybox 和环境旋转实现，检查 HDR 峰值像素及水平全景。apply_patch 给展厅增加第 4 档外景，首次进入才解码。node viewer/bundle.cjs、viewer/browser.cjs --all 生成 webOutdoor、webExterior 记录。view_image 复核第一轮车头朝草地，第二轮背景、太阳和反射共同转 90°，对准跑道，左右镜有不同的后方景物。断网检查两轮均通过。
+- 10:11–10:12 Blender build.py 参数 stage interior shape rig mechanics occupied，仅用本地姿态重新检查。带头盔遮挡 25/25，隐藏头盔直行可见 25/25，两侧满舵各有 5 点可见。apply_patch、Python、node source/compare-check.cjs --quick 加入关节、漆面对照及摄影署名切换，6 组均对齐。此时日照组仍为初稿，待全量复测。
+- 10:12–10:20 Blender studioL2 18 张、roadL 两张完成。node source/contact.cjs 生成 Ortho、Master、Details、Pivots、Parts、Profiles，view_image 检视。Node sharp 读取局部原图，验证前翼上 18 和 87 分处鹿标两侧，车号 14 在鼻锥。只读对标车型根下无同名 renders，继续使用其流程文件。
+- 10:16–10:20 apply_patch、Python、Blender。interior/lcd.py 复用仪表排版生成 66 帧示例，原三张哈希未变。source/motion.py sample 544 3 work/story 在 AMR26.blend 内渲染 24 张分镜。调整拨片及仪表机位、增加方向盘补光，再以 640 像素 5 样本复查六帧。并行的 pitsL 只渲染四张检视图。
+- 10:21–10:24 UTC Blender、PowerShell、Node 及 view_image 核查摄影棚和维修区渲染、108 帧投影、41 张本地图片。reimport.py 分别载入 BLEND 和 GLB，输出五组装配顶点。Python 单元测试通过。
+- 10:25–10:31 apply_patch 更新 viewer 四轮独立拆装及阴影，node viewer/browser.cjs --all 复核操作和镜面，记录依赖与重建步骤。
+- 10:31–10:39 Blender lowkey.py 对比条形灯与地台，试制低角度侧面。Python 复算六机位，更新可选扩展相册脚本。
+- 10:40–10:47 Python 生成节点及材质清单，核对 driver_color 单色贴图，12 项自动测试通过。记录 verification、许可，ffmpeg 和 ffprobe 核查 72 帧预编码。
+- 10:48 用户指示建模完成即结束。PowerShell 核对命令行，仅停止本车 motion.py 和 lowkey.py 两个后台进程。保留 41 张已验证图集和既有模型。apply_patch 修正交接范围，Get-FileHash 生成模型与展厅摘要，汇总本地测试及审查记录。
+
+## 2026-12-26 · AMR26-14 本地游戏接入 / Codex
+
+- 10:50–10:51 UTC。functions.exec 检查 MCP 注册、git status、rg 及 PowerShell Get-Content。未接入 sequential-thinking、shrimp-task-manager、code-index、exa、TodoWrite。只读项目 README、Garage、Play、Circuit、SF26、W17、R26、RB22。项目 Python 提取 index.html 小行到 work/current-game.txt 作为旧车对比基准。用户明确授权游戏接入与子任务。
+- 10:52–10:54。collaboration.spawn_agent 按文件边界分配物理、驾驶员、正赛菜单测试。具体操作见 physics-game.md、pilot-game.md、gp-game.md。使用 PowerShell、Python、Node 核查 GLB 轮组标识、法线、贴图、轴向、形变、游戏内嵌脚本和真实应用的差别。apply_patch 写 game-plan.md、game/pack.cjs，第一次失败为多材质镜面和方向盘，保留其完整图元后 node pack 通过，得到 23,125,307 字节。
+- 10:54–10:58。apply_patch 接入 Garage/source/cars.js、Circuit/source/camera.js 与 rendering.js、AMR26/game/vehicle.js、viewer/instruments.js、install.py、probe.js，沿用现有 getGLB、Three、W17 棚拍和项目驾驶员。收到并核查三项并行结果，按 12 组控制试验选自动示范 1.28。Copy-Item 安装专属数据。install.py 初测未识别局部 amr 变量，复核后修正检测，仅生成临时副本。主游戏旧版渲染分支与磁盘模块原有一行不同，保留该差异。
+- 10:58–11:01。apply_patch 与本机 headless Chrome 运行 game/drive.cjs drive、switch，Start-Process Hidden 将结果写入 game/checks。view_image 检查驾驶舱、握把、满舵、侧箱、翼面、升挡及光照。R26-27 → AMR26 → W11，13 辆车循环、按需加载和存储选择均通过。Get-Process、nvidia-smi 仅用于观察共用资源，未中断其他任务。
+- 11:01–11:04。apply_patch 接入 Play/AMR26.html、Garage/CREDITS.md 和选车卡片。Node sharp 将已完成的 Master 转为车库 JPEG。drive.cjs eyes、pit 通过。view_image 发现正赛两侧镜壳裁切。Python 从 GLB 取镜面顶点重投影，正赛眼位后移 0.09 m，复测两侧最大投影绝对值均约 0.933。四轮进站、合流完成，备件和主轴分别保持 9 件。无新增离线影片或 Blender 渲染。
+- 11:04–11:07。.venv/Scripts/python -X utf8 AMR26/game/install.py --publish 仅更新本地根页，保留 9 个资源段。node AMR26/game/physics.cjs、gp.cjs 验证正式页面，实测车库与 Play 入口、两台 AMR26 暖胎、混合观赛跟随及退赛恢复，全部通过。apply_patch 更新交接和来源。
+- 11:07–11:10。apply_patch、Node 检查游戏数据和控制机位，处理稀疏访问器后 669 个访问器数据及各级索引复核通过，Khronos 0/0。view_image 查看控制机位和换胎、前后翼。Get-FileHash、Python hashlib 核实工程、独立 GLB 和展厅原哈希。正式与测试副本仅相对路径和测试探针不同，build 可重复执行。git diff --check 通过，写 game/README.md、verification.md、game/SHA256SUMS 和 .codex 记录。收尾只清理自身 work/game-preview.html 临时副本。

@@ -1,0 +1,202 @@
+﻿序号,节点,父级,材质,三角面,轮组拆装,形变目标,局部X_m,局部Y_m,局部Z_m,旋转X,旋转Y,旋转Z,旋转W,世界X_m,世界Y_m,世界Z_m,装配路径
+200,AMR26,,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26
+40,body,AMR26,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body
+0,AeroLock · DLC • charcoal,body,DLC • charcoal,2304,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/AeroLock · DLC • charcoal
+1,AeroLock · Graphite • deep,body,Graphite • deep,288,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/AeroLock · Graphite • deep
+2,AeroLock · Turned titanium,body,Turned titanium,1920,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/AeroLock · Turned titanium
+3,body · chrome.008,body,chrome.008,2406,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · chrome.008
+4,body · force_india_carbon1,body,force_india_carbon1,51704,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_carbon1
+5,body · force_india_carbon2,body,force_india_carbon2,13264,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_carbon2
+6,body · force_india_carbon3,body,force_india_carbon3,17940,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_carbon3
+7,body · force_india_color,body,force_india_color,322,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_color
+8,body · force_india_decals,body,force_india_decals,6833,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_decals
+9,body · force_india_detail,body,force_india_detail,8830,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_detail
+10,body · force_india_number_14,body,force_india_number_14,122,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_number_14
+11,body · force_india_paint,body,force_india_paint,22960,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · force_india_paint
+12,body · generics2.002,body,generics2.002,10693,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · generics2.002
+13,body · glass.003,body,glass.003,1004,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · glass.003
+14,body · gp21_cinture.007,body,gp21_cinture.007,11770,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · gp21_cinture.007
+15,body · rear_light_2.010,body,rear_light_2.010,326,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/body · rear_light_2.010
+16,Bush · Tempered Inconel,body,Tempered Inconel,512,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Bush · Tempered Inconel
+17,Clevis · DLC • charcoal,body,DLC • charcoal,1024,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Clevis · DLC • charcoal
+18,Cockpit • Hard anodized • graphite,body,Hard anodized • graphite,4000,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Cockpit • Hard anodized • graphite
+19,Cockpit • Hardware • Ti,body,Hardware • Ti,816,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Cockpit • Hardware • Ti
+20,Cockpit • Seals • EPDM,body,Seals • EPDM,4328,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Cockpit • Seals • EPDM
+21,Cockpit • SW • microfibre,body,SW • microfibre,1144,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Cockpit • SW • microfibre
+22,Dzus · Graphite • deep,body,Graphite • deep,3240,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Dzus · Graphite • deep
+23,Dzus · Turned titanium,body,Turned titanium,21600,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Dzus · Turned titanium
+24,Marker · Lens • garnet,body,Lens • garnet,2160,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Marker · Lens • garnet
+25,Marker · Rain • ruby,body,Rain • ruby,1440,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Marker · Rain • ruby
+26,Pin · Graphite • deep,body,Graphite • deep,96,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Pin · Graphite • deep
+27,Pin · Turned titanium,body,Turned titanium,640,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Pin · Turned titanium
+28,RainCells · Rain • ruby,body,Rain • ruby,1728,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/RainCells · Rain • ruby
+29,RainHousing · DLC • charcoal,body,DLC • charcoal,528,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/RainHousing · DLC • charcoal
+30,RainHousing · Lens • garnet,body,Lens • garnet,880,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/RainHousing · Lens • garnet
+31,RainHousing · Turned titanium,body,Turned titanium,352,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/RainHousing · Turned titanium
+32,Rear view • optical pair,body,mirror_L / mirror_R,62,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Rear view • optical pair
+33,Socket · DLC • charcoal,body,DLC • charcoal,896,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Socket · DLC • charcoal
+34,Socket · Turned titanium,body,Turned titanium,384,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Socket · Turned titanium
+35,Spots · Tempered Inconel,body,Tempered Inconel,768,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Spots · Tempered Inconel
+36,Tailpipe · Graphite • deep,body,Graphite • deep,896,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Tailpipe · Graphite • deep
+37,Tailpipe · Tempered Inconel,body,Tempered Inconel,1120,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Tailpipe · Tempered Inconel
+38,Tailpipe · Thermal oxide,body,Thermal oxide,448,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Tailpipe · Thermal oxide
+39,Tailpipe · Turned titanium,body,Turned titanium,448,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/body/Tailpipe · Turned titanium
+52,drs_flap,AMR26,,0,,,0.0,0.96600002,-2.52099991,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap
+41,AeroLock · DLC • charcoal.001,drs_flap,DLC • charcoal,4608,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/AeroLock · DLC • charcoal.001
+42,AeroLock · Graphite • deep.001,drs_flap,Graphite • deep,576,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/AeroLock · Graphite • deep.001
+43,AeroLock · Turned titanium.001,drs_flap,Turned titanium,3840,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/AeroLock · Turned titanium.001
+44,Bush · Tempered Inconel.001,drs_flap,Tempered Inconel,512,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/Bush · Tempered Inconel.001
+45,Clevis · DLC • charcoal.001,drs_flap,DLC • charcoal,1024,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/Clevis · DLC • charcoal.001
+46,drs_flap · force_india_carbon1,drs_flap,force_india_carbon1,2190,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/drs_flap · force_india_carbon1
+47,drs_flap · force_india_decals,drs_flap,force_india_decals,648,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/drs_flap · force_india_decals
+48,drs_flap · force_india_detail,drs_flap,DLC • charcoal,1338,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/drs_flap · force_india_detail
+49,drs_flap · force_india_paint,drs_flap,force_india_paint,1444,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/drs_flap · force_india_paint
+50,Pin · Graphite • deep.001,drs_flap,Graphite • deep,96,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/Pin · Graphite • deep.001
+51,Pin · Turned titanium.001,drs_flap,Turned titanium,640,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.96600002,-2.52099991,AMR26/drs_flap/Pin · Turned titanium.001
+60,front_flap,AMR26,,0,,,0.0,0.227,2.18899989,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap
+53,Bush · Tempered Inconel.002,front_flap,Tempered Inconel,256,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap/Bush · Tempered Inconel.002
+54,Clevis · DLC • charcoal.002,front_flap,DLC • charcoal,512,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap/Clevis · DLC • charcoal.002
+55,front_flap · force_india_carbon2,front_flap,force_india_carbon2,1000,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap/front_flap · force_india_carbon2
+56,front_flap · force_india_decals,front_flap,force_india_decals,196,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap/front_flap · force_india_decals
+57,front_flap · force_india_detail,front_flap,DLC • charcoal,306,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap/front_flap · force_india_detail
+58,Pin · Graphite • deep.002,front_flap,Graphite • deep,48,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap/Pin · Graphite • deep.002
+59,Pin · Turned titanium.002,front_flap,Turned titanium,320,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.227,2.18899989,AMR26/front_flap/Pin · Turned titanium.002
+62,front_linkage,AMR26,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/front_linkage
+61,front_linkage · force_india_detail,front_linkage,Turned titanium,660,,Travel,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/front_linkage/front_linkage · force_india_detail
+64,rear_linkage,AMR26,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/rear_linkage
+63,rear_linkage · force_india_detail,rear_linkage,Turned titanium,374,,Travel,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/rear_linkage/rear_linkage · force_india_detail
+90,steer_fl,AMR26,,0,,,0.602,0.34799999,1.47906399,0.0,0.0,0.0,1.0,0.602,0.34799999,1.47906399,AMR26/steer_fl
+84,camber_fl,steer_fl,,0,,,0.17500001,0.00615001,0.0,0.0,0.0,0.0253021,0.99967985,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl
+83,wheel_fl,camber_fl,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl
+65,BrakeBell_fl · Carbon • rotor,wheel_fl,Carbon • rotor,768,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/BrakeBell_fl · Carbon • rotor
+66,BrakeBell_fl · DLC • charcoal,wheel_fl,DLC • charcoal,1344,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/BrakeBell_fl · DLC • charcoal
+67,BrakeBell_fl · Graphite • deep,wheel_fl,Graphite • deep,288,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/BrakeBell_fl · Graphite • deep
+68,BrakeBell_fl · Turned titanium,wheel_fl,Turned titanium,2304,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/BrakeBell_fl · Turned titanium
+69,HubNut_fl · DLC • charcoal,wheel_fl,DLC • charcoal,768,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/HubNut_fl · DLC • charcoal
+70,HubNut_fl · Turned titanium,wheel_fl,Turned titanium,384,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/HubNut_fl · Turned titanium
+71,LipCut_fl · Turned titanium,wheel_fl,Turned titanium,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/LipCut_fl · Turned titanium
+72,LockDogs_fl · DLC • charcoal,wheel_fl,DLC • charcoal,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/LockDogs_fl · DLC • charcoal
+73,RotorVanes_fl · Carbon • rotor,wheel_fl,Carbon • rotor,3456,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/RotorVanes_fl · Carbon • rotor
+74,SidewallRibs_fl · Vulcanized shoulder,wheel_fl,Vulcanized shoulder,4800,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/SidewallRibs_fl · Vulcanized shoulder
+75,Spindle_fl · DLC • charcoal,wheel_fl,DLC • charcoal,1024,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/Spindle_fl · DLC • charcoal
+76,Spindle_fl · Turned titanium,wheel_fl,Turned titanium,3568,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/Spindle_fl · Turned titanium
+77,SpunLip_fl · DLC • charcoal,wheel_fl,DLC • charcoal,1440,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/SpunLip_fl · DLC • charcoal
+78,wheel_fl · discs.011,wheel_fl,discs.011,82,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/wheel_fl · discs.011
+79,wheel_fl · force_india_wheel,wheel_fl,force_india_wheel,7565,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/wheel_fl · force_india_wheel
+80,wheel_fl · sidewall.010,wheel_fl,sidewall.010,1330,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/wheel_fl · sidewall.010
+81,wheel_fl · Spindle_core,wheel_fl,force_india_wheel,140,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/wheel_fl · Spindle_core
+82,wheel_fl · tread_medium.010,wheel_fl,tread_medium.010,3430,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.77700001,0.35415,1.47906399,AMR26/steer_fl/camber_fl/wheel_fl/wheel_fl · tread_medium.010
+89,upright_fl,steer_fl,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.602,0.34799999,1.47906399,AMR26/steer_fl/upright_fl
+85,Bearing_fl · Turned titanium,upright_fl,Turned titanium,384,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.602,0.34799999,1.47906399,AMR26/steer_fl/upright_fl/Bearing_fl · Turned titanium
+86,HubCarrier_fl · DLC • charcoal,upright_fl,DLC • charcoal,560,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.602,0.34799999,1.47906399,AMR26/steer_fl/upright_fl/HubCarrier_fl · DLC • charcoal
+87,upright_fl · force_india_carbon1,upright_fl,force_india_carbon1,5674,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.602,0.34799999,1.47906399,AMR26/steer_fl/upright_fl/upright_fl · force_india_carbon1
+88,upright_fl · force_india_carbon2,upright_fl,force_india_carbon2,727,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.602,0.34799999,1.47906399,AMR26/steer_fl/upright_fl/upright_fl · force_india_carbon2
+116,steer_fr,AMR26,,0,,,-0.602,0.34799999,1.47906399,0.0,0.0,0.0,1.0,-0.602,0.34799999,1.47906399,AMR26/steer_fr
+110,camber_fr,steer_fr,,0,,,-0.17500001,0.00615001,0.0,0.0,0.0,-0.0253021,0.99967985,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr
+109,wheel_fr,camber_fr,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr
+91,BrakeBell_fr · Carbon • rotor,wheel_fr,Carbon • rotor,768,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/BrakeBell_fr · Carbon • rotor
+92,BrakeBell_fr · DLC • charcoal,wheel_fr,DLC • charcoal,1344,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/BrakeBell_fr · DLC • charcoal
+93,BrakeBell_fr · Graphite • deep,wheel_fr,Graphite • deep,288,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/BrakeBell_fr · Graphite • deep
+94,BrakeBell_fr · Turned titanium,wheel_fr,Turned titanium,2304,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/BrakeBell_fr · Turned titanium
+95,HubNut_fr · DLC • charcoal,wheel_fr,DLC • charcoal,768,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/HubNut_fr · DLC • charcoal
+96,HubNut_fr · Turned titanium,wheel_fr,Turned titanium,384,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/HubNut_fr · Turned titanium
+97,LipCut_fr · Turned titanium,wheel_fr,Turned titanium,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/LipCut_fr · Turned titanium
+98,LockDogs_fr · DLC • charcoal,wheel_fr,DLC • charcoal,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/LockDogs_fr · DLC • charcoal
+99,RotorVanes_fr · Carbon • rotor,wheel_fr,Carbon • rotor,3456,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/RotorVanes_fr · Carbon • rotor
+100,SidewallRibs_fr · Vulcanized shoulder,wheel_fr,Vulcanized shoulder,4800,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/SidewallRibs_fr · Vulcanized shoulder
+101,Spindle_fr · DLC • charcoal,wheel_fr,DLC • charcoal,1024,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/Spindle_fr · DLC • charcoal
+102,Spindle_fr · Turned titanium,wheel_fr,Turned titanium,3568,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/Spindle_fr · Turned titanium
+103,SpunLip_fr · DLC • charcoal,wheel_fr,DLC • charcoal,1440,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/SpunLip_fr · DLC • charcoal
+104,wheel_fr · discs.011,wheel_fr,discs.011,82,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/wheel_fr · discs.011
+105,wheel_fr · force_india_wheel,wheel_fr,force_india_wheel,7565,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/wheel_fr · force_india_wheel
+106,wheel_fr · sidewall.010,wheel_fr,sidewall.010,1330,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/wheel_fr · sidewall.010
+107,wheel_fr · Spindle_core,wheel_fr,force_india_wheel,140,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/wheel_fr · Spindle_core
+108,wheel_fr · tread_medium.010,wheel_fr,tread_medium.010,3430,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.77700001,0.35415,1.47906399,AMR26/steer_fr/camber_fr/wheel_fr/wheel_fr · tread_medium.010
+115,upright_fr,steer_fr,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.602,0.34799999,1.47906399,AMR26/steer_fr/upright_fr
+111,Bearing_fr · Turned titanium,upright_fr,Turned titanium,384,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.602,0.34799999,1.47906399,AMR26/steer_fr/upright_fr/Bearing_fr · Turned titanium
+112,HubCarrier_fr · DLC • charcoal,upright_fr,DLC • charcoal,560,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.602,0.34799999,1.47906399,AMR26/steer_fr/upright_fr/HubCarrier_fr · DLC • charcoal
+113,upright_fr · force_india_carbon1,upright_fr,force_india_carbon1,5606,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.602,0.34799999,1.47906399,AMR26/steer_fr/upright_fr/upright_fr · force_india_carbon1
+114,upright_fr · force_india_carbon2,upright_fr,force_india_carbon2,727,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.602,0.34799999,1.47906399,AMR26/steer_fr/upright_fr/upright_fr · force_india_carbon2
+147,steering_wheel,AMR26,,0,,,0.0,0.62496001,0.44999999,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel
+117,LCD_14,steering_wheel,LCD_14,24,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LCD_14
+118,LED_01,steering_wheel,LED_01,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_01
+119,LED_02,steering_wheel,LED_02,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_02
+120,LED_03,steering_wheel,LED_03,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_03
+121,LED_04,steering_wheel,LED_04,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_04
+122,LED_05,steering_wheel,LED_05,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_05
+123,LED_06,steering_wheel,LED_06,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_06
+124,LED_07,steering_wheel,LED_07,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_07
+125,LED_08,steering_wheel,LED_08,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_08
+126,LED_09,steering_wheel,LED_09,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_09
+127,LED_10,steering_wheel,LED_10,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_10
+128,LED_11,steering_wheel,LED_11,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_11
+129,LED_12,steering_wheel,LED_12,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_12
+130,LED_13,steering_wheel,LED_13,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_13
+131,LED_14,steering_wheel,LED_14,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_14
+132,LED_15,steering_wheel,LED_15,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/LED_15
+133,Steering • CFRP monocoque and rockers,steering_wheel,SW • twill 2×2,10990,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/Steering • CFRP monocoque and rockers
+134,SW • Connector • PEEK,steering_wheel,Connector • PEEK,586,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • Connector • PEEK
+135,SW • FLAG_L1,steering_wheel,FLAG_L1,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • FLAG_L1
+136,SW • FLAG_L2,steering_wheel,FLAG_L2,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • FLAG_L2
+137,SW • FLAG_L3,steering_wheel,FLAG_L3,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • FLAG_L3
+138,SW • FLAG_R1,steering_wheel,FLAG_R1,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • FLAG_R1
+139,SW • FLAG_R2,steering_wheel,FLAG_R2,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • FLAG_R2
+140,SW • FLAG_R3,steering_wheel,FLAG_R3,118,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • FLAG_R3
+141,SW • Hard anodized • graphite,steering_wheel,Hard anodized • graphite,5056,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • Hard anodized • graphite
+142,SW • Hardware • Ti,steering_wheel,Hardware • Ti,2736,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • Hardware • Ti
+143,SW • Harness • contact gold,steering_wheel,Harness • contact gold,1102,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • Harness • contact gold
+144,SW • printed legends,steering_wheel,force_india_sw_decals,641,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • printed legends
+145,SW • Seals • EPDM,steering_wheel,Seals • EPDM,5856,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • Seals • EPDM
+146,SW • switchgear and grips,steering_wheel,force_india_steeringwheel / SW • microfibre / SW • twill 2×2 / Hardware • Ti / Push • 01 / Push • 02 / Push • 03 / Push • 04 / Push • 05 / Push • 06 / Push • 07 / Push • 08 / Push • 09 / Push • 10 / Push • 11 / Push • 12,10425,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.62496001,0.44999999,AMR26/steering_wheel/SW • switchgear and grips
+149,suspension,AMR26,,0,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/suspension
+148,suspension · force_india_carbon2,suspension,force_india_carbon2,9088,,Left / Right,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,AMR26/suspension/suspension · force_india_carbon2
+155,upright_rl,AMR26,,0,,,0.7367,0.35420001,-1.91990304,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/upright_rl
+150,Bearing_rl · Turned titanium,upright_rl,Turned titanium,384,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/upright_rl/Bearing_rl · Turned titanium
+151,HubCarrier_rl · DLC • charcoal,upright_rl,DLC • charcoal,560,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/upright_rl/HubCarrier_rl · DLC • charcoal
+152,upright_rl · force_india_carbon1,upright_rl,force_india_carbon1,4834,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/upright_rl/upright_rl · force_india_carbon1
+153,upright_rl · force_india_carbon2,upright_rl,force_india_carbon2,633,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/upright_rl/upright_rl · force_india_carbon2
+154,upright_rl · force_india_detail,upright_rl,force_india_detail,54,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/upright_rl/upright_rl · force_india_detail
+161,upright_rr,AMR26,,0,,,-0.7367,0.35420001,-1.91990304,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/upright_rr
+156,Bearing_rr · Turned titanium,upright_rr,Turned titanium,384,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/upright_rr/Bearing_rr · Turned titanium
+157,HubCarrier_rr · DLC • charcoal,upright_rr,DLC • charcoal,560,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/upright_rr/HubCarrier_rr · DLC • charcoal
+158,upright_rr · force_india_carbon1,upright_rr,force_india_carbon1,4834,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/upright_rr/upright_rr · force_india_carbon1
+159,upright_rr · force_india_carbon2,upright_rr,force_india_carbon2,633,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/upright_rr/upright_rr · force_india_carbon2
+160,upright_rr · force_india_detail,upright_rr,force_india_detail,54,,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/upright_rr/upright_rr · force_india_detail
+180,wheel_rl,AMR26,,0,,,0.7367,0.35420001,-1.91990304,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl
+162,BrakeBell_rl · Carbon • rotor,wheel_rl,Carbon • rotor,768,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/BrakeBell_rl · Carbon • rotor
+163,BrakeBell_rl · DLC • charcoal,wheel_rl,DLC • charcoal,1344,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/BrakeBell_rl · DLC • charcoal
+164,BrakeBell_rl · Graphite • deep,wheel_rl,Graphite • deep,288,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/BrakeBell_rl · Graphite • deep
+165,BrakeBell_rl · Turned titanium,wheel_rl,Turned titanium,2304,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/BrakeBell_rl · Turned titanium
+166,HubNut_rl · DLC • charcoal,wheel_rl,DLC • charcoal,768,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/HubNut_rl · DLC • charcoal
+167,HubNut_rl · Turned titanium,wheel_rl,Turned titanium,384,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/HubNut_rl · Turned titanium
+168,LipCut_rl · Turned titanium,wheel_rl,Turned titanium,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/LipCut_rl · Turned titanium
+169,LockDogs_rl · DLC • charcoal,wheel_rl,DLC • charcoal,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/LockDogs_rl · DLC • charcoal
+170,RotorVanes_rl · Carbon • rotor,wheel_rl,Carbon • rotor,3456,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/RotorVanes_rl · Carbon • rotor
+171,SidewallRibs_rl · Vulcanized shoulder,wheel_rl,Vulcanized shoulder,4800,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/SidewallRibs_rl · Vulcanized shoulder
+172,Spindle_rl · DLC • charcoal,wheel_rl,DLC • charcoal,1024,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/Spindle_rl · DLC • charcoal
+173,Spindle_rl · Turned titanium,wheel_rl,Turned titanium,3568,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/Spindle_rl · Turned titanium
+174,SpunLip_rl · DLC • charcoal,wheel_rl,DLC • charcoal,1440,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/SpunLip_rl · DLC • charcoal
+175,wheel_rl · discs.011,wheel_rl,discs.011,82,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/wheel_rl · discs.011
+176,wheel_rl · force_india_wheel,wheel_rl,force_india_wheel,7934,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/wheel_rl · force_india_wheel
+177,wheel_rl · sidewall.010,wheel_rl,sidewall.010,1330,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/wheel_rl · sidewall.010
+178,wheel_rl · Spindle_core,wheel_rl,force_india_wheel,140,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/wheel_rl · Spindle_core
+179,wheel_rl · tread_medium.010,wheel_rl,tread_medium.010,3430,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.7367,0.35420001,-1.91990304,AMR26/wheel_rl/wheel_rl · tread_medium.010
+199,wheel_rr,AMR26,,0,,,-0.7367,0.35420001,-1.91990304,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr
+181,BrakeBell_rr · Carbon • rotor,wheel_rr,Carbon • rotor,768,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/BrakeBell_rr · Carbon • rotor
+182,BrakeBell_rr · DLC • charcoal,wheel_rr,DLC • charcoal,1344,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/BrakeBell_rr · DLC • charcoal
+183,BrakeBell_rr · Graphite • deep,wheel_rr,Graphite • deep,288,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/BrakeBell_rr · Graphite • deep
+184,BrakeBell_rr · Turned titanium,wheel_rr,Turned titanium,2304,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/BrakeBell_rr · Turned titanium
+185,HubNut_rr · DLC • charcoal,wheel_rr,DLC • charcoal,768,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/HubNut_rr · DLC • charcoal
+186,HubNut_rr · Turned titanium,wheel_rr,Turned titanium,384,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/HubNut_rr · Turned titanium
+187,LipCut_rr · Turned titanium,wheel_rr,Turned titanium,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/LipCut_rr · Turned titanium
+188,LockDogs_rr · DLC • charcoal,wheel_rr,DLC • charcoal,960,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/LockDogs_rr · DLC • charcoal
+189,RotorVanes_rr · Carbon • rotor,wheel_rr,Carbon • rotor,3456,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/RotorVanes_rr · Carbon • rotor
+190,SidewallRibs_rr · Vulcanized shoulder,wheel_rr,Vulcanized shoulder,4800,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/SidewallRibs_rr · Vulcanized shoulder
+191,Spindle_rr · DLC • charcoal,wheel_rr,DLC • charcoal,1024,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/Spindle_rr · DLC • charcoal
+192,Spindle_rr · Turned titanium,wheel_rr,Turned titanium,3568,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/Spindle_rr · Turned titanium
+193,SpunLip_rr · DLC • charcoal,wheel_rr,DLC • charcoal,1440,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/SpunLip_rr · DLC • charcoal
+194,wheel_rr · discs.011,wheel_rr,discs.011,82,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/wheel_rr · discs.011
+195,wheel_rr · force_india_wheel,wheel_rr,force_india_wheel,7934,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/wheel_rr · force_india_wheel
+196,wheel_rr · sidewall.010,wheel_rr,sidewall.010,1330,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/wheel_rr · sidewall.010
+197,wheel_rr · Spindle_core,wheel_rr,force_india_wheel,140,hub,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/wheel_rr · Spindle_core
+198,wheel_rr · tread_medium.010,wheel_rr,tread_medium.010,3430,rim_tyre,,0.0,0.0,0.0,0.0,0.0,0.0,1.0,-0.7367,0.35420001,-1.91990304,AMR26/wheel_rr/wheel_rr · tread_medium.010
