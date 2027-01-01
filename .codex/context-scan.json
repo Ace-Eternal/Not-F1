@@ -1,1 +1,50 @@
-{"date":"2026-12-26","by":"Codex","sources":["W17","MAC26","W14","RB22/source/BUILD.md"],"priority":["补齐资源","验证导入","记录版本差异"]}
+{
+  "date": "2026-12-26",
+  "by": "Codex",
+  "sources": [
+    "W17",
+    "MAC26",
+    "W14",
+    "RB22/source/BUILD.md"
+  ],
+  "priority": [
+    "补齐资源",
+    "验证导入",
+    "记录版本差异"
+  ],
+  "film1080": {
+    "来源": [
+      ".codex/full-v4.py",
+      ".codex/grid04/path.js",
+      "W14/source/stage.py",
+      "Pursuit/src/track.py",
+      "Hall/src/import_cars.py"
+    ],
+    "技术": "Blender 5.3 Cycles OptiX、Python、FFmpeg",
+    "资源": "11 个原生车模、E20 GLB、Vale Dourado、Hall、Audio、V4",
+    "观察": "粗剪 768x322、原掠过偏晚。直道平，先验证地平线与转身轨迹。",
+    "积水": "Circuit/ValeDourado.blend 中 VD / tar.webp 的粗糙度分量按 Circuit/source/build_scene.py 的 UV 展开。主镜头取 898.58–904.0 米处，追车镜头取 2864.21–2870.5 米处。",
+    "复用": ["Pursuit/src/instruments.py","Pursuit/src/sparks.py","Pursuit/assets/surface.npy","Hall/src/render.py"],
+    "优先级": [
+      "掠过跟车与轮速是否连续",
+      "如何分配显存与采样",
+      "如何避免集结和正赛重复角度",
+      "前轮慢放后恢复实速，核对后胎撞水和镜头折射声画同步"
+    ],
+    "验收": [
+      "逐帧核查位置轮速和视角",
+      "片段预览及抽帧检查，特别检查 RB20 第 97 至 154 帧清晰水花、侧箱通过、第 173 至 187 帧实速水花与过弯",
+      "音轨与成片全解码"
+    ],
+    "截图校对": "codex-clipboard-9dfaa826-0bdb-4005-8b32-1bee6c16b485.png 与旧版第 103 帧匹配，拟合偏差远小于相邻帧。新镜头第 130 帧对应正片第 4330 帧。全部帧号从 0 起。",
+    "局部改动": "复用 .codex/film1080/ 中的 race、action、splash_flip、spray、waterfx、mix 和 cut。前轮区间重烘 175 步 FLIP，后轴入水前接回与原版相同的位置与音轨。",
+    "充分性检查": "已确认输入输出、流体和轮程采样约束、显存与存档风险、验证工具及原有测试方式。重点为近景水滴轮廓和变速端点。",
+    "电影调色": {
+      "日期执行人": "2026-12-27 Codex",
+      "输入": ".codex/film1080/render 内的九段 EXR 与单独慢放的前轮段。复用 finish.py、cut.py、test_film.py、verify_video.py 和原片音轨及片名。",
+      "先后次序": ["先确认终版含片名共 5664 帧，独立核对水段时间轴", "比较棚灯、赛道和展厅三类印片强度及中性白保护", "分镜头编码后以原始声轨封装，解码、比对与回归"],
+      "验收": "已具备 EXR、OpenColorIO、OpenCV、FFmpeg 与原版两种编码。对比保留色、红灯、暗部、湿地反光及雾化，检查帧数、时间戳、原音和 120 帧纯黑背景片名。"
+    },
+    "日期执行人": "2026-12-27 Codex"
+  },
+  "play-c1d5869": "Codex 2026-12-26 Play/SF26-Cockpit.html -> index.html WebGL2, verify 23/23, Edge HUD OK"}

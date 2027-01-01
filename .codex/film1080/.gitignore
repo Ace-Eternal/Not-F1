@@ -1,0 +1,15 @@
+# Codex，2026-12-26。渲染缓存、单独的音轨和本机依赖仅供本次影片工作区使用。
+/audio/
+/fluid/
+/libs/
+/logs/
+/models/
+/render/
+/tests/
+/uvcache/
+/master/
+/cut/
+/*.jsonl
+/meta.json
+/rig.txt
+/stop_*
