@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080c13">
+<title>Alpine A526　/　Gasly 10　·　定妆照对照</title>
+<style>
+:root{color-scheme:dark;--ground:#080b11;--ink:#f2f6fc;--pink:#ff639e;--blue:#46acff;--muted:#96a6b9;--border:#252e3b;--pane:#0f141d;--mono:"Cascadia Mono","SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--ground);font:14px/1.5 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+a,button{color:inherit;text-decoration:none;touch-action:manipulation}button{cursor:pointer;appearance:none;border:0;border-radius:0;background:transparent;font:inherit}button:not(:disabled):hover,a:hover{color:white;background:#253042}button:disabled{color:#546071;cursor:default}a:focus-visible,button:focus-visible,[role=slider]:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}a svg,button svg{flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.mono{font:11px/1.4 var(--mono);letter-spacing:.13em}.bar,.brand,.links,nav,.switch,.caption,.nm,.bottom,.bar .jump,.row,.desk,.arrows,.tools,.footref{display:flex;align-items:center}
+.bar{height:78px;padding:0 clamp(18px,3vw,56px);justify-content:space-between;border-bottom:1px solid var(--border)}
+.brand{gap:24px}.brand strong{font:italic 950 30px/1 "Arial Black",Arial,sans-serif;letter-spacing:-2px;transform:skew(-7deg);white-space:nowrap}
+.brand strong b{color:var(--pink);font-size:.81em;letter-spacing:-1px;margin-left:8px}.brand strong span{color:#64b6ff}.brand small{color:var(--muted);font:11px/1.2 var(--mono);letter-spacing:.11em}.brand small i{color:#657b99;font-style:normal;margin-right:7px}
+.brand div{padding-left:23px;border-left:1px solid #2e3744;display:grid;gap:5px;font-size:12px;font-weight:600;letter-spacing:.14em}
+.links{gap:6px}.links a,.bar .jump{padding:10px 14px;border-radius:5px;font-size:13px;display:flex;gap:8px;align-items:center;white-space:nowrap}.links a{color:#c3cede}.bar .jump{background:#e8f2fe;color:#071223;font-weight:700;margin-left:12px;padding:11px 18px}.bar .jump:hover{background:var(--pink)}
+main{max-width:2300px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) clamp(262px,22.6vw,356px);grid-template-rows:minmax(0,1fr);height:calc(100dvh - 78px);min-height:610px}
+article{min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:0 clamp(16px,2.6vw,56px);padding-bottom:14px}
+nav{justify-content:space-between;padding:20px 0 15px;gap:12px}
+.switch{background:#111821;border:1px solid #273140;padding:3px;border-radius:7px;gap:2px}.switch button,.tools button{border-radius:4px;color:var(--muted);padding:7px 14px;font-size:12px;white-space:nowrap}
+.switch [aria-pressed=true]{color:white;background:#28374b;box-shadow:0 1px 3px #0005}
+.tools{gap:6px}.tools button{display:flex;gap:6px;align-items:center;padding:8px 10px}.tools [aria-pressed=true]{color:var(--blue);background:#102a43}.tools .wire{width:1px;background:var(--border);height:17px;margin:0 3px}
+#surface{position:relative;min-height:0;display:grid;place-items:center;overflow:hidden;background:#04060a;border:1px solid #212b37}
+#stage{position:relative;overflow:hidden;user-select:none;isolation:isolate;-webkit-user-select:none;touch-action:none}
+.tile{position:absolute;inset:0;overflow:hidden}.tile img,.tile iframe{display:block;width:100%;height:100%;border:0;object-fit:contain;transform-origin:0 0}
+.tile img{pointer-events:none}iframe{background:#050911}
+#ref{z-index:2;pointer-events:none}#shot{z-index:1}.tile label{pointer-events:none;position:absolute;top:16px;left:16px;font:600 11px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:.06em;color:#f4f6ff;padding:6px 11px;background:#070e1ac4;border:1px solid #f3f8ff19;border-radius:4px;backdrop-filter:blur(6px)}
+.tile label:before{content:"";display:inline-block;background:var(--pink);margin-right:7px;width:6px;height:6px;transform:skew(-16deg)}#shot label{left:auto;right:16px}#shot label:before{background:var(--blue)}
+#stage[data-mode=wipe] #ref{clip-path:inset(0 calc(100% - var(--cut,50%)) 0 0)}
+#stage[data-mode=single] #ref,#stage[data-mode=original] #shot{visibility:hidden}
+#stage[data-mode=pair] .tile{width:calc(50% - 2px)}#stage[data-mode=pair] #shot{left:auto}
+#stage[data-mode=pair][data-vertical=yes] .tile{width:100%;height:calc(50% - 2px)}
+#stage[data-mode=pair][data-vertical=yes] #shot{top:auto}
+#stage[data-mode=pair] #shot label{left:16px;right:auto}
+#stage[data-mode=wipe] #split{display:flex}#split{position:absolute;display:none;z-index:4;top:0;bottom:0;left:var(--cut,50%);transform:translateX(-50%);width:38px;align-items:center;justify-content:center;cursor:ew-resize;touch-action:none}
+#split:before{content:"";width:1px;position:absolute;inset:0 auto 0 50%;background:#fff;box-shadow:0 0 7px #000}
+#split svg{width:34px;height:34px;padding:8px;border-radius:50%;background:#f4f8ff;color:#0a1321;position:relative;stroke:currentColor;stroke-width:2;fill:none;box-shadow:0 2px 12px #0006}
+#status{position:absolute;bottom:18px;right:15px;z-index:6;max-width:90%;padding:8px 12px;background:#101928ee;border:1px solid #29374c;border-radius:4px;font-size:12px;color:#d8e6f6;pointer-events:none}
+#stage .handle{cursor:grab}#stage[data-pan=yes]{cursor:grab}
+.caption{justify-content:space-between;padding:18px 0 8px;gap:16px}.caption h1{font-size:21px;letter-spacing:.04em;font-weight:600;margin:0}.nm{gap:16px}.nm .mono{color:var(--pink);font-size:13px}.arrows{gap:4px}.arrows button{display:grid;place-items:center;border:1px solid #2a3544;border-radius:5px;width:33px;height:33px}
+.bottom{gap:25px;justify-content:space-between;line-height:1.8;color:var(--muted);font-size:12.5px;padding-bottom:5px}
+.bottom p{margin:0;max-width:67ch}.footref{flex-shrink:0;gap:14px;flex-wrap:wrap}.footref a{color:#c5d3e4;border-bottom:1px solid #324159;padding:3px 0;white-space:nowrap}.footref a:hover{background:transparent;color:white}
+aside{border-left:1px solid var(--border);display:flex;flex-direction:column;background:#0c1018;min-height:0}
+aside header{padding:25px 24px 21px;border-bottom:1px solid var(--border)}aside header .mono{color:var(--blue);font-size:10.5px}aside header h2{font-weight:600;font-size:19px;margin:7px 0 6px;letter-spacing:.02em}aside header p{font-size:12px;color:var(--muted);margin:0}
+#catalog{flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:#364256 transparent;padding:5px 0 18px}h3{font-size:11px;color:#8898ad;letter-spacing:.1em;font-weight:600;padding:14px 22px 7px;margin:0;display:flex;justify-content:space-between}h3 i{font:11px var(--mono);opacity:.76}
+.row{width:100%;height:clamp(37px,4.47vh,57px);padding:0 21px;color:#cdd7e7;gap:15px;position:relative;text-align:left}
+.row .mono{font:12px/1 var(--mono);color:#70849d}.row span:nth-child(2){flex:1;white-space:nowrap;font-size:13px}.row small{font:11px/1.2 var(--mono);color:#7688a1}
+.row[aria-current=true]{background:linear-gradient(105deg,#13304e,#111e30);color:#fff}.row[aria-current=true]:before{position:absolute;content:"";width:3px;height:100%;background:var(--blue);left:0}.row[aria-current=true] .mono,.row[aria-current=true] small{color:#78c4ff}
+aside footer{padding:17px 23px 16px;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;gap:9px;font-size:12px;color:#99aabe}
+aside footer a{display:flex;gap:6px;align-items:center;line-height:2}aside footer a svg{width:14px;height:14px}aside footer small{grid-column:1/-1;font-size:10px;letter-spacing:.03em;color:#7f8da1}
+[hidden]{display:none!important}
+#surface:fullscreen{background:#020409}
+@media(max-width:1050px){
+.brand small{display:none}.brand div{padding:5px 0 5px 16px}.bar{height:65px}.brand{gap:16px}.links .engine{display:none}main{height:calc(100dvh - 65px)}.tools{gap:0}.tools button{padding:8px}.switch button{padding:7px 10px}.bottom{display:block}.footref{margin-top:9px}.caption{gap:6px}.caption h1{font-size:18px}.nm{gap:9px}.row{gap:11px;padding:0 16px}aside header{padding:20px 16px}
+}
+@media(max-width:860px){
+main{height:auto;min-height:0;display:block}article{grid-template-rows:auto minmax(235px,min(64vw,70dvh)) auto;padding:0 14px 18px}
+.bar{padding:0 15px}.brand strong{font-size:24px}.brand div{border:0;padding:0}.brand div>span{font-size:10px}.links a{display:none}.bar .jump{display:flex;margin-left:0;padding:8px 12px}
+aside{border-left:0;border-top:1px solid var(--border)}aside header{display:none}#catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8px}h3{grid-column:1/-1;padding:14px 16px 8px}
+aside footer{padding:18px 16px}nav{padding:14px 0 12px}.caption{padding-top:13px}.tile label{top:9px;left:9px;padding:4px 7px;font-size:10px}#shot label{right:9px}#stage[data-mode=pair] #shot label{left:9px}.tools .wire{margin:0 1px}.tools button{padding:7px 8px}.bottom{font-size:12px}
+}
+@media(max-width:545px){
+.brand div,.tools .tooltext,.tools .wire{display:none}.tools button{padding:7px 6px}.tools #live{font:600 12px var(--mono);gap:4px}.switch{gap:0}.switch button{padding:6px 8px;font-size:11px}nav{gap:3px}.row{padding:0 13px;gap:10px;height:43px}.row small{display:none}.row span:nth-child(2){font-size:12px}.nm .mono{font-size:11px}.caption h1{font-size:16px}.caption .arrows button{height:31px;width:31px}.bar{height:55px}
+}
+@media(max-width:380px){.tools #live svg{display:none}.switch button{padding:5px 6px}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19L19 5M6 5h13v13"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 1.9l9.3 5v10.2L12 22.2l-9.3-5.1V6.9L12 1.9ZM3 7l9 5 9-5M12 12v10"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M10 7v6M7 10h6"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 2 8M4 4v6h6"/></symbol>
+</svg>
+<header class="bar">
+ <div class="brand"><strong><span>A</span>526 <b>10</b></strong><div><span>PIERRE GASLY</span><small><i>FR</i> BWT ALPINE F1 TEAM</small></div></div>
+ <div class="links">
+  <a href="A526.blend" download>Blender 工程</a><a href="A526.glb" download>GLB 模型</a>
+  <a class="engine" href="game/README.md" target="_blank">游戏接入</a>
+  <a href="media/index.html" target="_blank">影集与影片</a>
+  <a class="jump" id="enter" href="Showroom.html" target="_blank">进入 3D 展厅<svg><use href="#arrow"/></svg></a>
+ </div>
+</header>
+<main>
+ <article>
+  <nav>
+   <div class="switch" role="group" aria-label="对照方式">
+    <button data-view="wipe">滑动</button><button data-view="pair">并排</button>
+    <button data-view="original">原图</button><button data-view="single" id="only">成片</button>
+   </div>
+   <div class="tools">
+    <button id="live" aria-pressed="false" title="切换到可旋转的实时模型"><svg><use href="#cube"/></svg>3D</button>
+    <span class="wire"></span>
+    <button id="magnify" title="放大当前主体"><svg><use href="#zoom"/></svg><span class="tooltext">局部</span></button>
+    <button id="reset" title="复位 R"><svg><use href="#back"/></svg></button>
+    <button id="fullview" title="全屏 F"><svg><use href="#full"/></svg></button>
+   </div>
+  </nav>
+  <div id="surface">
+   <div id="stage" data-mode="wipe">
+    <div id="ref" class="tile"><img id="photo" alt="官方原图" draggable="false"><label id="left">官方定妆照</label></div>
+    <div id="shot" class="tile"><img id="render" alt="Blender 同机位成片" draggable="false"><iframe hidden allow="fullscreen" id="model" title="可旋转的 A526 实时模型"></iframe><label id="right">Blender · Cycles</label></div>
+    <div id="split" role="slider" aria-label="左侧原图的显示比例" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 22 22"><path d="M7.5 5L2 11l5.5 6m7-12l5.5 6-5.5 6"/></svg></div>
+    <div id="status" aria-live="polite" hidden></div>
+   </div>
+  </div>
+  <div>
+   <div class="caption">
+    <div class="nm"><span class="mono" id="idx"></span><h1 id="title"></h1></div>
+    <div class="arrows"><button id="prev" aria-label="上一个机位"><svg style="transform:rotate(180deg)"><use href="#chev"/></svg></button><button id="next" aria-label="下一个机位"><svg><use href="#chev"/></svg></button></div>
+   </div>
+   <div class="bottom"><p id="description"></p><div class="footref"><a id="openref" target="_blank">原片</a><a id="openstill" target="_blank">高清 PNG</a><a id="spread" target="_blank">对照图</a><a id="source" target="_blank">图源 ↗</a></div></div>
+  </div>
+ </article>
+ <aside>
+  <header><span class="mono">23 JAN 2026　/　A526</span><h2>定妆照对照</h2><p>拖动分界线，按左右方向键切换机位。</p></header>
+  <div id="catalog" aria-label="机位目录"></div>
+  <footer>
+   <a href="Showroom.html?shot=Pilot" target="_blank">第一人称<svg><use href="#arrow"/></svg></a>
+   <a href="Showroom.html?shot=Panel" target="_blank">方向盘<svg><use href="#arrow"/></svg></a>
+   <a href="README.md" target="_blank">工程说明<svg><use href="#arrow"/></svg></a>
+   <a href="CREDITS.md" target="_blank">来源与署名<svg><use href="#arrow"/></svg></a>
+   <a href="media/index.html" target="_blank">影集与影片<svg><use href="#arrow"/></svg></a>
+   <small>© BWT Alpine F1 Team · TWJB Photography<br>3D 重制 · Codex　/　非官方作品</small>
+  </footer>
+ </aside>
+</main>
+<script src="media/catalog.js"></script>
+<script src="source/gallery.js"></script>
+</body></html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050a14">
+<meta name="asset-digest" content="/*SOURCE*/">
+<title>Alpine A526 · Pierre Gasly 10 · 三维展厅</title>
+<style>/*STYLE*/</style>
+</head>
+<body data-light="0" aria-busy="true">
+<script>if(new URLSearchParams(location.search).get('compare')==='1')document.body.className='plain compare'</script>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+  <symbol id="alpine" viewBox="0 0 1000 496"><path fill-rule="evenodd" d="M0 391 254 185 225 296H374L786 0H901L805 296H1000L926 391H774L734 496H621L659 391H409L260 496H135L272 391ZM514 296 761 104 693 296Z"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 12h10m5 0h3M3 18h5m5 0h8"/><circle cx="8.5" cy="6" r="2.1"/><circle cx="15.5" cy="12" r="2.1"/><circle cx="10.5" cy="18" r="2.1"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+  <symbol id="collapse" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5M9 20v-5H4"/></symbol>
+  <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12Q12-2 22 12 12 26 2 12Z"/><circle cx="12" cy="12" r="3.1"/></symbol>
+  <symbol id="hide" viewBox="0 0 24 24"><path d="m3 3 18 18m-3.3-3.34Q10 22 2 12q1.54-2.42 3.64-4.27M9 5.72Q16 3.5 22 12q-.99 1.88-2.28 3.1M9.7 9.7a3.25 3.25 0 0 0 4.6 4.6"/></symbol>
+  <symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9a2.75 2.75 0 1 1 4.42 2.24c-1.23.93-1.72 1.14-1.72 2.4m0 3v.06"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m14.75 5-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9.25 5 7 7-7 7"/></symbol>
+  <symbol id="spin" viewBox="0 0 24 24"><path d="M9 18c-4-.5-7-2.8-7-5.7C2 9 6.5 6.5 12 6.5S22 9 22 12.3c0 2.3-2 4.3-5 5.1M6 14.5 9.6 18 6 21.5"/><path d="M12 3v12" stroke-dasharray="2.5 3"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3.5 4v5.5H9M4 9a8.5 8.5 0 1 1-.1 5.5"/></symbol>
+  <symbol id="photo" viewBox="0 0 24 24"><path d="M8 7l1.8-3h4.4L16 7h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4.1"/></symbol>
+</svg>
+<main id="stage" aria-label="Alpine A526 赛车实时模型">
+  <div id="aura"></div>
+  <canvas id="view" tabindex="0" aria-label="可旋转的三维赛车。左右箭头选择机位，方向盘可用 A 和 D 操作。"></canvas>
+  <div id="wait" role="status" aria-live="polite">
+    <svg class="mark"><use href="#alpine"/></svg>
+    <div class="progress"><i id="bar"></i></div>
+    <span id="progressText">正在读取离线模型</span>
+    <button id="retry" hidden>重新载入</button>
+  </div>
+</main>
+<header>
+  <div class="brand">
+    <svg class="mark" role="img" aria-label="Alpine"><use href="#alpine"/></svg>
+    <h1>A526</h1>
+    <div class="driver"><span class="tricolour" aria-hidden="true"></span><span>Pierre Gasly</span><b>10</b></div>
+  </div>
+  <div class="tools" role="group" aria-label="展厅工具">
+    <button id="adjust" class="labelled" aria-controls="panel" aria-expanded="false" aria-label="机械控制" title="机械控制 (T)"><svg><use href="#sliders"/></svg><span>机械控制</span></button>
+    <button id="snapshot" aria-label="保存当前画面" title="保存当前画面 (S)"><svg><use href="#photo"/></svg></button>
+    <button id="clean" aria-label="隐藏界面" title="隐藏界面 (H)"><svg><use href="#hide"/></svg></button>
+    <button id="full" aria-label="全屏" title="全屏 (F)"><svg><use href="#expand"/></svg></button>
+    <button id="info" aria-label="操作及署名" title="操作及署名 (?)"><svg><use href="#question"/></svg></button>
+  </div>
+</header>
+<aside id="panel" aria-labelledby="panelTitle" hidden>
+  <div class="panelHeader">
+    <h2 id="panelTitle">机械控制</h2>
+    <button id="closePanel" aria-label="关闭机械控制"><svg><use href="#cross"/></svg></button>
+  </div>
+  <div class="sliders">
+    <label for="steer">转向 <output for="steer" id="steerText">0°</output></label>
+    <input type="range" id="steer" min="-18" max="18" step="0.5" value="0">
+    <label for="roll">车轮转动 <output for="roll" id="rollText">0°</output></label>
+    <input type="range" id="roll" min="-180" max="180" step="1" value="0">
+    <label for="aero">主动翼片 <output for="aero" id="aeroText">0%</output></label>
+    <input type="range" id="aero" min="0" max="100" step="1" value="0">
+    <label for="service">轮组拆卸 <output for="service" id="serviceText">0%</output></label>
+    <input type="range" id="service" min="0" max="100" step="1" value="0">
+    <label for="rpm">模拟转速 <output for="rpm" id="rpmText">11462 rpm</output></label>
+    <input type="range" id="rpm" min="0" max="13500" step="1" value="11462">
+  </div>
+  <div class="gears">
+    <button id="down" aria-label="降挡拨片" title="降挡 (Q)">− 降挡</button>
+    <div aria-live="polite"><span id="gear">6</span><small>挡</small></div>
+    <button id="up" aria-label="升挡拨片" title="升挡 (E)">升挡 +</button>
+  </div>
+  <div class="aux">
+    <button id="clutch" aria-pressed="false">离合拨片</button>
+    <button id="brake" aria-pressed="false">制动灯</button>
+  </div>
+  <div class="aux" id="selectors">
+    <select id="dial" aria-label="选择方向盘旋钮"></select>
+    <button id="dialLess" title="逆向一格" aria-label="旋钮逆向一格">−</button>
+    <output id="dialValue" for="dial" aria-live="polite">4</output>
+    <button id="dialMore" title="正向一格" aria-label="旋钮正向一格">+</button>
+  </div>
+  <div class="panelFooter">
+    <button id="demo" title="模拟遥测 (V)"><svg><use href="#play"/></svg>模拟遥测</button>
+    <button id="zero">重置机械状态</button>
+  </div>
+</aside>
+<button id="halt" hidden title="结束模拟 (V)" aria-label="结束遥测演示">
+  <svg><use href="#pause"/></svg><span>模拟中</span><output id="reading" aria-live="off"></output>
+</button>
+<footer>
+  <div class="toolbar">
+    <div class="caption" aria-live="polite">
+      <span class="counter"><b id="number">01</b><span>/</span><span id="total">38</span></span>
+      <h2 id="viewName">左前全景</h2>
+      <button id="allShots" aria-label="浏览全部机位" title="全部机位 (G)" aria-haspopup="dialog"><svg><use href="#grid"/></svg></button>
+    </div>
+    <div id="lights" role="group" aria-label="摄影棚灯光">
+      <button data-light="0" aria-pressed="true" title="冷调蓝光 (L)"><i></i>冷蓝</button>
+      <button data-light="1" aria-pressed="false" title="中性白光 (L)"><i></i>中性</button>
+      <button data-light="2" aria-pressed="false" title="粉色发布灯光 (L)"><i></i>粉雾</button>
+    </div>
+    <div class="tools camera" role="group" aria-label="相机控制">
+      <button id="rotate" class="labelled" aria-pressed="false" aria-label="自动环绕" title="自动环绕 (空格)"><svg><use href="#spin"/></svg><span>自动环绕</span></button>
+      <button id="home" class="labelled" aria-label="复位机位" title="复位机位 (R)"><svg><use href="#reset"/></svg><span>复位</span></button>
+    </div>
+  </div>
+  <div class="strip">
+    <button id="prev" aria-label="上一机位" title="上一机位 (←)"><svg><use href="#left"/></svg></button>
+    <nav id="shots" aria-label="选择机位"></nav>
+    <button id="next" aria-label="下一机位" title="下一机位 (→)"><svg><use href="#right"/></svg></button>
+  </div>
+</footer>
+<button id="restore" hidden title="显示界面 (H)" aria-label="显示界面"><svg><use href="#eye"/></svg></button>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="chooser" aria-labelledby="titleChooser">
+  <div class="panelHeader"><h2 id="titleChooser">全部机位</h2><button id="closeChooser" aria-label="关闭机位总览"><svg><use href="#cross"/></svg></button></div>
+  <div id="contactSheet"></div>
+</dialog>
+<dialog id="help" aria-labelledby="titleHelp">
+  <div class="panelHeader"><h2 id="titleHelp">使用说明</h2><button id="closeHelp" aria-label="关闭"><svg><use href="#cross"/></svg></button></div>
+  <p>左键拖动环绕，右键拖动平移，滚轮缩放。触屏可用双指平移或捏合。驾驶位支持左右查看，双击画面恢复当前机位。</p>
+  <p>方向盘近景可点按旋钮和滚筒。拨片机位单独展示方向盘背面，拆轮机位移开左前轮及鼓罩，便于查看制动组件。</p>
+  <dl>
+    <dt>← &nbsp; →</dt><dd>切换机位</dd>
+    <dt>G</dt><dd>浏览全部机位</dd>
+    <dt>1 &nbsp; 2 &nbsp; 3</dt><dd>全景、车手视角、方向盘</dd>
+    <dt>R &nbsp; 空格</dt><dd>复位机位、自动环绕</dd>
+    <dt>L &nbsp; T</dt><dd>切换灯光、机械控制</dd>
+    <dt>V</dt><dd>启动或结束动态仪表演示</dd>
+    <dt>A &nbsp; D</dt><dd>向左、向右转向，松开恢复</dd>
+    <dt>Q &nbsp; E</dt><dd>降挡、升挡</dd>
+    <dt>Shift</dt><dd>按住预览开翼</dd>
+    <dt>H &nbsp; F &nbsp; S</dt><dd>隐藏界面、全屏、保存画面</dd>
+  </dl>
+  <p>2026 年 1 月 23 日发布涂装，按 Pierre Gasly 10 号制作。仪表数据及机构行程用于演示。细节与车队实车可能存在差异。</p>
+  <p class="credits">2026-12-26 · Codex · Not-F1<br>
+  基于 <a href="https://sketchfab.com/3d-models/4efa51e6d64a4192a83418f1b715c671" target="_blank" rel="noopener">Dave Love SketchFab 的 2026 通用底模</a> 改编，许可为 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>。重建车身、轮组、涂装及控制机构。使用 Three.js r180，许可随页面内嵌。商标归各权利人所有。本项目为独立制作。</p>
+</dialog>
+<script>/*APP*/</script>
+</body>
+</html>

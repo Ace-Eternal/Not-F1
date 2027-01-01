@@ -1,0 +1,86 @@
+{
+  "width": 2160,
+  "height": 3840,
+  "fps": 24,
+  "duration": 22.0,
+  "frames": 528,
+  "title": "A526 | 10 · Vertical",
+  "chapters": [
+    [
+      0,
+      "正面"
+    ],
+    [
+      3,
+      "前翼"
+    ],
+    [
+      5,
+      "侧箱"
+    ],
+    [
+      7.5,
+      "车号"
+    ],
+    [
+      10,
+      "俯视"
+    ],
+    [
+      13,
+      "座舱"
+    ],
+    [
+      15,
+      "方向盘"
+    ],
+    [
+      17,
+      "尾翼"
+    ],
+    [
+      19,
+      "全车"
+    ]
+  ],
+  "audio": true,
+  "codec": "H.264",
+  "timeline": [
+    {
+      "key": "VFace",
+      "frames": 72
+    },
+    {
+      "key": "VBlade",
+      "frames": 48
+    },
+    {
+      "key": "VPod",
+      "frames": 60
+    },
+    {
+      "key": "VTen",
+      "frames": 60
+    },
+    {
+      "key": "VTop",
+      "frames": 72
+    },
+    {
+      "key": "VCap",
+      "frames": 48
+    },
+    {
+      "key": "VWheel",
+      "frames": 48
+    },
+    {
+      "key": "VBack",
+      "frames": 48
+    },
+    {
+      "key": "VSignature",
+      "frames": 72
+    }
+  ]
+}

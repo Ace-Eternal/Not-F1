@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "author": "Codex",
+  "question": "底模和驾驶舱的选择",
+  "evidence": [
+    "checks/parts.csv",
+    "source/survey.py",
+    "https://www.planetf1.com/features/japanese-gp-upgrades-ferrari-mercedes-red-bull-mclaren"
+  ],
+  "answer": " FW48 源件 0–5 为空座安全带，101 快拆，144 等为冷却导流，163 等为车轮。A526 赛季初照片用来读方向盘正面，不确认车手专属映射。",
+  "acceptance": {
+    "inputs": "FW48 源 GLB、发布照、项目材质和轮组脚本",
+    "outputs": "米制。Blender 正 Y 车头，GLB 负 Z 车头。独立可编辑分组、相机和驱动",
+    "risks": "侧影透视，部件交叉，摄影棚高亮反射，导出贴图完整性，其他任务同时占用显卡",
+    "validation": "实拍特征点与轮位、Cycles 渲染和原图并排、重载及 GLB 验证、本机断网交互"
+  }
+}

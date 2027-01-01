@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="456" viewBox="0 0 1440 456">
+  <title>Alpine A526 · Pierre Gasly 10</title>
+  <desc>2026-12-27 · Codex。独立影片片尾字卡，车号轮廓与车身共用。</desc>
+  <g fill="#f8faff" fill-rule="evenodd">
+    <g transform="translate(510 18) scale(.96)">
+      <path d="M0 36 23 0H34L57 36H46L41 28H17L12 36ZM21 21H37L29 8Z"/>
+      <path d="M85 0h10v29h33v7H85Z"/>
+      <path d="M161 36V0h34c11 0 16 4 16 12s-5 13-16 13h-24v11ZM171 7v11h23c5 0 7-1 7-6s-2-5-7-5Z"/>
+      <path d="M245 0h10v36h-10Z"/>
+      <path d="M296 36V0h11l31 25V0h10v36h-10L306 11v25Z"/>
+      <path d="M391 0h47v7h-37v7h32v7h-32v8h37v7h-47Z"/>
+    </g>
+    <g transform="translate(67 100) skewX(-12)">
+      <path d="M0 202 103 0H174L275 202H213L197 164H85L64 202ZM106 119H178L145 43Z"/>
+      <path transform="translate(288)" d="M11 0H235V43H65V78H190Q239 78 239 122V155Q239 202 190 202H4V157H175Q184 157 184 148V129Q184 120 175 120H11Z"/>
+      <path transform="translate(552)" d="M0 46Q0 0 54 0H181Q235 0 235 47V74Q235 102 203 109L64 143Q55 145 55 151V158H234V202H0V148Q0 115 33 108L175 73Q180 72 180 66V51Q180 43 171 43H62Q54 43 54 51V68H0Z"/>
+      <path transform="translate(815)" d="M235 0V43H69Q55 43 55 55V80H188Q237 80 237 123V155Q237 202 187 202H53Q0 202 0 155V55Q0 0 55 0ZM55 122V148Q55 159 67 159H171Q182 159 182 149V132Q182 122 171 122Z"/>
+      <path d="M1117 3h3v196h-3Z" fill="#7296bb"/>
+      <g transform="translate(1173 .5) scale(.332 .359)" fill="#ff65a7">
+        <path d="M26 0H177V560H64V92H0Z"/>
+        <rect x="230" width="325" height="560" rx="129" mask="url(#hole)"/>
+      </g>
+    </g>
+    <g transform="translate(327 367)">
+      <path d="M5 0H25L14 33H-6Z" fill="#2b95ff"/>
+      <path d="M30 0H50L39 33H19Z"/>
+      <path d="M55 0H75L64 33H44Z" fill="#ff486b"/>
+    </g>
+    <text font-family="Arial" font-size="52" font-weight="bold" letter-spacing="18.8" text-anchor="middle" x="786" y="402">PIERRE GASLY</text>
+  </g>
+  <defs>
+    <mask id="hole" maskUnits="userSpaceOnUse" x="220" y="0" width="360" height="560">
+      <rect x="220" width="360" height="560" fill="white"/>
+      <rect x="339" y="86" width="107" height="388" rx="53" fill="black"/>
+    </mask>
+  </defs>
+</svg>

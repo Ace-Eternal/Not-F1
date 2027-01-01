@@ -1,0 +1,299 @@
+{
+  "facts": {
+    "author": "Codex",
+    "file": "A526.glb",
+    "sha256": "e06d4ae8e2ee9cca00394a19e4a1cba1e61bf48a7bda4cd3153073e02d12bd19",
+    "bytes": 98196748,
+    "nodes": 4219,
+    "meshes": 4168,
+    "triangles": 2298922,
+    "vertices": 1452875,
+    "materials": 71,
+    "images": 21,
+    "min": [
+      -0.95,
+      0.0,
+      -2.942
+    ],
+    "max": [
+      0.95,
+      1.219,
+      2.459999
+    ],
+    "size": [
+      1.9,
+      1.219,
+      5.401999
+    ],
+    "tyreMinY": {
+      "FL": 0.0,
+      "FR": 0.0,
+      "RL": 0.0,
+      "RR": 0.0
+    },
+    "viewCount": 38,
+    "steeringLinks": 466,
+    "reusedParts": 26,
+    "hinges": 4,
+    "degenerate": 0,
+    "texturesWithoutUV": 0,
+    "dominantNormalFlags": 1
+  },
+  "textures": {
+    "Carbon_N": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 53202,
+      "changedPixels": 0
+    },
+    "Carbon": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 31862,
+      "changedPixels": 0
+    },
+    "Carbon_R": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 35075,
+      "channel": "G",
+      "changedPixels": 0
+    },
+    "Microfibre_N": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 513443,
+      "changedPixels": 0
+    },
+    "Harness": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 180092,
+      "changedPixels": 0
+    },
+    "Microfibre_R": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 275511,
+      "channel": "G",
+      "changedPixels": 0
+    },
+    "Transfers": {
+      "size": [
+        4096,
+        4096
+      ],
+      "bytes": 1166409,
+      "changedPixels": 0
+    },
+    "Microfibre": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 214639,
+      "changedPixels": 0
+    },
+    "RimGrain_N": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 414264,
+      "changedPixels": 0
+    },
+    "RimGrain_R": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 303186,
+      "channel": "G",
+      "changedPixels": 0
+    },
+    "RimGrain": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 330145,
+      "changedPixels": 0
+    },
+    "A526_Slick_N": {
+      "size": [
+        4096,
+        768
+      ],
+      "bytes": 6365940,
+      "changedPixels": 0
+    },
+    "A526_Slick": {
+      "size": [
+        4096,
+        768
+      ],
+      "bytes": 3187512,
+      "changedPixels": 0
+    },
+    "A526_Slick_R": {
+      "size": [
+        4096,
+        768
+      ],
+      "bytes": 2955070,
+      "channel": "G",
+      "changedPixels": 0
+    },
+    "A526_PZero_N": {
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 6853161,
+      "changedPixels": 0
+    },
+    "A526_PZero": {
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 4510187,
+      "changedPixels": 0
+    },
+    "A526_PZero_R": {
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 3973772,
+      "channel": "G",
+      "changedPixels": 0
+    },
+    "CarbonTrack_N": {
+      "size": [
+        1024,
+        512
+      ],
+      "bytes": 523801,
+      "changedPixels": 0
+    },
+    "CarbonTrack": {
+      "size": [
+        1024,
+        512
+      ],
+      "bytes": 553090,
+      "changedPixels": 0
+    },
+    "CarbonTrack_R": {
+      "size": [
+        1024,
+        512
+      ],
+      "bytes": 501350,
+      "channel": "G",
+      "changedPixels": 0
+    },
+    "Telemetry": {
+      "size": [
+        1280,
+        704
+      ],
+      "bytes": 64258,
+      "changedPixels": 0
+    }
+  },
+  "matTriangles": {
+    "Carbon": 603921,
+    "Dry carbon": 102601,
+    "Gunmetal": 43308,
+    "Shadow": 33764,
+    "Ti oxide": 33462,
+    "Titanium": 23922,
+    "Anodised": 53884,
+    "Steel": 32850,
+    "Duct": 13224,
+    "Black": 54076,
+    "Webbing": 11808,
+    "Aluminium": 5464,
+    "Bare alloy": 5240,
+    "BWT Pink": 106776,
+    "White": 462,
+    "Vermilion": 1184,
+    "Nut": 2072,
+    "Vernis": 15660,
+    "Smoked screen": 1596,
+    "Bleu Alpine": 154872,
+    "Rain lens": 11120,
+    "Rain LED": 6336,
+    "Inconel": 1792,
+    "Heat blue": 3840,
+    "Weld": 3072,
+    "Transfer": 162058,
+    "Graphite": 19032,
+    "Satin": 35980,
+    "Blue trim": 2272,
+    "Microfibre": 41928,
+    "Suspension  /  hose": 6048,
+    "Plank": 316,
+    "Upright  /  satin billet": 41688,
+    "Upright  /  pocket": 7464,
+    "Cast caliper": 11264,
+    "Satin duct": 3670,
+    "Pad": 1504,
+    "Ring satin": 7440,
+    "Pressed graphite": 67736,
+    "Rubber": 28352,
+    "Machined lock": 22080,
+    "Cure trace": 15360,
+    "Sealed alloy": 16156,
+    "Slick": 60048,
+    "Rim bead": 27080,
+    "Sidewall": 230400,
+    "Stud": 4128,
+    "Nut key": 5664,
+    "Brake": 5184,
+    "Friction carbon": 13440,
+    "Oxide grey": 10240,
+    "Twill": 7330,
+    "Silvered mirror": 1248,
+    "Cyan": 216,
+    "Harness  /  thread": 16960,
+    "Wheel  /  milled housing": 11492,
+    "Wheel  /  printed cap": 9216,
+    "Wheel  /  ceramic black": 21528,
+    "Wheel  /  satin vinyl": 19904,
+    "Wheel  /  clutch face": 3000,
+    "Wheel  /  gloveside": 19968,
+    "LED off": 2912,
+    "Wheel  /  lens mask": 1504,
+    "Tail gold": 416,
+    "Wheel  /  satin carbon": 3848,
+    "Wheel  /  dial ground": 192,
+    "Shift green": 2420,
+    "Shift red": 2420,
+    "Shift blue": 1452,
+    "Screen": 2,
+    "Wheel  /  stencil yellow": 56
+  },
+  "noUV": [],
+  "flags": {
+    "Belts  /  adjusters": [
+      7,
+      328
+    ]
+  },
+  "degenerate": {}
+}

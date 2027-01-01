@@ -1,0 +1,57 @@
+{
+  "task": "A526-PG10",
+  "date": "2026-12-26",
+  "operator": "Codex",
+  "entry": "AUDIT.md 未确认公开的 A526 原车，不使用其他车队涂装回退。",
+  "sources": [
+    "../FW48/original/Sketchfab/source/f1 2026.glb",
+    "../VF26/original/Sketchfab/source/fia_f1_2026_car.glb"
+  ],
+  "precedents": [
+    "../R26/source/parts.py 及发布版曲面和离线展厅",
+    "../SF26/source/tyre_profile.py 胎肩与磨耗孔",
+    "../W17/source/brakes.py 及灯光、机构和测试"
+  ],
+  "tools": [
+    "Blender 5.3.1",
+    "Python 3.12 / NumPy / SciPy / Pillow",
+    "Node / Three.js / glTF Validator / Playwright"
+  ],
+  "film": {
+    "date": "2026-12-27",
+    "reuse": ["source/render.py 与 presentation.py", "source/rig.py 与 game/display.js", "source/studio.py 与 silk.py", "../SF26、W17 和 R26 的 Blender 渲染流程"],
+    "campaign": "source/cameras.json、source/hangar.py、reference/launch1、2、7、8、9、10.jpg 已包含另六个同日发布机位及原车库的材料。对照页先前只使用实时模型。增加独立摄影副本、原片对照与实拍校色。影集 24 个原生机位、21 个新机位及 6 个同日补充机位。",
+    "priority": ["保留发布版外形及机位", "根据共享 GPU 算力和镜头调整帧成本", "座舱动作和配乐分段同步", "归档成品与旧工程隔离"],
+    "resources": "Blender 5.3.1、Cycles OptiX、RTX 4060、FFmpeg、Sound。开始时约 109 GB 磁盘可用，共享显卡。",
+    "contract": "Blender 主场景仅运行时重定相机灯光与活动件，生成 PNG 和 MP4。media/index.html 以本地 catalog.js 加载相对文件。根据成片实拍取景和剪接，不重跑模型测试套件。"
+  },
+  "observations": [
+    "两源模型均有 175 网格，几何高度一致。保留体积更小的 FW48 作为底模。",
+    "F1 图集 5 张、封面另 1 张，Alpine 附件 1 张。长边分别 3840 和 8270。",
+    "需要推定照片没有露出的部位，不把后续套件带入。多会话共用显卡。"
+  ],
+  "questions": [
+    [
+      "高",
+      "发布车号码和大标的关系、侧面轮廓是否可以从同批照片补足"
+    ],
+    [
+      "高",
+      "源底模的坐标、可用部件和运动组"
+    ],
+    [
+      "高",
+      "方向盘及驾驶舱照片能确认哪些布局"
+    ],
+    [
+      "中",
+      "相机内外参与灯管布局、景深的反求精度"
+    ]
+  ],
+  "checks": [
+    "源文件矩阵、网格连通性、轮位和 UV",
+    "实拍对照和循环修正",
+    "Blender 禁用自动脚本重开、GLB 导入、Khronos 校验",
+    "离线页面交互和模块独立接入测试"
+  ]
+}

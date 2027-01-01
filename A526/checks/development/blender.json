@@ -1,0 +1,1457 @@
+{
+  "file": "A526.blend",
+  "geometry": 4168,
+  "collections": 38,
+  "cameras": 38,
+  "packed": [
+    "A526_PZero.png",
+    "A526_PZero_N.png",
+    "A526_PZero_R.png",
+    "A526_Slick.png",
+    "A526_Slick_N.png",
+    "A526_Slick_R.png",
+    "Carbon.png",
+    "Carbon_N.png",
+    "Carbon_R.png",
+    "CarbonTrack.png",
+    "CarbonTrack_N.png",
+    "CarbonTrack_R.png",
+    "Harness.png",
+    "Microfibre.png",
+    "Microfibre_N.png",
+    "Microfibre_R.png",
+    "RimGrain.png",
+    "RimGrain_N.png",
+    "RimGrain_R.png",
+    "Telemetry.png",
+    "Transfers.png"
+  ],
+  "external": [],
+  "libraries": [],
+  "zeroMeshes": [],
+  "badDrivers": [],
+  "extremes": {
+    "-18": {
+      "KingFL": 0.3379363,
+      "KingFR": 0.2934174,
+      "Rack": -1.567487,
+      "PaddleL": 0.0,
+      "PaddleR": 0.0,
+      "ClutchL": 0.0,
+      "ClutchR": 0.0,
+      "AeroButton": -0.0161,
+      "CarrierFL": 0.0,
+      "CarrierRR": 0.0,
+      "SpinFL": 4.0840707,
+      "FrontL": 0.0,
+      "FrontR": 0.0,
+      "RearFlap": 0.0,
+      "RearRam": 0.0,
+      "Rain LED": 1.2400000095367432,
+      "Screen": 0.0
+    },
+    "0": {
+      "KingFL": 0.0,
+      "KingFR": 0.0,
+      "Rack": 0.0,
+      "PaddleL": 0.0725,
+      "PaddleR": -0.0725,
+      "ClutchL": 0.0725,
+      "ClutchR": -0.0725,
+      "AeroButton": -0.0153,
+      "CarrierFL": -0.345,
+      "CarrierRR": 0.345,
+      "SpinFL": 0.0,
+      "FrontL": -0.0741765,
+      "FrontR": 0.0741765,
+      "RearFlap": 0.135263,
+      "RearRam": 0.0176262,
+      "Rain LED": 4.590000152587891,
+      "Screen": 0.5860000252723694
+    },
+    "18": {
+      "KingFL": -0.2934174,
+      "KingFR": -0.3379363,
+      "Rack": 1.567487,
+      "PaddleL": 0.145,
+      "PaddleR": -0.145,
+      "ClutchL": 0.145,
+      "ClutchR": -0.145,
+      "AeroButton": -0.0145,
+      "CarrierFL": -0.69,
+      "CarrierRR": 0.6900001,
+      "SpinFL": -4.0840707,
+      "FrontL": -0.148353,
+      "FrontR": 0.148353,
+      "RearFlap": 0.270526,
+      "RearRam": 0.0316358,
+      "Rain LED": 7.940000057220459,
+      "Screen": 1.1720000505447388
+    }
+  },
+  "foilContacts": {
+    "0.0": [],
+    "0.125": [],
+    "0.25": [],
+    "0.375": [],
+    "0.5": [],
+    "0.625": [],
+    "0.75": [],
+    "0.875": [],
+    "1.0": []
+  },
+  "hydraulicPinErrorMm": [
+    0.0,
+    0.0,
+    0.0002384185791015625,
+    0.0002384185791015625,
+    0.0,
+    0.0,
+    0.0002384185791015625,
+    5.9604644775390625e-05,
+    0.0002457562461863554
+  ],
+  "adjacentFlaps": [],
+  "decals": {
+    "Ink  /  BWT front L1": [
+      591,
+      0,
+      0,
+      0.211,
+      0.79,
+      0.823,
+      [
+        [
+          "02  /  Flap L  /  crown  /  paint",
+          584
+        ],
+        [
+          "Flap  /  separator",
+          7
+        ]
+      ]
+    ],
+    "Ink  /  BWT front L2": [
+      712,
+      0,
+      0,
+      0.754,
+      0.788,
+      0.804,
+      [
+        [
+          "03  /  Flap L  /  crown  /  paint",
+          712
+        ]
+      ]
+    ],
+    "Ink  /  BWT front R1": [
+      591,
+      0,
+      0,
+      0.755,
+      0.79,
+      0.82,
+      [
+        [
+          "02  /  Flap R  /  crown  /  paint",
+          591
+        ]
+      ]
+    ],
+    "Ink  /  BWT front R2": [
+      712,
+      0,
+      0,
+      0.755,
+      0.788,
+      0.805,
+      [
+        [
+          "03  /  Flap R  /  crown  /  paint",
+          712
+        ]
+      ]
+    ],
+    "Ink  /  10    L": [
+      396,
+      0,
+      0,
+      1.311,
+      1.443,
+      1.548,
+      [
+        [
+          "Cowl  /  exposed gearbox L",
+          396
+        ]
+      ]
+    ],
+    "Ink  /  10    R": [
+      396,
+      0,
+      0,
+      1.304,
+      1.444,
+      1.549,
+      [
+        [
+          "Cowl  /  exposed gearbox R",
+          396
+        ]
+      ]
+    ],
+    "Ink  /  A    airbox L": [
+      98,
+      0,
+      0,
+      0.969,
+      1.066,
+      1.13,
+      [
+        [
+          "Cowl  /  upper bonnet L",
+          98
+        ]
+      ]
+    ],
+    "Ink  /  A    airbox R": [
+      98,
+      0,
+      0,
+      0.966,
+      1.066,
+      1.131,
+      [
+        [
+          "Cowl  /  upper bonnet R",
+          98
+        ]
+      ]
+    ],
+    "Ink  /  A    nose crown": [
+      161,
+      0,
+      0,
+      1.231,
+      1.418,
+      1.444,
+      [
+        [
+          "French racing blue  /  shoulder",
+          161
+        ]
+      ]
+    ],
+    "Ink  /  A on pink    L": [
+      574,
+      0,
+      0,
+      0.939,
+      1.459,
+      1.714,
+      [
+        [
+          "Cowl  /  exposed gearbox L",
+          574
+        ]
+      ]
+    ],
+    "Ink  /  A on pink R    R": [
+      574,
+      0,
+      0,
+      0.941,
+      1.465,
+      1.722,
+      [
+        [
+          "Cowl  /  exposed gearbox R",
+          574
+        ]
+      ]
+    ],
+    "Ink  /  ADA    L": [
+      137,
+      0,
+      0,
+      1.238,
+      1.272,
+      1.305,
+      [
+        [
+          "Rolled shoulder L",
+          137
+        ]
+      ]
+    ],
+    "Ink  /  ADA    R": [
+      137,
+      0,
+      0,
+      1.237,
+      1.273,
+      1.305,
+      [
+        [
+          "Rolled shoulder R",
+          137
+        ]
+      ]
+    ],
+    "Ink  /  Alpine    FL wishbone": [
+      85,
+      0,
+      0,
+      0.365,
+      0.387,
+      0.405,
+      [
+        [
+          "Upper wishbone  /  leading FL",
+          85
+        ]
+      ]
+    ],
+    "Ink  /  Alpine    FR wishbone": [
+      85,
+      0,
+      0,
+      0.364,
+      0.387,
+      0.409,
+      [
+        [
+          "Upper wishbone  /  leading FR",
+          85
+        ]
+      ]
+    ],
+    "Ink  /  Alpine black    service panel": [
+      85,
+      0,
+      0,
+      0.804,
+      1.473,
+      1.478,
+      [
+        [
+          "Rose field  /  nose",
+          80
+        ],
+        [
+          "Pilot cooling NACA lip",
+          4
+        ]
+      ]
+    ],
+    "Ink  /  Arctic ink    nose crown": [
+      177,
+      0,
+      0,
+      1.016,
+      1.038,
+      1.042,
+      [
+        [
+          "Rose field  /  nose",
+          177
+        ]
+      ]
+    ],
+    "Ink  /  Avature    L": [
+      107,
+      0,
+      0,
+      0.831,
+      0.922,
+      0.959,
+      [
+        [
+          "Detachable collar L",
+          107
+        ]
+      ]
+    ],
+    "Ink  /  Avature    R": [
+      107,
+      0,
+      0,
+      0.828,
+      0.922,
+      0.954,
+      [
+        [
+          "Detachable collar R",
+          107
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver    floor L": [
+      85,
+      0,
+      0,
+      0.916,
+      0.924,
+      0.93,
+      [
+        [
+          "Floor  /  heel vane L",
+          85
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver    floor R": [
+      85,
+      0,
+      0,
+      0.911,
+      0.919,
+      0.925,
+      [
+        [
+          "Floor  /  heel vane R",
+          85
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver    inner Halo L": [
+      135,
+      0,
+      0,
+      0.577,
+      0.611,
+      0.628,
+      [
+        [
+          "Halo  /  continuous pink arc",
+          135
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver    inner Halo R": [
+      135,
+      0,
+      0,
+      0.576,
+      0.612,
+      0.626,
+      [
+        [
+          "Halo  /  continuous pink arc",
+          135
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver    L front": [
+      116,
+      0,
+      0,
+      0.695,
+      0.722,
+      0.747,
+      [
+        [
+          "01  /  Dipped mainplane  /  crown",
+          116
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver    R front": [
+      116,
+      0,
+      0,
+      0.699,
+      0.725,
+      0.748,
+      [
+        [
+          "01  /  Dipped mainplane  /  crown",
+          116
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver ink    L": [
+      163,
+      0,
+      0,
+      0.592,
+      0.681,
+      0.727,
+      [
+        [
+          "Halo  /  continuous pink arc",
+          163
+        ]
+      ]
+    ],
+    "Ink  /  Businessolver ink    R": [
+      163,
+      0,
+      0,
+      0.587,
+      0.683,
+      0.743,
+      [
+        [
+          "Halo  /  continuous pink arc",
+          163
+        ]
+      ]
+    ],
+    "Ink  /  BWT aero    L cockpit": [
+      81,
+      0,
+      0,
+      1.387,
+      1.564,
+      1.598,
+      [
+        [
+          "Rose field  /  nose",
+          81
+        ]
+      ]
+    ],
+    "Ink  /  BWT aero    R cockpit": [
+      81,
+      0,
+      0,
+      1.359,
+      1.549,
+      1.598,
+      [
+        [
+          "Rose field  /  nose",
+          81
+        ]
+      ]
+    ],
+    "Ink  /  BWT collar    L": [
+      426,
+      0,
+      0,
+      0.589,
+      0.825,
+      1.065,
+      [
+        [
+          "Detachable collar L",
+          426
+        ]
+      ]
+    ],
+    "Ink  /  BWT collar    R": [
+      426,
+      0,
+      0,
+      0.621,
+      0.828,
+      1.073,
+      [
+        [
+          "Detachable collar R",
+          426
+        ]
+      ]
+    ],
+    "Ink  /  BWT nose    nose crown": [
+      237,
+      0,
+      0,
+      0.984,
+      1.044,
+      1.05,
+      [
+        [
+          "Rose field  /  nose",
+          237
+        ]
+      ]
+    ],
+    "Ink  /  BWT side    L": [
+      510,
+      0,
+      0,
+      0.489,
+      1.351,
+      1.422,
+      [
+        [
+          "Rolled shoulder L",
+          510
+        ]
+      ]
+    ],
+    "Ink  /  BWT side    R": [
+      510,
+      0,
+      0,
+      0.481,
+      1.345,
+      1.399,
+      [
+        [
+          "Rolled shoulder R",
+          510
+        ]
+      ]
+    ],
+    "Ink  /  BWT tail 1": [
+      421,
+      0,
+      0,
+      0.898,
+      0.918,
+      1.002,
+      [
+        [
+          "Swan  /  primary  /  crown  /  paint",
+          421
+        ]
+      ]
+    ],
+    "Ink  /  BWT window    inner Halo L": [
+      480,
+      0,
+      0,
+      0.555,
+      0.595,
+      0.623,
+      [
+        [
+          "Halo  /  continuous pink arc",
+          480
+        ]
+      ]
+    ],
+    "Ink  /  BWT window    inner Halo R": [
+      480,
+      0,
+      0,
+      0.555,
+      0.6,
+      0.623,
+      [
+        [
+          "Halo  /  continuous pink arc",
+          480
+        ]
+      ]
+    ],
+    "Ink  /  Castore    L": [
+      118,
+      0,
+      0,
+      0.884,
+      0.955,
+      1.031,
+      [
+        [
+          "Detachable collar L",
+          118
+        ]
+      ]
+    ],
+    "Ink  /  Castore    R": [
+      118,
+      0,
+      0,
+      0.881,
+      0.951,
+      1.015,
+      [
+        [
+          "Detachable collar R",
+          118
+        ]
+      ]
+    ],
+    "Ink  /  CATO    L": [
+      61,
+      0,
+      0,
+      0.726,
+      0.914,
+      1.058,
+      [
+        [
+          "Mirror housing L",
+          61
+        ]
+      ]
+    ],
+    "Ink  /  CATO    R": [
+      61,
+      0,
+      0,
+      0.726,
+      0.914,
+      1.058,
+      [
+        [
+          "Mirror housing R",
+          61
+        ]
+      ]
+    ],
+    "Ink  /  Change    L": [
+      110,
+      0,
+      0,
+      1.27,
+      1.324,
+      1.332,
+      [
+        [
+          "Rolled shoulder L",
+          110
+        ]
+      ]
+    ],
+    "Ink  /  Change    R": [
+      110,
+      0,
+      0,
+      1.265,
+      1.321,
+      1.328,
+      [
+        [
+          "Rolled shoulder R",
+          110
+        ]
+      ]
+    ],
+    "Ink  /  Crest    Halo": [
+      169,
+      0,
+      7,
+      1.515,
+      2.582,
+      3.004,
+      [
+        [
+          "Halo  /  continuous pink arc",
+          162
+        ],
+        [
+          "Halo  /  Y-stem",
+          7
+        ]
+      ]
+    ],
+    "Ink  /  Delphi    L lower sill": [
+      137,
+      0,
+      0,
+      1.307,
+      1.33,
+      1.384,
+      [
+        [
+          "Keel  /  waist panel L",
+          137
+        ]
+      ]
+    ],
+    "Ink  /  Delphi    R lower sill": [
+      137,
+      0,
+      0,
+      1.304,
+      1.325,
+      1.384,
+      [
+        [
+          "Keel  /  waist panel R",
+          137
+        ]
+      ]
+    ],
+    "Ink  /  ENI    L": [
+      168,
+      0,
+      0,
+      0.896,
+      1.048,
+      1.224,
+      [
+        [
+          "Cowl  /  upper bonnet L",
+          168
+        ]
+      ]
+    ],
+    "Ink  /  ENI    L front": [
+      144,
+      0,
+      0,
+      0.724,
+      0.749,
+      0.777,
+      [
+        [
+          "01  /  Dipped mainplane  /  crown",
+          144
+        ]
+      ]
+    ],
+    "Ink  /  ENI    R": [
+      168,
+      0,
+      0,
+      0.928,
+      1.126,
+      1.233,
+      [
+        [
+          "Cowl  /  upper bonnet R",
+          168
+        ]
+      ]
+    ],
+    "Ink  /  ENI    R front": [
+      144,
+      0,
+      0,
+      0.725,
+      0.75,
+      0.784,
+      [
+        [
+          "01  /  Dipped mainplane  /  crown",
+          144
+        ]
+      ]
+    ],
+    "Ink  /  ENI ink    L outer": [
+      213,
+      0,
+      0,
+      1.1,
+      1.1,
+      1.1,
+      [
+        [
+          "Swan  /  ENI field L",
+          213
+        ]
+      ]
+    ],
+    "Ink  /  ENI ink    nose crown": [
+      155,
+      0,
+      0,
+      0.915,
+      1.014,
+      1.024,
+      [
+        [
+          "Rose field  /  nose",
+          155
+        ]
+      ]
+    ],
+    "Ink  /  ENI ink    R outer": [
+      213,
+      0,
+      0,
+      1.1,
+      1.1,
+      1.1,
+      [
+        [
+          "Swan  /  ENI field R",
+          213
+        ]
+      ]
+    ],
+    "Ink  /  eToro    L": [
+      232,
+      0,
+      0,
+      0.31,
+      1.155,
+      1.18,
+      [
+        [
+          "Crash structure  /  diagonal layup",
+          229
+        ],
+        [
+          "French racing blue  /  shoulder",
+          3
+        ]
+      ]
+    ],
+    "Ink  /  eToro    R": [
+      232,
+      0,
+      0,
+      0.311,
+      1.156,
+      1.179,
+      [
+        [
+          "Crash structure  /  diagonal layup",
+          229
+        ],
+        [
+          "French racing blue  /  shoulder",
+          3
+        ]
+      ]
+    ],
+    "Ink  /  Eurodatacar    L inner": [
+      184,
+      0,
+      0,
+      1.017,
+      1.032,
+      1.059,
+      [
+        [
+          "Swan  /  endplate L",
+          184
+        ]
+      ]
+    ],
+    "Ink  /  Eurodatacar    R inner": [
+      184,
+      0,
+      0,
+      1.017,
+      1.032,
+      1.059,
+      [
+        [
+          "Swan  /  endplate R",
+          184
+        ]
+      ]
+    ],
+    "Ink  /  FIA    L": [
+      84,
+      0,
+      0,
+      1.156,
+      1.305,
+      1.345,
+      [
+        [
+          "Crash structure  /  diagonal layup",
+          84
+        ]
+      ]
+    ],
+    "Ink  /  FIA    R": [
+      84,
+      0,
+      0,
+      1.152,
+      1.299,
+      1.342,
+      [
+        [
+          "Crash structure  /  diagonal layup",
+          84
+        ]
+      ]
+    ],
+    "Ink  /  FR    L sill": [
+      32,
+      0,
+      0,
+      0.859,
+      0.863,
+      0.865,
+      [
+        [
+          "Cockpit  /  inset skin L",
+          32
+        ]
+      ]
+    ],
+    "Ink  /  FR    R sill": [
+      32,
+      0,
+      0,
+      0.859,
+      0.864,
+      0.866,
+      [
+        [
+          "Cockpit  /  inset skin R",
+          32
+        ]
+      ]
+    ],
+    "Ink  /  Gasly    L": [
+      36,
+      0,
+      0,
+      0.861,
+      0.867,
+      0.872,
+      [
+        [
+          "Cockpit  /  inset skin L",
+          36
+        ]
+      ]
+    ],
+    "Ink  /  Gasly    R": [
+      36,
+      0,
+      0,
+      0.858,
+      0.866,
+      0.874,
+      [
+        [
+          "Cockpit  /  inset skin R",
+          36
+        ]
+      ]
+    ],
+    "Ink  /  JAAQ    L lower sill": [
+      110,
+      0,
+      0,
+      1.211,
+      1.293,
+      1.39,
+      [
+        [
+          "Keel  /  waist panel L",
+          110
+        ]
+      ]
+    ],
+    "Ink  /  JAAQ    R lower sill": [
+      110,
+      0,
+      0,
+      1.238,
+      1.288,
+      1.384,
+      [
+        [
+          "Keel  /  waist panel R",
+          110
+        ]
+      ]
+    ],
+    "Ink  /  Mission    L lower sill": [
+      173,
+      0,
+      0,
+      1.264,
+      1.329,
+      1.403,
+      [
+        [
+          "Keel  /  waist panel L",
+          173
+        ]
+      ]
+    ],
+    "Ink  /  Mission    R lower sill": [
+      173,
+      0,
+      0,
+      1.264,
+      1.328,
+      1.402,
+      [
+        [
+          "Keel  /  waist panel R",
+          173
+        ]
+      ]
+    ],
+    "Ink  /  Mobilize    L": [
+      66,
+      0,
+      0,
+      0.739,
+      0.828,
+      0.966,
+      [
+        [
+          "Detachable collar L",
+          66
+        ]
+      ]
+    ],
+    "Ink  /  Mobilize    R": [
+      66,
+      0,
+      0,
+      0.745,
+      0.832,
+      0.962,
+      [
+        [
+          "Detachable collar R",
+          66
+        ]
+      ]
+    ],
+    "Ink  /  MODO    L": [
+      121,
+      0,
+      0,
+      0.781,
+      0.9,
+      0.981,
+      [
+        [
+          "Detachable collar L",
+          121
+        ]
+      ]
+    ],
+    "Ink  /  MODO    R": [
+      121,
+      0,
+      0,
+      0.788,
+      0.9,
+      0.993,
+      [
+        [
+          "Detachable collar R",
+          121
+        ]
+      ]
+    ],
+    "Ink  /  Moser    L": [
+      56,
+      0,
+      0,
+      1.139,
+      1.29,
+      1.387,
+      [
+        [
+          "French racing blue  /  shoulder",
+          56
+        ]
+      ]
+    ],
+    "Ink  /  Moser    R": [
+      56,
+      0,
+      0,
+      1.154,
+      1.289,
+      1.384,
+      [
+        [
+          "French racing blue  /  shoulder",
+          56
+        ]
+      ]
+    ],
+    "Ink  /  MSC    L": [
+      97,
+      0,
+      0,
+      1.333,
+      1.353,
+      1.387,
+      [
+        [
+          "Rolled shoulder L",
+          97
+        ]
+      ]
+    ],
+    "Ink  /  MSC    L inner": [
+      140,
+      0,
+      0,
+      1.149,
+      1.449,
+      1.767,
+      [
+        [
+          "Swan  /  endplate L",
+          140
+        ]
+      ]
+    ],
+    "Ink  /  MSC    R": [
+      97,
+      0,
+      0,
+      1.33,
+      1.35,
+      1.386,
+      [
+        [
+          "Rolled shoulder R",
+          97
+        ]
+      ]
+    ],
+    "Ink  /  MSC    R inner": [
+      140,
+      0,
+      0,
+      1.149,
+      1.449,
+      1.767,
+      [
+        [
+          "Swan  /  endplate R",
+          140
+        ]
+      ]
+    ],
+    "Ink  /  MSC ink    nose crown": [
+      109,
+      0,
+      0,
+      0.932,
+      1.016,
+      1.027,
+      [
+        [
+          "Rose field  /  nose",
+          109
+        ]
+      ]
+    ],
+    "Ink  /  Oakberry    inside L": [
+      196,
+      0,
+      0,
+      0.848,
+      0.899,
+      0.908,
+      [
+        [
+          "End fence  /  moulding L",
+          196
+        ]
+      ]
+    ],
+    "Ink  /  Oakberry    inside R": [
+      196,
+      0,
+      1,
+      0.819,
+      0.903,
+      0.91,
+      [
+        [
+          "End fence  /  moulding R",
+          195
+        ],
+        [
+          "Tip  /  cascade R  /  crown.001",
+          1
+        ]
+      ]
+    ],
+    "Ink  /  Oakberry ink    L": [
+      147,
+      0,
+      0,
+      0.89,
+      0.913,
+      0.924,
+      [
+        [
+          "Halo  /  Y-stem",
+          147
+        ]
+      ]
+    ],
+    "Ink  /  Oakberry ink    R": [
+      147,
+      0,
+      0,
+      0.865,
+      0.908,
+      0.923,
+      [
+        [
+          "Halo  /  Y-stem",
+          147
+        ]
+      ]
+    ],
+    "Ink  /  Pirelli ink    nose crown": [
+      310,
+      0,
+      0,
+      0.944,
+      1.027,
+      1.039,
+      [
+        [
+          "Rose field  /  nose",
+          310
+        ]
+      ]
+    ],
+    "Ink  /  R5    L": [
+      42,
+      0,
+      0,
+      0.606,
+      0.761,
+      1.807,
+      [
+        [
+          "Mirror housing L",
+          42
+        ]
+      ]
+    ],
+    "Ink  /  R5    R": [
+      42,
+      0,
+      0,
+      0.606,
+      0.761,
+      1.807,
+      [
+        [
+          "Mirror housing R",
+          42
+        ]
+      ]
+    ],
+    "Ink  /  SEALSQ    beam L": [
+      34,
+      0,
+      0,
+      1.0,
+      1.0,
+      1.0,
+      [
+        [
+          "Beam  /  gurney",
+          34
+        ]
+      ]
+    ],
+    "Ink  /  SEALSQ    beam R": [
+      34,
+      0,
+      0,
+      1.0,
+      1.0,
+      1.0,
+      [
+        [
+          "Beam  /  gurney.001",
+          34
+        ]
+      ]
+    ],
+    "Ink  /  Trak    L lower sill": [
+      178,
+      0,
+      0,
+      1.202,
+      1.245,
+      1.296,
+      [
+        [
+          "Keel  /  waist panel L",
+          178
+        ]
+      ]
+    ],
+    "Ink  /  Trak    R lower sill": [
+      178,
+      0,
+      0,
+      1.195,
+      1.242,
+      1.296,
+      [
+        [
+          "Keel  /  waist panel R",
+          178
+        ]
+      ]
+    ],
+    "Ink  /  Windhager    L": [
+      155,
+      0,
+      0,
+      1.102,
+      1.245,
+      1.333,
+      [
+        [
+          "Rolled shoulder L",
+          155
+        ]
+      ]
+    ],
+    "Ink  /  Windhager    R": [
+      155,
+      0,
+      0,
+      1.161,
+      1.285,
+      1.377,
+      [
+        [
+          "Rolled shoulder R",
+          155
+        ]
+      ]
+    ],
+    "Ink  /  Alpine    rear": [
+      186,
+      0,
+      0,
+      0.716,
+      0.839,
+      0.887,
+      [
+        [
+          "Launch  /  upper flap  /  suction face",
+          186
+        ]
+      ]
+    ],
+    "Ink  /  BWT tail 2": [
+      501,
+      0,
+      0,
+      0.86,
+      0.913,
+      0.949,
+      [
+        [
+          "Launch  /  middle flap  /  crown  /  paint",
+          501
+        ]
+      ]
+    ],
+    "Ink  /  BWT tail 3": [
+      495,
+      0,
+      0,
+      0.861,
+      0.919,
+      0.944,
+      [
+        [
+          "Launch  /  upper flap  /  crown  /  paint",
+          495
+        ]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "fps": 24,
+  "duration": 64.0,
+  "frames": 1536,
+  "title": "Pierre Gasly 10 | Alpine A526",
+  "chapters": [
+    [
+      0,
+      "序幕"
+    ],
+    [
+      8,
+      "蓝粉涂装"
+    ],
+    [
+      18,
+      "轮组与制动"
+    ],
+    [
+      24,
+      "方向盘与座舱"
+    ],
+    [
+      36,
+      "主动空气动力学"
+    ],
+    [
+      43.5,
+      "尾部机构"
+    ],
+    [
+      48,
+      "车身轮廓"
+    ],
+    [
+      60,
+      "Pierre Gasly 10"
+    ]
+  ],
+  "audio": true,
+  "codec": "H.264",
+  "timeline": [
+    {
+      "key": "Spark",
+      "frames": 96
+    },
+    {
+      "key": "Monogram",
+      "frames": 36
+    },
+    {
+      "key": "Numeral",
+      "frames": 60
+    },
+    {
+      "key": "Reveal",
+      "frames": 108
+    },
+    {
+      "key": "Inlet",
+      "frames": 72
+    },
+    {
+      "key": "Hoop",
+      "frames": 60
+    },
+    {
+      "key": "Lock",
+      "frames": 48
+    },
+    {
+      "key": "Pit",
+      "frames": 60
+    },
+    {
+      "key": "Rotor",
+      "frames": 36
+    },
+    {
+      "key": "Cell",
+      "frames": 36
+    },
+    {
+      "key": "Paddles",
+      "frames": 60
+    },
+    {
+      "key": "Panel",
+      "frames": 96
+    },
+    {
+      "key": "Pilot",
+      "frames": 96
+    },
+    {
+      "key": "Front",
+      "frames": 60
+    },
+    {
+      "key": "Flap",
+      "frames": 72
+    },
+    {
+      "key": "Cylinder",
+      "frames": 48
+    },
+    {
+      "key": "Pulse",
+      "frames": 60
+    },
+    {
+      "key": "Tail",
+      "frames": 48
+    },
+    {
+      "key": "Revolve",
+      "frames": 96
+    },
+    {
+      "key": "Spine",
+      "frames": 72
+    },
+    {
+      "key": "Finale",
+      "frames": 120
+    },
+    {
+      "key": "Profile",
+      "frames": 96
+    }
+  ]
+}

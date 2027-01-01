@@ -1,0 +1,292 @@
+/* Codex · 2026-12-26。桌面与触屏共享同一画布，控件避开视口安全区。 */
+:root {
+  color-scheme: dark;
+  --ink: #f2f6ff;
+  --low: #a9b6ca;
+  --line: #d1e3ff2b;
+  --accent: #ff72b1;
+  --panel: #080f1df2;
+  --edge: clamp(22px, 3.7vw, 92px);
+  --top: max(26px, env(safe-area-inset-top));
+  --bottom: max(26px, env(safe-area-inset-bottom));
+  --item: clamp(54px, 7vh, 72px);
+  --tools: 42px;
+  --gap: clamp(8px, .8vw, 16px);
+  font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  color: var(--ink);
+  background: #060a11;
+  font-synthesis: none;
+  -webkit-tap-highlight-color: transparent;
+}
+* {box-sizing: border-box}
+body {margin: 0; height: 100dvh; width: 100%; overflow: hidden; user-select: none}
+.symbols, [hidden] {display: none !important}
+h1, h2, p, dl, dd {margin: 0}
+h2 {font-size: 18px; font-weight: 600}
+button, input {font: inherit; color: inherit; border: none; background: none; margin: 0; padding: 0}
+button {
+  display: inline-flex; justify-content: center; align-items: center; cursor: pointer;
+  font-size: 13px; font-weight: 500; white-space: nowrap; height: var(--tools); min-width: var(--tools);
+  border-radius: 7px; transition: color .17s, background-color .17s, border-color .17s;
+}
+button:active {background: #f6f8ff22}
+button:focus-visible, input:focus-visible, a:focus-visible {outline: 2px solid #9ce2ff; outline-offset: 2px}
+button svg {width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6}
+button[aria-expanded=true], button[aria-pressed=true] {background: #5c71993a; color: var(--ink)}
+button:disabled {opacity: .48; cursor: default}
+a {color: #a7d7ff; text-underline-offset: 3px}
+header, footer {position: fixed; left: var(--edge); right: var(--edge); pointer-events: none; z-index: 3}
+header {top: var(--top); display: flex; align-items: center; justify-content: space-between; gap: 16px}
+header button, footer button, footer nav, header .tools, footer .tools, #lights {pointer-events: auto}
+.brand, .driver, .tools, .toolbar, .caption, #lights, .panelHeader, .counter, .strip, #shots, .gears, .aux {display: flex; align-items: center}
+.brand {gap: 18px; white-space: nowrap; text-shadow: 0 1px 12px #02050b40}
+.mark {width: 66px; height: 33px; fill: currentColor}
+h1 {font: 900 italic 34px/1 "Arial", sans-serif; letter-spacing: -1.5px; font-synthesis: weight style}
+.driver {gap: 10px; border-left: 1px solid #d1e3ff47; padding-left: 22px; margin-left: 6px; font-size: 15px; font-weight: 500; height: 23px}
+.tricolour {width: 17px; height: 11px; background: linear-gradient(to right, #3467ef 33.33%, white 33.33% 66.66%, #f04255 66.66%)}
+.driver b {margin-left: 2px; color: var(--accent); font: 800 italic 19px/1 Arial, sans-serif; letter-spacing: -.45px; font-synthesis: weight style}
+.tools {gap: 4px; color: #d8e1ed}
+.labelled {padding: 0 13px; gap: 8px}
+#adjust {border: 1px solid var(--line); margin-right: 8px; background: #19253461; backdrop-filter: blur(12px)}
+#adjust[aria-expanded=true] {background: #c3e3ff26; border-color: #bad1f670}
+#stage, #aura, #view {position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none}
+#view {outline: none; cursor: grab; transition: opacity .16s}
+#view:active {cursor: grabbing}
+#stage {isolation: isolate; background: #060c16}
+#aura {
+  background:
+    radial-gradient(ellipse at 49% 50%, transparent 36%, #01040c84 98%),
+    radial-gradient(ellipse at 63% 40%, #3f77a39c 0%, transparent 52%),
+    linear-gradient(180deg,#091424 1%,#10253f 26%,#193753 45%,#274961 54%,#20394d 61%,#0c192b 83%,#040811);
+}
+body[data-light="1"] #aura {
+  background:
+    radial-gradient(ellipse at 48% 50%, transparent 29%, #00050dc2 100%),
+    radial-gradient(ellipse at 63% 41%, #adbacd82 0%, transparent 56%),
+    linear-gradient(180deg,#0b121d 1%,#303642 24%,#575f6a 49%,#636c75 55%,#424953 67%,#121823 85%,#050913);
+}
+body[data-light="2"] #aura {
+  background:
+    radial-gradient(ellipse at 45% 46%,transparent 29%,#040412ab 96%),
+    radial-gradient(ellipse at 26% 36%,#ee48c86f 0%,transparent 58%),
+    radial-gradient(ellipse at 76% 38%,#7e9aff65 0%,transparent 57%),
+    linear-gradient(180deg,#130c20 1%,#21142d 26%,#402144 45%,#552d50 55%,#382042 66%,#150e21 83%,#070611);
+}
+#stage::after {content: ""; position: absolute; inset: 0; background: linear-gradient(#00050d55,transparent 17%,transparent 76%,#01030a9c); pointer-events: none}
+#wait {
+  position: absolute; z-index: 9; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  gap: 23px; font-size: 13px; color: #c0cde4; background: radial-gradient(ellipse at center,#122d4f,#050912 80%);
+  transition: opacity .4s; letter-spacing: .5px;
+}
+#wait .mark {width: 116px; height: 58px; color: var(--ink)}
+.progress {height: 2px; width: min(288px,72vw); background: #34475b}
+#bar {display: block; height: 100%; width: 3%; background: linear-gradient(to right,#35aaff 10%,#ff71b2 100%); transition: width .28s}
+#progressText {line-height: 1.6; max-width: 84vw; text-align: center}
+#retry {border: 1px solid var(--line); padding: 0 21px}
+body[aria-busy=true] :is(header,footer) {opacity: 0; visibility: hidden}
+body[aria-busy=false] #wait {pointer-events: none; opacity: 0}
+header, footer {transition: opacity .28s}
+footer {bottom: var(--bottom)}
+.toolbar {gap: 20px; justify-content: space-between; margin-bottom: 12px}
+.caption {gap: 17px; flex: 1}
+.counter {gap: 8px; color: #95a4bf; font: 13px/1 Consolas, ui-monospace, monospace; font-variant-numeric: tabular-nums}
+.counter b {font-weight: 600; color: var(--accent); font-size: 17px}
+.caption h2 {font-size: 17px; letter-spacing: .4px}
+#lights {gap: 2px; padding: 3px; border-radius: 8px; background: #080e1b88; border: 1px solid var(--line); backdrop-filter: blur(10px)}
+#lights button {gap: 8px; height: 31px; padding: 0 13px; color: #bfccde; border: 1px solid transparent; border-radius: 5px; font-size: 12px}
+#lights button[aria-pressed=true] {color: white; background: #d4e6ff20; border-color: #e6f0ff0e}
+#lights i {width: 10px; height: 10px; border-radius: 50%; background: #73c9ff; box-shadow: inset .7px 1px 1px #ffffff70}
+#lights [data-light="1"] i {background: #e6e9ee}
+#lights [data-light="2"] i {background: #ff7fc3}
+.camera {flex: 1; justify-content: end}
+.camera button {color: #c5d1e3}
+.camera button[aria-pressed=true] {color: var(--accent)}
+#home {padding-right: 6px}
+.strip {gap: var(--gap)}
+.strip > button {min-width: 36px; height: var(--item); border: 1px solid var(--line); background: #9bb8e709}
+.strip > button svg {width: 17px}
+#shots {flex: 1; gap: var(--gap); overflow: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding: 2px 0}
+#shots::-webkit-scrollbar {display: none}
+#shots button {
+  --count: 8;
+  display: grid; grid-template-columns: auto 1fr; grid-template-rows: 1fr 1.2fr;
+  padding: 7px 12px 6px; gap: 2px 6px; align-items: center; justify-items: start; height: var(--item);
+  flex: 0 0 calc((100% + var(--gap)) / var(--count) - var(--gap));
+  background: linear-gradient(#a5c5ff0d,transparent); border-top: 1px solid #c7e6ff4a;
+  border-radius: 0 0 3px 3px; scroll-snap-align: start;
+}
+#shots b, #contactSheet b {font: 600 12px/1 Consolas,ui-monospace,monospace; color: #94c8f2}
+#shots small, #contactSheet small {font: 11px/1 Consolas,ui-monospace,monospace; color: var(--low); justify-self: end}
+#shots span {grid-area: 2 / 1 / 3 / 3; font-size: 13px; line-height: 1.2; color: #d9e5f6}
+#shots button[aria-pressed=true] {
+  border-color: var(--accent); box-shadow: inset 0 1px 0 var(--accent);
+  background: linear-gradient(180deg,#ff76b62f,#ff79b707);
+}
+#shots button[aria-pressed=true] b, #contactSheet button[aria-pressed=true] b {color: var(--accent)}
+#shots button[aria-pressed=true] span {color: white; font-weight: 600}
+#shots button:focus-visible {outline-offset: -3px}
+#panel,dialog {
+  background: var(--panel); border: 1px solid #bad9ff30; color: var(--ink); border-radius: 15px;
+  box-shadow: 0 18px 68px #02050d70; backdrop-filter: blur(20px); padding: 20px 22px; overflow: auto;
+}
+#panel {
+  position: fixed; z-index: 6; width: min(304px, 92vw); right: var(--edge);
+  top: calc(var(--top) + var(--tools) + 17px); max-height: calc(100dvh - var(--top) - var(--tools) - var(--bottom) - 30px);
+  scrollbar-width: thin;
+}
+.panelHeader {justify-content: space-between; margin-bottom: 15px}
+.panelHeader button {margin: -7px -9px -7px 0; min-width: 34px; height: 34px}
+#panel h2 {font-size: 16px}
+.sliders {border-top: 1px solid var(--line); padding: 15px 0 1px}
+#panel label {display: flex; align-items: center; justify-content: space-between; color: #ccd9eb; font-size: 13px}
+output {font: 14px/1.3 Consolas, monospace; color: #f7fbff}
+input[type=range] {
+  cursor: pointer; appearance: none; width: 100%; height: 22px; display: block; margin: 3px 0 10px;
+  background: linear-gradient(to right,var(--accent) var(--pos,0%),#344457 var(--pos,0%)) no-repeat 50%/100% 3px;
+}
+input[type=range]::-webkit-slider-thumb {appearance: none; width: 13px; height: 13px; background: var(--ink); border-radius: 50%; border: 1px solid white; box-shadow: 0 0 2px #0009}
+input[type=range]::-moz-range-thumb {width: 13px; height: 13px; border: none; background: var(--ink); border-radius: 50%}
+.gears, .aux {gap: 8px; margin-bottom: 10px}
+.gears button, .aux button, #zero {flex: 1; border: 1px solid var(--line); height: 36px; color: var(--ink)}
+.gears > div {min-width: 56px; text-align: center}
+.gears small {font-size: 12px}
+#gear {font: 600 24px/1 Consolas, monospace; color: var(--accent); margin-right: 5px}
+.aux button[aria-pressed=true], .gears button.pressed {background: #ff6ea329; border-color: #ff86bf77}
+#selectors select {
+  min-width: 0; width: 50%; color: var(--ink); background: #0b1525; border: 1px solid var(--line);
+  height: 36px; border-radius: 7px; font: 12px Consolas, monospace; padding-left: 7px
+}
+#dialValue {min-width: 24px; text-align: center}
+#selectors button {font-size: 18px}
+#help p + p {margin-top: 9px}
+#zero {width: 100%; background: #abcfff0a; font-size: 12px; color: var(--low)}
+.panelFooter {display: flex; gap: 8px}
+#demo, #halt {border: 1px solid #ff87bc4a; color: #ffd8ed; background: #351e34; gap: 6px; font-size: 12px}
+#demo {height: 36px; flex: 1}
+#demo svg, #halt svg {width: 14px; height: 14px}
+#halt {
+  position: fixed; z-index: 4; top: var(--top); left: 50%; transform: translateX(-50%);
+  padding-inline: 13px; background: #110a1ce6; font-weight: 500; color: var(--accent)
+}
+#reading {min-width: 91px; text-align: right; font-size: 13px}
+body.plain #halt {display: none}
+@media(max-width:1060px) {#halt {top: calc(var(--top) + 56px)}}
+#help {width: min(446px, 91vw); max-height: 85dvh; padding: 24px 27px; user-select: text}
+dialog::backdrop {background: #020612aa; backdrop-filter: blur(6px)}
+#allShots {color: var(--low); min-width: 32px; height: 32px; margin-left: -8px}
+#allShots svg {width: 17px}
+#chooser {width: min(1100px, 94vw); max-height: 89dvh; padding: 24px; scrollbar-width: thin}
+#chooser .panelHeader {position: sticky; top: -24px; margin: -24px -24px 12px; padding: 21px 24px 13px; background: #080f1dfc; z-index: 2}
+#contactSheet {display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px 16px}
+#contactSheet h3 {font-size: 13px; font-weight: 600; line-height: 1.2; color: #dce9f8; border-bottom: 1px solid var(--line); margin: 0 0 6px; padding: 0 7px 12px}
+#contactSheet button {
+  display: grid; grid-template-columns: 18px 1fr auto; column-gap: 5px; text-align: left;
+  width: 100%; height: 42px; padding: 0 7px; font-size: 13px; font-weight: 500;
+  scroll-margin-top: 68px; color: #d4e2f1; border-radius: 5px;
+}
+#contactSheet button:hover {background: #aacaff17}
+#contactSheet button[aria-pressed="true"] {background: #ff76b61a}
+#contactSheet button[aria-pressed="true"] span {color: #ffa5d1}
+#help p,dl {font-size: 13px; line-height: 1.72; color: #bfcede}
+#help dl {display: grid; grid-template-columns: 30% 70%; row-gap: 5px; margin: 18px 0}
+#help dt {color: var(--ink); font-weight: 600}
+#help .credits {font-size: 12px; border-top: 1px solid var(--line); margin-top: 17px; padding-top: 13px; color: var(--low)}
+body.plain :is(header,footer,#panel) {display: none}
+body.compare :is(#wait,#restore,#toast,#halt,dialog) {display: none}
+#restore {position: fixed; right: 12px; bottom: 12px; color: white; background: #05091460; opacity: .55}
+#restore.idle:not(:focus-visible):not(:hover) {opacity: 0}
+#toast {
+  position: fixed; z-index: 12; left: 50%; top: 13%; padding: 9px 17px; transform: translateX(-50%);
+  background: #060d19e6; border: 1px solid var(--line); border-radius: 10px; white-space: nowrap;
+  pointer-events: none; opacity: 0; font-size: 13px; transition: opacity .18s;
+}
+#toast.on {opacity: 1}
+@media(hover:hover) {
+  button:hover, #adjust:hover, #lights button:hover {background-color: #d9e5ff19; color: white}
+  #shots button:hover {background-color: #d6eaff11; border-color: #c5dcf5b3}
+  #restore:hover {opacity: 1}
+}
+@media(min-width:1690px) {#shots button {--count: 10}}
+@media(max-width:1220px) {#shots button {--count: 7}}
+@media(max-width:1100px) {#contactSheet {grid-template-columns: repeat(3, minmax(0, 1fr))}}
+@media(max-width:1040px) {#shots button {--count: 6}}
+@media(max-width:890px) {
+  #shots button {--count: 5; padding-inline: 8px}
+  .camera .labelled span {display: none}
+  .caption {gap: 10px}
+  .caption h2 {font-size: 15px}
+  #lights button {padding: 0 10px}
+  .camera button {padding: 0}
+}
+@media(max-width:740px), (max-height:510px) {
+  :root {--edge: 16px; --tools: 36px; --top: max(14px, env(safe-area-inset-top)); --bottom: max(14px, env(safe-area-inset-bottom)); --gap: 7px; --item: 59px}
+  header {gap: 6px}
+  #adjust {margin-right: 0; border: none; background: none}
+  .tools {gap: 1px}
+  .tools button {padding: 0}
+  .labelled > span {display: none}
+  .brand {gap: 10px}
+  .brand .mark {width: 49px; height: 25px}
+  h1 {font-size: 28px}
+  .driver {margin-left: 3px; padding-left: 13px; gap: 8px; font-size: 13px}
+  #lights button {height: 27px}
+  #shots button {--count: 4; padding-inline: 6px}
+  #shots span {font-size: 12px}
+  #contactSheet {grid-template-columns: repeat(2, minmax(0, 1fr))}
+  .strip > button {min-width: 26px}
+  .strip > button svg {width: 15px}
+  .toolbar {gap: 8px; margin-bottom: 5px}
+}
+@media(max-width:585px) {
+  #chooser {padding: 15px}
+  #chooser .panelHeader {top: -15px; margin: -15px -15px 9px; padding: 14px 15px 10px}
+  #contactSheet {gap: 18px 7px}
+  #contactSheet button {font-size: 12px}
+  #contactSheet small {display: none}
+  #allShots {height: 25px; margin-left: 0}
+  .brand {position: relative}
+  .driver {position: absolute; left: 1px; top: 32px; margin: 0; padding: 0; border: none; font-size: 12px; gap: 6px}
+  .driver b {font-size: 16px}
+  .tricolour {width: 13px; height: 9px}
+  #shots button {--count: 3}
+  #shots button span, #shots small {font-size: 11px}
+  #lights {order: 2; padding: 2px}
+  #lights button {font-size: 11px; padding: 0 8px; gap: 5px}
+  #lights i {width: 8px; height: 8px}
+  .camera {flex: 0; order: 3}
+  .toolbar {flex-wrap: wrap}
+  .caption {flex-basis: 100%; margin-bottom: 0}
+  .counter, .counter b {font-size: 13px}
+  .caption h2 {font-size: 15px}
+  .tools button svg {width: 18px}
+  #panel {width: calc(100vw - 32px); max-height: 47dvh; top: auto; bottom: var(--bottom); padding: 14px 18px}
+  .sliders {padding: 9px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 7px 18px; grid-template-rows: repeat(6, auto); grid-auto-flow: column}
+  .sliders label {font-size: 12px}
+  .sliders input {margin: -5px 0 0}
+  .sliders output {font-size: 11px}
+  #panel .panelHeader {margin-bottom: 9px}
+  .gears, .aux {margin-bottom: 7px}
+  #panel button {font-size: 12px; height: 32px}
+}
+@media(max-width:375px) {
+  :root {--edge: 10px; --tools: 33px; --item: 55px}
+  .brand {gap: 6px}
+  h1 {font-size: 24px}
+  .brand .mark {width: 38px; height: 20px}
+  #shots button {--count: 2}
+}
+@media(max-height:510px) {
+  :root {--item: 48px; --top: max(8px, env(safe-area-inset-top)); --bottom: max(8px, env(safe-area-inset-bottom))}
+  #shots button {--count: 6}
+  .caption h2 {font-size: 14px}
+  .counter {font-size: 11px}
+  .counter b {font-size: 14px}
+  .camera .labelled span {display: none}
+  #lights button {font-size: 11px; padding: 0 6px; height: 25px}
+  #panel {max-height: calc(100dvh - var(--top) - 58px); bottom: auto; top: calc(var(--top) + var(--tools) + 4px)}
+}
+@media(max-height:510px) and (max-width:730px) {#shots button {--count: 4}}
+@media(max-height:510px) and (max-width:530px) {#shots button {--count: 3}}
+@media(max-height:510px) and (max-width:380px) {#shots button {--count: 2}}
+@media(max-height:410px) {.strip {display: none}}
+@media(prefers-reduced-motion:reduce) {* {transition: none !important; scroll-behavior: auto !important}}

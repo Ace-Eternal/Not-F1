@@ -1,0 +1,419 @@
+{
+  "seat": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "walls": {
+    "pairs": 2,
+    "contacts": 362,
+    "items": [
+      "Head surround  /  energy foam R > Seat  /  head pad: 188",
+      "Head surround  /  energy foam L > Seat  /  head pad: 174"
+    ]
+  },
+  "Pilot": {
+    "points": 16,
+    "occluded": [],
+    "outside": []
+  },
+  "Panel": {
+    "points": 16,
+    "occluded": [],
+    "outside": []
+  },
+  "OPEN_0": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "OPEN_0.4": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "OPEN_0.8": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "OPEN_1.2": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "OPEN_1.6": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-90": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-85": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-80": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-75": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-70": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-65": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-60": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-55": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-50": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-45": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-40": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-35": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-30": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-25": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-20": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-15": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-10": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "-5": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "0": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "5": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "10": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "15": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "20": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "25": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "30": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "35": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "40": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "45": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "50": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "55": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "60": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "65": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "70": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "75": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "80": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "85": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "90": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_0.0": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_1.039": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_2.078": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_3.116": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_4.155": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_5.194": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_6.232": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_7.271": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleL_8.31": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_0.0": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_1.039": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_2.078": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_3.116": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_4.155": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_5.194": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_6.232": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_7.271": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "PaddleR_8.31": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_0.0": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_1.039": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_2.078": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_3.116": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_4.155": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_5.194": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_6.232": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_7.271": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchL_8.31": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_0.0": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_1.039": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_2.078": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_3.116": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_4.155": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_5.194": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_6.232": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_7.271": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "ClutchR_8.31": {
+    "pairs": 0,
+    "contacts": 0,
+    "items": []
+  },
+  "counts": {
+    "moving": 153558,
+    "fixed": 331984
+  }
+}
