@@ -1,0 +1,1 @@
+2026-12-29T22:28:01 Codex | PowerShell、Git、Blender 5.3.1、view_image。专用规划及索引工具未提供，使用本地检索。restore_assets.py Nordschleife 分卷校验完成，提前还原 Ring 后总任务遇到 edge-bars.npz 已存在，离线复查后 --verify 输出 62 of 62 verified。blender_ring.py verify 回读通过，6 个机位和 24 采样复查见 .codex/ring-review 下日志、check.json 及 PNG。桌面窗口正常，原工程未修改。

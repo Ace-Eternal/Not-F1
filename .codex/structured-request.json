@@ -1,1 +1,25 @@
-{"date":"2026-12-26","by":"Codex","scope":"三车建模前准备和资源核验"}
+{
+  "date": "2026-12-26",
+  "by": "Codex",
+  "scope": "三车建模前准备和资源核验",
+  "NORD-FINISH": {
+    "tech": "Blender 5.3.1、Cycles、NumPy、OpenCV",
+    "tests": "原生 verify、图层接缝与前后实渲",
+    "by": "Codex",
+    "input": "Nordschleife/Ring/work/studio/edge.blend",
+    "date": "2026-12-29T22:37:24",
+    "priority": [
+      "高：保留卡鲁塞尔及全圈实测几何",
+      "高：重建可读笔画和轮迹",
+      "中：统一日光并测试林间阴影"
+    ],
+    "findings": "42 段共享材质和 1 段独立弯道，航片不足以识别文字",
+    "scope": "全圈沥青、涂鸦、光照优化与实渲"
+  },
+  "NORD-SCENERY": {
+    "scope": "驾驶可见森林及地标。继续复查路面、涂鸦、翻铺、光照。",
+    "task": "NORD-SCENERY",
+    "date": "2026-12-29",
+    "by": "Codex"
+  }
+}

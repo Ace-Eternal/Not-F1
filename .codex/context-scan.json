@@ -1,1 +1,50 @@
-{"date":"2026-12-26","by":"Codex","sources":["W17","MAC26","W14","RB22/source/BUILD.md"],"priority":["补齐资源","验证导入","记录版本差异"]}
+{
+  "date": "2026-12-26",
+  "by": "Codex",
+  "sources": [
+    "W17",
+    "MAC26",
+    "W14",
+    "RB22/source/BUILD.md"
+  ],
+  "priority": [
+    "补齐资源",
+    "验证导入",
+    "记录版本差异"
+  ],
+  "NORD-FINISH": {
+    "tech": "Blender 5.3.1、Cycles、NumPy、OpenCV",
+    "tests": "原生 verify、图层接缝与前后实渲",
+    "by": "Codex",
+    "input": "Nordschleife/Ring/work/studio/edge.blend",
+    "date": "2026-12-29T22:37:24",
+    "priority": [
+      "高：保留卡鲁塞尔及全圈实测几何",
+      "高：重建可读笔画和轮迹",
+      "中：统一日光并测试林间阴影"
+    ],
+    "findings": "42 段共享材质和 1 段独立弯道，航片不足以识别文字",
+    "scope": "全圈沥青、涂鸦、光照优化与实渲"
+  },
+  "NORD-SCENERY": {
+    "date": "2026-12-29",
+    "by": "Codex",
+    "known": [
+      "基于 5a7331f 副本与原始 edge.blend / edge.npz / edge-bars.npz",
+      "Ring/assets/race.js 里 SF26 的 eyeY 为 0.846 m",
+      "source/landmarks.py 已有按 225 m 网格聚合的实测三角和建筑体块，不能整组移除",
+      "source/grove.py 对近侧阔叶树重复使用小树原型，85 m 以外使用远景原型"
+    ],
+    "methods": [
+      "不动原测绘，仅叠加材质、几何、实例与相机",
+      "本机 Blender、NumPy、OpenCV、Ruff 及工程原有 verify，比较渲染",
+      "阶段实施依据为原资产、官方资料、沿途视线和实际渲染。"
+    ],
+    "questions": [
+      "高优先级。以相机沿程检验地标遮挡、森林空洞与植被越界",
+      "高优先级。遮罩不能跨计时线和局部回旋弯，翻铺范围以工程分段与公开公告估计",
+      "高优先级。前景与远景需自然衔接，不能误以为实时版等同 Blender",
+      "中优先级。独立资源与内存校验、相机回读、照片完整性"
+    ]
+  }
+}
